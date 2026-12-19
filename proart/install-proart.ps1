@@ -34,14 +34,16 @@ New-Item -ItemType Directory -Force -Path $Dest | Out-Null
 
 Write-Host "Fetching latest.json ..."
 $latest = Invoke-RestMethod "$Site/download/latest.json"
-$win = $latest.windows
-if (-not $win) { $win = $latest.platforms.windows }
-if (-not $win) { throw "latest.json has no windows entry; inspect $Site/download/latest.json" }
-$zipName = Split-Path $win.url -Leaf
+$win = $latest.files.windows
+if (-not $win) { throw "latest.json has no files.windows entry; inspect $Site/download/latest.json" }
+$zipName = $win.name
+if (-not $zipName) { $zipName = Split-Path $win.url -Leaf }
 $zipPath = Join-Path $Dest $zipName
+$zipUrl = $win.url
+if ($zipUrl -notmatch "^https?://") { $zipUrl = "$Site$zipUrl" }
 
 Write-Host "Downloading $zipName ..."
-Invoke-WebRequest $win.url -OutFile $zipPath
+Invoke-WebRequest $zipUrl -OutFile $zipPath
 
 Write-Host "Verifying SHA-256 ..."
 $hash = (Get-FileHash $zipPath -Algorithm SHA256).Hash.ToLower()
