@@ -124,6 +124,14 @@ scorecard is the open cell.
 - Rendered at iPad viewports (1024×768 and 768×1024) via Firefox
   under Xvfb on the Thor: tables readable in both orientations,
   screenshots in `~/neon-brass-playtest/ipad-*.png`.
+- The "How to watch a match" instructions were tested, not trusted:
+  rendered replay playback (`godot --path game -- --replay=…`) plays
+  on the Thor with thinking panels and live economy (screenshot
+  `~/neon-brass-playtest/replay-playback.png`). Two text defects
+  fixed: the page pointed at `neon-brass/recordings/` while league
+  replays live in `system/results/batches/…/replays/`, and match
+  rows now link to their replay files (served through both
+  addresses, verified 200).
 - Loaded while batch a runs: no errors; partial state is labelled,
   unverified matches read "unchecked" rather than claiming a check
   that has not run.
