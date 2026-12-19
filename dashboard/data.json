@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 06:12 UTC",
+ "generated_at": "2026-12-19 06:45 UTC",
  "roster": [
   {
    "name": "gemma-sft-balanced",
@@ -18,6 +18,12 @@
    "model": "ollama:nemotron-3-nano:30b",
    "description": "Nemotron-3-Nano 30B, balanced with tech; slow thinker, latency is the handicap.",
    "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger."
+  },
+  {
+   "name": "qwen35-rusher-cap2s",
+   "model": "ollama:qwen3.5:9b",
+   "description": "Qwen3.5 9B rusher with thinking capped at 2000 ms (round-2 A/B).",
+   "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit."
   },
   {
    "name": "qwen35-rusher",

@@ -90,27 +90,44 @@ the Thor at `~/neon-brass-playtest/`; playtest batches use their own ids
   summary (errors counted, zero commands) and does not hang the
   match; unknown profile names error in ~1 s. The league-level
   visibility gap is deficit 5, fixed.
-- Quality caveat (not a system bug): every LLM-vs-LLM match so far
-  (3/3) drew at the 6000-tick cap with almost no combat. In
-  qwen35-vs-nemotron30 hs, qwen gathered 216 brass and built nothing
-  in 6000 ticks despite a rush prompt; nemotron gathered 1530 and
-  built 6 units; neither HQ was touched. The seats play, but at v1
-  6000 ticks the generalists mostly stall. The scripted hard bot
-  remains the only seat finishing games.
+- Quality caveat (not a system bug): in batch a every LLM-vs-LLM
+  match drew or stalled; qwen35-rusher gathered 216 brass and built
+  nothing in 6000 ticks against nemotron despite a rush prompt, and
+  drew twice with scripted:easy. The playtest league (below) gives
+  the fuller picture: the generalists still cannot finish games,
+  while the specialist can.
 - The Gemma specialist: GGUF landed 19:38 (3,349,510,272 bytes,
   sha256 `82c8dd64…9640a`, exact HF LFS match), imported as
   `neon-brass-gemma`. It missed batch a because the download finished
-  ten minutes after the batch started. Its drills and seat match run
-  in the playtest batch (below) — the falsifiable question is whether
-  the purpose-trained model out-drills the generalists.
+  ten minutes after the batch started. In the playtest league it
+  was the only model seat to win matches: beat qwen35-rusher
+  (1W-1D, the win on returns at the cap), beat llama32-turtle
+  twice (4869-tick HQ kill, 5774), lost twice to scripted:hard.
+  Median decision latency across both batches (from raw traces):
+  gemma 1611 ms, llama3.2:3b 761 ms, nemotron-3-nano:30b 3596 ms,
+  qwen3.5:9b 5554 ms. Gemma also carries the highest command
+  rejection rate (~23% in its qwen match) — the SFT emits some
+  invalid v1 tool calls; the game rejects them cleanly and play
+  continues.
 
-### 3. League integrity — in progress with batch a
-- Timeouts: tick-cap matches record `winner: 2` (draw) with
-  `end_reason: tick_cap` — never counted as wins. Forced-cap probe
-  (max-ticks 400): 2 draws at exactly 400 ticks.
-- Independent recomputation of standings from raw manifest/summary
-  files is scripted in the playtest scratch and diffed against the
-  published table at batch end (results appended below).
+### 3. League integrity — PASS
+- Tick-cap semantics, measured: at the cap the game decides on
+  returns — winner 0/1 when a side leads, winner 2 (draw) only when
+  returns are level. Every cap winner's returns favour them
+  (checked across all 32 matches). Forced-cap probe (max-ticks 400):
+  2 draws at exactly 400 ticks.
+- Independent recomputation (playtest's own script over raw
+  manifests, no league.py code) vs the published dashboard table:
+  **ALL-MATCH** across both batches, 32 matches, every seat's
+  played/W/L/D/timeouts/errors/win-rate identical, latencies within
+  rounding. The builder's original standings file for batch a had
+  collapsed seats (`['scripted', 'llm']` — deficit 2 in production);
+  regenerated with verification: **32/32 replays hash-verified**
+  across both batches.
+- Final merged standings (32 matches): scripted:hard 14-0-0;
+  gemma-sft-balanced 3W-2L-1D (win rate 0.5, the only model with
+  wins); llama32-turtle 0-6-8; nemotron30-balanced 0-2-6;
+  qwen35-rusher 0-5-9 (2 errors); scripted:easy 0-2-6.
 
 ### 4. Drill scorecard (4 drills × 3 seeds, replay-verified)
 Mean score: qwen35-rusher 41.8, llama32-turtle 23.9,
@@ -130,8 +147,12 @@ smoke), and thinking time costs ticks, so contention taxed its
 scores; one seed is re-run after batch a to bound that effect.
 But the retreat gap is too wide for contention alone — the SFT
 was trained on full v2 matches, and these v1 microscenarios are
-off-distribution for it. Full matches are its real test (playtest
-league, below). All 12 Gemma drill replays verified hash-true.
+off-distribution for it. The bound was measured: re-running
+retreat_wounded and hold_the_choke seed 1 with no batch running
+cut latency 3–17× (863 ms, 613 ms) and changed the scores not at
+all (6.0, 0.0). Contention is exonerated; the drill verdict
+stands. Full matches are its real test — and there it leads the
+models (cell 2/3). All 12 Gemma drill replays verified hash-true.
 
 ### 5. Dashboard (the iPad surface) — PASS after fix 1/4
 - `http://192.168.0.78:8240/` answers 200 on the LAN address;
@@ -184,11 +205,17 @@ on.)
 
 ### 7. Edge cases — PASS
 - Mirror match: `profiles.py match` refuses duplicate seats with a
-  clean error; a true mirror (scripted:hard both seats, v2, via
-  `--match` config) completed with an HQ kill at 10567 ticks and a
-  hash-identical replay.
-- Depth ruleset (v2): hard vs normal split 1–1 over both faction
-  orders, avg 10543 ticks. The v1-only league default is a choice,
+  clean error; a true scripted mirror (scripted:hard both seats,
+  v2, via `--match` config) completed with an HQ kill at 10567
+  ticks and a hash-identical replay. A model mirror
+  (qwen35-rusher vs an identical copy under a second name) drew
+  twice at the cap — qwen cannot beat itself either; both replays
+  hash-verified.
+- Depth ruleset (v2): scripted hard vs normal split 1–1 over both
+  faction orders, avg 10543 ticks. With a model seat:
+  scripted:normal beat gemma-sft-balanced 2–0 (one on returns at
+  the 12000 cap, 5.73 vs 3.51 — competitive, not a rout); both
+  replays hash-verified. The v1-only league default is a choice,
   not a limitation.
 - Malformed profile: rejected with comprehensible errors (cell 2).
 - Forced max-ticks: clean draws (cell 3).
@@ -218,17 +245,21 @@ and reported rather than played through.
 - Playtest fixes pushed: neon-brass-thor @ 0957f9a (plus this file),
   thor-portal @ eed2598.
 
-## Still open when this was written
+## Still open
 
-- Batch `league-20261219-a` completion, then: independent standings
-  recompute + diff, replay verification of all 20 matches, dashboard
-  refresh.
-- Gemma drills + a Gemma seat match vs scripted (playtest batch),
-  sequenced after batch a so latencies stay clean.
-- A model-vs-model mirror (same profile both seats) via two profile
-  files.
 - iPad proof by a human on the Wi-Fi (the Orin cannot act as second
   device; its tunnel is down — a fleet item outside this lane).
+  The page is verified from the Thor on the LAN address and
+  rendered at both iPad viewports.
 - ProArt wake (Casey), then the script's first real run; the
   cross-box headline match needs his API-key choice for the cloud
-  seat.
+  seat. The online machinery is proven same-box (builder's lockstep
+  proof match, room JX8GRQ, server live on :8799).
+- League design questions the numbers raise, for Casey's call:
+  v1 at 6000 ticks produces mostly draws among generalists — v2
+  (Depth) at 12000 ticks or a longer cap would separate them;
+  qwen35-rusher's strategy prompt never produced a barracks in its
+  nemotron match, so prompt iteration (the game's define-bot skill)
+  is the obvious next lever; the Gemma SFT's ~23% command
+  rejection rate under v1 suggests running its league on v2, the
+  ruleset it was trained for.
