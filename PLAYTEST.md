@@ -54,6 +54,15 @@ the Thor at `~/neon-brass-playtest/`; playtest batches use their own ids
    (created by the playtest) was committed to the public repo by the
    builder's publish. Removed; `*.bak*` gitignored. Owned here because
    the playtest created the file.
+9. **Two agents patched the same file in parallel.** At 19:57 the
+   builder independently fixed the seat-label and replay-verification
+   bugs in their copy of `league.py`, overwriting the playtest's
+   already-published fixes on the Thor (the repo kept them). The
+   builder's versions were weaker (raw drill shape the page cannot
+   render, exit-code-only verification). The playtest restored the
+   repo version to the Thor and re-verified the dashboard. Lesson
+   recorded for the lane: one writer per file, or coordinate the
+   merge — convergent fixes still collide.
 
 ## Protocol cells
 
@@ -103,12 +112,26 @@ the Thor at `~/neon-brass-playtest/`; playtest batches use their own ids
   files is scripted in the playtest scratch and diffed against the
   published table at batch end (results appended below).
 
-### 4. Drill scorecard (builder's run, 4 drills × 3 seeds, replay-verified)
+### 4. Drill scorecard (4 drills × 3 seeds, replay-verified)
 Mean score: qwen35-rusher 41.8, llama32-turtle 23.9,
-scripted:hard 21.1, nemotron30-balanced 20.3, scripted:normal 13.7,
+scripted:hard 21.1, nemotron30-balanced 20.3,
+**gemma-sft-balanced 19.9**, scripted:normal 13.7,
 scripted:easy 12.6. Per-drill detail is on the dashboard. The LLMs
-dominate retreat_wounded (scripted bots do not retreat). Gemma's
-scorecard is the open cell.
+dominate retreat_wounded (scripted bots do not retreat).
+
+The falsifiable question — does the purpose-trained Gemma
+out-drill the generalists? **No.** Gemma per-drill (wins, avg
+score): focus_fire 0/3, 30.7; hold_the_choke 0/3, 11.7;
+mining_under_raid 1/3, 31.3; retreat_wounded 0/3, 6.0. Its
+retreat score (6.0) is scripted-bot level while qwen scores 91.3
+there. Caveats, stated plainly: Gemma's drills ran while batch a
+held the GPU (avg decision latency 1.5–8.3 s vs a 3.09 s warm
+smoke), and thinking time costs ticks, so contention taxed its
+scores; one seed is re-run after batch a to bound that effect.
+But the retreat gap is too wide for contention alone — the SFT
+was trained on full v2 matches, and these v1 microscenarios are
+off-distribution for it. Full matches are its real test (playtest
+league, below). All 12 Gemma drill replays verified hash-true.
 
 ### 5. Dashboard (the iPad surface) — PASS after fix 1/4
 - `http://192.168.0.78:8240/` answers 200 on the LAN address;
@@ -144,12 +167,20 @@ died with a raw traceback (no game clone, no Godot, no setup docs);
 `league.py dashboard` worked standalone. After fix 6, the README
 setup was run verbatim in `~/neon-brass-playtest/cold2/`: upstream
 clone, Godot 4.7 ARM64 download with `sha512sum -c` against the
-official sums (OK), project import, profile copy, drill + dashboard
-run. Limits of the re-test, stated plainly: Ollama and its models are
-system services on this Thor, so step 4 was already satisfied; the
-3.3 GB GGUF was hash-verified in place rather than re-downloaded.
-A stranger on a bare machine still needs Ollama installed — the
-README now says so in order.
+official sums (OK), project import, profile copy, then a drill on
+the cold tree's own Godot — `focus_fire` seed 3 reproduced the
+builder's proof hash exactly (`00000000b0aea3d5`, lose/30) — and
+`league.py dashboard` aggregated the committed drill results. The
+documented GGUF sha256 was verified against the landed file
+(`82c8dd64…9640a`). Limits of the re-test, stated plainly: Ollama
+and its models are system services on this Thor, so step 4 was
+already satisfied; the 3.3 GB GGUF was hash-verified in place
+rather than re-downloaded. A stranger on a bare machine still
+needs Ollama installed — the README now says so in order. (One
+wrinkle: the first cold-setup SSH chain died with a broken pipe
+mid-download; resuming from the checksum step completed cleanly —
+the steps are idempotent, which the README now implicitly relies
+on.)
 
 ### 7. Edge cases — PASS
 - Mirror match: `profiles.py match` refuses duplicate seats with a
