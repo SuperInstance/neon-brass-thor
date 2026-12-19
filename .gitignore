@@ -1,0 +1,8 @@
+# Match traces and thinking sidecars are large and reproducible from the
+# replays; they stay on the Thor. Standings, manifests and drill results
+# (the JSON summaries) are published.
+*.jsonl
+results/**/logs/
+results/**/replays/*.thinking.jsonl
+__pycache__/
+*.bak*
