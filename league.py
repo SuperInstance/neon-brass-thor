@@ -145,6 +145,7 @@ def parse_batch(batch_dir):
             s = standings.setdefault(seat, {"seat": seat, "played": 0, "wins": 0,
                                             "losses": 0, "draws": 0, "ticks": 0,
                                             "latency_ms": [], "timeouts": 0,
+                                            "errors": 0, "commands": 0,
                                             "decisions": 0})
             s["played"] += 1
             if winner == 2:
@@ -160,6 +161,8 @@ def parse_batch(batch_dir):
                 if p.get("avg_latency_ms") is not None:
                     s["latency_ms"].append(p["avg_latency_ms"])
                 s["timeouts"] += p.get("timeouts", 0)
+                s["errors"] += p.get("errors", 0)
+                s["commands"] += p.get("commands", 0)
                 s["decisions"] += p.get("decisions", 0)
     table = []
     for s in standings.values():
@@ -169,6 +172,21 @@ def parse_batch(batch_dir):
         s["win_rate"] = round(s["wins"] / s["played"], 3) if s["played"] else None
         table.append(s)
     table.sort(key=lambda s: (-(s["win_rate"] or 0), -(s["wins"])))
+    # Overlay replay-verification results recorded in the batch's standings
+    # file (written by do_league / the playtest regen); the manifest itself
+    # never carries them, so without this the dashboard shows "unchecked"
+    # for matches that were in fact verified.
+    standings_file = batch_dir.parent.parent / f"{batch_dir.name}-standings.json"
+    if standings_file.exists():
+        try:
+            saved = json.loads(standings_file.read_text())
+            by_id = {m.get("match_id"): m.get("verified")
+                     for m in saved.get("recent_matches", [])}
+            for m in recent:
+                if m.get("verified") is None and by_id.get(m.get("match_id")) is not None:
+                    m["verified"] = by_id[m["match_id"]]
+        except Exception:  # noqa: BLE001 - a corrupt standings file must not break the dashboard
+            pass
     raw = json.loads(stats_file.read_text()) if stats_file.exists() else None
     return {"standings": table, "recent_matches": recent, "raw_stats": raw,
             "batch_dir": str(batch_dir)}
@@ -290,25 +308,69 @@ def do_dashboard():
     data = {"generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "roster": profile_roster(), "standings": [], "recent_matches": [],
             "drills": {}, "batch_id": None, "in_progress": False}
-    latest = sorted(RESULTS.glob("league-*-standings.json"))
-    if latest:
-        agg = json.loads(latest[-1].read_text())
-        data.update({"standings": agg.get("standings", []),
-                     "recent_matches": agg.get("recent_matches", []),
-                     "batch_id": agg.get("batch_id"),
-                     "ruleset": agg.get("ruleset"), "max_ticks": agg.get("max_ticks")})
-    else:
-        # No finished batch yet: show the live batch's partial table, labelled.
-        batches = sorted(p for p in (RESULTS / "batches").glob("*") if p.is_dir())
-        if batches:
-            live = parse_batch(batches[-1])
-            data.update({"standings": live["standings"],
-                         "recent_matches": live["recent_matches"],
-                         "batch_id": batches[-1].name, "in_progress": True})
+    batches = sorted(p for p in (RESULTS / "batches").glob("*") if p.is_dir())
+    if batches:
+        # Merge every batch (league phases + playtest cells) into one table;
+        # partial batches count for the matches they have finished.
+        merged = {}
+        recent_all = []
+        for b in batches:
+            agg = parse_batch(b)
+            recent_all.extend(agg["recent_matches"])
+            for row in agg["standings"]:
+                cur = merged.setdefault(row["seat"], {
+                    "seat": row["seat"], "played": 0, "wins": 0, "losses": 0,
+                    "draws": 0, "timeouts": 0, "errors": 0, "commands": 0,
+                    "decisions": 0, "_lat": 0.0, "_lat_n": 0, "_ticks": 0})
+                for k in ("played", "wins", "losses", "draws", "timeouts",
+                          "errors", "commands", "decisions"):
+                    cur[k] += row.get(k, 0)
+                if row.get("avg_latency_ms") is not None:
+                    cur["_lat"] += row["avg_latency_ms"] * row["played"]
+                    cur["_lat_n"] += row["played"]
+                if row.get("avg_ticks"):
+                    cur["_ticks"] += row["avg_ticks"] * row["played"]
+        table = []
+        for cur in merged.values():
+            cur["avg_latency_ms"] = round(cur.pop("_lat") / cur["_lat_n"], 1) if cur["_lat_n"] else None
+            cur.pop("_lat_n")
+            cur["avg_ticks"] = round(cur.pop("_ticks") / cur["played"]) if cur["played"] else None
+            cur["win_rate"] = round(cur["wins"] / cur["played"], 3) if cur["played"] else None
+            table.append(cur)
+        table.sort(key=lambda r: (-(r["win_rate"] or 0), -r["wins"], r["seat"]))
+        data.update({"standings": table,
+                     "recent_matches": recent_all[-40:][::-1],
+                     "batch_id": ", ".join(b.name for b in batches),
+                     "in_progress": any(
+                         len(json.loads((b / "manifest.json").read_text()).get("matches", [])) <
+                         len(json.loads((b / "batch.json").read_text()).get("pairings", [])) *
+                         len(json.loads((b / "batch.json").read_text()).get("factions", [1]))
+                         if (b / "manifest.json").exists() and (b / "batch.json").exists() else False
+                         for b in batches)})
     data["drills"] = load_drills()
     (DASH / "data.json").write_text(json.dumps(data, indent=1))
     print("dashboard data:", DASH / "data.json")
     return data
+
+
+def preflight():
+    """Fail like a tool, not a traceback, when the layout is missing."""
+    problems = []
+    if not (NB / "harness" / "profiles.py").exists():
+        problems.append(
+            f"upstream game clone not found at {NB}\n"
+            "  git clone https://github.com/statechangelabs/neon-brass "
+            f"{NB}")
+    if not GODOT.exists():
+        problems.append(
+            f"Godot binary not found at {GODOT}\n"
+            "  download Godot 4.7 for your platform from "
+            "https://godotengine.org/download, verify it against the "
+            f"release SHA512-SUMS.txt, and place the binary at {GODOT}")
+    if problems:
+        print("setup incomplete:\n- " + "\n- ".join(problems), file=sys.stderr)
+        print("See 'Setup from scratch' in README.md.", file=sys.stderr)
+        sys.exit(2)
 
 
 def main():
@@ -322,6 +384,8 @@ def main():
     ap.add_argument("--batch-id",
                     default="league-" + datetime.now(timezone.utc).strftime("%Y%m%d-%H%M"))
     a = ap.parse_args()
+    if a.cmd in ("drills", "league", "all"):
+        preflight()
     if a.cmd in ("drills", "all"):
         do_drills(a.drill_seeds)
     if a.cmd in ("league", "all"):

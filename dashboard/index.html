@@ -88,7 +88,7 @@
 function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
 function fmtLat(ms){ if(ms==null) return "—"; return ms>=1000 ? (ms/1000).toFixed(1)+" s" : Math.round(ms)+" ms"; }
 fetch("data.json").then(function(r){ return r.json(); }).then(function(d){
-  document.getElementById("generated").textContent = "Updated " + (d.generated_at||"") + (d.batch_id ? " · batch " + d.batch_id : "") + (d.in_progress ? " · batch in progress — partial table" : "");
+  document.getElementById("generated").textContent = "Updated " + (d.generated_at||"") + (d.batch_id ? " · batch " + d.batch_id : "");
   var tb = document.querySelector("#standings tbody");
   if(d.standings && d.standings.length){
     document.getElementById("standings-empty").style.display="none";
@@ -114,9 +114,10 @@ fetch("data.json").then(function(r){ return r.json(); }).then(function(d){
       var cells = names.map(function(n){
         var s = drills[b] && drills[b].scenarios && drills[b].scenarios[n];
         if(!s) return "<td>—</td>";
-        var wins = s.wins!=null ? s.wins : (s.results ? s.results.filter(function(r){return r.result==="win";}).length : "?");
-        var total = s.runs!=null ? s.runs : (s.results ? s.results.length : "?");
-        return "<td>"+wins+"/"+total+" wins"+(s.avg_score!=null ? " · avg "+s.avg_score : "")+"</td>";
+        var wins = s.wins!=null ? s.wins : (Array.isArray(s.runs) ? s.runs.filter(function(r){return r.result==="win";}).length : 0);
+        var total = Array.isArray(s.runs) ? s.runs.length : (s.runs||0);
+        var mean = s.avg_score!=null ? Math.round(s.avg_score) : null;
+        return "<td>"+wins+"/"+total+" wins"+(mean==null?"":" · "+mean)+"</td>";
       }).join("");
       return "<tr><td><b>"+esc(b)+"</b></td>"+cells+"</tr>";
     }).join("");

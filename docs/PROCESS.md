@@ -65,3 +65,56 @@ Written as the work happens, per the documentation doctrine. Times UTC.
   ready-to-run install script (proart/install-proart.ps1) reflecting
   Casey's design: rendered Windows build, remote-API seat, cross-box
   match against the Thor over the LAN. Not retried in a loop.
+
+## 2026-12-19 04:40 — Gemma imported; online machinery proven; first publish
+- GGUF download finished: 3,349,510,272 bytes, sha256
+  82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a — exact
+  match with the Hugging Face LFS oid. Imported into Ollama as
+  neon-brass-gemma (ollama create). Warm smoke: 3.09 s per decision,
+  native tool call, PLAN in the trained style. No llama-server build needed.
+- Drills (4 scenarios x 3 seeds, replay-verified): qwen35-rusher 41.8,
+  llama32-turtle 23.9, scripted:hard 21.1, nemotron30-balanced 20.3,
+  scripted:normal 13.7, scripted:easy 12.6 (mean score). The LLMs crush
+  the scripted bots on retreat_wounded (91.3 / 60.7 / 39.3 vs 6.0) —
+  scripted bots do not retreat.
+- Online: the local match server (wrangler dev) refused the repo's
+  compatibility date 2026-12-01 (binary supports 2026-10-26); starting
+  it with --compatibility-date 2026-10-26 works. Server live on
+  ws://192.168.0.78:8799, status endpoint answering on the LAN address.
+  Two headless clients created and joined room JX8GRQ and are playing
+  in lockstep (scripted:easy vs scripted:hard, v2). Note: --max-ticks
+  is ignored by online create (72000 default), so this proof match runs
+  until an HQ falls.
+- Published: github.com/SuperInstance/neon-brass-thor (public, MIT),
+  verified by a fresh clone. Publish route from the Thor: git bundle ->
+  Oracle -> gh push (the Thor's own gh token is dead).
+- League phase 1 (league-20261219-a) running: 5 seats, 20 matches,
+  6000 ticks, v1. Early: scripted:hard beat scripted:easy twice;
+  qwen35-rusher vs llama32-turtle drew twice at the tick cap.
+
+## 2026-12-19 06:15 — League complete; final numbers
+- League phase 1 (league-20261219-a, 20 matches, 6000 ticks, v1) finished.
+  Every replay re-verified: 20/20 ok. The playtest lane's gemma batch
+  (playtest-20261219, 12 matches) also finished; its replays verified
+  12/12. The dashboard merges both batches.
+- Final merged standings (32 matches):
+  scripted:hard 14W 0D 0L (undefeated — the scripted bot still beats
+  every local LLM at 6000 ticks); gemma-sft-balanced 3W 1D 2L
+  (avg latency 1.95 s — the only LLM with wins, and the fastest thinker
+  of the serious seats); llama32-turtle 0W 8D 6L (0.96 s);
+  nemotron30-balanced 0W 6D 2L (4.05 s); qwen35-rusher 0W 9D 5L
+  (6.73 s — pays ~135 ticks per decision); scripted:easy 0W 6D 2L.
+- Reading: at 6000 ticks most LLM matches end at the cap. The trained
+  Gemma wins because it decides in ~2 s and plays the trained policy;
+  general models think longer and convert less. Next lever is tick
+  budget and per-seat max_think_ms, not more models.
+- Online proof match finished: scripted:hard beat scripted:easy by HQ
+  destruction at tick 8691 (v2); both clients' replays verify to the
+  identical hash 00000000f9c09294. The match server now runs as the
+  neon-brass-online systemd service on ws://192.168.0.78:8799.
+- Dashboard: http://thor.local/neon-brass (portal route, wired by the
+  playtest lane) and the standalone http://thor.local:8240 both serve
+  the same page. Second-device (iPad) proof still owed by a human on
+  the Wi-Fi — the Orin tunnel was down.
+- ProArt: still dark at final check (see report). Rendered-seat install
+  script is in proart/.

@@ -1,79 +1,154 @@
 {
- "matches": 4,
- "ok": 4,
+ "matches": 20,
+ "ok": 20,
  "failed": 0,
- "avg_match_ticks": 5717.8,
- "avg_match_minutes": 4.76,
- "avg_wall_ms": 195765.0,
- "draws": 2,
+ "avg_match_ticks": 5902.6,
+ "avg_match_minutes": 4.92,
+ "avg_wall_ms": 280883.8,
+ "draws": 12,
  "by_controller": {
-  "profile:qwen35-rusher": {
-   "matches": 2,
+  "profile:llama32-turtle": {
+   "matches": 8,
    "wins": 0,
-   "losses": 0,
-   "draws": 2,
-   "decisions": 109,
+   "losses": 2,
+   "draws": 6,
+   "decisions": 838,
    "timeouts": 0,
-   "avg_think_ms": 5466.53,
-   "avg_cost_ticks": 109.789,
+   "avg_think_ms": 928.77,
+   "avg_cost_ticks": 19.062,
    "win_rate": 0.0
   },
-  "profile:llama32-turtle": {
-   "matches": 2,
+  "profile:nemotron30-balanced": {
+   "matches": 8,
    "wins": 0,
-   "losses": 0,
-   "draws": 2,
-   "decisions": 260,
+   "losses": 2,
+   "draws": 6,
+   "decisions": 609,
    "timeouts": 0,
-   "avg_think_ms": 685.57,
-   "avg_cost_ticks": 14.231,
+   "avg_think_ms": 3906.44,
+   "avg_cost_ticks": 78.619,
    "win_rate": 0.0
   },
   "scripted:easy": {
-   "matches": 2,
+   "matches": 8,
    "wins": 0,
    "losses": 2,
-   "draws": 0,
-   "decisions": 266,
+   "draws": 6,
+   "decisions": 1148,
    "timeouts": 0,
    "avg_think_ms": 0.0,
    "avg_cost_ticks": 0.0,
    "win_rate": 0.0
   },
   "scripted:hard": {
-   "matches": 2,
-   "wins": 2,
+   "matches": 8,
+   "wins": 8,
    "losses": 0,
    "draws": 0,
-   "decisions": 989,
+   "decisions": 4190,
    "timeouts": 0,
    "avg_think_ms": 0.0,
    "avg_cost_ticks": 0.0,
    "win_rate": 1.0
+  },
+  "profile:qwen35-rusher": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 2,
+   "draws": 6,
+   "decisions": 395,
+   "timeouts": 0,
+   "avg_think_ms": 6104.3,
+   "avg_cost_ticks": 122.57,
+   "win_rate": 0.0
   }
  },
  "by_faction": {
   "hackers": {
-   "matches": 4,
-   "wins": 1,
-   "losses": 1,
-   "draws": 2,
-   "win_rate": 0.25
+   "matches": 20,
+   "wins": 4,
+   "losses": 4,
+   "draws": 12,
+   "win_rate": 0.2
   },
   "suits": {
-   "matches": 4,
-   "wins": 1,
-   "losses": 1,
-   "draws": 2,
-   "win_rate": 0.25
+   "matches": 20,
+   "wins": 4,
+   "losses": 4,
+   "draws": 12,
+   "win_rate": 0.2
   }
  },
  "by_pairing": {
+  "llama32-turtle_vs_nemotron30-balanced": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "llama32-turtle_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "llama32-turtle_vs_scripted-hard": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 2,
+   "draws": 0,
+   "avg_ticks": 5590.0,
+   "p0_win_rate": 0.0
+  },
+  "nemotron30-balanced_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "nemotron30-balanced_vs_scripted-hard": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 2,
+   "draws": 0,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
   "qwen35-rusher_vs_llama32-turtle": {
    "matches": 2,
    "p0_wins": 0,
    "p1_wins": 0,
    "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "qwen35-rusher_vs_nemotron30-balanced": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "qwen35-rusher_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "qwen35-rusher_vs_scripted-hard": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 2,
+   "draws": 0,
    "avg_ticks": 6000.0,
    "p0_win_rate": 0.0
   },
@@ -94,13 +169,13 @@
   "v1"
  ],
  "end_reasons": {
-  "hq": 2,
-  "tick_cap": 2
+  "hq": 3,
+  "tick_cap": 17
  },
  "by_map": {
   "district_one": {
-   "matches": 4,
-   "avg_minutes": 4.76
+   "matches": 20,
+   "avg_minutes": 4.92
   }
  }
 }

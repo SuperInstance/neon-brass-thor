@@ -13,3 +13,74 @@ batch league-20261219-a: 20 matches, parallel 7, out /home/caseydigennaro/neon-b
 [ok     ] scripted-easy_vs_scripted-hard__sh__s1           winner=1 ticks=5850 wall=3.9s
 [ok     ] qwen35-rusher_vs_llama32-turtle__hs__s1          winner=2 ticks=6000 wall=321.0s
 [ok     ] qwen35-rusher_vs_llama32-turtle__sh__s1          winner=2 ticks=6000 wall=459.2s
+[ok     ] qwen35-rusher_vs_nemotron30-balanced__hs__s1     winner=2 ticks=6000 wall=598.4s
+[ok     ] qwen35-rusher_vs_nemotron30-balanced__sh__s1     winner=2 ticks=6000 wall=595.1s
+[ok     ] qwen35-rusher_vs_scripted-easy__hs__s1           winner=2 ticks=6000 wall=310.4s
+[ok     ] qwen35-rusher_vs_scripted-easy__sh__s1           winner=2 ticks=6000 wall=306.4s
+[ok     ] qwen35-rusher_vs_scripted-hard__hs__s1           winner=1 ticks=6000 wall=310.4s
+[ok     ] qwen35-rusher_vs_scripted-hard__sh__s1           winner=1 ticks=6000 wall=304.7s
+[ok     ] llama32-turtle_vs_nemotron30-balanced__hs__s1    winner=2 ticks=6000 wall=423.3s
+[ok     ] llama32-turtle_vs_nemotron30-balanced__sh__s1    winner=2 ticks=6000 wall=349.4s
+[ok     ] llama32-turtle_vs_scripted-easy__hs__s1          winner=2 ticks=6000 wall=205.8s
+[ok     ] llama32-turtle_vs_scripted-easy__sh__s1          winner=2 ticks=6000 wall=50.0s
+[ok     ] llama32-turtle_vs_scripted-hard__hs__s1          winner=1 ticks=5180 wall=124.6s
+[ok     ] llama32-turtle_vs_scripted-hard__sh__s1          winner=1 ticks=6000 wall=65.2s
+[ok     ] nemotron30-balanced_vs_scripted-easy__hs__s1     winner=2 ticks=6000 wall=298.0s
+[ok     ] nemotron30-balanced_vs_scripted-easy__sh__s1     winner=2 ticks=6000 wall=302.1s
+[ok     ] nemotron30-balanced_vs_scripted-hard__hs__s1     winner=1 ticks=6000 wall=300.4s
+[ok     ] nemotron30-balanced_vs_scripted-hard__sh__s1     winner=1 ticks=6000 wall=306.9s
+matches 20/20 ok, 0 failed, draws 12, avg 5902.6 ticks (4.92 game-min), avg wall 280883.8 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:llama32-turtle                      8    0.0    0    2    6     928.8   19.06
+profile:nemotron30-balanced                 8    0.0    0    2    6    3906.4   78.62
+profile:qwen35-rusher                       8    0.0    0    2    6    6104.3  122.57
+scripted:easy                               8    0.0    0    2    6       0.0    0.00
+scripted:hard                               8  100.0    8    0    0       0.0    0.00
+faction hackers    n=20 win%=20.0
+faction suits      n=20 win%=20.0
+ruleset v1
+end reasons hq 3, tick_cap 17
+map district_one     n=20 avg 4.92 game-min
+done in 5631.5s -> /home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/manifest.json
+
+head to head (wins left - right, both faction orders):
+               qwen35-rusher   0 - 0   llama32-turtle               draws 2, avg 6000.0 ticks
+               qwen35-rusher   0 - 0   nemotron30-balanced          draws 2, avg 6000.0 ticks
+               qwen35-rusher   0 - 0   scripted-easy                draws 2, avg 6000.0 ticks
+               qwen35-rusher   0 - 2   scripted-hard                draws 0, avg 6000.0 ticks
+              llama32-turtle   0 - 0   nemotron30-balanced          draws 2, avg 6000.0 ticks
+              llama32-turtle   0 - 0   scripted-easy                draws 2, avg 6000.0 ticks
+              llama32-turtle   0 - 2   scripted-hard                draws 0, avg 5590.0 ticks
+         nemotron30-balanced   0 - 0   scripted-easy                draws 2, avg 6000.0 ticks
+         nemotron30-balanced   0 - 2   scripted-hard                draws 0, avg 6000.0 ticks
+               scripted-easy   0 - 2   scripted-hard                draws 0, avg 5435.5 ticks
+{"batch_id": "league-20261219-a", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a", "ok": 20, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+[
+ {
+  "seat": "scripted",
+  "played": 16,
+  "wins": 8,
+  "losses": 2,
+  "draws": 6,
+  "ticks": 92922,
+  "timeouts": 0,
+  "decisions": 5338,
+  "avg_latency_ms": 0.0,
+  "avg_ticks": 5808,
+  "win_rate": 0.5
+ },
+ {
+  "seat": "llm",
+  "played": 24,
+  "wins": 0,
+  "losses": 6,
+  "draws": 18,
+  "ticks": 143180,
+  "timeouts": 0,
+  "decisions": 1842,
+  "avg_latency_ms": 3852.5,
+  "avg_ticks": 5966,
+  "win_rate": 0.0
+ }
+]
+dashboard data: /home/caseydigennaro/neon-brass-thor/system/dashboard/data.json

@@ -14,3 +14,4 @@ env.LOBBY (Lobby)      Durable Object      local
 [wrangler:info] GET /v1/status 200 OK (10ms)
 [wrangler:info] GET /v1/create 101 Switching Protocols (16ms)
 [wrangler:info] GET /v1/join/JX8GRQ 101 Switching Protocols (8ms)
+[wrangler:info] GET / 200 OK (14ms)
