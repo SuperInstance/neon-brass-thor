@@ -145,6 +145,7 @@ def parse_batch(batch_dir):
             s = standings.setdefault(seat, {"seat": seat, "played": 0, "wins": 0,
                                             "losses": 0, "draws": 0, "ticks": 0,
                                             "latency_ms": [], "timeouts": 0,
+                                            "errors": 0, "commands": 0,
                                             "decisions": 0})
             s["played"] += 1
             if winner == 2:
@@ -160,6 +161,8 @@ def parse_batch(batch_dir):
                 if p.get("avg_latency_ms") is not None:
                     s["latency_ms"].append(p["avg_latency_ms"])
                 s["timeouts"] += p.get("timeouts", 0)
+                s["errors"] += p.get("errors", 0)
+                s["commands"] += p.get("commands", 0)
                 s["decisions"] += p.get("decisions", 0)
     table = []
     for s in standings.values():
@@ -311,6 +314,26 @@ def do_dashboard():
     return data
 
 
+def preflight():
+    """Fail like a tool, not a traceback, when the layout is missing."""
+    problems = []
+    if not (NB / "harness" / "profiles.py").exists():
+        problems.append(
+            f"upstream game clone not found at {NB}\n"
+            "  git clone https://github.com/statechangelabs/neon-brass "
+            f"{NB}")
+    if not GODOT.exists():
+        problems.append(
+            f"Godot binary not found at {GODOT}\n"
+            "  download Godot 4.7 for your platform from "
+            "https://godotengine.org/download, verify it against the "
+            f"release SHA512-SUMS.txt, and place the binary at {GODOT}")
+    if problems:
+        print("setup incomplete:\n- " + "\n- ".join(problems), file=sys.stderr)
+        print("See 'Setup from scratch' in README.md.", file=sys.stderr)
+        sys.exit(2)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["drills", "league", "dashboard", "all"])
@@ -322,6 +345,8 @@ def main():
     ap.add_argument("--batch-id",
                     default="league-" + datetime.now(timezone.utc).strftime("%Y%m%d-%H%M"))
     a = ap.parse_args()
+    if a.cmd in ("drills", "league", "all"):
+        preflight()
     if a.cmd in ("drills", "all"):
         do_drills(a.drill_seeds)
     if a.cmd in ("league", "all"):

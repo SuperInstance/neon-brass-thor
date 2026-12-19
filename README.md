@@ -23,12 +23,63 @@ own lockstep online mode with a local match server. Commands are in
 
 Open on any device on the home Wi-Fi (iPad included):
 
+- **http://thor.local/neon-brass** (through the Thor portal), or
 - **http://thor.local:8240** (fallback: http://192.168.0.78:8240)
 
 League standings, recent matches with replay-verification status, drill
 scores, the bot roster with each strategy in plain words, and how to
-watch a match. The league runner regenerates the dashboard data after
-every batch, so the page is never stale.
+watch a match. The header shows when the data was generated; while a
+batch is running the table is partial and says so. Regenerate any time
+with `python3 league.py dashboard`.
+
+## Setup from scratch (Thor)
+
+The runner expects this layout; a fresh clone of this repo alone is not
+enough. From `~/neon-brass-thor/`:
+
+```sh
+# 1. The game itself (MIT, upstream — never modified)
+git clone https://github.com/statechangelabs/neon-brass neon-brass
+
+# 2. Godot 4.7 (ARM64 on the Thor; use your platform's build elsewhere)
+mkdir -p tools downloads && cd downloads
+curl -LO https://github.com/godotengine/godot/releases/download/4.7-stable/Godot_v4.7-stable_linux.arm64.zip
+curl -LO https://github.com/godotengine/godot/releases/download/4.7-stable/SHA512-SUMS.txt
+sha512sum -c SHA512-SUMS.txt --ignore-missing
+cd ../tools && unzip -o ../downloads/Godot_v4.7-stable_linux.arm64.zip
+mv Godot_v4.7-stable_linux.arm64 godot && chmod +x godot && cd ..
+
+# 3. Import the game project once
+tools/godot --headless --path neon-brass/game --import
+
+# 4. Local models (Ollama)
+ollama pull qwen3.5:9b
+ollama pull llama3.2:3b
+ollama pull nemotron-3-nano:30b
+
+# 5. The authors' fine-tuned specialist (GGUF, ~3.3 GB)
+curl -L -o downloads/neon-brass-e2b-sft-v2g-c610_q4_0.gguf \
+  https://huggingface.co/akshayrakheja/neon-brass-gemma4-e2b-sft-v2g-c610-gguf/resolve/main/neon-brass-e2b-sft-v2g-c610_q4_0.gguf
+sha256sum downloads/neon-brass-e2b-sft-v2g-c610_q4_0.gguf
+# must print 82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a
+printf 'FROM %s/downloads/neon-brass-e2b-sft-v2g-c610_q4_0.gguf\n' "$PWD" > downloads/Modelfile.gemma
+ollama create neon-brass-gemma -f downloads/Modelfile.gemma
+
+# 6. This repo, beside the game clone
+git clone https://github.com/SuperInstance/neon-brass-thor system
+mkdir -p ~/.local/share/godot/app_userdata/"Neon Brass"/profiles
+cp system/profiles/*.md ~/.local/share/godot/app_userdata/"Neon Brass"/profiles/
+
+# 7. Dashboard service (or just run dashboard_server.py by hand)
+cd system && python3 dashboard_server.py   # http://<thor>:8240
+```
+
+Notes a stranger needs: harness commands want the Godot path
+(`export GODOT=$PWD/tools/godot` from `~/neon-brass-thor/`); the first
+decision from a cold Ollama model can take a minute, which is why
+`league.py` warms every model before a batch; profiles must also live
+in the game's user profiles folder (step 6) or the game will not list
+them.
 
 ## The bots
 

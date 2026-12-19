@@ -5,3 +5,4 @@
 results/**/logs/
 results/**/replays/*.thinking.jsonl
 __pycache__/
+*.bak*
