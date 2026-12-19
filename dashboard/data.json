@@ -1,0 +1,289 @@
+{
+ "generated_at": "2026-12-19 04:44 UTC",
+ "roster": [
+  {
+   "name": "gemma-sft-balanced",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Purpose-trained Gemma4 E2B SFT (v2g c610) with a balanced prompt.",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "llama32-turtle",
+   "model": "ollama:llama3.2:3b",
+   "description": "Llama 3.2 3B told to defend first and win late.",
+   "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again."
+  },
+  {
+   "name": "nemotron30-balanced",
+   "model": "ollama:nemotron-3-nano:30b",
+   "description": "Nemotron-3-Nano 30B, balanced with tech; slow thinker, latency is the handicap.",
+   "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger."
+  },
+  {
+   "name": "qwen35-rusher",
+   "model": "ollama:qwen3.5:9b",
+   "description": "Qwen3.5 9B told to rush with infantry.",
+   "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit."
+  }
+ ],
+ "standings": [
+  {
+   "seat": "scripted:hard",
+   "played": 2,
+   "wins": 2,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 10871,
+   "timeouts": 0,
+   "decisions": 989,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 5436,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:qwen35-rusher",
+   "played": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "ticks": 12000,
+   "timeouts": 0,
+   "decisions": 109,
+   "avg_latency_ms": 5582.8,
+   "avg_ticks": 6000,
+   "win_rate": 0.0
+  },
+  {
+   "seat": "profile:llama32-turtle",
+   "played": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "ticks": 12000,
+   "timeouts": 0,
+   "decisions": 260,
+   "avg_latency_ms": 644.6,
+   "avg_ticks": 6000,
+   "win_rate": 0.0
+  },
+  {
+   "seat": "scripted:easy",
+   "played": 2,
+   "wins": 0,
+   "losses": 2,
+   "draws": 0,
+   "ticks": 10871,
+   "timeouts": 0,
+   "decisions": 266,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 5436,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 6000,
+   "status": "ok",
+   "final_hash_hex": "0000000096c053dd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__hs__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 6000,
+   "status": "ok",
+   "final_hash_hex": "000000005905c4d9",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__sh__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5021,
+   "status": "ok",
+   "final_hash_hex": "0000000099164696",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__hs__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5850,
+   "status": "ok",
+   "final_hash_hex": "0000000024b147e5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json",
+   "verified": null
+  }
+ ],
+ "drills": {
+  "llama32-turtle": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 15.0
+    },
+    "hold_the_choke": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 19.7
+    },
+    "mining_under_raid": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 0.0
+    },
+    "retreat_wounded": {
+     "wins": 2,
+     "runs": 3,
+     "avg_score": 60.7
+    }
+   }
+  },
+  "nemotron30-balanced": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 19.0
+    },
+    "hold_the_choke": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 15.0
+    },
+    "mining_under_raid": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 8.0
+    },
+    "retreat_wounded": {
+     "wins": 1,
+     "runs": 3,
+     "avg_score": 39.3
+    }
+   }
+  },
+  "qwen35-rusher": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 30.0
+    },
+    "hold_the_choke": {
+     "wins": 1,
+     "runs": 3,
+     "avg_score": 46.0
+    },
+    "mining_under_raid": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 0.0
+    },
+    "retreat_wounded": {
+     "wins": 3,
+     "runs": 3,
+     "avg_score": 91.3
+    }
+   }
+  },
+  "scripted-easy": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 30.0
+    },
+    "hold_the_choke": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 0.0
+    },
+    "mining_under_raid": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 14.3
+    },
+    "retreat_wounded": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 6.0
+    }
+   }
+  },
+  "scripted-hard": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 30.0
+    },
+    "hold_the_choke": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 0.0
+    },
+    "mining_under_raid": {
+     "wins": 1,
+     "runs": 3,
+     "avg_score": 48.3
+    },
+    "retreat_wounded": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 6.0
+    }
+   }
+  },
+  "scripted-normal": {
+   "scenarios": {
+    "focus_fire": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 30.0
+    },
+    "hold_the_choke": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 0.0
+    },
+    "mining_under_raid": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 18.7
+    },
+    "retreat_wounded": {
+     "wins": 0,
+     "runs": 3,
+     "avg_score": 6.0
+    }
+   }
+  }
+ },
+ "batch_id": "league-20261219-a",
+ "in_progress": true
+}

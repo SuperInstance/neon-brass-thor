@@ -1,0 +1,15 @@
+warming llama3.2:3b ...
+  warm in 2.7s
+warming nemotron-3-nano:30b ...
+  warm in 16.5s
+warming neon-brass-gemma ...
+  WARM FAILED for neon-brass-gemma: HTTP Error 404: Not Found
+warming qwen3.5:9b ...
+  warm in 10.5s
++ /usr/bin/python3 harness/profiles.py league qwen35-rusher llama32-turtle nemotron30-balanced scripted:easy scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --max-ticks 6000 --ruleset v1 --batch-id league-20261219-a --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+batch /home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/batch.json: 10 pairing(s) x 1 seed(s) x 2 faction orders
+batch league-20261219-a: 20 matches, parallel 7, out /home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a
+[ok     ] scripted-easy_vs_scripted-hard__hs__s1           winner=1 ticks=5021 wall=3.0s
+[ok     ] scripted-easy_vs_scripted-hard__sh__s1           winner=1 ticks=5850 wall=3.9s
+[ok     ] qwen35-rusher_vs_llama32-turtle__hs__s1          winner=2 ticks=6000 wall=321.0s
+[ok     ] qwen35-rusher_vs_llama32-turtle__sh__s1          winner=2 ticks=6000 wall=459.2s

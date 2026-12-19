@@ -1,0 +1,28 @@
+{
+ "map": "res://data/maps/district_one.json",
+ "max_ticks": 6000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "seed": 1,
+ "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "hard"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json"
+}

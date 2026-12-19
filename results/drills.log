@@ -1,0 +1,133 @@
+=== DRILLS qwen35-rusher 2026-12-19T04:12:26Z
+scenarios: profile-qwen35-rusher on 4 scenario(s) x 3 seed(s) = 12 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/qwen35-rusher
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  30  ticks   297  lost every unit
+  focus_fire           seed 3     lose     score  31  ticks   340  lost every unit
+  hold_the_choke       seed 1     win      score  78  ticks   380  every target destroyed
+  hold_the_choke       seed 2     lose     score  32  ticks   374  lost every unit
+  hold_the_choke       seed 3     lose     score  28  ticks   354  lost every unit
+  mining_under_raid    seed 1     lose     score   0  ticks   630  lost every worker
+  mining_under_raid    seed 2     lose     score   0  ticks   501  lost every worker
+  mining_under_raid    seed 3     timeout  score   0  ticks  2400  tick limit reached
+  retreat_wounded      seed 1     win      score  93  ticks   209  every target destroyed
+  retreat_wounded      seed 2     win      score  91  ticks   212  every target destroyed
+  retreat_wounded      seed 3     win      score  90  ticks   213  every target destroyed
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    314
+hold_the_choke       defend a choke               3    1     2    0   46.0    369
+mining_under_raid    mining vs raid trade-off     3    0     2    1    0.0   1177
+retreat_wounded      retreat a damaged unit       3    3     0    0   91.3    211
+mean over scenarios                                                   41.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/qwen35-rusher/results.json
+=== DRILLS llama32-turtle 2026-12-19T04:18:02Z
+scenarios: profile-llama32-turtle on 4 scenario(s) x 3 seed(s) = 12 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/llama32-turtle
+  focus_fire           seed 1     lose     score  23  ticks   338  lost every unit
+  focus_fire           seed 2     lose     score  14  ticks   304  lost every unit
+  focus_fire           seed 3     lose     score   8  ticks   295  lost every unit
+  hold_the_choke       seed 1     lose     score  17  ticks   346  lost every unit
+  hold_the_choke       seed 2     lose     score  21  ticks   331  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score  21  ticks   305  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score   0  ticks   613  lost every worker
+  mining_under_raid    seed 2     lose     score   0  ticks   641  lost every worker
+  mining_under_raid    seed 3     lose     score   0  ticks   586  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     win      score  90  ticks   217  every target destroyed
+  retreat_wounded      seed 3     win      score  86  ticks   224  every target destroyed
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   15.0    312
+hold_the_choke       defend a choke               3    0     3    0   19.7    327
+mining_under_raid    mining vs raid trade-off     3    0     3    0    0.0    613
+retreat_wounded      retreat a damaged unit       3    2     1    0   60.7    194
+mean over scenarios                                                   23.9
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/llama32-turtle/results.json
+=== DRILLS nemotron30-balanced 2026-12-19T04:21:07Z
+scenarios: profile-nemotron30-balanced on 4 scenario(s) x 3 seed(s) = 12 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/nemotron30-balanced
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  12  ticks   294  lost every unit
+  focus_fire           seed 3     lose     score  16  ticks   284  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score  17  ticks   332  lost every unit
+  hold_the_choke       seed 3     lose     score  28  ticks   376  lost every unit
+  mining_under_raid    seed 1     lose     score   8  ticks   786  lost every worker
+  mining_under_raid    seed 2     lose     score   0  ticks   694  lost every worker
+  mining_under_raid    seed 3     lose     score  16  ticks   680  lost every worker
+  retreat_wounded      seed 1     win      score  89  ticks   238  every target destroyed
+  retreat_wounded      seed 2     lose     score  24  ticks   184  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   19.0    294
+hold_the_choke       defend a choke               3    0     3    0   15.0    305
+mining_under_raid    mining vs raid trade-off     3    0     3    0    8.0    720
+retreat_wounded      retreat a damaged unit       3    1     2    0   39.3    188
+mean over scenarios                                                   20.3
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/nemotron30-balanced/results.json
+=== DRILLS scripted:easy 2026-12-19T04:25:15Z
+scenarios: scripted-easy on 4 scenario(s) x 3 seed(s) = 12 game(s), 7 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-easy
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  14  ticks   726  lost every worker
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  mining_under_raid    seed 3     lose     score  17  ticks   740  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  mining_under_raid    seed 2     lose     score  12  ticks   649  lost every worker
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    313
+hold_the_choke       defend a choke               3    0     3    0    0.0    208
+mining_under_raid    mining vs raid trade-off     3    0     3    0   14.3    705
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+mean over scenarios                                                   12.6
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-easy/results.json
+=== DRILLS scripted:normal 2026-12-19T04:25:18Z
+scenarios: scripted-normal on 4 scenario(s) x 3 seed(s) = 12 game(s), 7 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-normal
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  20  ticks   840  lost every worker
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  mining_under_raid    seed 2     lose     score  19  ticks   829  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  mining_under_raid    seed 3     lose     score  17  ticks   764  lost every worker
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    313
+hold_the_choke       defend a choke               3    0     3    0    0.0    208
+mining_under_raid    mining vs raid trade-off     3    0     3    0   18.7    811
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+mean over scenarios                                                   13.7
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-normal/results.json
+=== DRILLS scripted:hard 2026-12-19T04:25:22Z
+scenarios: scripted-hard on 4 scenario(s) x 3 seed(s) = 12 game(s), 7 at a time -> /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-hard
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  mining_under_raid    seed 1     win      score  73  ticks  2037  gathered 304 brass
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  mining_under_raid    seed 2     timeout  score  38  ticks  2400  tick limit reached
+  mining_under_raid    seed 3     timeout  score  34  ticks  2400  tick limit reached
+replays: 12 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    313
+hold_the_choke       defend a choke               3    0     3    0    0.0    208
+mining_under_raid    mining vs raid trade-off     3    1     0    2   48.3   2279
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+mean over scenarios                                                   21.1
+results: /home/caseydigennaro/neon-brass-thor/system/results/drills/scripted-hard/results.json
+DRILLS-DONE 2026-12-19T04:25:26Z

@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+[online] connecting {"server":"ws://192.168.0.78:8799/v1/create"}
+[online] waiting {"code":"JX8GRQ","expires_ms":600000}
+[online] peer_joined {"code":"JX8GRQ"}

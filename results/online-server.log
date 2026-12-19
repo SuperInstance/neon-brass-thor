@@ -1,0 +1,16 @@
+
+ ⛅️ wrangler 4.152.0
+────────────────────
+Your Worker has access to the following bindings:
+Binding                Resource            Mode
+env.ROOMS (Room)       Durable Object      local
+env.LOBBY (Lobby)      Durable Object      local
+
+⎔ Starting local server...
+[wrangler:info] Ready on http://0.0.0.0:8799
+[wrangler:info] - http://127.0.0.1:8799
+[wrangler:info] - http://192.168.0.78:8799
+[wrangler:info] GET /v1/status 200 OK (94ms)
+[wrangler:info] GET /v1/status 200 OK (10ms)
+[wrangler:info] GET /v1/create 101 Switching Protocols (16ms)
+[wrangler:info] GET /v1/join/JX8GRQ 101 Switching Protocols (8ms)

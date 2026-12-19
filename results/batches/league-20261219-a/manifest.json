@@ -1,0 +1,549 @@
+{
+ "batch_id": "league-20261219-a",
+ "created": "2026-12-18T19:42:36",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "league-20261219-a",
+  "_doc": "bot profiles (harness/profiles.py): qwen35-rusher, llama32-turtle, nemotron30-balanced, scripted:easy, scripted:hard; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 6000,
+   "time_mode": "fast"
+  },
+  "pairings": [
+   {
+    "name": "qwen35-rusher_vs_llama32-turtle",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "llama32-turtle",
+     "prompt": "rules",
+     "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "qwen35-rusher_vs_nemotron30-balanced",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 60000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "nemotron30-balanced",
+     "prompt": "rules",
+     "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "qwen35-rusher_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "qwen35-rusher_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   },
+   {
+    "name": "llama32-turtle_vs_nemotron30-balanced",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "llama32-turtle",
+     "prompt": "rules",
+     "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again.",
+     "type": "llm"
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 60000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "nemotron30-balanced",
+     "prompt": "rules",
+     "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "llama32-turtle_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "llama32-turtle",
+     "prompt": "rules",
+     "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "llama32-turtle_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "llama32-turtle",
+     "prompt": "rules",
+     "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   },
+   {
+    "name": "nemotron30-balanced_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 60000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "nemotron30-balanced",
+     "prompt": "rules",
+     "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "nemotron30-balanced_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 60000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "nemotron30-balanced",
+     "prompt": "rules",
+     "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   },
+   {
+    "name": "scripted-easy_vs_scripted-hard",
+    "p0": {
+     "type": "scripted",
+     "level": "easy"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 1
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+   "pairing": "qwen35-rusher_vs_llama32-turtle",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/configs/qwen35-rusher_vs_llama32-turtle__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/logs/qwen35-rusher_vs_llama32-turtle__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 321.004,
+   "summary": {
+    "winner": 2,
+    "ticks": 6000,
+    "wall_ms": 319957,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__hs__s1.replay.json",
+    "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+    "final_hash_hex": "0000000096c053dd",
+    "returns": [
+     -0.6768,
+     -0.1018
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 62,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 4737.91935483871,
+      "avg_cost_ticks": 95.2258064516129,
+      "total_cost_ticks": 5904,
+      "commands": 97,
+      "rejected": 3,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 42,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 584.119047619048,
+      "avg_cost_ticks": 12.1190476190476,
+      "total_cost_ticks": 509,
+      "commands": 10,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v1",
+    "map": "district_one",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+   "pairing": "qwen35-rusher_vs_llama32-turtle",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/configs/qwen35-rusher_vs_llama32-turtle__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/logs/qwen35-rusher_vs_llama32-turtle__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 459.231,
+   "summary": {
+    "winner": 2,
+    "ticks": 6000,
+    "wall_ms": 458246,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__sh__s1.replay.json",
+    "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+    "final_hash_hex": "000000005905c4d9",
+    "returns": [
+     -0.2626,
+     -0.534200000000001
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 47,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6427.68085106383,
+      "avg_cost_ticks": 129.0,
+      "total_cost_ticks": 6063,
+      "commands": 124,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 218,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 705.110091743119,
+      "avg_cost_ticks": 14.6376146788991,
+      "total_cost_ticks": 3191,
+      "commands": 196,
+      "rejected": 2,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v1",
+    "map": "district_one",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+   "pairing": "scripted-easy_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/configs/scripted-easy_vs_scripted-hard__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/logs/scripted-easy_vs_scripted-hard__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 2.957,
+   "summary": {
+    "winner": 1,
+    "ticks": 5021,
+    "wall_ms": 1972,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__hs__s1.replay.json",
+    "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+    "final_hash_hex": "0000000099164696",
+    "returns": [
+     0.779200000000002,
+     4.54679999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 123,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 43,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 457,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 82,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v1",
+    "map": "district_one",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+   "pairing": "scripted-easy_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/configs/scripted-easy_vs_scripted-hard__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/logs/scripted-easy_vs_scripted-hard__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 3.862,
+   "summary": {
+    "winner": 1,
+    "ticks": 5850,
+    "wall_ms": 2885,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json",
+    "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+    "final_hash_hex": "0000000024b147e5",
+    "returns": [
+     1.1623,
+     5.3217
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 143,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 40,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 532,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 112,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v1",
+    "map": "district_one",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "matches": 4,
+ "ok": 4,
+ "failed": 0,
+ "avg_match_ticks": 5717.8,
+ "avg_match_minutes": 4.76,
+ "avg_wall_ms": 195765.0,
+ "draws": 2,
+ "by_controller": {
+  "profile:qwen35-rusher": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 109,
+   "timeouts": 0,
+   "avg_think_ms": 5466.53,
+   "avg_cost_ticks": 109.789,
+   "win_rate": 0.0
+  },
+  "profile:llama32-turtle": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 260,
+   "timeouts": 0,
+   "avg_think_ms": 685.57,
+   "avg_cost_ticks": 14.231,
+   "win_rate": 0.0
+  },
+  "scripted:easy": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 2,
+   "draws": 0,
+   "decisions": 266,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.0
+  },
+  "scripted:hard": {
+   "matches": 2,
+   "wins": 2,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 989,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 1.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 4,
+   "wins": 1,
+   "losses": 1,
+   "draws": 2,
+   "win_rate": 0.25
+  },
+  "suits": {
+   "matches": 4,
+   "wins": 1,
+   "losses": 1,
+   "draws": 2,
+   "win_rate": 0.25
+  }
+ },
+ "by_pairing": {
+  "qwen35-rusher_vs_llama32-turtle": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 6000.0,
+   "p0_win_rate": 0.0
+  },
+  "scripted-easy_vs_scripted-hard": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 2,
+   "draws": 0,
+   "avg_ticks": 5435.5,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v1"
+ ],
+ "end_reasons": {
+  "hq": 2,
+  "tick_cap": 2
+ },
+ "by_map": {
+  "district_one": {
+   "matches": 4,
+   "avg_minutes": 4.76
+  }
+ }
+}

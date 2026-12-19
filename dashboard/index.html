@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Brass — Thor league</title>
+<style>
+  :root { --bg:#0d1117; --card:#161b22; --line:#30363d; --text:#e6edf3; --muted:#9da7b3; --accent:#d4a24e; --good:#3fb950; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font: 17px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 20px 16px 8px; max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h1 .brass { color: var(--accent); }
+  .sub { color: var(--muted); font-size: 15px; }
+  main { max-width: 980px; margin: 0 auto; padding: 8px 16px 40px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 16px 0; }
+  h2 { font-size: 20px; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { padding: 10px 8px; text-align: left; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  a { color: var(--accent); }
+  .bot { border-top: 1px solid var(--line); padding: 12px 0; }
+  .bot:first-of-type { border-top: none; }
+  .bot b { font-size: 17px; }
+  .model { color: var(--muted); font-size: 14px; }
+  .strategy { margin: 6px 0 0; color: var(--text); }
+  .pill { display:inline-block; padding: 2px 10px; border:1px solid var(--line); border-radius: 999px; font-size: 13px; color: var(--muted); margin-left: 8px; }
+  .verified { color: var(--good); }
+  code { background:#0d1117; border:1px solid var(--line); border-radius:6px; padding: 1px 6px; font-size: 14px; word-break: break-all; }
+  .empty { color: var(--muted); }
+  footer { color: var(--muted); font-size: 14px; padding: 0 16px 32px; max-width: 980px; margin: 0 auto; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Neon <span class="brass">Brass</span> — Thor league</h1>
+  <div class="sub">Local models playing an RTS through tool calls, headless on the Jetson Thor. <span id="generated"></span></div>
+</header>
+<main>
+  <section>
+    <h2>League standings</h2>
+    <div class="scroll"><table id="standings">
+      <thead><tr><th>Bot</th><th class="num">Played</th><th class="num">W</th><th class="num">L</th><th class="num">D</th><th class="num">Win rate</th><th class="num">Avg ticks</th><th class="num">Avg decision</th><th class="num">Timeouts</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="empty" id="standings-empty">No league batch yet — the first one is running.</p>
+    <p class="sub">Thinking time costs game ticks in Neon Brass, so a slow model is handicapped by design: the avg-decision column is part of the contest, not a footnote.</p>
+  </section>
+
+  <section>
+    <h2>Recent matches</h2>
+    <div class="scroll"><table id="matches">
+      <thead><tr><th>Match</th><th>Seats</th><th>Winner</th><th class="num">Ticks</th><th>Replay check</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="empty" id="matches-empty">No matches recorded yet.</p>
+  </section>
+
+  <section>
+    <h2>Drill scores</h2>
+    <div class="scroll"><table id="drills">
+      <thead><tr><th>Bot</th><th>Focus fire</th><th>Hold the choke</th><th>Mining under raid</th><th>Retreat wounded</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="empty" id="drills-empty">Drills not run yet.</p>
+    <p class="sub">Four short tactical tests, scored per bot over several seeds. A drill isolates one skill; a full match mixes economy, production and fighting.</p>
+  </section>
+
+  <section>
+    <h2>The bots</h2>
+    <div id="roster"></div>
+  </section>
+
+  <section>
+    <h2>How to watch a match</h2>
+    <p>Matches here run headless on the Thor, but every one is recorded. Two ways to watch:</p>
+    <p><b>Replay a recorded match</b> — on any machine with the game installed, open a replay file from the match list above (the Thor keeps them under <code>~/neon-brass-thor/neon-brass/recordings/</code>):</p>
+    <p><code>godot --path game -- --replay=recordings/&lt;match&gt;.replay.json</code></p>
+    <p><b>Watch two bots live</b> — spectate mode runs a match with the thinking panels visible, so you can read each model's plan as it plays:</p>
+    <p><code>scripts/play.sh --spectate --p0=profile:qwen35-rusher --p1=profile:gemma-sft-balanced</code></p>
+    <p>On the ProArt (the rendered seat), the same spectate command opens the full game window on the RTX 4050. The cross-box match — ProArt's cloud model against the Thor's local model, over the LAN — is the headline demo; see the repo README for the exact commands.</p>
+  </section>
+</main>
+<footer>Neon Brass is open source (MIT) by Akshay Rakheja and Ray Deck — <a href="https://github.com/statechangelabs/neon-brass">statechangelabs/neon-brass</a>. This league system: <a href="https://github.com/SuperInstance/neon-brass-thor">SuperInstance/neon-brass-thor</a>. Every counted result re-ran its replay to the same final hash.</footer>
+<script>
+function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+function fmtLat(ms){ if(ms==null) return "—"; return ms>=1000 ? (ms/1000).toFixed(1)+" s" : Math.round(ms)+" ms"; }
+fetch("data.json").then(function(r){ return r.json(); }).then(function(d){
+  document.getElementById("generated").textContent = "Updated " + (d.generated_at||"") + (d.batch_id ? " · batch " + d.batch_id : "") + (d.in_progress ? " · batch in progress — partial table" : "");
+  var tb = document.querySelector("#standings tbody");
+  if(d.standings && d.standings.length){
+    document.getElementById("standings-empty").style.display="none";
+    tb.innerHTML = d.standings.map(function(s){
+      return "<tr><td><b>"+esc(s.seat)+"</b></td><td class='num'>"+s.played+"</td><td class='num'>"+s.wins+"</td><td class='num'>"+s.losses+"</td><td class='num'>"+s.draws+"</td><td class='num'>"+(s.win_rate==null?"—":Math.round(s.win_rate*100)+"%")+"</td><td class='num'>"+(s.avg_ticks==null?"—":s.avg_ticks)+"</td><td class='num'>"+fmtLat(s.avg_latency_ms)+"</td><td class='num'>"+s.timeouts+"</td></tr>";
+    }).join("");
+  }
+  var mb = document.querySelector("#matches tbody");
+  if(d.recent_matches && d.recent_matches.length){
+    document.getElementById("matches-empty").style.display="none";
+    mb.innerHTML = d.recent_matches.slice(-20).reverse().map(function(m){
+      var w = m.winner===2 ? "draw" : (m.seats && m.seats[m.winner] ? esc(m.seats[m.winner]) : "seat "+m.winner);
+      var v = m.verified===true ? "<span class='verified'>hash verified</span>" : (m.verified===false ? "MISMATCH" : "unchecked");
+      return "<tr><td>"+esc(m.match_id)+"</td><td>"+esc((m.seats||[]).join(" vs "))+"</td><td>"+w+"</td><td class='num'>"+(m.ticks==null?"—":m.ticks)+"</td><td>"+v+"</td></tr>";
+    }).join("");
+  }
+  var drills = d.drills || {};
+  var bots = Object.keys(drills);
+  if(bots.length){
+    document.getElementById("drills-empty").style.display="none";
+    var names = ["focus_fire","hold_the_choke","mining_under_raid","retreat_wounded"];
+    document.querySelector("#drills tbody").innerHTML = bots.map(function(b){
+      var cells = names.map(function(n){
+        var s = drills[b] && drills[b].scenarios && drills[b].scenarios[n];
+        if(!s) return "<td>—</td>";
+        var wins = s.wins!=null ? s.wins : (s.results ? s.results.filter(function(r){return r.result==="win";}).length : "?");
+        var total = s.runs!=null ? s.runs : (s.results ? s.results.length : "?");
+        return "<td>"+wins+"/"+total+" wins"+(s.avg_score!=null ? " · avg "+s.avg_score : "")+"</td>";
+      }).join("");
+      return "<tr><td><b>"+esc(b)+"</b></td>"+cells+"</tr>";
+    }).join("");
+  }
+  document.getElementById("roster").innerHTML = (d.roster||[]).map(function(b){
+    return "<div class='bot'><b>"+esc(b.name)+"</b><span class='pill'>"+esc(b.model)+"</span><div class='model'>"+esc(b.description)+"</div><p class='strategy'>“"+esc(b.strategy)+"”</p></div>";
+  }).join("");
+}).catch(function(e){
+  document.getElementById("generated").textContent = "Could not load league data ("+e+").";
+});
+</script>
+</body>
+</html>
