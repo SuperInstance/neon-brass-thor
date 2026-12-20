@@ -658,8 +658,11 @@ def run_smoke(profile_name, batch):
     return stats
 
 def smoke400(seat, model, e):
-    if not wait_clear(seat + "/smoke400", timeout=2700, sustained=30):
-        e["smoke400"] = {"pending": "no sustained all-clear window"}
+    # league_only: scripted-only league matches don't block (Wave 0
+    # gapfill precedent); seatability is robust to that mild contention
+    # and it is recorded. Sustained 30 s with no LLM league match live.
+    if not wait_clear(seat + "/smoke400", timeout=2700, sustained=30, league_only=True):
+        e["smoke400"] = {"pending": "no sustained league-clear window"}
         return False
     stats = run_smoke(seat, f"wide-add-smoke400-{seat}")
     e["smoke400"] = stats
@@ -683,7 +686,7 @@ def smoke400(seat, model, e):
         v = subprocess.run(["python3", "harness/profiles.py", "validate", str(nf)],
                            cwd=NB, env=env, capture_output=True, text=True)
         log(seat, "nothink profile validate exit", v.returncode)
-        if v.returncode == 0 and wait_clear(seat + "/smoke400-nothink", timeout=2700, sustained=30):
+        if v.returncode == 0 and wait_clear(seat + "/smoke400-nothink", timeout=2700, sustained=30, league_only=True):
             stats2 = run_smoke(f"{seat}-nothink", f"wide-add-smoke400-{seat}-nothink")
             e["smoke400_nothink"] = stats2
             if stats2["decisions"] and stats2["valid_decisions"] > 0:
