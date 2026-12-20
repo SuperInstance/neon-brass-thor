@@ -503,9 +503,13 @@ depends on the plane existing.
   for Lightning only. The guarded runner
   (`system/census_gapfill_wide0.py`) continues harvesting round-2
   gaps under the `neon-brass-wide` booking; results land as
-  follow-up commits. A dedicated 2-hour window at a round-2 batch
-  boundary would finish everything serially and has been requested
-  on the schedule board.
+  follow-up commits. Measured constraint: round-2 intra-batch match
+  handoffs are sub-second (match-transition log, 0.25 s poll), so
+  gap yield inside a batch is ~0; productive windows are batch
+  boundaries (replay-verify + model-warming, minutes) and
+  scripted-only matches (no LLM decisions to contaminate). A
+  dedicated 2-hour window at a round-2 batch boundary would finish
+  everything serially and has been requested on the schedule board.
 - **Smoke400 verdicts outstanding** for Lightning, Qwen3-Coder and
   the VL-30B re-check (needs sustained all-clear windows; requested
   on the board). Until they land, Wave 1's roster is the five
