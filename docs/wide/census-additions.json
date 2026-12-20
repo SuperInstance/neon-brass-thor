@@ -297,7 +297,7 @@
    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T11:06:26Z",
+  "window_open_utc": "2026-12-20T17:48:25Z",
   "capabilities": [
    "completion",
    "vision"
@@ -356,7 +356,11 @@
    14240.0,
    11550.0,
    7440.0
-  ]
+  ],
+  "smoke400": {
+   "pending": "no sustained league-clear window"
+  },
+  "verdict": "census pending"
  },
  "wide-hammer3b": {
   "backend": "llamaserver",
@@ -666,6 +670,92 @@
    10210.0,
    9400.0,
    8950.0
-  ]
+  ],
+  "smoke400": {
+   "pending": "no sustained league-clear window"
+  },
+  "verdict": "census pending"
+ },
+ "wide-llama31-8b": {
+  "backend": "ollama",
+  "model": "llama3.1:8b",
+  "download": {
+   "source": "ollama",
+   "tag": "llama3.1:8b",
+   "bytes": 4920753328,
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "verified": true
+  },
+  "window_open_utc": "2026-12-20T18:38:41Z",
+  "capabilities": [
+   "completion",
+   "tools"
+  ],
+  "think_supported": false,
+  "serving": {
+   "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+   "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+   "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)"
+  },
+  "cold_load_s": 6.59,
+  "cold_load_wall_s": 7.9,
+  "cold_load_contended": false,
+  "footprint_vram_gb": 7.04,
+  "ctx": 16384,
+  "match_live_at_probe_start": false,
+  "probe_path": "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)",
+  "probe_wall_s": 305.5,
+  "match_live_at_probe_end": false,
+  "probe_contended_chunks": 0,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0353,
+   "valid_call_rate": 0.8734,
+   "clean_rate": 0.8333,
+   "parse_rate": 1.0,
+   "plan_rate": 0.05,
+   "errors": {
+    "bad_type": 8,
+    "unknown_node": 1,
+    "cannot_research": 1
+   },
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 0.0,
+  "probe_lat_med_ms": 5225.0,
+  "probe_lat_p90_ms": 5380.0,
+  "probe_lat_basis": "6 uncontended chunks",
+  "probe_chunk_lats_ms": [
+   5400.0,
+   5300.0,
+   5360.0,
+   5150.0,
+   4920.0,
+   4330.0
+  ],
+  "smoke400": {
+   "wall_s": 48.9,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "             wide-llama31-8b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  },
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "verdict": "not seatable \u2014 see evidence"
  }
 }
