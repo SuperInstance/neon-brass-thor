@@ -729,12 +729,17 @@ def main():
             # decisions but the probe shows the model emits valid calls:
             # a 2-decision timeout sample is too thin to close a census.
             sm0 = e.get("smoke400", {})
+            strong_probe = (e.get("probe60", {}).get("parse_rate", 0) >= 0.8
+                            or e.get("diag_thinkoff", {}).get("parse_rate", 0) >= 0.8)
             if (e.get("seatable") is False and not e.get("smoke_retest_done")
                     and sm0.get("decisions", 99) <= 2
                     and sm0.get("timeouts", 0) >= max(1, sm0.get("decisions", 0))
-                    and e.get("probe60", {}).get("parse_rate", 0) >= 0.8):
+                    and strong_probe):
                 log(seat, "smoke retest: thin all-timeout negative vs strong probe")
                 e["smoke400_first"] = sm0
+                if e.get("smoke400_nothink"):
+                    e["smoke400_nothink_first"] = e["smoke400_nothink"]
+                    e.pop("smoke400_nothink", None)
                 e.pop("smoke400", None)
                 e["seatable"] = None
                 e["smoke_retest_done"] = True
