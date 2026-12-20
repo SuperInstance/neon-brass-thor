@@ -1,135 +1,91 @@
 #!/usr/bin/env node
-// trait-sync.mjs — PM-AR trait state -> Thor Plane (neon_pmar_traits).
+// trait-sync.mjs — PM-AR trait state validator for the Thor Plane.
 //
-// D1 is the cross-device source of truth for PM-AR bot state
-// (neon_pmar_traits: bot_id, version, trait_hypotheses_json,
-// mixture_weights_json, updated_at). The Thor's PM-AR programme writes
-// its local store (pmar_state.json per adaptive subject); this sync
-// carries deltas to the plane. Conflicts resolve by version +
-// updated_at, never by silent overwrite (CLOUDFLARE.md §4).
+// Plane-side slice 1b (docs/SLICE1B.md in thor-arena) ruled: D1
+// neon_pmar_traits is authoritative cross-device, and trait state rides
+// MATCH INGEST as participant fields (trait_hypotheses / mixture_weights)
+// — there is no separate traits endpoint yet. So the sync path is the
+// exporter: nb-exporter.mjs attaches each PM-AR bot's current trait
+// payload to its participants and stamps version = the PM-AR ref
+// (pmar-ledger-<ledger_version>). This tool is the pre-flight for that
+// path: it validates the PM-AR programme's state files and prints the
+// exact payloads the next export will carry, so a malformed state file
+// fails here (loudly, on a timer) instead of silently riding a match.
 //
 //   node trait-sync.mjs --system-dir ~/neon-brass-thor/system [--dry-run]
 //
-// Sources scanned:
-//   results/batches/pmar-*/pmar_state.json   (per-subject PM-AR state)
-//   dashboard/pmar.json                      (dashboard projection, if richer)
+// Exit codes: 0 valid payloads ready (or dry run) · 2 no PM-AR state yet
+// (no-op safe; activates when the PM-AR programme writes state) ·
+// 1 invalid state (hard: fix the state file, not this tool).
 //
-// Payload per bot:
-//   { bot_id: "neon:<user_id>", version: "<ledger_version>",
-//     trait_hypotheses: {...}, mixture_weights: {...},
-//     opponent_posterior: {...}, updated_at: "<iso>" }
-// POSTed to /api/neon-brass/ingest/traits with the per-tenant secret.
-// If the route is not live yet (404/501 — plane-side slice 1b adds it),
-// payloads spool locally and the sync exits 2; nothing is lost and the
-// next timer run retries. --dry-run prints payloads and posts nothing.
-//
-// Exit codes: 0 synced · 2 pending (route not live / transient) · 1 hard.
+// If the plane later adds a bulk traits endpoint, it plugs in here: the
+// payload shape below is already the contract shape.
 
-import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { homedir } from 'node:os';
 import { join } from 'node:path';
+import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { loadConfig } from './post-result.mjs';
-
-async function findStateFiles(systemDir) {
-  const out = [];
-  const batchesDir = join(systemDir, 'results', 'batches');
-  if (existsSync(batchesDir)) {
-    for (const name of await readdir(batchesDir)) {
-      if (!name.startsWith('pmar-')) continue;
-      const p = join(batchesDir, name, 'pmar_state.json');
-      if (existsSync(p)) out.push(p);
-    }
-  }
-  const dash = join(systemDir, 'dashboard', 'pmar.json');
-  if (existsSync(dash)) out.push(dash);
-  return out;
-}
-
-export function traitPayloadFromState(state, sourcePath) {
-  const userId = state.user_id ?? state.subject ?? 'unknown';
-  return {
-    bot_id: `neon:${userId}`,
-    version: String(state.ledger_version ?? state.step ?? '0'),
-    trait_hypotheses: state.traits ?? {},
-    mixture_weights: state.weights ?? {},
-    opponent_posterior: state.opponent_posterior ?? {},
-    budget: state.budget ?? null,
-    degraded: state.degraded ?? false,
-    updated_at: state.updated ?? new Date().toISOString(),
-    source: sourcePath,
-  };
-}
+import { loadPmarTraits, SEASON_REGISTRY } from './nb-exporter.mjs';
 
 export async function collectPayloads(systemDir) {
-  const payloads = [];
-  const seen = new Map();
-  for (const path of await findStateFiles(systemDir)) {
-    let state;
-    try {
-      state = JSON.parse(await readFile(path, 'utf8'));
-    } catch {
-      continue;
-    }
-    // dashboard/pmar.json may wrap multiple subjects; pmar_state.json is one.
-    const states = Array.isArray(state) ? state : state.subjects ?? [state];
-    for (const s of states) {
-      if (!s || typeof s !== 'object' || !(s.user_id ?? s.subject)) continue;
-      const payload = traitPayloadFromState(s, path);
-      const prev = seen.get(payload.bot_id);
-      if (!prev || payload.updated_at > prev.updated_at) seen.set(payload.bot_id, payload);
-    }
+  const warnings = [];
+  const traits = await loadPmarTraits(systemDir, warnings);
+  const payloads = [...traits.entries()].map(([bot_id, t]) => ({
+    bot_id,
+    version: t.version,
+    trait_hypotheses: t.trait_hypotheses,
+    mixture_weights: t.mixture_weights,
+    updated_at: t.updated_at,
+    batch_id: t.batch_id,
+  }));
+  return { payloads, warnings };
+}
+
+function validatePayload(p) {
+  const problems = [];
+  if (!/^neon:[a-z0-9-]+$/.test(p.bot_id)) problems.push(`bot_id not neon:<slug>: ${p.bot_id}`);
+  if (!/^pmar-ledger-\d+$/.test(p.version)) problems.push(`version not a PM-AR ref: ${p.version}`);
+  for (const k of ['trait_hypotheses', 'mixture_weights']) {
+    if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) problems.push(`${k} is not a plain object`);
   }
-  return [...seen.values()];
+  const w = Object.values(p.mixture_weights ?? {});
+  if (w.length && w.some((v) => typeof v !== 'number' || v < 0 || v > 1)) {
+    problems.push('mixture_weights contains a non-probability value');
+  }
+  if (w.length) {
+    const sum = w.reduce((a, b) => a + b, 0);
+    if (Math.abs(sum - 1) > 0.05) problems.push(`mixture_weights sum ${sum.toFixed(3)} != ~1`);
+  }
+  return problems;
 }
 
 export async function syncTraits({ systemDir, dryRun = false, log = console.log }) {
-  const cfg = await loadConfig();
-  const payloads = await collectPayloads(systemDir);
+  const { payloads, warnings } = await collectPayloads(systemDir);
+  for (const w of warnings) log(`trait-sync warning: ${w}`);
   if (!payloads.length) {
-    log('trait-sync: no PM-AR state files found; nothing to sync (no-op safe)');
-    return { exit: 0, payloads: 0 };
+    log('trait-sync: no PM-AR state files yet; nothing to carry (no-op safe)');
+    return { exit: 2, payloads: 0 };
   }
-  if (dryRun) {
-    for (const p of payloads) log(JSON.stringify(p, null, 2));
-    log(`trait-sync dry run: ${payloads.length} payload(s), nothing posted`);
-    return { exit: 0, payloads: payloads.length };
-  }
-  if (!cfg.secret) {
-    log(`trait-sync: ingest secret not available (${cfg.secretFile}); pending`);
-    return { exit: 2, payloads: payloads.length };
-  }
-  let pending = 0;
   let hard = 0;
-  const spoolDir = join(homedir(), '.local', 'state', 'neon-brass-plane', 'trait-spool');
   for (const p of payloads) {
-    let status = 0;
-    let detail = '';
-    try {
-      const res = await fetch(`${cfg.baseUrl}/api/neon-brass/ingest/traits`, {
-        method: 'POST',
-        headers: { Authorization: `Bearer ${cfg.secret}`, 'content-type': 'application/json' },
-        body: JSON.stringify(p),
-      });
-      status = res.status;
-      detail = (await res.text().catch(() => '')).slice(0, 200);
-    } catch (e) {
-      detail = `network error: ${e.message}`;
-    }
-    if (status >= 200 && status < 300) {
-      log(`trait-sync: posted ${p.bot_id} v${p.version}`);
-    } else if (status === 404 || status === 501 || status === 0 || status >= 500) {
-      pending += 1;
-      await mkdir(spoolDir, { recursive: true });
-      await writeFile(join(spoolDir, `${p.bot_id.replace(/:/g, '-')}.json`), JSON.stringify(p, null, 2) + '\n');
-      log(`trait-sync: ${p.bot_id} pending (HTTP ${status || 'network'} ${detail}); spooled`);
-    } else {
+    const problems = validatePayload(p);
+    const registered = SEASON_REGISTRY[p.batch_id];
+    const standingsLanded = existsSync(join(systemDir, 'results', `${p.batch_id}-standings.json`));
+    const carriage = registered
+      ? standingsLanded
+        ? `rides match ingest from batch ${p.batch_id} (season ${registered})`
+        : `batch ${p.batch_id} registered (${registered}); rides ingest when its standings land`
+      : `batch ${p.batch_id} NOT registered in the exporter; traits will not ride until it is`;
+    if (problems.length) {
       hard += 1;
-      log(`trait-sync: HARD ${p.bot_id} HTTP ${status}: ${detail}`);
+      log(`trait-sync INVALID ${p.bot_id}: ${problems.join('; ')}`);
+    } else {
+      log(`trait-sync ok ${p.bot_id} ${p.version} updated ${p.updated_at ?? 'unknown'} — ${carriage}`);
     }
+    if (dryRun) log(JSON.stringify(p, null, 2));
   }
-  return { exit: hard ? 1 : pending ? 2 : 0, payloads: payloads.length };
+  log(`trait-sync: ${payloads.length} payload(s), ${hard} invalid`);
+  return { exit: hard ? 1 : 0, payloads: payloads.length };
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
