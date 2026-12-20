@@ -40,9 +40,13 @@
    "sha256": "3806607465d696216f3639cc31830fda87f5a517650982915ec18621ab663ef3",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T06:02:40Z",
-  "capabilities": [],
-  "think_supported": false,
+  "window_open_utc": "2026-12-20T10:15:04Z",
+  "capabilities": [
+   "completion",
+   "tools",
+   "thinking"
+  ],
+  "think_supported": true,
   "serving": {
    "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
    "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
@@ -56,8 +60,92 @@
   "cold_load_note": "league match live during load; load_duration may include Ollama scheduler queue wait",
   "footprint_vram_gb": 1.71,
   "ctx": 16384,
-  "match_live_at_probe_start": true,
-  "probe_deferred": "chunk 3: no league-clear window in 1800s"
+  "match_live_at_probe_start": false,
+  "probe_deferred": "chunk 3: no league-clear window in 1800s",
+  "probe_path": "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)",
+  "probe_wall_s": 2443.7,
+  "match_live_at_probe_end": true,
+  "probe_contended_chunks": 6,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0872,
+   "valid_call_rate": 0.931,
+   "clean_rate": 0.2833,
+   "parse_rate": 0.3167,
+   "plan_rate": 0.3167,
+   "errors": {
+    "bad_spot": 1,
+    "unknown_unit": 1
+   },
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 0.667,
+  "diag_thinkoff": {
+   "items": 10,
+   "agreement": 0.1667,
+   "valid_call_rate": 1.0,
+   "clean_rate": 1.0,
+   "parse_rate": 1.0,
+   "plan_rate": 1.0,
+   "errors": {},
+   "path": "ollama native /api/chat, think:false, num_predict 1024"
+  },
+  "empty_reply_evidence": "{\"content\": \"\", \"tool_calls\": null}",
+  "probe_lat_med_ms": 27540.0,
+  "probe_lat_p90_ms": 34640.0,
+  "probe_lat_basis": "all 6 chunks (6 contended)",
+  "probe_chunk_lats_ms": [
+   19300.0,
+   27790.0,
+   27290.0,
+   33200.0,
+   36080.0,
+   14120.0
+  ],
+  "smoke400": {
+   "wall_s": 49.1,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "              wide-gemma-v2f   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  },
+  "seatable": true,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts; think-on failed, think:false smoke seated: 7 decisions, 5 valid",
+  "smoke400_nothink": {
+   "wall_s": 50.0,
+   "exit": 0,
+   "decisions": 7,
+   "commands": 11,
+   "valid_decisions": 5,
+   "lat_med_ms": 2822,
+   "lat_p90_ms": 11532.2,
+   "rej_rate": 0.091,
+   "valid_decision_rate": 0.714,
+   "timeouts": 1,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "      wide-gemma-v2f-nothink   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": "{\"ok\": false, \"error\": \"not_applied\"}"
+  },
+  "verdict": "seatable with thinking-off serving only"
  },
  "wide-smollm3": {
   "backend": "ollama",
@@ -148,5 +236,76 @@
   "seatable": false,
   "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
   "verdict": "not seatable \u2014 see evidence"
+ },
+ "wide-gemma3-4b": {
+  "backend": "ollama",
+  "model": "gemma3:4b",
+  "download": {
+   "source": "ollama",
+   "tag": "gemma3:4b",
+   "bytes": 3350272403,
+   "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+   "verified": true
+  },
+  "window_open_utc": "2026-12-20T11:06:26Z",
+  "capabilities": [
+   "completion",
+   "vision"
+  ],
+  "think_supported": false,
+  "serving": {
+   "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+   "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+   "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)"
+  },
+  "cold_load_s": 4.44,
+  "cold_load_wall_s": 9.53,
+  "cold_load_contended": false,
+  "footprint_vram_gb": 3.06,
+  "ctx": 16384,
+  "match_live_at_probe_start": false,
+  "probe_path": "ollama native /api/chat text protocol (model lacks native tool support; eval OpenAI path returns HTTP 400); TOOLS block replicates game prompt.gd; scored with authors' score.py",
+  "probe_wall_s": 1032.3,
+  "match_live_at_probe_end": true,
+  "probe_contended_chunks": 1,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0114,
+   "valid_call_rate": 0.5462,
+   "clean_rate": 0.3333,
+   "parse_rate": 0.8333,
+   "plan_rate": 0.7833,
+   "errors": {
+    "unknown_node": 36,
+    "unknown_unit": 9,
+    "bad_type": 7,
+    "unknown_arg": 2
+   },
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 1.0,
+  "diag_thinkoff": {
+   "items": 10,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 0.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.0,
+   "errors": {},
+   "path": "ollama native /api/chat, think:false, num_predict 1024"
+  },
+  "empty_reply_evidence": "all replies empty",
+  "probe_lat_med_ms": 11550.0,
+  "probe_lat_p90_ms": 35558.0,
+  "probe_lat_basis": "5 uncontended chunks",
+  "probe_chunk_lats_ms": [
+   49770.0,
+   10340.0,
+   9830.0,
+   14240.0,
+   11550.0,
+   7440.0
+  ]
  }
 }
