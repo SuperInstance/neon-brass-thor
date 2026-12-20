@@ -186,7 +186,8 @@ def warm_seat(seat):
         log(f"warm {seat} FAILED ({e}); proceeding (first-match latency may include load)")
 
 
-def run_block(seat):
+def run_block(seat, profile=None):
+    profile = profile or seat
     batch_id = f"wide1-{seat}"
     if block_done(batch_id):
         log(f"block {seat}: already complete+verified; skipping")
@@ -198,11 +199,11 @@ def run_block(seat):
         log(f"block {seat}: partial batch ({n} matches) quarantined to {quarantine.name}; rerunning fresh")
     wait_pause_stop()
     courtesy_wait()
-    warm_seat(seat)
+    warm_seat(profile)
     save_state(phase="blocks", current_block=seat)
     env = dict(os.environ)
     env["GODOT"] = str(ROOT / "tools/godot")
-    cmd = [sys.executable, "harness/profiles.py", "league", seat,
+    cmd = [sys.executable, "harness/profiles.py", "league", profile,
            "scripted:hard", "scripted:normal",
            "--dir", str(PROFILES), "--seeds", "3", "--seed-start", "1",
            "--max-ticks", "12000", "--ruleset", "v2", "--parallel", "1",
@@ -229,6 +230,7 @@ def run_block(seat):
     agg["batch_id"] = batch_id
     agg["wave"] = "wide1"
     agg["seat"] = seat
+    agg["profile"] = profile
     (RESULTS / f"{batch_id}-standings.json").write_text(json.dumps(agg, indent=1))
     log(f"block {seat}: replay verify {passed}/{checked}")
     if checked == 0:
@@ -287,10 +289,15 @@ def gate_b():
     save_state(phase="gate-b")
     gate_a_at = time.time()
     e2_absent_since = None
+    last_replays = -1
+    last_progress_at = time.time()
     while True:
         replays = pmar_replays()
         e2 = pgrep("e2_series")
         step = pmar_step()
+        if len(replays) != last_replays:
+            last_replays = len(replays)
+            last_progress_at = time.time()
         state["gates"].update({"pmar_replays": len(replays),
                                "pmar_step": step, "e2_alive": bool(e2)})
         save_state()
@@ -312,13 +319,19 @@ def gate_b():
             e2_absent_since = None
             busy = [ln for ln in pgrep(PMAR_BUSY)
                     if not any(m in ln for m in PMAR_WAITERS)]
-            if busy and all("census" in ln for ln in busy) and time.time() - gate_a_at > 2 * 3600:
+            # Progress-based: E2 and the guarded census waiters interleave
+            # legitimately (census probes run in E2's between-match gaps),
+            # so census-only busy procs alone are not a stall. Flag only
+            # when E2 has made no replay progress for 2h.
+            if (busy and all("census" in ln for ln in busy)
+                    and time.time() - last_progress_at > 2 * 3600):
                 stall("gate-b-blocked-by-census-waiters",
-                      "PM-AR e2 waits only on census-pattern processes (guarded census "
-                      "waiters yield to matches internally); e2 busy-pattern fix is the "
-                      "PM-AR lane's call — Wave 1 will not force contention")
-            if time.time() - gate_a_at > 6 * 3600:
-                stall("gate-b-6h", f"gate B closed 6h after gate A; replays={len(replays)} step={step}")
+                      "PM-AR e2 made no replay progress for 2h and waits only on "
+                      "census-pattern processes (guarded census waiters yield to "
+                      "matches internally); e2 busy-pattern fix is the PM-AR "
+                      "lane's call — Wave 1 will not force contention")
+            if time.time() - gate_a_at > 6 * 3600 and time.time() - last_progress_at > 2 * 3600:
+                stall("gate-b-6h", f"gate B closed 6h after gate A with no E2 progress for 2h; replays={len(replays)} step={step}")
         time.sleep(120)
     state["gates"]["gate_b_open_at"] = now()
     save_state()
@@ -369,13 +382,27 @@ def gate_c():
 
 
 def additions_roster():
+    """(seat, profile) pairs for seatable additions, fastest first.
+
+    Serving is pinned to the census serving: a seat the census seated
+    only via its think:false retry (basis records it) runs its
+    -nothink profile; every other seat runs its plain profile.
+    """
     _, _, _, additions = census_settled()
     seatable = []
     for seat, row in additions.items():
         if isinstance(row, dict) and row.get("seatable") is True:
             lat = row.get("lat_med_ms") or row.get("probe_lat_med_ms") or 999999
-            seatable.append((lat, seat))
-    return [s for _, s in sorted(seatable)]
+            smoke = row.get("smoke") or {}
+            if smoke.get("lat_med_ms"):
+                lat = smoke["lat_med_ms"]
+            basis = str(row.get("seatable_basis") or "")
+            profile = seat
+            nothink = f"{seat}-nothink"
+            if "think:false" in basis and (PROFILES / f"{nothink}.md").exists():
+                profile = nothink
+            seatable.append((lat, seat, profile))
+    return [(s, p) for _, s, p in sorted(seatable)]
 
 
 def main():
@@ -415,11 +442,11 @@ def main():
             stall("conditional-block-failed", f"{seat} block failed; wave continues")
 
     adds = additions_roster()
-    state["roster"]["additions"] = adds
+    state["roster"]["additions"] = [{"seat": s, "profile": p} for s, p in adds]
     save_state()
     log(f"additions roster (seatable): {adds}")
-    for seat in adds:
-        if not run_block(seat):
+    for seat, profile in adds:
+        if not run_block(seat, profile):
             log(f"additions block {seat} failed; continuing")
             stall("additions-block-failed", f"{seat} block failed; wave continues")
 

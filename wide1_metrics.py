@@ -213,10 +213,13 @@ def aggregate(batch_dirs):
                     break
             if seat_side is None:
                 continue
-            seat = seat_side["label"]
+            profile_label = seat_side["label"]
+            # A seat seated via its think:false census retry runs its
+            # -nothink profile; the seat identity is the base seat.
+            seat = profile_label[:-len("-nothink")] if profile_label.endswith("-nothink") else profile_label
             rec = seats.setdefault(seat, {
                 "seat": seat, "batch": bdir.name, "matches": [],
-                "verify": verify, "lat_all": [],
+                "verify": verify, "lat_all": [], "profile": profile_label,
             })
             rec["verify"] = verify
             entry = {
@@ -259,7 +262,7 @@ def aggregate(batch_dirs):
         lat = rec.get("lat_all", [])
         atk = [x for x in rec.get("first_attack_list", []) if x is not None]
         table[seat] = {
-            "seat": seat, "batch": rec["batch"],
+            "seat": seat, "batch": rec["batch"], "profile": rec.get("profile", seat),
             "played": played, "wins": wins, "draws": draws, "losses": losses,
             "score": score,
             "vs": {k: {"W": v["W"], "D": v["D"], "L": v["L"],

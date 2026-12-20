@@ -23,7 +23,8 @@ OUT = SYS / "docs/wide"
 NEWCOMERS = {"wide-qwen3-coder", "wide-nemotron-lightning", "wide-vl30b",
              "wide-xlam3b", "wide-smollm3", "wide-phi4mini", "wide-qwen3-4b",
              "wide-gemma-v2d", "wide-gemma-v2f", "wide-gemma3-4b",
-             "wide-llama31-8b", "wide-qwen3-8b", "wide-deepseek-r1-8b"}
+             "wide-llama31-8b", "wide-qwen3-8b", "wide-deepseek-r1-8b",
+             "wide-hammer3b"}
 
 
 def load_standings():
