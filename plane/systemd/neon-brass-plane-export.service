@@ -1,0 +1,12 @@
+[Unit]
+Description=Neon Brass export+post sync (league store -> Thor Plane)
+After=network-online.target
+
+[Service]
+Type=oneshot
+# systemd user units do not load nvm; use the nvm Node >= 20 directly.
+# Reads ~/neon-brass-thor/system/results, posts verified matches via
+# plane/post-result.mjs (secret: ~/.config/thor-plane/neon-brass-ingest-secret).
+# Idempotent; safe on a timer. Exit 2 = pending (spool or tenant not live).
+ExecStart=/home/caseydigennaro/.nvm/versions/node/v24.22.2/bin/node /home/caseydigennaro/neon-brass-thor/system/plane/export-and-post.mjs --system-dir /home/caseydigennaro/neon-brass-thor/system --out /home/caseydigennaro/neon-brass-thor/system/results/plane-outbox
+SuccessExitStatus=2
