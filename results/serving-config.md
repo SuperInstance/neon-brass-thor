@@ -23,12 +23,29 @@ scripted:hard, seeds 1-3, replay-verified) unless labelled otherwise.
 | llama-server f16 (local convert, 9.27 GB) | | | | | | | | | | |
 | Observation-trimmed prompts (T1 -12% / T2 -27% / T3 -50% state text) | | | | | | | | | | |
 | TensorRT-LLM | dead end on Jetson (vendor statement; no installable package) | | | | | | | | | |
-| TensorRT Edge-LLM (vendor Thor route) | | | | | | | | | | |
-| MLC-LLM (source build only; no aarch64 wheels) | | | | | | | | | | |
+| TensorRT Edge-LLM FP16 (vendor Thor route) | | | | | | | TTFT 0.73/0.08 s cold/warm; decode 26-28 tok/s | 13.2 GB RSS | 33 s warm (2,173 s first serve) | |
+| TensorRT Edge-LLM INT4-AWQ | quality unverified (output lengths diverge from FP16) | | | | | | TTFT 0.92/0.07 s; decode 38-40 tok/s | 11.5-14.3 GB RSS | 45-60 s warm (918 s first serve) | |
+| MLC-LLM q4f16_1 | cannot compile Gemma-4 to CUDA (TVM DispatchAllocTensor rejects dynamic stack alloc; upstream fix required) | | | | | | | | | |
 
 ## Recommended configuration
 
-_(pending measurement)_
+**Stay on llama.cpp/Ollama q4_0** (seat e2 spike verdict, 2026-12-20; decode
+83-90 tok/s vs Edge-LLM FP16 26-28 / INT4-AWQ 38-40). Edge-LLM warm TTFT
+(0.07-0.08 s) is best-in-class, but at the league-median decision (~49 visible
+tokens) its ~0.36 s TTFT advantage is outweighed by ~0.70 s of decode penalty;
+crossover is ~25 output tokens, below the median, and thinking-off only
+shortens outputs toward that crossover without crossing it. Edge-LLM INT4-AWQ
+is the proven fallback (vendor-supported on this silicon, end-to-end working)
+if decisions get shorter, seats get batched, or NVIDIA-stack features are
+needed; its decision quality is unverified and would need eval scoring before
+any adoption. MLC-LLM is not revisitable until upstream fixes gemma4 CUDA
+codegen. All 72 spike bench reps ran under league contention (disclosed);
+seat (b) isolated probes anchor the llama.cpp side, and the 2.2x decode gap
+dwarfs contention effects. Full record: docs/gemma-eval/findings-trtspike.md.
+
+The remaining serving questions are within llama.cpp/Ollama: thinking on/off,
+flash-attn, KV type, quant (q4_0 vs q8_0/q5_k_m/q4_k_m/f16), and observation
+trimming — rows above fill as seat (a)/(b) measurements land.
 
 ## Method notes
 

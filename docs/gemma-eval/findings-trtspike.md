@@ -385,3 +385,156 @@ its validation is WebGPU-heavy (A3 risk, now materialised on CUDA).
 Retries queued (CPU): `cudagraph=0`, then `cutlass=0;cudagraph=0`. If both
 fail, MLC-LLM verdict for this checkpoint is: builds and converts, does not
 compile for CUDA/sm_110 at pinned TVM @45221f2 without upstream work.
+
+### A12. First bench numbers (master chain, 2026-12-20 01:02–01:53Z)
+
+The master chain fired at the 01:02:21Z batch transition (contamination
+flagged the same second; **every rep in this round ran with a league match
+live** — `analyse_bench.py` finds zero clean reps). Conditions are matched
+across stacks only in the loose sense that all benches shared the same
+contended window; Ollama numbers additionally queue behind the league own
+Ollama runner, Edge/MLC numbers do not. Read as league-condition numbers,
+not isolated-stack numbers; seat (b) isolated probes remain the baseline
+anchor. Protocol deviations found en route: two bench-script bugs (usage
+chunk with empty `choices`; MLC `engine_config` dict API) voided both Qwen
+benches this round — fixed, re-run queued. Outputs stop at EOS before the
+100-token cap in think-off arms (16–42 tokens), so totals are not
+100-token totals except where noted.
+
+| stack / arm | TTFT cold (med) | TTFT warm (med) | decode tok/s | total (med) | out tok | load |
+|---|---|---|---|---|---|---|
+| Edge-LLM FP16 think-off | 0.73 s | 0.079 s | 26.1 | 1.67 s | 37.5 | 33.1 s warm (2,173 s first serve incl. 3-component build) |
+| Edge-LLM FP16 think-on | 0.61 s | 0.081 s | 28.1 | 4.09 s | 100 | 36.1 s |
+| llama.cpp q4_0 think-off | 2.23 s | 1.07 s | 83.3 | 2.30 s | 20.5 | resident |
+| llama.cpp q4_0 think-on | 1.93 s* | 2.25 s* | ~90 (seat b) | 1.99 s | 100 | resident |
+
+*llama.cpp think-on TTFT = time to first *visible* token (thinking streams
+separately and the 100-token cap is consumed by thinking), so it equals
+total. Edge think-on streams reasoning deltas; its TTFT is first-token.
+
+Reading: Edge-LLM FP16 wins prefill/TTFT decisively (warm 0.08 s vs 1.07 s —
+context reuse plus FP16 prefill), and loses decode decisively (26–28 vs
+83–90 tok/s — FP16 weight bandwidth vs q4_0). At the league median decision
+(~49 visible tokens), Edge FP16 think-off estimates ≈0.08 + 49/26 ≈ 1.96 s
+against llama.cpp 0.98 s median (seat b): **FP16 Edge-LLM does not beat
+llama.cpp for this checkpoint**. The remaining Edge question is INT4-AWQ
+(quant chain queued): decode should scale toward q4-class bandwidth if the
+INT4 kernels are efficient on sm_110. Edge serve memory: RSS 13.2 GB
+(FP16 weights externalised + KV 16k + PLE) against Ollama Gemma runner
+~1.9 GB GPU (seat b) — Edge FP16 residency is ~7× the q4_0 runner, material
+under this box 6–7 GB free-margin conditions. Serve first-build cost is
+real: 36 min wall to first token-ready (llm+visual+audio engines built
+sequentially under contention); standalone llm-only build was 708 s.
+Text-only deployments should build `--components llm` and plant the bundle
+in the serve cache rather than letting serve build all components.
+
+MLC Gemma compile retries: `cudagraph=0` rc=1 (1,664 s), `O1` rc=1
+(1,700 s); `cutlass=0;cublas_gemm=1` in flight. Same codegen wall expected;
+verdict hardening toward CUDA dead end at this pin.
+
+### A13. Stand-in benches, warm re-bench, MLC compile verdict, quant DNS wall (2026-12-20 01:55–02:30Z)
+
+**Stand-in (Qwen3-0.6B, 6,000-token prompts, contaminated window):**
+Edge-LLM FP16 — TTFT cold 0.18–0.33 s, warm 0.03–0.24 s, decode 45–54 tok/s,
+load 6.0 s, RSS 4.0 GB. MLC q4f16_1 — TTFT ~9.1 s (chunked prefill at 512
+tokens/chunk ≈ 660 tok/s prefill), decode 31–39 tok/s, load 9.8 s, RSS
+2.8 GB (engine estimate 1.9 GB GPU). Edge dominates MLC on the stand-in at
+every measured point despite FP16 vs q4 weights; MLC prefill chunking is
+the standout weakness for 6k-token decision prompts. MLC bench process
+also hangs at interpreter shutdown after printing results (engine teardown;
+killed manually — results were already written).
+
+**Edge Gemma warm re-bench** (think-off, cache-warm serve): load 33 s
+class, TTFT cold 0.61–0.73 s / warm 0.06–0.08 s, decode 24–28 tok/s —
+replicates A12 within noise. FP16 decode deficit is structural (weight
+bandwidth), not a cold-cache artefact.
+
+**MLC Gemma compile — final.** All three retry knob sets failed at the
+identical TVM CUDA codegen check (`DispatchAllocTensor`: "Can only handle
+constant size stack allocation for now", `codegen_cuda.cc:1277`):
+`cudagraph=0` 1,664 s, `O1` 1,700 s, `cutlass=0;cublas_gemm=1` 1,886 s.
+The dynamic-shape allocation originates in the gemma4 graph under MLC
+generic KV cache (FlashInfer disabled for gemma4 upstream); no user-facing
+knob reaches it. **MLC-LLM verdict for this checkpoint: source build ✓,
+convert ✓ (2.7 GB q4f16_1 params), CUDA compile ✗ at mlc-llm @f84d991 /
+TVM @45221f2 — a named upstream dead end, not a Thor/sm_110 failure.**
+Fixing it means TVM codegen work (dynamic stack alloc or a gemma4
+FlashInfer path), outside a half-day spike.
+
+**INT4-AWQ quantisation hit the LAN DNS trap.** `trtedge quantize llm`
+calibrates gemma4 multimodally (MMMU image dataset, streamed from HF).
+The Thor resolver returns AAAA-only answers with no IPv6 transit (the
+documented LAN trap), so the quantize process looped on
+`Temporary failure in name resolution` while curl (happy eyeballs) worked.
+Fixes applied: IPv4 pins for `huggingface.co` + `cas-bridge.xethub.hf.co`
+in `/etc/hosts` (tagged `trtspike-hf-pin`, same pattern as the fleet
+Cloudflare pins) and `HF_HUB_DISABLE_XET=1` (Xet transfer stalled; plain
+HTTPS moved ~0.7 MB/s). Quant chain relaunched under guard 02:29Z.
+
+### A14. INT4-AWQ results (2026-12-20 02:45–03:30Z)
+
+Quantisation completed on the second attempt (867 s ModelOpt time after
+the DNS fixes in A13; calibration = 32 MMMU multimodal samples streamed).
+INT4 engine built standalone; serve then rebuilt its own cache bundle
+anyway — **planting the standalone `--components llm` bundle into the
+serve cache does not validate** (serve requires the full llm+visual+audio
+bundle; first INT4 serve-ready took 918 s). Warm serve loads: 45–60 s.
+INT4 serve RSS 11.5–14.3 GB (vs FP16 13.2 GB — INT4 saves little resident
+memory here because PLE/embedding/KV dominate; weights are externalised
+either way).
+
+INT4-AWQ think-off: TTFT cold 0.92 s / warm 0.072 s, decode **38.1 tok/s**
+(FP16: 26.1), total median 1.51 s at 31 output tokens. Think-on (100-token
+cap): total 3.48 s, decode 39.5 tok/s (FP16: 4.09 s / 28.1). INT4 lifts
+decode 1.46× over FP16 but remains 2.2× behind llama.cpp q4_0 (83–90
+tok/s). Output lengths diverge from FP16 (31 vs 42 tokens warm; one cold
+rep hit the 100 cap) — quantisation changed generations; **decision
+quality of the INT4 checkpoint is unverified** and would need seat (a)
+scoring before any adoption discussion.
+
+## Verdict (2026-12-20)
+
+Deficits first:
+
+1. **No stack beat llama.cpp q4_0 for this checkpoint on this box.**
+   TensorRT-LLM is vendor-unsupported on Jetson (A1). MLC-LLM cannot
+   compile the Gemma-4 graph to CUDA at the pinned TVM (A11/A13).
+   TensorRT Edge-LLM works end-to-end but its decode (FP16 26 tok/s,
+   INT4-AWQ 38 tok/s) trails llama.cpp q4_0 (83–90 tok/s) by 2.2–3.4×.
+2. **All bench reps ran under league contention** (zero clean reps;
+   guard windows opened at batch transitions and contamination followed
+   within a second every time). Cross-stack comparison is therefore
+   league-condition, and Ollama numbers are further inflated by queueing
+   behind the league own runner. Seat (b) isolated measurements remain
+   the anchor for llama.cpp; Edge numbers would also improve isolated,
+   but the decode gap is far larger than contention effects.
+3. Edge-LLM operational costs are real: a config shim for the missing
+   `global_head_dim` (A10), a 36-minute first serve build (three
+   component engines), 45–60 s warm loads, 11.5–14.3 GB residency vs
+   ~1.9 GB for the Ollama q4_0 runner, and an HF-DNS workaround for
+   quantisation calibration on this LAN (A13).
+4. INT4-AWQ decision quality is unmeasured; output divergence from FP16
+   is visible in bench lengths alone.
+
+| stack | builds? | serves? | TTFT cold / warm (6k prompt) | decode tok/s | memory | load |
+|---|---|---|---|---|---|---|
+| llama.cpp q4_0 (Ollama, baseline) | ✓ (resident) | ✓ | 2.23 s / 1.07 s contended; ≈0.43 s warm isolated (seat b) | 83–90 | ~1.9 GB GPU runner | resident |
+| TensorRT Edge-LLM FP16 | ✓ (708 s llm engine) | ✓ | 0.73 s / 0.08 s | 26–28 | 13.2 GB RSS | 33 s warm; 2,173 s first serve |
+| TensorRT Edge-LLM INT4-AWQ | ✓ (867 s quantise + build) | ✓ | 0.92 s / 0.07 s | 38–40 | 11.5–14.3 GB RSS | 45–60 s warm; 918 s first serve |
+| MLC-LLM q4f16_1 | source ✓, convert ✓, **CUDA compile ✗** | ✗ (Gemma) / ✓ (Qwen proof: TTFT 9.1 s, decode 35 tok/s) | — | — | — | — |
+| TensorRT-LLM | ✗ vendor-unsupported on Jetson | ✗ | — | — | — | — |
+
+**Recommendation: stay on llama.cpp/Ollama q4_0.** At the league median
+decision (~49 visible tokens, warm prefix), Edge INT4 warm-TTFT advantage
+(~0.36 s against seat (b) isolated prefill) is outweighed by its decode
+penalty (0.0143 s/token × 49 ≈ 0.70 s); crossover sits near 25 output
+tokens, below the league median. Edge-LLM INT4-AWQ is the only
+alternative worth keeping warm — it is vendor-supported on this exact
+silicon, its context-reuse TTFT (0.07 s) is genuinely strong, and if the
+league moves to shorter decisions, batched seats, or NVIDIA-stack
+features, it is a proven fallback. MLC-LLM should not be revisited until
+upstream fixes gemma4 CUDA codegen (dynamic stack allocation /
+FlashInfer path). Artefacts retained in `trt-spike/`: FP16 + INT4 engine
+bundles, `gemma-int4awq/` quantised checkpoint, serve cache, bench
+scripts and `bench-results.jsonl` (12 stack-arms × 6 reps, tegrastats
+logs alongside).
