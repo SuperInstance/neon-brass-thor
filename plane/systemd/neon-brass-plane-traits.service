@@ -1,0 +1,8 @@
+[Unit]
+Description=Neon Brass PM-AR trait sync (Thor store -> Thor Plane D1)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/caseydigennaro/.nvm/versions/node/v24.22.2/bin/node /home/caseydigennaro/neon-brass-thor/system/plane/trait-sync.mjs --system-dir /home/caseydigennaro/neon-brass-thor/system
+SuccessExitStatus=2
