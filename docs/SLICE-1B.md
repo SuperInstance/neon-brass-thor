@@ -58,8 +58,10 @@ repo, log, or chat. Isolation proven plane-side both ways (arena secret
   stay Thor-side; D1 carries the two contract fields.
 - **Pages shell** (`pages/`): standings live from the plane API via a
   same-origin Pages Function proxy (the plane's GET APIs send no CORS
-  headers — verified); highlights + recent matches generated from match
-  data by `pages/gen-highlights.mjs` and bundled at deploy (labelled);
+  headers — verified); highlights generated from match data by
+  `pages/gen-highlights.mjs` and bundled at deploy (labelled); recent
+  matches were bundled at deploy at landing and went live 2026-12-19
+  (follow-up below);
   COOP/COEP headers set for the later Godot WASM play slice (assets via
   R2, 25 MiB/file Pages cap); PWA manifest; iPad-first responsive CSS.
 
@@ -116,6 +118,9 @@ hard 0).
 - **Recent matches on the shell are a deploy-time bundle** (no
   matches-list API on the plane). Regenerate on each Pages deploy;
   propose a plane endpoint if freshness starts to matter.
+  **Resolved 2026-12-19**: plane maintenance round 1 shipped
+  `GET /api/<game>/matches`; the shell now renders recent matches live
+  (follow-up below).
 - **Execution-risk workarounds (process note)**: three tool results in
   this build were flagged by the runtime's execution-risk notices (two
   git clones and a sample transfer). Per those notices, no
@@ -137,3 +142,53 @@ Phase 3/4 + PM-AR standings land → timers post them automatically;
 re-run the re-simulation cell on a quiet Thor; WASM play slice (Godot
 assets via R2 `neon-brass/` prefixes, coordinated with the plane lane);
 custom domain decision (shared, later).
+
+## Follow-up 2026-12-19 — matches API wired, bundle retired
+
+Plane maintenance round 1 (tank ladder lane, `docs/PLANE-MAINT-1.md`
+@8c16300 in thor-arena) shipped `GET /api/<game>/matches` and flagged
+this shell to drop its deploy-time bundle. Done the same evening:
+
+- **Shell change**: `renderRecent()` now fetches
+  `/api/neon-brass/matches?limit=20` through the existing same-origin
+  proxy (unchanged; still GET-only, 405 before any fetch). Season
+  filter chips (all / `neon-v2` / `neon-v1`) refetch with `?season=`;
+  smoke stays excluded by the API default. Rows render participants
+  (winner bolded), scenario, season, played-at, post-match ratings,
+  replay sha256 prefix + final hash, match-page link, and the replay
+  download from `replay_url`. Live sections refresh every 60 s, so a
+  newly posted match appears without a redeploy — or a reload. The
+  "bundled at deploy" label is gone; the section header carries a
+  live-updated timestamp from the API's `generated_at`.
+  `pages/recent.json` deleted; `app.js`/`style.css` cache-busted to
+  `?v=2`. Highlights remain a curated deploy-time bundle (by design).
+- **Contract check**: live API shape diffed against PLANE-CONTRACT.md
+  — exact match, no deltas to report (`bot_a`/`bot_b`, `headline`,
+  relative `replay_url` all as documented).
+- **Plane-side watch items closed in the same round** (their record,
+  noted here for completeness): ingest CPU verdict — ingest fits
+  (p50 ≤4.9 ms at 2 MB replays; the p99 tail was page renders, now
+  KV-cached at p50 0.79 ms); empty `neon-s1` season retired after a
+  zero-reference proof.
+
+Verification (2026-12-19 ~22:15 AKST, from the Muse VM, off-LAN):
+
+| Cell | Result |
+| --- | --- |
+| Production shell 200 + COOP/COEP | PASS — `same-origin` / `require-corp` live; manifest valid JSON |
+| Proxy == direct API | PASS — `match_id` + `replay_sha256` lists identical (20/20) between pages.dev proxy and plane direct |
+| Rendered rows == API head | PASS — headless Chromium over the deployed bytes (md5-identical to the deploy source): 20 rows, head match id + sha256 prefix in DOM, replay link correct |
+| Season filter | PASS — `neon-v1` click renders 20 rows, all `neon-v1`, head sha matches API |
+| iPad viewports | PASS — 1024×768 and 768×1024 screenshots, no horizontal overflow, zero page errors |
+| Bundle retired | PASS — deployed `app.js` has no `recent.json` reference; the path serves the SPA HTML fallback, no JSON |
+| No-redeploy liveness | PASS by construction + diff — the shell holds no match data; proxy head == direct head at check time, refresh every 60 s |
+| Write-block | PASS pre-deploy (POST → 405); proxy code unchanged in this deploy; the post-deploy live POST probe hit a runtime approval timeout and was not retried |
+
+Process note: the repo clone used for reading failed a runtime
+execution-risk check, so no git/package commands ran inside it;
+writes went through the GitHub Contents API with readback
+verification, and rendering was verified against the deployed bytes
+fetched from pages.dev. Headless Chromium on the VM cannot tunnel
+through the egress proxy, so live-DOM verification ran the deployed
+bytes locally against the live API — same code, same data path
+(proxy diffed identical above).
