@@ -297,7 +297,7 @@
    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T17:48:25Z",
+  "window_open_utc": "2026-12-20T19:10:58Z",
   "capabilities": [
    "completion",
    "vision"
@@ -358,9 +358,30 @@
    7440.0
   ],
   "smoke400": {
-   "pending": "no sustained league-clear window"
+   "wall_s": 59.0,
+   "exit": 0,
+   "decisions": 3,
+   "commands": 6,
+   "valid_decisions": 1,
+   "lat_med_ms": 20000,
+   "lat_p90_ms": 20007.2,
+   "rej_rate": 0.0,
+   "valid_decision_rate": 0.333,
+   "timeouts": 1,
+   "sample_errors": [
+    "timeout"
+   ],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "              wide-gemma3-4b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": "timeout"
   },
-  "verdict": "census pending"
+  "verdict": "seatable, marginal (high rejection)",
+  "seatable": true,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 3 decisions, 6 commands, 1 valid decisions, 1 timeouts"
  },
  "wide-hammer3b": {
   "backend": "llamaserver",
@@ -538,7 +559,7 @@
    "verified": true,
    "note": "repair pass after Thor DNS i/o timeouts in serial run"
   },
-  "window_open_utc": "2026-12-20T14:34:59Z",
+  "window_open_utc": "2026-12-20T19:03:53Z",
   "capabilities": [
    "completion",
    "tools",
@@ -595,9 +616,48 @@
    17730.0
   ],
   "smoke400": {
-   "pending": "no sustained league-clear window"
+   "wall_s": 48.9,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "               wide-qwen3-4b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
   },
-  "verdict": "census pending"
+  "verdict": "not seatable \u2014 see evidence",
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "smoke400_nothink": {
+   "wall_s": 48.9,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "       wide-qwen3-4b-nothink   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  }
  },
  "wide-gemma-v2d": {
   "backend": "ollama",
@@ -610,7 +670,7 @@
    "verified": true,
    "note": "repair pass after Thor DNS i/o timeouts in serial run"
   },
-  "window_open_utc": "2026-12-20T16:00:51Z",
+  "window_open_utc": "2026-12-20T19:07:09Z",
   "capabilities": [
    "completion",
    "tools",
@@ -672,9 +732,48 @@
    8950.0
   ],
   "smoke400": {
-   "pending": "no sustained league-clear window"
+   "wall_s": 48.8,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "              wide-gemma-v2d   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
   },
-  "verdict": "census pending"
+  "verdict": "not seatable \u2014 see evidence",
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "smoke400_nothink": {
+   "wall_s": 48.7,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "      wide-gemma-v2d-nothink   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  }
  },
  "wide-llama31-8b": {
   "backend": "ollama",
@@ -686,7 +785,7 @@
    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T18:38:41Z",
+  "window_open_utc": "2026-12-20T19:13:02Z",
   "capabilities": [
    "completion",
    "tools"
@@ -734,7 +833,10 @@
    4920.0,
    4330.0
   ],
-  "smoke400": {
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "verdict": "not seatable \u2014 see evidence",
+  "smoke400_first": {
    "wall_s": 48.9,
    "exit": 0,
    "decisions": 2,
@@ -754,8 +856,26 @@
    "overlap_match_started": false,
    "evidence": null
   },
-  "seatable": false,
-  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
-  "verdict": "not seatable \u2014 see evidence"
+  "smoke_retest_done": true,
+  "smoke400": {
+   "wall_s": 49.0,
+   "exit": 0,
+   "decisions": 2,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 20000.0,
+   "lat_p90_ms": 20000.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 2,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "             wide-llama31-8b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  }
  }
 }
