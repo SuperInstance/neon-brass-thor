@@ -553,8 +553,12 @@ def main():
                 results[seat] = e; save(results); continue
             e["ollama_digest"] = tag["digest"]
             e["ollama_bytes"] = tag["size"]
-        # cold load + footprint (guarded: loads queue behind residents)
-        if not wait_clear(seat + "/coldload", timeout=3600, sustained=15, league_only=True):
+        # Cold load + footprint. Guard grabs a league handoff instant
+        # (sustained=0, like gapfill's per-item waits): a sustained clear
+        # may not occur for hours inside a 60-match batch. Contention
+        # during the load is recorded, since Ollama load_duration can
+        # include scheduler queue wait behind resident models.
+        if not wait_clear(seat + "/coldload", timeout=1800, sustained=0, league_only=True):
             log(seat, "coldload window deferred to next pass")
             results[seat] = e; save(results); continue
         need_gb = d.get("bytes", 3e9) / 1e9
@@ -566,6 +570,10 @@ def main():
             wall, load_s = ollama_gen(model, "30m")
             e["cold_load_s"] = round(load_s, 2)
             e["cold_load_wall_s"] = round(wall, 2)
+            e["cold_load_contended"] = league_live()
+            if e["cold_load_contended"]:
+                e["cold_load_note"] = ("league match live during load; load_duration may "
+                                       "include Ollama scheduler queue wait")
         except Exception as ex:
             e["error"] = f"warm failed: {ex}"
             e["seatable"] = False
