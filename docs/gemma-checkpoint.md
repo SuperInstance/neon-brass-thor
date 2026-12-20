@@ -1,0 +1,94 @@
+# The authors' Gemma checkpoint on the Thor: test, failure analysis, improvement
+
+Checkpoint: `akshayrakheja/neon-brass-gemma4-e2b-sft-v2g-c610-gguf` (q4_0 GGUF of SFT v2g c610, the final DAgger round of the Neon Brass authors' Halo entry), served on the Thor as Ollama model `neon-brass-gemma`. Casey directed this test-and-improve pass on 2026-12-19, then amended it the same day: tested with several agents, and improved on the back end for Jetson specifically. This document is the programme record, written as the work happens; findings land here as they cross-check (two independent seats agreeing, or one seat plus primary evidence). League numbers are replay-verified before they count, and reused cells are labelled as reused.
+
+Programme structure: five independent seats — (a) decision-eval runner, (b) latency/throughput profiler, (c) failure-trace auditor, (d) prompt red-teamer, (e) TensorRT/MLC spike — each writing signed findings in `docs/gemma-eval/findings-*.md`; the coordinator verifies and cross-checks. Shared serving evidence: `results/serving-config.md`. Shared LoRA evidence with the PM-AR lane: `results/gemma-lora-notes.md`.
+
+## What the authors published
+
+Lineage: `google/gemma-4-E2B-it` -> SFT v2d (scripted league wins) -> v2e c540 (DAgger round 1) -> v2f c360 (hard-bot imitation) -> **v2g c610** (DAgger round 2). Each stage a fresh LoRA (r32, alpha 64) on the merged weights of the stage before.
+
+Judged decision eval (`eval_v2.jsonl`, 300 held-out states, 3 seeds, temperature 0.7, bf16 merged weights on one H100):
+
+| Model | Agreement | Valid call rate | Parse rate |
+| --- | --- | --- | --- |
+| google/gemma-4-E2B-it | 0.080 | 0.682 | 0.743 |
+| **SFT v2g c610** | **0.291** | **0.990** | **1.000** |
+
+Games on held-out eval seeds (q4_0 GGUF in llama.cpp on one L4, 10 games per opponent): c610 won 2 vs easy, 0 vs normal, 0 vs hard; mean returns 4.02 / 1.91 / 1.06.
+
+## League at finishing budgets (Thor)
+
+Round 2 phase 1 (v2 Depth, 12,000 ticks, seeds 1-3, both faction orders; reused cells, recomputed from the batch manifest, 90/90 replays verified):
+
+| Opponent | Gemma W-L-D | Mean return | Rejection rate |
+| --- | --- | --- | --- |
+| llama32-turtle | 5-0-1 | 4.26 | 39.9% |
+| nemotron30-balanced | 6-0-0 | 4.65 | 36.7% |
+| qwen35-rusher | 5-0-1 | 4.77 | 38.1% |
+| scripted:normal | 0-6-0 | 2.70 | 32.2% |
+| scripted:hard | 0-6-0 | 1.85 | 27.9% |
+
+Median decision latency 978 ms (seat (b), trace-mined over 9,296 v2 decisions; p99 3,353 ms — the thinnest tail of any LLM seat; zero timeouts in 10,041 decisions). The checkpoint dominates every LLM seat on its home ruleset and loses every game to the scripted bots — the same shape as the authors' L4 results, with better mean returns at our longer tick budget (normal 2.70 vs their 1.91; hard 1.85 vs 1.06). The LLM-seat wins flatter it: the LLM opponents' economies collapse harder (llama built 0 units in 7 of 8 matches; qwen built 82 barracks on 4 workers). Scripted matches are the only real test.
+
+v1 at 15,000 ticks: round-2 phase 3 covers seeds 1-2; this lane adds scripted:normal seeds 1-3 and seed-3 cells vs hard/qwen/llama. _(pending)_
+
+## Failure analysis (cross-checked)
+
+Two independent pipelines — the coordinator's `analyse_gemma.py` and seat (c)'s audit (`docs/gemma-eval/findings-audit.md`) — produced identical counters over 36 matches (12,645 commands, 3,275 rejections, every error/tool count). The findings below are the cross-checked set; seat (c)'s deeper derivations are cited where they supersede the coordinator's first pass.
+
+1. **State-tracking failure is the core defect.** 25.5% of commands are rejected (model-attributable), and **80.7% of rejections were knowably wrong at decision time** — the deciding fact was in the observation. `cant_afford` 2,081 (staleness accounts for 0), `pop_cap` 469 (67% with no depot even under construction), `queue_full` 219/219 with the queue already 5/5 visible. Feedback is not the excuse: the rejection line was present in 2,820/2,820 post-rejection prompts, and the model repeats doomed orders anyway (313 loops of >=3 retries within 10 decisions). Rejection rate does **not** explain losses — it is lower vs scripted:hard (23.2%) than vs Qwen (27.6%).
+2. **Infantry-only production.** Accepted trains across 36 matches: infantry 1,244, worker 637, tank 16, siege 7, **antiarmor 0, raider 0, drone 0**. Army value at tick 8000 in losses: 90% infantry vs scripted's 42/34/12/12 mix. Factory completes at median tick 6,540 vs scripted 4,672 (~1,900 ticks late on a completed-building basis) and never completes in 6 of 14 losses. Labs are built and then not researched (1 tech in 14 losses); barracks (21-27 vs 11-15) and sensors (10-11 vs 3) are over-built.
+3. **No retreat, blind pushes.** 66 offensive orders below 0.8x visible strength ratio (scripted: 5); median push exchange 0.40 vs scripted 2.2. In 19 field-danger episodes the model moved toward home 3 times and attacked 44 times. The retreat drill score (6.0, worst in class) corroborates.
+4. **Draws are closing failures, not near-misses.** The llama draw had zero attack orders in 12,000 ticks (abandoned depot -> population pinned -> army stuck at 5 -> attack template never fires). The qwen draw: army 1,786 vs 0, one push at a hallucinated defence point.
+5. **Plans are consistent but ungrounded.** 41/54 sampled PLANs are internally consistent, yet 24/54 sampled decisions contain a knowably doomed order — 20 of them exactly what the plan asked for. A consistency audit passes this checkpoint; a grounding audit fails it.
+6. **Loss classes (14):** production starvation 8, composition/trades 5, mixed 1. Every loss contains the composition failure; the class marks which failure became irreversible first.
+7. **Harness gap (not model fault).** 205/207 `bad_placement` rejections are information-absent: `build_spots` never offers 1x1 spots (sensors), yet the rejection text tells the model to try `build_spots["1x1"]`. Fix deferred until after the Phase-1 battery (changing it mid-measurement would shift the baseline); it will land with its own before/after delta.
+
+Throughput tax: Gemma lands 29.9 accepted orders per 1,000 ticks vs scripted's 74.2, and spends a median 73.5% of sim ticks with a decision in flight — the game is think-bound for this seat, so latency cuts convert almost one-for-one into decision frequency.
+
+## The thinking-mode discovery and the harness fix
+
+Seat (a) found that Ollama's OpenAI route ignores `enable_thinking: false` for this model: ~300 of the 384-token eval budget burns on hidden reasoning before any tool call is emitted. The authors' published run had thinking **off**. Coordinator verification against the game code widened the finding: `ollama_client.gd` defaults `think=true` for thinking-capable models, the profile parser had no `think` key at all, and the league harness therefore played **every Gemma match thinking-on** (budget raised to 4,096 tokens there, so calls were not starved — but every decision paid reasoning latency, and the model generated reasoning it may never have been SFT'd to produce). Trace completion counts exclude reasoning tokens (recorded separately), which had understated tokens generated per decision in early latency attribution.
+
+Fix (coordinator, 2026-12-19): added a `think` profile key (true/false/low/medium/high) to `bot_profiles.gd`, validated with the game's own profiles tool (all 50 profiles load, 0 errors). Profiles `gemma-sft-balanced-nothink` and `gemma-ls-q4_0-fa-nothink` carry `think: false`. The league programme opens with an L0 thinking A/B (nothink vs scripted normal+hard, v2@12000, seeds 1-3) against round-2's thinking-on baseline cells. The harness change is published on the SuperInstance game fork (branch `gemma-think-key`).
+
+## Decision eval on the Thor (GGUF as served)
+
+Route: the authors' `halo_task` scoring (`score.py`/`items.py` unmodified), same items (`eval_v2.jsonl`, sha256 ff26cdee... verified against the dataset SHA256SUMS), same per-item seeding, temperature 0.7, 3 seeds. Arms: Ollama q4_0 (thinking-on via the OpenAI route, as the authors' backend sends it), llama-server q4_0 (thinking off via `chat_template_kwargs`, the apples-to-apples arm vs the published 0.291), then serving variants (flash-attn, KV type, context), quant variants, and observation-trimming levels.
+
+Verified so far (seat a): no context truncation on the Ollama route (item 0 = 5,826 tokens vs 16,384 context); per-item seeding reproducible; trim levels built validity-preserving (T1 -12%, T2 -27%, T3 -50% of state text). Throughput is bounded by inter-match gaps until round 2 ends — no 300-item run completes inside round 2 (deficit D3 in findings-eval.md); completion is gated on `round2.done`, after which routes run at full speed (~3-10 s/item). Prefix agreement on accumulated rows is an unbiased early estimate (items verified shuffled) and is reported as signal only, never as a run result.
+
+_(baseline numbers pending)_
+
+## Drills (10 seeds, v1 and v2)
+
+v2 drill files are ruleset-flipped copies of the v1 scenarios (same maps, units and goals). _(results pending)_
+
+## Jetson back-end: quant pipeline
+
+The authors publish q4_0 only. Local quants were converted from the merged bf16 weights (f16 -> q8_0/q5_k_m/q4_k_m) after a fetch failure worth recording: the first fetch script accepted truncated curl transfers as complete (shards landed at 35% and 70% of true size; the sha256 gate caught both, so nothing downstream was poisoned). The replacement fetch resume-loops to expected size before hashing, and conversion is gated on all shard `.ok` markers plus hash re-verification. All three shards verified 2026-12-20 00:01 UTC; conversion completed 00:05 UTC: f16 9.27 GB, q8_0 4.95 GB, q5_k_m 3.62 GB, q4_k_m 3.42 GB, authors' q4_0 3.35 GB.
+
+Serving-stack interim verdicts (seat e): **TensorRT-LLM is a named dead end on Jetson** — NVIDIA states it will not be supported on Jetson, PyPI ships only an sdist stub, and the arm64 NGC container is an SBSA build that fails on Thor. The vendor-supported route is **TensorRT Edge-LLM** (jetson-thor target, JetPack 7.2, Gemma 4 E2B supported since v0.9.0). MLC-LLM has no aarch64 Linux wheels at any CUDA version; source build only. One open discrepancy for seat (b): llama-server decode measured 15.9 tok/s on an eval item vs ~90 tok/s for the Ollama runner in league traces — conditions differ (contention, config); the controlled comparison is seat (b)'s to settle, and it materially affects the serving recommendation. Full trade-off table: `results/serving-config.md`.
+
+## Improvement
+
+Cheapest first; every variant is measured on identical conditions against the `gemma-sft-balanced` baseline, replay-verified, and dropped as a clean negative if it does not beat baseline.
+
+0. **Thinking A/B** (new, from the discovery above): `gemma-sft-balanced-nothink` vs scripted normal+hard. Free, and likely the largest single lever.
+1. **Profile variants** aimed at the failure classes: `gemma-sft-ledger` (affordability discipline), `gemma-sft-factory` (early factory, worker floor, research), `gemma-sft-discipline` (combat discipline, retreat). A/B: v2@12000 vs scripted:normal + scripted:hard, seeds 1-3 (baseline cells reused from round 2).
+2. **Think-cap sweep**: `max_think_ms` 1000 / 2000 / 4000 / uncapped vs scripted:normal.
+3. **Sampling grid**: temperature 0.2 / 0.7 / 1.0, with cap interaction at 0.7.
+4. **Quant/stack brackets**: llama-server q4_0 (flash-attn on/off, KV q8_0, thinking off), q8_0, q5_k_m, q4_k_m, f16.
+5. **LoRA fine-tune**, only if the cheaper steps cannot move the state-tracking class: SFT data built from Thor traces (2,125 rows: 1,723 clean decisions + 402 affordability-corrected), fresh LoRA on the merged bf16 weights, gated authors-style (decision-eval agreement within 0.01 of baseline; rejection rate down materially; league return up). The audit strengthens the LoRA case — the dominant errors are systematic and data-correctable — but training stays gated behind the cheaper deltas. Shared evidence with the PM-AR lane: `results/gemma-lora-notes.md`.
+
+_(deltas pending)_
+
+## Deficits (programme-level, owned)
+
+- Eval battery starvation under round-2 match density (seat a, D1/D3): guard behaviour verified correct; throughput is gap-bound until round 2 ends.
+- An orphaned guarded eval child from an earlier battery shell (coordinator's): a serial-inference hazard, killed at seat (a)'s takeover; nothing was lost (0 rows had been produced).
+- Two self-inflicted guard re-checks that abandoned caught handoff windows (seat a, fixed and recorded), plus a guard false-positive from sibling process command lines (fixed: argv0 must be the godot binary).
+- The first bf16 fetch's unconditional FETCH-DONE (coordinator's script): caught before conversion could fire on corrupt weights; replaced with a strict gate. A first rewrite of the gate scripts used an unquoted heredoc and exited harmlessly; rewritten via file + scp and relaunched clean.
+- Thor door outage 21:58-22:11 UTC: consistent with sshd MaxStartups exhaustion under multi-lane retry load (seat a's diagnosis; backlog 98 -> 6 on recovery). Detached runners unaffected; no state lost.
+- Seat (e) errored on an infrastructure restart-drain mid-build; replaced by seat (e2) continuing from the same findings file and workspace.
