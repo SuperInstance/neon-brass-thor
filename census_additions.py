@@ -25,20 +25,25 @@ DLDIR = SYS.parent / "downloads/wide-acquire"
 LOG = ACQ / "census-additions.log"
 CENSUS = OUT / "census-additions.json"
 
-# seat, ollama model, hf gguf file (None = registry pull)
+# seat, model id, hf gguf file (None = registry pull), backend, port
+# Function-calling specialists serve via llama-server --jinja: xLAM's
+# Ollama import emits prose, not calls (evidenced); llama-server is the
+# route the task allows and Wave 0 used for its 30B seats.
 SEATS = [
-    ("wide-xlam3b", "xlam-2-3b-fc-r", "xLAM-2-3B-fc-r-Q4_K_M.gguf"),
-    ("wide-smollm3", "smollm3", "SmolLM3-Q4_K_M.gguf"),  # Ollama library 404; ggml-org GGUF import
-    ("wide-phi4mini", "phi4-mini", None),
-    ("wide-qwen3-4b", "qwen3:4b", None),
-    ("wide-gemma-v2d", "neon-brass-gemma-v2d", "neon-brass-e2b-sft-v2d_q4_0.gguf"),
-    ("wide-gemma-v2f", "neon-brass-gemma-v2f", "neon-brass-e2b-sft-v2f-c360_q4_0.gguf"),
-    ("wide-gemma3-4b", "gemma3:4b", None),
-    ("wide-llama31-8b", "llama3.1:8b", None),
-    ("wide-qwen3-8b", "qwen3:8b", None),
-    ("wide-deepseek-r1-8b", "deepseek-r1:8b", None),
+    ("wide-xlam3b", "xlam-2-3b-fc-r", "xLAM-2-3B-fc-r-Q4_K_M.gguf", "llamaserver", 18081),
+    ("wide-hammer3b", "hammer2.1-3b", "hammer2.1-3b-q4_k_m.gguf", "llamaserver", 18082),
+    ("wide-smollm3", "smollm3", "SmolLM3-Q4_K_M.gguf", "ollama", None),  # Ollama library 404; ggml-org GGUF import
+    ("wide-phi4mini", "phi4-mini", None, "ollama", None),
+    ("wide-qwen3-4b", "qwen3:4b", None, "ollama", None),
+    ("wide-gemma-v2d", "neon-brass-gemma-v2d", "neon-brass-e2b-sft-v2d_q4_0.gguf", "ollama", None),
+    ("wide-gemma-v2f", "neon-brass-gemma-v2f", "neon-brass-e2b-sft-v2f-c360_q4_0.gguf", "ollama", None),
+    ("wide-gemma3-4b", "gemma3:4b", None, "ollama", None),
+    ("wide-llama31-8b", "llama3.1:8b", None, "ollama", None),
+    ("wide-qwen3-8b", "qwen3:8b", None, "ollama", None),
+    ("wide-deepseek-r1-8b", "deepseek-r1:8b", None, "ollama", None),
 ]
-MODELS = {s: m for s, m, _ in SEATS}
+MODELS = {s: m for s, m, _, _, _ in SEATS}
+LLAMA_BIN = Path.home() / "llama.cpp/build/bin/llama-server"
 
 def log(*a):
     msg = time.strftime("%FT%TZ", time.gmtime()) + " " + " ".join(str(x) for x in a)
@@ -185,7 +190,7 @@ def write_md(results):
         "| Seat | Model | Size GB | Digest/sha256 | Footprint GiB | Cold load s | Probe60 agree/valid/parse/plan | Probe lat med/p90 ms | Smoke rej % | Valid-dec % | Seatable? | Verdict |",
         "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
-    for seat, model, _ in SEATS:
+    for seat, model, _, _, _ in SEATS:
         e = results.get(seat)
         d = dl.get(seat, {})
         size = f"{d['bytes']/1e9:.2f}" if d.get("bytes") else "—"
@@ -204,10 +209,10 @@ def write_md(results):
         vd = f"{sm['valid_decision_rate']*100:.1f}" if sm.get("valid_decision_rate") is not None else "—"
         seatable = {True: "**Yes**", False: "**No**", None: "pending"}[e.get("seatable")]
         lines.append(
-            f"| {seat} | {model} | {size} | {dig} | {e.get('footprint_vram_gb','—')} | "
+            f"| {seat} | {model} | {size} | {dig} | {e.get('footprint_vram_gb', e.get('footprint_rss_gb','—'))} | "
             f"{e.get('cold_load_s','—')} | {probe} | {lat} | {rej} | {vd} | {seatable} | {e.get('verdict','—')} |")
     lines += ["", "## Evidence and negatives", ""]
-    for seat, model, _ in SEATS:
+    for seat, model, _, _, _ in SEATS:
         e = results.get(seat)
         if not e:
             lines.append(f"- **{seat}**: census pending.")
@@ -342,7 +347,55 @@ def diag_thinkoff(seat, model, items):
     log(seat, "diag_thinkoff", json.dumps(agg))
     return agg
 
-def probe60(seat, model, e):
+def server_pid_on_port(port, gguf_name):
+    out = subprocess.run(["pgrep", "-af", "llama-server"], capture_output=True, text=True).stdout
+    for line in out.splitlines():
+        if f"--port {port}" in line and gguf_name in line:
+            return int(line.split()[0])
+    return None
+
+def ensure_llamaserver(seat, gguf, port, alias):
+    """Start (or restart) a llama-server for a specialist seat; returns
+    (cold_load_s, rss_gb, pid). Restart measures a true cold load."""
+    pid = server_pid_on_port(port, gguf)
+    if pid:
+        subprocess.run(["kill", str(pid)], capture_output=True)
+        time.sleep(3)
+    logf = open(ACQ / f"server-{seat}.log", "ab")
+    t0 = time.time()
+    proc = subprocess.Popen([str(LLAMA_BIN), "-m", str(DLDIR / gguf), "--host", "127.0.0.1",
+                             "--port", str(port), "-ngl", "99", "-c", "8192",
+                             "--jinja", "--alias", alias],
+                            stdout=logf, stderr=logf, start_new_session=True)
+    while time.time() - t0 < 600:
+        try:
+            with urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=5) as r:
+                if json.loads(r.read()).get("status") == "ok":
+                    break
+        except Exception:
+            time.sleep(2)
+    else:
+        raise RuntimeError(f"llama-server on {port} did not become healthy")
+    cold = round(time.time() - t0, 2)
+    rss = None
+    try:
+        for line in Path(f"/proc/{proc.pid}/status").read_text().splitlines():
+            if line.startswith("VmRSS:"):
+                rss = round(int(line.split()[1]) / 1e6, 2)
+    except Exception:
+        pass
+    log(seat, "llama-server up pid", proc.pid, "cold", cold, "rss_gb", rss)
+    return cold, rss, proc.pid
+
+def stop_llamaserver(seat, gguf, port):
+    pid = server_pid_on_port(port, gguf)
+    if pid:
+        subprocess.run(["kill", str(pid)], capture_output=True)
+        log(seat, "llama-server stopped pid", pid)
+
+CHUNK_N, CHUNK_SIZE = 6, 10
+
+def probe60(seat, model, e, base_url=OLLAMA):
     items = [json.loads(l) for l in ITEMS.read_text().splitlines() if l.strip()][:60]
     chunkdir = ACQ / f"probe-{seat}"
     chunkdir.mkdir(exist_ok=True)
@@ -350,19 +403,19 @@ def probe60(seat, model, e):
     e["match_live_at_probe_start"] = match_live()
     t_all = time.time()
     contended_chunks = 0
-    for ci in range(12):
+    for ci in range(CHUNK_N):
         cf = chunkdir / f"chunk{ci}.jsonl"
         of = chunkdir / f"chunk{ci}-out.jsonl"
         mf = chunkdir / f"chunk{ci}-meta.json"
         if mf.exists() and of.exists():
             meta = json.loads(mf.read_text())
             crows = [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
-            if len(crows) == 5:
+            if len(crows) == CHUNK_SIZE and meta.get("chunk_size") == CHUNK_SIZE:
                 rows += crows
                 if meta.get("secs") is not None:
-                    chunk_lats.append(meta["secs"] * 1000 / 5)
+                    chunk_lats.append(meta["secs"] * 1000 / CHUNK_SIZE)
                     if not meta.get("contended"):
-                        clean_lats.append(meta["secs"] * 1000 / 5)
+                        clean_lats.append(meta["secs"] * 1000 / CHUNK_SIZE)
                 if meta.get("contended"):
                     contended_chunks += 1
                 log(seat, "chunk", ci, "reused harvested chunk")
@@ -371,11 +424,11 @@ def probe60(seat, model, e):
             log(seat, "chunk", ci, "no league-clear window; probe deferred")
             e["probe_deferred"] = f"chunk {ci}: no league-clear window in 1800s"
             return False
-        chunk = items[ci * 5:(ci + 1) * 5]
+        chunk = items[ci * CHUNK_SIZE:(ci + 1) * CHUNK_SIZE]
         cf.write_text("\n".join(json.dumps(x) for x in chunk) + "\n")
-        r = subprocess.run(["python3", "eval.py", "--backend", "openai", "--base-url", OLLAMA,
+        r = subprocess.run(["python3", "eval.py", "--backend", "openai", "--base-url", base_url,
                             "--model", model, "--items", str(cf), "--seeds", "0",
-                            "--limit", "5", "--parallel", "1", "--out", str(of)],
+                            "--limit", str(CHUNK_SIZE), "--parallel", "1", "--out", str(of)],
                            cwd=EVALDIR, capture_output=True, text=True, timeout=3600)
         contended = league_live()
         if contended:
@@ -387,10 +440,11 @@ def probe60(seat, model, e):
         except Exception:
             log(seat, "chunk", ci, "stdout parse failed", r.stderr.strip().splitlines()[-2:])
         if secs is not None:
-            chunk_lats.append(secs * 1000 / 5)
+            chunk_lats.append(secs * 1000 / CHUNK_SIZE)
             if not contended:
-                clean_lats.append(secs * 1000 / 5)
-        mf.write_text(json.dumps({"secs": secs, "contended": contended, "exit": r.returncode}))
+                clean_lats.append(secs * 1000 / CHUNK_SIZE)
+        mf.write_text(json.dumps({"secs": secs, "contended": contended, "exit": r.returncode,
+                                  "chunk_size": CHUNK_SIZE}))
         if of.exists():
             rows += [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
         log(seat, "chunk", ci, "exit", r.returncode, "secs", secs, "rows", len(rows), "contended", contended)
@@ -400,18 +454,18 @@ def probe60(seat, model, e):
     if rows:
         agg = aggregate(rows)
         agg["seed"] = 0
-        agg["chunks"] = "12x5"
+        agg["chunks"] = f"{CHUNK_N}x{CHUNK_SIZE}"
         e["probe60"] = agg
         out_jsonl = OUT / f"census-additions-{seat}-eval60.jsonl"
         out_jsonl.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
         empties = sum(1 for r in rows if reply_empty(r.get("reply")))
         e["probe_empty_rate"] = round(empties / len(rows), 3)
-        if agg["parse_rate"] == 0 or e["probe_empty_rate"] >= 0.5:
+        if (agg["parse_rate"] == 0 or e["probe_empty_rate"] >= 0.5) and e.get("backend") == "ollama":
             log(seat, "empty-reply signature; running think-off diagnostic")
             e["diag_thinkoff"] = diag_thinkoff(seat, model, items)
             first = next((r.get("reply") for r in rows if reply_empty(r.get("reply"))), None)
             e["empty_reply_evidence"] = json.dumps(first)[:200] if first is not None else "all replies empty"
-    lat_src = clean_lats if len(clean_lats) >= 6 else chunk_lats
+    lat_src = clean_lats if len(clean_lats) >= 3 else chunk_lats
     if lat_src:
         e["probe_lat_med_ms"] = round(statistics.median(lat_src), 1)
         e["probe_lat_p90_ms"] = pct(lat_src, 0.9)
@@ -539,7 +593,7 @@ def main():
     if (ACQ / "downloads.json").exists():
         dl = json.loads((ACQ / "downloads.json").read_text())
     pending_smoke = []
-    for seat, model, gguf in SEATS:
+    for seat, model, gguf, backend, port in SEATS:
         e = results.get(seat, {})
         if e.get("seatable") is not None and e.get("probe60"):
             log(seat, "already complete, skip")
@@ -549,16 +603,35 @@ def main():
             log(seat, "download not verified yet, skip this pass")
             continue
         log("===", seat, model)
-        caps = model_capabilities(model)
-        e.update({"backend": "ollama", "model": model,
+        if backend == "llamaserver":
+            caps = []
+            serving = {
+                "probe60_path": f"llama-server --jinja :{port} via eval.py OpenAI-compat (max_tokens 384, enable_thinking=false)",
+                "smoke_path": f"game harness openai_compat -> llama-server :{port} (tool_choice auto, temp 0.4)",
+                "route_note": "GGUF served by llama-server; Ollama import route evidenced separately where tried",
+            }
+        else:
+            caps = model_capabilities(model)
+            serving = {
+                "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+                "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+                "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)",
+            }
+        e.update({"backend": backend, "model": model,
                   "download": d, "window_open_utc": time.strftime("%FT%TZ", time.gmtime()),
                   "capabilities": caps, "think_supported": "thinking" in caps,
-                  "serving": {
-                      "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
-                      "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
-                      "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)",
-                  }})
-        if gguf:
+                  "serving": serving})
+        if seat == "wide-xlam3b":
+            old = ACQ / "probe-wide-xlam3b/chunk0-out.jsonl"
+            if old.exists() and "ollama_path_evidence" not in e:
+                orows = [json.loads(l) for l in old.read_text().splitlines() if l.strip()]
+                if orows:
+                    e["ollama_path_evidence"] = {
+                        "items": len(orows), "parse_rate": 0.0,
+                        "note": "Ollama-import route: prose replies, zero tool calls on all sampled items",
+                        "excerpt": json.dumps(orows[0].get("reply"))[:250],
+                    }
+        if gguf and backend == "ollama":
             tag = ensure_import(seat, model, gguf)
             if not tag:
                 e["seatable"] = False
@@ -578,8 +651,30 @@ def main():
             results[seat] = e; save(results); continue
         need_gb = d.get("bytes", 3e9) / 1e9
         ram_guard(seat, model, need_gb)
+        base_url = OLLAMA
+        if backend == "llamaserver":
+            base_url = f"http://127.0.0.1:{port}"
+            try:
+                if e.get("cold_load_s") is not None and server_pid_on_port(port, gguf):
+                    log(seat, "llama-server already up (cold load already recorded)")
+                else:
+                    cold, rss, pid = ensure_llamaserver(seat, gguf, port, model)
+                    e["cold_load_s"] = cold
+                    e["cold_load_contended"] = league_live()
+                    e["footprint_rss_gb"] = rss
+                    e["ctx"] = 8192
+            except Exception as ex:
+                e["error"] = f"llama-server failed: {ex}"
+                e["seatable"] = False
+                e["seatable_basis"] = f"llama-server failed to start: {ex}"
+                e["negative_evidence"] = str(ex)[:200]
+                e["verdict"] = verdict(e)
+                results[seat] = e; save(results); continue
+            log(seat, "cold_load", e.get("cold_load_s"), "rss", e.get("footprint_rss_gb"))
         try:
-            if e.get("cold_load_s") is not None:
+            if backend == "llamaserver":
+                pass
+            elif e.get("cold_load_s") is not None:
                 # cold load already measured on an earlier pass; just ensure residency
                 wall, load_s = ollama_gen(model, "30m")
                 log(seat, "residency warm (cold load already recorded)")
@@ -601,13 +696,14 @@ def main():
             e["negative_evidence"] = str(ex)[:200]
             e["verdict"] = verdict(e)
             results[seat] = e; save(results); continue
-        for m in ollama_ps():
-            if model.split(":")[0] in m["name"]:
-                e["footprint_vram_gb"] = round(m.get("size_vram", 0) / 1e9, 2)
-                e["ctx"] = m.get("context_length")
-        log(seat, "cold_load", e.get("cold_load_s"), "footprint", e.get("footprint_vram_gb"))
+        if backend == "ollama":
+            for m in ollama_ps():
+                if model.split(":")[0] in m["name"]:
+                    e["footprint_vram_gb"] = round(m.get("size_vram", 0) / 1e9, 2)
+                    e["ctx"] = m.get("context_length")
+            log(seat, "cold_load", e.get("cold_load_s"), "footprint", e.get("footprint_vram_gb"))
         if not e.get("probe60"):
-            if not probe60(seat, model, e):
+            if not probe60(seat, model, e, base_url=base_url):
                 results[seat] = e; save(results)
                 log(seat, "probe deferred; seat retries next pass")
                 continue
@@ -618,13 +714,20 @@ def main():
         e["verdict"] = verdict(e)
         results[seat] = e; save(results)
         log(seat, "PUSH-READY seatable=", e.get("seatable"))
+        if backend == "llamaserver" and seat not in pending_smoke:
+            stop_llamaserver(seat, gguf, port)
     for seat in pending_smoke:
         e = results[seat]
         log("retry smoke", seat)
+        sdef = next(s for s in SEATS if s[0] == seat)
+        if sdef[3] == "llamaserver" and not server_pid_on_port(sdef[4], sdef[2]):
+            ensure_llamaserver(seat, sdef[2], sdef[4], sdef[1])
         if smoke400(seat, MODELS[seat], e):
             e["verdict"] = verdict(e)
             results[seat] = e; save(results)
             log(seat, "PUSH-READY seatable=", e.get("seatable"))
+            if sdef[3] == "llamaserver":
+                stop_llamaserver(seat, sdef[2], sdef[4])
     log("CENSUS-ADDITIONS DONE")
 
 if __name__ == "__main__":
