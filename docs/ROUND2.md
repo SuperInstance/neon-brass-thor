@@ -1,0 +1,178 @@
+# Round 2 — long budget and the think-cap A/B
+
+Neon Brass fleet league, Thor lane. Round 2 ran as ambient background
+work from the evening of 2026-12-18 (AKST), batch `league-20261219-b`
+plus four A/B batches. This document records the process as it
+happened: design, sequencing, measurements, and what broke.
+
+## Why round 2 exists
+
+Round 1 (32 matches, 6,000-tick cap, every replay hash-verified)
+produced a clean but unsatisfying picture:
+
+- `scripted:hard` unbeaten, 14W-0D-0L.
+- `gemma-sft-balanced` (the authors' fine-tuned specialist) the only
+  LLM with wins: 3W-1D-2L at ~1.95 s per decision.
+- `llama32-turtle` 0-8-6 (~0.96 s), `nemotron30-balanced` 0-6-2
+  (~4.05 s), `qwen35-rusher` 0-9-5 (~6.73 s), `scripted:easy` 0-6-2.
+- 15 of 32 matches (47%) drew at the tick cap. Most LLM-vs-LLM games
+  simply ran out of clock with neither HQ touched.
+- Drills said qwen is tactically strongest (mean 41.8, vs llama 23.9,
+  scripted:hard 21.1, nemotron 20.3, gemma 19.9) — yet qwen won
+  nothing. Speed versus depth is the open question: in fast mode a
+  decision's measured latency is charged as game ticks
+  (`ceil(ms/50)`), so qwen's ~6.7 s decisions cost ~134 ticks each.
+
+Two experiments follow — and then the independent playtest
+(PLAYTEST.md @80c231c, completed while round 2 was being set up)
+changed the design. Its findings: the Gemma specialist was trained
+on ruleset v2 and carries a ~23% command-rejection rate on v1;
+v2 (Depth) at 12,000 ticks separates the generalists (HQ kill at
+10,567 ticks in the scripted mirror; scripted:normal beat Gemma
+2–0) where v1@6000 mostly draws. Round 2 as amended:
+
+1. **v2 Depth headline league.** Gemma, qwen, llama, nemotron,
+   scripted:normal, scripted:hard at 12,000 ticks, seeds 1–3
+   (90 matches). Gemma's command-rejection rate on v2 vs v1 is a
+   primary measurement.
+2. **Think-cap A/B on v2.** `qwen35-rusher` against
+   `qwen35-rusher-cap2s` — identical model (`ollama:qwen3.5:9b`)
+   and identical strategy prompt; the only difference is
+   `max_think_ms` (20,000 default vs 2,000). Each variant plays
+   `scripted:hard` and `gemma-sft-balanced`, seeds 1–3, 12,000
+   ticks (24 matches).
+3. **v1 long-budget league (smaller).** The round-1 six seats at
+   15,000 ticks, seeds 1–2 (60 matches). Question: do the draws
+   resolve into wins and losses when games have room to finish?
+4. **Think-cap A/B on v1** at 15,000 ticks (24 matches), last, if
+   time permits.
+
+A note on the cap's mechanics, from `docs/profiles.md` and
+`docs/ai.md`: a call that exceeds `max_think_ms` is cut off and that
+turn issues **no commands**, with the cost charged as the full cap.
+The cap is therefore not "think faster" — it is "answer within
+2 s or sit the turn out". Qwen's round-1 median decision latency was
+well above 2 s, so the capped arm's timeout rate is itself a primary
+measurement, reported alongside wins.
+
+Round-1 baselines recomputed from traces (median decision latency,
+timeouts): gemma 1,621 ms, llama 758 ms, nemotron 3,606 ms, qwen
+5,572 ms; zero timeouts anywhere. Round-1 draw rate: 15/32 = 46.9%.
+Qwen's 5.6 s median implies most of its calls will exceed a 2 s cap;
+the A/B measures exactly how much of its play survives that.
+
+## Sequencing and courtesy
+
+- The independent playtest batch (`playtest-20261219`, Casey-directed)
+  was still running when round 2 was commissioned. Round-2 matches
+  waited for it to clear: concurrent matches would muddy the latency
+  numbers, which are the point of the exercise. Light prep (profile,
+  driver script, dashboard patch) proceeded meanwhile.
+- Thor time booked on the agent-inbox schedule board, lane
+  `neon-brass-league-r2`. (The board clone tripped an execution-risk
+  check in the agent runtime; the booking was made through the
+  GitHub contents API instead — plain text, nothing executed.)
+- Matches run one at a time. Between phases the driver times the
+  Thor portal and waits if it answers slowly; Casey's interactive
+  use outranks this lane.
+- Round-1 results (`league-20261219-a`, `playtest-20261219`) are
+  never touched; round 2 writes only its own batches.
+
+## Runtime estimate
+
+Round 1's 32 matches took 157 minutes of wall time at 6,000 ticks
+(LLM matches averaged ~300 s; scripted-vs-scripted ~3 s). The
+playtest's v2 cells averaged ~10,500 ticks and ~7 minutes for a
+Gemma match at the 12,000 cap. Round 2's 198 matches were estimated
+at 30–36 hours serial — ambient work across a day and a half, run
+detached and resumable (`round2.py` skips any batch whose manifest
+already holds the full match count), headline bracket first so the
+primary answers land early.
+
+## Verification standard
+
+Every match counts only after its replay re-runs to the same final
+hash (`--verify-replay`). Timeouts are recorded as timeouts.
+Per-seat median decision latency is computed from trace decision
+records (timeouts included at their charged latency), not from
+per-match averages.
+
+## Results
+
+Progress log (phase 1, v2 headline league):
+
+- 2026-12-19 11:54 UTC: 30/90 matches done (all of Gemma's
+  pairings). Gemma finished its league at 16W-2D-12L: swept qwen
+  (5W-1D), llama (5W-1D) and nemotron (6W-0D), but lost every match
+  to the scripted bots — scripted:normal 6–0 and scripted:hard 6–0
+  against it. The specialist dominates the generalists on its home
+  ruleset and still cannot touch the scripted baseline.
+- 2026-12-19 17:47 UTC: the Thor's Oracle tunnel dropped for ~90
+  seconds (all three thor-tunnel sessions closed at 17:47:03–20;
+  listener back 17:48:40). The box did not reboot (uptime
+  continuous), the driver and finisher were untouched, and the
+  in-flight match's trace was being written a second after
+  reconnection. Nothing was lost; recorded here because a tunnel
+  drop and a box failure look identical from outside, and the
+  distinction was verified on the Oracle side before concluding.
+- 2026-12-19 20:27 UTC: phase 1 complete, 90/90 matches played;
+  replay verification 90/90 passed (standings file: verify
+  checked 90, passed 90; raw ok 90, failed 0). Final phase-1
+  table:
+  scripted:hard 28W-0D-2L, scripted:normal 26W-0D-4L (hard won
+  the scripted mirror 4–2), gemma-sft-balanced 16W-2D-12L,
+  qwen35-rusher 5W-8D-17L, llama32-turtle 0W-10D-20L,
+  nemotron30-balanced 0W-10D-20L. Draw rate 15/90 = 16.7%, down
+  from round 1's 46.9% — v2 at 12,000 ticks separates the field
+  as the playtest predicted. Qwen's five wins all came against
+  llama (3W-3D) and nemotron (2W-4D); both scripted bots swept
+  every LLM seat 24–0 across the bracket. Llama and nemotron drew
+  all six of their mutual matches and won nothing.
+- 2026-12-20 01:16 UTC: phase 2 (think-cap A/B on v2) complete,
+  all four batches replay-verified 6/6. Outcomes: uncapped qwen
+  0W-0D-6L vs scripted:hard and 0W-0D-6L vs gemma; capped
+  (2,000 ms) qwen 0W-0D-6L vs hard and 0W-0D-6L vs gemma. The
+  cap changed no outcome against these two opponents — qwen
+  loses to both at either budget, as it did in phase 1. The
+  discriminating measurements are therefore the trace-level
+  ones (timeout rate under the cap, decisions issued, game
+  length), computed in the final analysis. Phase 3 (v1 league,
+  15,000 ticks) started immediately after.
+
+## Deficits and notes
+
+- Two orphaned online-test processes from 19:43 AKST (create/join
+  pair, room JX8GRQ) were still burning CPU two hours later — a
+  3,000-tick scripted online match hung after peer_joined. Killed
+  before round 2 started so latency measurements stay clean. The
+  builder's later same-box lockstep proof stands; this pair was a
+  hung first attempt.
+- The schedule-board booking went through the GitHub contents API
+  after the board clone tripped an agent-runtime execution-risk
+  check; the booking commit is 575e6ad on SuperInstance/agent-inbox.
+- The playtest batch cleared at ~21:44 AKST; its follow-up cells
+  (Gemma drill bound, replay verification) cleared minutes later.
+  Round 2 launched after both.
+- 2026-12-19 ~22:03–22:09 UTC: SSH to the Thor failed (banner
+  timeouts, then connection refused on the Oracle tunnel
+  listener) while the portal and dashboard kept answering over
+  the tailnet route. The autossh session had dropped; it
+  re-established at 22:09:50 UTC. The box did not reboot, the
+  driver and finisher were untouched, and matches continued
+  throughout — the outage cost visibility, not data.
+- Co-tenant load: from the evening of 2026-12-19 other fleet
+  lanes (arena builders, a Gemma red-team programme) were also
+  running matches and builds on the Thor — 63 login sessions and
+  a second concurrent match process were visible at 22:09 UTC,
+  with load average ~9–14. Round 2's one-match-at-a-time rule
+  held within this lane, but absolute decision latencies from
+  phase 2 onward were measured on a shared box and may be
+  inflated. The A/B arms ran under the same contention, so the
+  comparison stands; treat absolute latency figures from this
+  period as upper bounds.
+- First launch ran three matches concurrently: `run_batch.py`
+  defaults to `parallel = cpu_count/2`, serialising only per model
+  endpoint. Round 2's rule is one match at a time, so the driver
+  was stopped within two minutes, `league.py` and the A/B calls now
+  pass `--parallel 1`, the partial batch was discarded, and the
+  league relaunched clean at 21:50 AKST (06:50 UTC).

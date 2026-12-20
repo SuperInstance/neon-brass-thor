@@ -1,0 +1,493 @@
+{
+ "batch_id": "league-20261219-b-ab2-cap-gemma",
+ "created": "2026-12-19T16:15:58",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "league-20261219-b-ab2-cap-gemma",
+  "_doc": "bot profiles (harness/profiles.py): qwen35-rusher-cap2s, gemma-sft-balanced; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 2000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher-cap2s",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "neon-brass-gemma",
+     "plan": true,
+     "profile": "gemma-sft-balanced",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+     "type": "llm"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 925.779,
+   "summary": {
+    "winner": 1,
+    "ticks": 10170,
+    "wall_ms": 924359,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1",
+    "final_hash_hex": "00000000e5de94f5",
+    "returns": [
+     -2.9849,
+     3.1629
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 243,
+      "timeouts": 1,
+      "errors": 242,
+      "avg_latency_ms": 2002.21399176955,
+      "avg_cost_ticks": 40.9958847736626,
+      "total_cost_ticks": 9962,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 220,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1952.16363636364,
+      "avg_cost_ticks": 39.5363636363636,
+      "total_cost_ticks": 8698,
+      "commands": 234,
+      "rejected": 67,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 997.844,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 996808,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2",
+    "final_hash_hex": "00000000c6695a49",
+    "returns": [
+     -3.363,
+     6.3134
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 286,
+      "timeouts": 1,
+      "errors": 285,
+      "avg_latency_ms": 2002.18531468531,
+      "avg_cost_ticks": 40.9965034965035,
+      "total_cost_ticks": 11725,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 342,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1208.62865497076,
+      "avg_cost_ticks": 24.6286549707602,
+      "total_cost_ticks": 8423,
+      "commands": 232,
+      "rejected": 99,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 1103.67,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 1102633,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
+    "final_hash_hex": "00000000cef22687",
+    "returns": [
+     -3.363,
+     5.6066
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 286,
+      "timeouts": 1,
+      "errors": 285,
+      "avg_latency_ms": 2002.36363636364,
+      "avg_cost_ticks": 40.9965034965035,
+      "total_cost_ticks": 11725,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 175,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2982.26285714286,
+      "avg_cost_ticks": 60.1828571428571,
+      "total_cost_ticks": 10532,
+      "commands": 146,
+      "rejected": 49,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 847.398,
+   "summary": {
+    "winner": 1,
+    "ticks": 9072,
+    "wall_ms": 846398,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1",
+    "final_hash_hex": "00000000afbfa84f",
+    "returns": [
+     -2.7774,
+     4.2256
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 217,
+      "timeouts": 1,
+      "errors": 216,
+      "avg_latency_ms": 2002.36866359447,
+      "avg_cost_ticks": 40.9953917050691,
+      "total_cost_ticks": 8896,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 156,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2590.11538461538,
+      "avg_cost_ticks": 52.3269230769231,
+      "total_cost_ticks": 8163,
+      "commands": 169,
+      "rejected": 51,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 610.722,
+   "summary": {
+    "winner": 1,
+    "ticks": 7109,
+    "wall_ms": 609424,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2",
+    "final_hash_hex": "000000006744291e",
+    "returns": [
+     -2.3365,
+     3.1025
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 170,
+      "timeouts": 1,
+      "errors": 169,
+      "avg_latency_ms": 2002.2,
+      "avg_cost_ticks": 40.9941176470588,
+      "total_cost_ticks": 6969,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 215,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1219.93953488372,
+      "avg_cost_ticks": 24.9116279069767,
+      "total_cost_ticks": 5356,
+      "commands": 193,
+      "rejected": 32,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3",
+   "pairing": "qwen35-rusher-cap2s_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/configs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/logs/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 816.317,
+   "summary": {
+    "winner": 1,
+    "ticks": 9453,
+    "wall_ms": 815265,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.replay.json",
+    "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3",
+    "final_hash_hex": "0000000087c7d2c5",
+    "returns": [
+     -2.782,
+     2.9218
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 226,
+      "timeouts": 1,
+      "errors": 225,
+      "avg_latency_ms": 2002.03539823009,
+      "avg_cost_ticks": 40.9955752212389,
+      "total_cost_ticks": 9265,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 294,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1204.99659863946,
+      "avg_cost_ticks": 24.578231292517,
+      "total_cost_ticks": 7226,
+      "commands": 241,
+      "rejected": 58,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

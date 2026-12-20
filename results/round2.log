@@ -1,0 +1,26 @@
+2026-12-19 06:47:57Z round2 driver start (amended design: v2 headline)
+2026-12-19 06:47:57Z courtesy: portal answered in 0.03s; proceeding
+2026-12-19 06:47:57Z + /usr/bin/python3 /home/caseydigennaro/neon-brass-thor/system/league.py league --seeds 3 --max-ticks 12000 --ruleset v2 --batch-id league-20261219-b --seats gemma-sft-balanced qwen35-rusher llama32-turtle nemotron30-balanced scripted:normal scripted:hard
+2026-12-19 06:50:34Z round2 driver start (amended design: v2 headline)
+2026-12-19 06:50:34Z courtesy: portal answered in 0.02s; proceeding
+2026-12-19 06:50:34Z + /usr/bin/python3 /home/caseydigennaro/neon-brass-thor/system/league.py league --seeds 3 --max-ticks 12000 --ruleset v2 --batch-id league-20261219-b --seats gemma-sft-balanced qwen35-rusher llama32-turtle nemotron30-balanced scripted:normal scripted:hard
+2026-12-19 20:33:17Z exit 0
+2026-12-19 20:33:17Z phase1-v2-league: replay verify 90/90
+2026-12-19 20:33:17Z courtesy: portal answered in 0.01s; proceeding
+2026-12-19 20:34:45Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id league-20261219-b-ab2-qwen-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-19 21:11:14Z exit 0
+2026-12-19 21:11:35Z phase2-ab-v2: league-20261219-b-ab2-qwen-hard replay verify 6/6
+2026-12-19 21:11:35Z courtesy: portal answered in 0.01s; proceeding
+2026-12-19 21:23:20Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher gemma-sft-balanced --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id league-20261219-b-ab2-qwen-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-19 22:48:00Z exit 0
+2026-12-19 22:48:28Z phase2-ab-v2: league-20261219-b-ab2-qwen-gemma replay verify 6/6
+2026-12-19 22:48:28Z courtesy: portal answered in 0.01s; proceeding
+2026-12-19 23:08:21Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher-cap2s scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id league-20261219-b-ab2-cap-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-19 23:43:58Z exit 0
+2026-12-19 23:44:17Z phase2-ab-v2: league-20261219-b-ab2-cap-hard replay verify 6/6
+2026-12-19 23:44:17Z courtesy: portal answered in 0.02s; proceeding
+2026-12-19 23:47:30Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher-cap2s gemma-sft-balanced --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id league-20261219-b-ab2-cap-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20 01:15:58Z exit 0
+2026-12-20 01:16:25Z phase2-ab-v2: league-20261219-b-ab2-cap-gemma replay verify 6/6
+2026-12-20 01:16:25Z courtesy: portal answered in 0.03s; proceeding
+2026-12-20 01:16:25Z + /usr/bin/python3 /home/caseydigennaro/neon-brass-thor/system/league.py league --seeds 2 --max-ticks 15000 --ruleset v1 --batch-id league-20261219-b-v1 --seats gemma-sft-balanced qwen35-rusher llama32-turtle nemotron30-balanced scripted:easy scripted:hard

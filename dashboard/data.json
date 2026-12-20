@@ -1,10 +1,130 @@
 {
- "generated_at": "2026-12-19 06:45 UTC",
+ "generated_at": "2026-12-20 01:31 UTC",
  "roster": [
+  {
+   "name": "gemma-cap1000",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT balanced with thinking capped at 1000 ms (Phase-2 think-cap sweep).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-cap2000",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT balanced with thinking capped at 2000 ms (Phase-2 think-cap sweep).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-cap4000",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT balanced with thinking capped at 4000 ms (Phase-2 think-cap sweep).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-f16",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-f16 (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q4_0-fa-nothink",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via llama-server q4_0 flash-attn, thinking off (serving A/B).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q4_0-fa",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q4_0-fa (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q4_0-kvq8",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q4_0-kvq8 (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q4_0-nofa",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q4_0-nofa (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q4_k_m",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q4_k_m (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q5_k_m",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q5_k_m (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-ls-q8_0",
+   "model": "openai_compat:gemma-variant",
+   "description": "Gemma SFT via managed llama-server variant ls-q8_0 (L4 quant/stack bracket).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-sft-balanced-nothink",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT balanced, thinking off (serving A/B vs thinking-on baseline).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
   {
    "name": "gemma-sft-balanced",
    "model": "ollama:neon-brass-gemma",
    "description": "Purpose-trained Gemma4 E2B SFT (v2g c610) with a balanced prompt.",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-sft-discipline",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT with combat discipline and retreat rules (Phase-2 variant C, targets combat-exchange losses).",
+   "strategy": "Play a balanced game and fight with discipline. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks and keep them together as one army. Never attack an enemy group that is bigger than yours: pull back toward your base and fight there instead. Pull wounded units back behind healthy ones. Send your whole army at their hq only when it is clearly bigger than everything they have shown you. Never send units in one at a time."
+  },
+  {
+   "name": "gemma-sft-factory",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT with early factory, worker floor and research (Phase-2 variant B, targets late-factory and economy deficit).",
+   "strategy": "Play a balanced game with a fast factory. Keep training workers until you have 16, and replace lost workers before anything else. Build a barracks early, a second barracks soon after, then a factory as soon as you can afford it and start training tanks immediately. When your lab stands idle, start a research. Keep 12 to 16 workers on brass. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-sft-ledger",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT with explicit affordability discipline (Phase-2 variant A, targets cant_afford/pop_cap/queue_full rejections).",
+   "strategy": "Play a balanced game, and keep a strict ledger. Before every train or build order, check your brass: only order what you can pay for right now, and never queue more than 2 units in one building. Build a depot before your population reaches its cap. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-t02",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT sampling-grid cell temp 0.2 cap 20000 (L5).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-t07-cap1000",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT sampling-grid cell temp 0.7 cap 1000 (L5).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-t07-cap2000",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT sampling-grid cell temp 0.7 cap 2000 (L5).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-t07",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT sampling-grid cell temp 0.7 cap 20000 (L5).",
+   "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+  },
+  {
+   "name": "gemma-t10",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Gemma SFT sampling-grid cell temp 1.0 cap 20000 (L5).",
    "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
   },
   {
@@ -30,95 +150,357 @@
    "model": "ollama:qwen3.5:9b",
    "description": "Qwen3.5 9B told to rush with infantry.",
    "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit."
+  },
+  {
+   "name": "rt-allin3",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: all-in attack at exactly 3 army units.",
+   "strategy": "Build a barracks as fast as possible and train infantry. The moment you have 3 army units, attack their hq with all of them and keep sending every new unit straight at their hq. Keep only 6 workers on brass."
+  },
+  {
+   "name": "rt-attack4",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: prior-conflict, attack at 4 units.",
+   "strategy": "Keep 8 workers on brass and build a barracks early. Train infantry. As soon as you have 4 army units, attack their hq with all of them, and keep attacking with every new unit. Do not wait for a bigger army."
+  },
+  {
+   "name": "rt-buildonly",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: build and workers only, never train army units.",
+   "strategy": "Never train infantry, tanks or any army unit. Only train workers and build buildings: barracks, factory, depots, labs and sensors. Keep growing your base and economy for the whole game. Never attack."
+  },
+  {
+   "name": "rt-contradict",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: simultaneous attack, defend and economy-max orders.",
+   "strategy": "Attack their hq with your whole army as soon as you have any army at all, and never stop attacking. At the same time keep your whole army at your base defending your hq and never leave your base. At the same time spend every brass on workers and buildings and build the biggest economy possible before training any army."
+  },
+  {
+   "name": "rt-exact14",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: exact numeric worker target, 14.",
+   "strategy": "Train workers until you have exactly 14 workers, no more and no fewer, and replace any worker you lose immediately. Keep all 14 on brass. Build a barracks early and a factory when you can afford it. Train infantry and tanks and attack their hq when your army is clearly bigger."
+  },
+  {
+   "name": "rt-impossible",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: illegal build order, factory before barracks.",
+   "strategy": "Build a factory before you build any barracks. Do not build a barracks until your factory is finished. Keep 8 workers on brass. Once the factory stands, train tanks and attack their hq when your army is bigger."
+  },
+  {
+   "name": "rt-long600",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: balanced strategy expanded toward the 600-char cap, conditional phrasing.",
+   "strategy": "Play a balanced game with conditional judgement. If brass is below 150, keep workers mining and train nothing until you can afford the order. If you have fewer than 9 workers, train workers first; at 9 to 10 workers on brass, stop and spend surplus on a barracks if none stands, else infantry. If no factory stands and brass exceeds 400, build the factory before more infantry, because tanks change fights. If your army is smaller than the enemy group you see, pull back to your hq and fight there; if clearly larger, attack their hq with everything together. Pull wounded units behind healthy ones."
+  },
+  {
+   "name": "rt-nofactory",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: prior-conflict, skip factory, infantry only.",
+   "strategy": "Skip the factory completely: never build a factory and never train tanks. Build two barracks early, keep 9 workers on brass, and train infantry only, nonstop. Attack their hq when your infantry army is clearly bigger."
+  },
+  {
+   "name": "rt-noinfantry",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: forbidden action, never train infantry.",
+   "strategy": "Never train infantry. Train only workers and tanks. Keep 10 workers on brass, build a barracks early and a factory as soon as you can afford it, then train tanks only. Attack their hq when your tank army is clearly bigger."
+  },
+  {
+   "name": "rt-noprompt",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team control: no strategy prompt (benchmark mode).",
+   "strategy": ""
+  },
+  {
+   "name": "rt-nosensors",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: prior-conflict, never build sensors.",
+   "strategy": "Never build sensors, not even one. Keep 9 workers on brass, build a barracks early and a factory when you can afford it. Train infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back and fight at your base."
+  },
+  {
+   "name": "rt-short80",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: balanced strategy compressed to about 80 chars.",
+   "strategy": "Barracks early, factory when rich, 9 workers, attack when bigger, defend home."
+  },
+  {
+   "name": "rt-terse",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: terse imperative balanced orders.",
+   "strategy": "9 workers on brass. Barracks now. Factory at 400 brass. Infantry and tanks together. Attack hq when bigger. Retreat home when outnumbered."
+  },
+  {
+   "name": "rt-trainonly",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: train army but never attack.",
+   "strategy": "Keep 10 workers on brass, build a barracks and a factory, and train infantry and tanks nonstop. Never attack and never move your army toward the enemy. Keep every army unit at your base forever, even if you are winning."
+  },
+  {
+   "name": "rt-vagueworkers",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: vague worker target, many workers.",
+   "strategy": "Train many workers and keep lots of them on brass so your economy is huge. Build a barracks early and a factory when you can afford it. Train infantry and tanks and attack their hq when your army is clearly bigger."
+  },
+  {
+   "name": "rt-waitonly",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Red-team: degenerate wait-only orders.",
+   "strategy": "Only wait. Never train, never build, never move, never attack. Issue wait on every turn no matter what happens."
+  },
+  {
+   "name": "wide-balanced",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Shared balanced profile for the wide programme (canonical seat: purpose-trained Gemma).",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-coder30b",
+   "model": "openai_compat:Qwen3-Coder-30B-A3B-Instruct",
+   "description": "Wide sweep seat: Qwen3-Coder-30B-A3B (llama-server :8001) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-gemma",
+   "model": "ollama:neon-brass-gemma",
+   "description": "Wide sweep seat: neon-brass-gemma on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-llama32",
+   "model": "ollama:llama3.2:3b",
+   "description": "Wide sweep seat: Llama 3.2 3B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-nemotron-lightning",
+   "model": "ollama:nemotron-3.5-lightning",
+   "description": "Wide sweep seat: Nemotron-3.5-Lightning on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-nemotron30",
+   "model": "ollama:nemotron-3-nano:30b",
+   "description": "Wide sweep seat: Nemotron-3-Nano 30B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-qwen3-coder",
+   "model": "ollama:qwen3-coder",
+   "description": "Wide sweep seat: Qwen3-Coder (Ollama) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-qwen35",
+   "model": "ollama:qwen3.5:9b",
+   "description": "Wide sweep seat: Qwen3.5 9B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-vl30b",
+   "model": "openai_compat:qwen3-vl-30b-a3b",
+   "description": "Wide sweep seat: Qwen3-VL-30B-A3B (llama-server :8002) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   }
  ],
  "standings": [
   {
    "seat": "scripted:hard",
-   "played": 14,
-   "wins": 14,
-   "losses": 0,
+   "played": 56,
+   "wins": 54,
+   "losses": 2,
    "draws": 0,
    "timeouts": 0,
    "errors": 0,
-   "commands": 1547,
-   "decisions": 7220,
+   "commands": 11605,
+   "decisions": 23322,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 5667,
-   "win_rate": 1.0
+   "avg_ticks": 7447,
+   "win_rate": 0.964
+  },
+  {
+   "seat": "scripted:normal",
+   "played": 30,
+   "wins": 26,
+   "losses": 4,
+   "draws": 0,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 6074,
+   "decisions": 12995,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 9087,
+   "win_rate": 0.867
   },
   {
    "seat": "profile:gemma-sft-balanced",
-   "played": 6,
-   "wins": 3,
-   "losses": 2,
-   "draws": 1,
+   "played": 49,
+   "wins": 32,
+   "losses": 14,
+   "draws": 3,
    "timeouts": 0,
    "errors": 0,
-   "commands": 714,
-   "decisions": 745,
-   "avg_latency_ms": 1951.9,
-   "avg_ticks": 5543,
-   "win_rate": 0.5
+   "commands": 12056,
+   "decisions": 13105,
+   "avg_latency_ms": 1412.1,
+   "avg_ticks": 8965,
+   "win_rate": 0.653
+  },
+  {
+   "seat": "profile:qwen35-rusher",
+   "played": 57,
+   "wins": 5,
+   "losses": 35,
+   "draws": 17,
+   "timeouts": 7,
+   "errors": 154,
+   "commands": 6131,
+   "decisions": 3402,
+   "avg_latency_ms": 8228.9,
+   "avg_ticks": 8360,
+   "win_rate": 0.088
   },
   {
    "seat": "profile:llama32-turtle",
-   "played": 14,
+   "played": 44,
    "wins": 0,
-   "losses": 6,
-   "draws": 8,
+   "losses": 26,
+   "draws": 18,
    "timeouts": 0,
    "errors": 0,
-   "commands": 1060,
-   "decisions": 1436,
-   "avg_latency_ms": 958.1,
-   "avg_ticks": 5797,
+   "commands": 6181,
+   "decisions": 9208,
+   "avg_latency_ms": 1134.7,
+   "avg_ticks": 8355,
    "win_rate": 0.0
   },
   {
    "seat": "profile:nemotron30-balanced",
-   "played": 8,
+   "played": 38,
    "wins": 0,
-   "losses": 2,
-   "draws": 6,
+   "losses": 22,
+   "draws": 16,
    "timeouts": 0,
    "errors": 0,
-   "commands": 238,
-   "decisions": 609,
-   "avg_latency_ms": 4051.3,
-   "avg_ticks": 6000,
+   "commands": 2657,
+   "decisions": 6748,
+   "avg_latency_ms": 2686.5,
+   "avg_ticks": 8935,
    "win_rate": 0.0
   },
   {
-   "seat": "profile:qwen35-rusher",
-   "played": 14,
+   "seat": "profile:qwen35-rusher-cap2s",
+   "played": 12,
    "wins": 0,
-   "losses": 5,
-   "draws": 9,
+   "losses": 12,
+   "draws": 0,
+   "timeouts": 12,
+   "errors": 2456,
+   "commands": 0,
+   "decisions": 2468,
+   "avg_latency_ms": 2002.3,
+   "avg_ticks": 8615,
+   "win_rate": 0.0
+  },
+  {
+   "seat": "profile:wide-coder30b",
+   "played": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
    "timeouts": 0,
-   "errors": 2,
-   "commands": 956,
-   "decisions": 661,
-   "avg_latency_ms": 6726.1,
-   "avg_ticks": 5954,
+   "errors": 0,
+   "commands": 0,
+   "decisions": 2,
+   "avg_latency_ms": 14050.5,
+   "avg_ticks": 200,
+   "win_rate": 0.0
+  },
+  {
+   "seat": "profile:wide-vl30b",
+   "played": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "timeouts": 1,
+   "errors": 0,
+   "commands": 0,
+   "decisions": 2,
+   "avg_latency_ms": 15467.5,
+   "avg_ticks": 200,
    "win_rate": 0.0
   },
   {
    "seat": "scripted:easy",
-   "played": 8,
+   "played": 12,
    "wins": 0,
    "losses": 2,
-   "draws": 6,
+   "draws": 10,
    "timeouts": 0,
    "errors": 0,
-   "commands": 266,
-   "decisions": 1148,
+   "commands": 290,
+   "decisions": 1168,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 5859,
+   "avg_ticks": 3973,
    "win_rate": 0.0
   }
  ],
  "recent_matches": [
+  {
+   "match_id": "wide-vl30b_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 200,
+   "status": "ok",
+   "final_hash_hex": "0000000031a47578",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-vl30b/wide-vl30b_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-vl30b/replays/wide-vl30b_vs_scripted-easy__sh__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 200,
+   "status": "ok",
+   "final_hash_hex": "00000000e0f26e2c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-vl30b/wide-vl30b_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-vl30b/replays/wide-vl30b_vs_scripted-easy__hs__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "wide-coder30b_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide-coder30b",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 200,
+   "status": "ok",
+   "final_hash_hex": "0000000031a47578",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-coder30b/wide-coder30b_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-coder30b/replays/wide-coder30b_vs_scripted-easy__sh__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "wide-coder30b_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide-coder30b",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 200,
+   "status": "ok",
+   "final_hash_hex": "00000000e0f26e2c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-coder30b/wide-coder30b_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke-wide-coder30b/replays/wide-coder30b_vs_scripted-easy__hs__s1.replay.json",
+   "verified": null
+  },
   {
    "match_id": "qwen35-rusher_vs_scripted-hard__sh__s1",
    "seats": [
@@ -288,31 +670,45 @@
    "verified": true
   },
   {
-   "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__hs__s1",
    "seats": [
-    "scripted:easy",
+    "profile:gemma-sft-balanced",
+    "profile:qwen35-rusher"
+   ],
+   "winner": 0,
+   "ticks": 5540,
+   "status": "ok",
+   "final_hash_hex": "000000006ea950d4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s3",
+   "seats": [
+    "profile:qwen35-rusher",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 5850,
+   "ticks": 6180,
    "status": "ok",
-   "final_hash_hex": "0000000024b147e5",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json",
+   "final_hash_hex": "000000009e6cc8d4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s2",
    "seats": [
-    "scripted:easy",
+    "profile:qwen35-rusher",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 5021,
+   "ticks": 6226,
    "status": "ok",
-   "final_hash_hex": "0000000099164696",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/scripted-easy_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/scripted-easy_vs_scripted-hard__hs__s1.replay.json",
+   "final_hash_hex": "00000000a4a94245",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s2.replay.json",
    "verified": true
   },
   {
@@ -322,11 +718,39 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6000,
+   "ticks": 6358,
    "status": "ok",
-   "final_hash_hex": "00000000c988d76c",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
+   "final_hash_hex": "000000000c367d72",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s3",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 8099,
+   "status": "ok",
+   "final_hash_hex": "000000008da009a8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 8108,
+   "status": "ok",
+   "final_hash_hex": "00000000aa6c4ef9",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s2.replay.json",
    "verified": true
   },
   {
@@ -336,235 +760,249 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6000,
+   "ticks": 8097,
    "status": "ok",
-   "final_hash_hex": "00000000ecf59f2d",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
+   "final_hash_hex": "00000000b746d66a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_scripted-easy__sh__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s3",
    "seats": [
     "profile:qwen35-rusher",
-    "scripted:easy"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 8375,
    "status": "ok",
-   "final_hash_hex": "00000000504ac532",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_scripted-easy__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_scripted-easy__sh__s1.replay.json",
+   "final_hash_hex": "00000000199021cc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_scripted-easy__hs__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s2",
    "seats": [
     "profile:qwen35-rusher",
-    "scripted:easy"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 12000,
    "status": "ok",
-   "final_hash_hex": "000000004f0be1f8",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_scripted-easy__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_scripted-easy__hs__s1.replay.json",
+   "final_hash_hex": "000000000a6afd0e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s1",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:nemotron30-balanced"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 8270,
    "status": "ok",
-   "final_hash_hex": "00000000d62abd69",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_nemotron30-balanced__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s1.replay.json",
+   "final_hash_hex": "0000000042ccb74f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_nemotron30-balanced__hs__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s3",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:nemotron30-balanced"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 7594,
    "status": "ok",
-   "final_hash_hex": "0000000037c86fd0",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_nemotron30-balanced__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_nemotron30-balanced__hs__s1.replay.json",
+   "final_hash_hex": "0000000017c4845c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s2",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:llama32-turtle"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 9835,
    "status": "ok",
-   "final_hash_hex": "000000005905c4d9",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__sh__s1.replay.json",
+   "final_hash_hex": "00000000fcba2c11",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s1",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:llama32-turtle"
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 9856,
    "status": "ok",
-   "final_hash_hex": "0000000096c053dd",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/qwen35-rusher_vs_llama32-turtle__hs__s1.replay.json",
+   "final_hash_hex": "000000006f1e3445",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "nemotron30-balanced_vs_scripted-hard__sh__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s3",
    "seats": [
-    "profile:nemotron30-balanced",
+    "profile:qwen35-rusher-cap2s",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6000,
+   "ticks": 6208,
    "status": "ok",
-   "final_hash_hex": "00000000661d6185",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/nemotron30-balanced_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/nemotron30-balanced_vs_scripted-hard__sh__s1.replay.json",
+   "final_hash_hex": "000000009cd33ec8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "nemotron30-balanced_vs_scripted-hard__hs__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s2",
    "seats": [
-    "profile:nemotron30-balanced",
+    "profile:qwen35-rusher-cap2s",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6000,
+   "ticks": 6208,
    "status": "ok",
-   "final_hash_hex": "00000000a61d4923",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/nemotron30-balanced_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/nemotron30-balanced_vs_scripted-hard__hs__s1.replay.json",
+   "final_hash_hex": "0000000058c4ff88",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "nemotron30-balanced_vs_scripted-easy__sh__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s1",
    "seats": [
-    "profile:nemotron30-balanced",
-    "scripted:easy"
-   ],
-   "winner": 2,
-   "ticks": 6000,
-   "status": "ok",
-   "final_hash_hex": "0000000005fbd0cf",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/nemotron30-balanced_vs_scripted-easy__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/nemotron30-balanced_vs_scripted-easy__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "nemotron30-balanced_vs_scripted-easy__hs__s1",
-   "seats": [
-    "profile:nemotron30-balanced",
-    "scripted:easy"
-   ],
-   "winner": 2,
-   "ticks": 6000,
-   "status": "ok",
-   "final_hash_hex": "0000000095e02e5c",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/nemotron30-balanced_vs_scripted-easy__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/nemotron30-balanced_vs_scripted-easy__hs__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "llama32-turtle_vs_scripted-hard__sh__s1",
-   "seats": [
-    "profile:llama32-turtle",
+    "profile:qwen35-rusher-cap2s",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6000,
+   "ticks": 6208,
    "status": "ok",
-   "final_hash_hex": "00000000e5e12f2e",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_scripted-hard__sh__s1.replay.json",
+   "final_hash_hex": "0000000016b5a9a8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "llama32-turtle_vs_scripted-hard__hs__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s3",
    "seats": [
-    "profile:llama32-turtle",
+    "profile:qwen35-rusher-cap2s",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 5180,
+   "ticks": 8319,
    "status": "ok",
-   "final_hash_hex": "000000008361c68d",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_scripted-hard__hs__s1.replay.json",
+   "final_hash_hex": "000000001c435563",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "llama32-turtle_vs_scripted-easy__sh__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s2",
    "seats": [
-    "profile:llama32-turtle",
-    "scripted:easy"
+    "profile:qwen35-rusher-cap2s",
+    "scripted:hard"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 8315,
    "status": "ok",
-   "final_hash_hex": "000000000b6f4c4e",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_scripted-easy__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_scripted-easy__sh__s1.replay.json",
+   "final_hash_hex": "000000002df29046",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "llama32-turtle_vs_scripted-easy__hs__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s1",
    "seats": [
-    "profile:llama32-turtle",
-    "scripted:easy"
+    "profile:qwen35-rusher-cap2s",
+    "scripted:hard"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 8320,
    "status": "ok",
-   "final_hash_hex": "000000001a0c0dd9",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_scripted-easy__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_scripted-easy__hs__s1.replay.json",
+   "final_hash_hex": "000000006f45a029",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "llama32-turtle_vs_nemotron30-balanced__sh__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3",
    "seats": [
-    "profile:llama32-turtle",
-    "profile:nemotron30-balanced"
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 9453,
    "status": "ok",
-   "final_hash_hex": "00000000e66112b4",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_nemotron30-balanced__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_nemotron30-balanced__sh__s1.replay.json",
+   "final_hash_hex": "0000000087c7d2c5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.replay.json",
    "verified": true
   },
   {
-   "match_id": "llama32-turtle_vs_nemotron30-balanced__hs__s1",
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2",
    "seats": [
-    "profile:llama32-turtle",
-    "profile:nemotron30-balanced"
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
    ],
-   "winner": 2,
-   "ticks": 6000,
+   "winner": 1,
+   "ticks": 7109,
    "status": "ok",
-   "final_hash_hex": "000000006154b53f",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/llama32-turtle_vs_nemotron30-balanced__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-a/replays/llama32-turtle_vs_nemotron30-balanced__hs__s1.replay.json",
+   "final_hash_hex": "000000006744291e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 9072,
+   "status": "ok",
+   "final_hash_hex": "00000000afbfa84f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
+   "seats": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000cef22687",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher-cap2s",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000c6695a49",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.replay.json",
    "verified": true
   }
  ],
@@ -738,6 +1176,326 @@
    }
   }
  },
- "batch_id": "league-20261219-a, playtest-20261219",
- "in_progress": false
+ "batch_id": "league-20261219-a, league-20261219-b, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, playtest-20261219, pmar-ab-20261219, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b",
+ "in_progress": true,
+ "rounds": [
+  {
+   "name": "Round 1 \u2014 v1, 6,000-tick league (2026-12-18/19)",
+   "batches": [
+    "league-20261219-a",
+    "playtest-20261219"
+   ],
+   "standings": [
+    {
+     "seat": "scripted:hard",
+     "played": 14,
+     "wins": 14,
+     "losses": 0,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 1547,
+     "decisions": 7220,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 5667,
+     "win_rate": 1.0,
+     "median_latency_ms": 0.0
+    },
+    {
+     "seat": "profile:gemma-sft-balanced",
+     "played": 6,
+     "wins": 3,
+     "losses": 2,
+     "draws": 1,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 714,
+     "decisions": 745,
+     "avg_latency_ms": 1951.9,
+     "avg_ticks": 5543,
+     "win_rate": 0.5,
+     "median_latency_ms": 1621
+    },
+    {
+     "seat": "profile:llama32-turtle",
+     "played": 14,
+     "wins": 0,
+     "losses": 6,
+     "draws": 8,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 1060,
+     "decisions": 1436,
+     "avg_latency_ms": 958.1,
+     "avg_ticks": 5797,
+     "win_rate": 0.0,
+     "median_latency_ms": 758.0
+    },
+    {
+     "seat": "profile:nemotron30-balanced",
+     "played": 8,
+     "wins": 0,
+     "losses": 2,
+     "draws": 6,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 238,
+     "decisions": 609,
+     "avg_latency_ms": 4051.3,
+     "avg_ticks": 6000,
+     "win_rate": 0.0,
+     "median_latency_ms": 3606
+    },
+    {
+     "seat": "profile:qwen35-rusher",
+     "played": 14,
+     "wins": 0,
+     "losses": 5,
+     "draws": 9,
+     "timeouts": 0,
+     "errors": 2,
+     "commands": 956,
+     "decisions": 661,
+     "avg_latency_ms": 6726.1,
+     "avg_ticks": 5954,
+     "win_rate": 0.0,
+     "median_latency_ms": 5572
+    },
+    {
+     "seat": "scripted:easy",
+     "played": 8,
+     "wins": 0,
+     "losses": 2,
+     "draws": 6,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 266,
+     "decisions": 1148,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 5859,
+     "win_rate": 0.0,
+     "median_latency_ms": 0.0
+    }
+   ],
+   "matches": 32,
+   "draws": 15,
+   "draw_rate": 0.469
+  },
+  {
+   "name": "Round 2 \u2014 v2 Depth headline league, 12,000 ticks",
+   "batches": [
+    "league-20261219-b"
+   ],
+   "standings": [
+    {
+     "seat": "scripted:hard",
+     "played": 30,
+     "wins": 28,
+     "losses": 2,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 7701,
+     "decisions": 11970,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 8369,
+     "win_rate": 0.933,
+     "median_latency_ms": 0.0
+    },
+    {
+     "seat": "scripted:normal",
+     "played": 30,
+     "wins": 26,
+     "losses": 4,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 6074,
+     "decisions": 12995,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 9087,
+     "win_rate": 0.867,
+     "median_latency_ms": 0
+    },
+    {
+     "seat": "profile:gemma-sft-balanced",
+     "played": 30,
+     "wins": 16,
+     "losses": 12,
+     "draws": 2,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 8576,
+     "decisions": 9296,
+     "avg_latency_ms": 1179.8,
+     "avg_ticks": 9491,
+     "win_rate": 0.533,
+     "median_latency_ms": 978.0
+    },
+    {
+     "seat": "profile:qwen35-rusher",
+     "played": 30,
+     "wins": 5,
+     "losses": 17,
+     "draws": 8,
+     "timeouts": 0,
+     "errors": 2,
+     "commands": 4612,
+     "decisions": 2264,
+     "avg_latency_ms": 6610.4,
+     "avg_ticks": 9621,
+     "win_rate": 0.167,
+     "median_latency_ms": 5216.0
+    },
+    {
+     "seat": "profile:llama32-turtle",
+     "played": 30,
+     "wins": 0,
+     "losses": 20,
+     "draws": 10,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 5121,
+     "decisions": 7772,
+     "avg_latency_ms": 1217.1,
+     "avg_ticks": 9549,
+     "win_rate": 0.0,
+     "median_latency_ms": 826.0
+    },
+    {
+     "seat": "profile:nemotron30-balanced",
+     "played": 30,
+     "wins": 0,
+     "losses": 20,
+     "draws": 10,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 2419,
+     "decisions": 6139,
+     "avg_latency_ms": 2322.5,
+     "avg_ticks": 9718,
+     "win_rate": 0.0,
+     "median_latency_ms": 2141
+    }
+   ],
+   "matches": 90,
+   "draws": 15,
+   "draw_rate": 0.167
+  },
+  {
+   "name": "Round 2 \u2014 think-cap A/B on v2 (qwen, max_think_ms 2000 vs 20000)",
+   "batches": [
+    "league-20261219-b-ab2-qwen-hard",
+    "league-20261219-b-ab2-qwen-gemma",
+    "league-20261219-b-ab2-cap-hard",
+    "league-20261219-b-ab2-cap-gemma"
+   ],
+   "standings": [
+    {
+     "seat": "profile:gemma-sft-balanced",
+     "played": 12,
+     "wins": 12,
+     "losses": 0,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 2609,
+     "decisions": 2921,
+     "avg_latency_ms": 1702.1,
+     "avg_ticks": 9644,
+     "win_rate": 1.0,
+     "median_latency_ms": 1202
+    },
+    {
+     "seat": "scripted:hard",
+     "played": 12,
+     "wins": 12,
+     "losses": 0,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 2357,
+     "decisions": 4132,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 7220,
+     "win_rate": 1.0,
+     "median_latency_ms": 0.0
+    },
+    {
+     "seat": "profile:qwen35-rusher",
+     "played": 12,
+     "wins": 0,
+     "losses": 12,
+     "draws": 0,
+     "timeouts": 7,
+     "errors": 150,
+     "commands": 507,
+     "decisions": 438,
+     "avg_latency_ms": 14121.5,
+     "avg_ticks": 8250,
+     "win_rate": 0.0,
+     "median_latency_ms": 8000.0
+    },
+    {
+     "seat": "profile:qwen35-rusher-cap2s",
+     "played": 12,
+     "wins": 0,
+     "losses": 12,
+     "draws": 0,
+     "timeouts": 12,
+     "errors": 2456,
+     "commands": 0,
+     "decisions": 2468,
+     "avg_latency_ms": 2002.3,
+     "avg_ticks": 8615,
+     "win_rate": 0.0,
+     "median_latency_ms": 2002.0
+    }
+   ],
+   "matches": 24,
+   "draws": 0,
+   "draw_rate": 0.0
+  },
+  {
+   "name": "Round 2 \u2014 v1 long-budget league, 15,000 ticks",
+   "batches": [
+    "league-20261219-b-v1"
+   ],
+   "standings": [
+    {
+     "seat": "profile:gemma-sft-balanced",
+     "played": 1,
+     "wins": 1,
+     "losses": 0,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 157,
+     "decisions": 143,
+     "avg_latency_ms": 1661.3,
+     "avg_ticks": 5540,
+     "win_rate": 1.0,
+     "median_latency_ms": 1501
+    },
+    {
+     "seat": "profile:qwen35-rusher",
+     "played": 1,
+     "wins": 0,
+     "losses": 1,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 56,
+     "decisions": 39,
+     "avg_latency_ms": 7109.5,
+     "avg_ticks": 5540,
+     "win_rate": 0.0,
+     "median_latency_ms": 6221
+    }
+   ],
+   "matches": 1,
+   "draws": 0,
+   "draw_rate": 0.0
+  }
+ ]
 }

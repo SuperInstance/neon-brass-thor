@@ -1,0 +1,39 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "nemotron30-balanced_vs_scripted-hard__hs__s1",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 60000,
+    "mode": "strategy",
+    "model": "nemotron-3-nano:30b",
+    "plan": true,
+    "profile": "nemotron30-balanced",
+    "prompt": "rules",
+    "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "hard"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b/nemotron30-balanced_vs_scripted-hard__hs__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b/replays/nemotron30-balanced_vs_scripted-hard__hs__s1.replay.json"
+}

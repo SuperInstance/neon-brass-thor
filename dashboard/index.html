@@ -39,14 +39,15 @@
   <div class="sub">Local models playing an RTS through tool calls, headless on the Jetson Thor. <span id="generated"></span></div>
 </header>
 <main>
-  <section>
+  <div id="rounds"></div>
+  <section id="standings-fallback">
     <h2>League standings</h2>
     <div class="scroll"><table id="standings">
-      <thead><tr><th>Bot</th><th class="num">Played</th><th class="num">W</th><th class="num">L</th><th class="num">D</th><th class="num">Win rate</th><th class="num">Avg ticks</th><th class="num">Avg decision</th><th class="num">Timeouts</th><th class="num">Errors</th></tr></thead>
+      <thead><tr><th>Bot</th><th class="num">Played</th><th class="num">W</th><th class="num">L</th><th class="num">D</th><th class="num">Win rate</th><th class="num">Avg ticks</th><th class="num">Avg decision</th><th class="num">Timeouts</th></tr></thead>
       <tbody></tbody>
     </table></div>
     <p class="empty" id="standings-empty">No league batch yet — the first one is running.</p>
-    <p class="sub">Thinking time costs game ticks in Neon Brass, so a slow model is handicapped by design: the avg-decision column is part of the contest, not a footnote.</p>
+    <p class="sub">Thinking time costs game ticks in Neon Brass, so a slow model is handicapped by design: the decision-latency columns are part of the contest, not a footnote. Round 1 ran a 6,000-tick cap; round 2 raises it to 15,000 and adds a think-cap A/B.</p>
   </section>
 
   <section>
@@ -76,13 +77,25 @@
   <section>
     <h2>How to watch a match</h2>
     <p>Matches here run headless on the Thor, but every one is recorded. Two ways to watch:</p>
-    <p><b>Replay a recorded match</b> — click a match name above to download its replay file, then on any machine with the game installed:</p>
-    <p><code>godot --path game -- --replay=&lt;match&gt;.replay.json</code></p>
-    <p>On the Thor the files live under <code>~/neon-brass-thor/system/results/batches/&lt;batch&gt;/replays/</code>.</p>
+    <p><b>Replay a recorded match</b> — on any machine with the game installed, open a replay file from the match list above (the Thor keeps them under <code>~/neon-brass-thor/neon-brass/recordings/</code>):</p>
+    <p><code>godot --path game -- --replay=recordings/&lt;match&gt;.replay.json</code></p>
     <p><b>Watch two bots live</b> — spectate mode runs a match with the thinking panels visible, so you can read each model's plan as it plays:</p>
     <p><code>scripts/play.sh --spectate --p0=profile:qwen35-rusher --p1=profile:gemma-sft-balanced</code></p>
     <p>On the ProArt (the rendered seat), the same spectate command opens the full game window on the RTX 4050. The cross-box match — ProArt's cloud model against the Thor's local model, over the LAN — is the headline demo; see the repo README for the exact commands.</p>
   </section>
+<section>
+    <h2>PM-AR adaptation <span class="pill">new</span></h2>
+    <p class="sub">A bot that learns between matches: opponent archetype posteriors, self-weakness traits, and a strategy mixture kept inside a divergence budget. <span id="pmar-line">Loading…</span></p>
+    <p><a href="pmar.html">Open the PM-AR panel →</a></p>
+  </section>
+  <script>
+  fetch("pmar.json").then(r=>r.json()).then(d=>{
+    const el=document.getElementById("pmar-line");
+    if(!d.series.length){ el.textContent="First A/B series queued behind round 2."; return; }
+    const s=d.series[d.series.length-1], st=s.state||{};
+    el.textContent = (st.subject||s.batch_id)+" · step "+(st.step??0)+" · KL "+(st.kl_from_prior!==undefined?st.kl_from_prior.toFixed(3):"—")+(st.degraded?" · DEGRADED (last step failed)":"");
+  }).catch(()=>{ document.getElementById("pmar-line").textContent=""; });
+  </script>
 </main>
 <footer>Neon Brass is open source (MIT) by Akshay Rakheja and Ray Deck — <a href="https://github.com/statechangelabs/neon-brass">statechangelabs/neon-brass</a>. This league system: <a href="https://github.com/SuperInstance/neon-brass-thor">SuperInstance/neon-brass-thor</a>. Every counted result re-ran its replay to the same final hash.</footer>
 <script>
@@ -90,11 +103,25 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g, function(c){ ret
 function fmtLat(ms){ if(ms==null) return "—"; return ms>=1000 ? (ms/1000).toFixed(1)+" s" : Math.round(ms)+" ms"; }
 fetch("data.json").then(function(r){ return r.json(); }).then(function(d){
   document.getElementById("generated").textContent = "Updated " + (d.generated_at||"") + (d.batch_id ? " · batch " + d.batch_id : "");
+  function standingsRows(rows){
+    return rows.map(function(s){
+      return "<tr><td><b>"+esc(s.seat)+"</b></td><td class='num'>"+s.played+"</td><td class='num'>"+s.wins+"</td><td class='num'>"+s.losses+"</td><td class='num'>"+s.draws+"</td><td class='num'>"+(s.win_rate==null?"—":Math.round(s.win_rate*100)+"%")+"</td><td class='num'>"+(s.avg_ticks==null?"—":s.avg_ticks)+"</td><td class='num'>"+fmtLat(s.median_latency_ms!=null?s.median_latency_ms:s.avg_latency_ms)+"</td><td class='num'>"+s.timeouts+"</td></tr>";
+    }).join("");
+  }
+  if(d.rounds && d.rounds.length){
+    document.getElementById("standings-fallback").style.display="none";
+    document.getElementById("rounds").innerHTML = d.rounds.map(function(r){
+      var meta = r.matches+" matches"+(r.draw_rate==null?"":" · "+Math.round(r.draw_rate*100)+"% draws");
+      return "<section><h2>"+esc(r.name)+"</h2><p class='sub'>"+esc(meta)+"</p>"+
+        "<div class='scroll'><table><thead><tr><th>Bot</th><th class='num'>Played</th><th class='num'>W</th><th class='num'>L</th><th class='num'>D</th><th class='num'>Win rate</th><th class='num'>Avg ticks</th><th class='num'>Median decision</th><th class='num'>Timeouts</th></tr></thead><tbody>"+
+        standingsRows(r.standings||[])+"</tbody></table></div></section>";
+    }).join("");
+  }
   var tb = document.querySelector("#standings tbody");
   if(d.standings && d.standings.length){
     document.getElementById("standings-empty").style.display="none";
     tb.innerHTML = d.standings.map(function(s){
-      return "<tr><td><b>"+esc(s.seat)+"</b></td><td class='num'>"+s.played+"</td><td class='num'>"+s.wins+"</td><td class='num'>"+s.losses+"</td><td class='num'>"+s.draws+"</td><td class='num'>"+(s.win_rate==null?"—":Math.round(s.win_rate*100)+"%")+"</td><td class='num'>"+(s.avg_ticks==null?"—":s.avg_ticks)+"</td><td class='num'>"+fmtLat(s.avg_latency_ms)+"</td><td class='num'>"+s.timeouts+"</td><td class='num'>"+(s.errors? "<b>"+s.errors+"</b>" : "0")+"</td></tr>";
+      return "<tr><td><b>"+esc(s.seat)+"</b></td><td class='num'>"+s.played+"</td><td class='num'>"+s.wins+"</td><td class='num'>"+s.losses+"</td><td class='num'>"+s.draws+"</td><td class='num'>"+(s.win_rate==null?"—":Math.round(s.win_rate*100)+"%")+"</td><td class='num'>"+(s.avg_ticks==null?"—":s.avg_ticks)+"</td><td class='num'>"+fmtLat(s.avg_latency_ms)+"</td><td class='num'>"+s.timeouts+"</td></tr>";
     }).join("");
   }
   var mb = document.querySelector("#matches tbody");
@@ -103,9 +130,7 @@ fetch("data.json").then(function(r){ return r.json(); }).then(function(d){
     mb.innerHTML = d.recent_matches.slice(-20).reverse().map(function(m){
       var w = m.winner===2 ? "draw" : (m.seats && m.seats[m.winner] ? esc(m.seats[m.winner]) : "seat "+m.winner);
       var v = m.verified===true ? "<span class='verified'>hash verified</span>" : (m.verified===false ? "MISMATCH" : "unchecked");
-      var rl = (m.replay && m.replay.indexOf("/results/")>=0) ? "results/"+m.replay.split("/results/")[1] : null;
-      var mid = rl ? "<a href=\""+esc(rl)+"\">"+esc(m.match_id)+"</a>" : esc(m.match_id);
-      return "<tr><td>"+mid+"</td><td>"+esc((m.seats||[]).join(" vs "))+"</td><td>"+w+"</td><td class='num'>"+(m.ticks==null?"—":m.ticks)+"</td><td>"+v+"</td></tr>";
+      return "<tr><td>"+esc(m.match_id)+"</td><td>"+esc((m.seats||[]).join(" vs "))+"</td><td>"+w+"</td><td class='num'>"+(m.ticks==null?"—":m.ticks)+"</td><td>"+v+"</td></tr>";
     }).join("");
   }
   var drills = d.drills || {};

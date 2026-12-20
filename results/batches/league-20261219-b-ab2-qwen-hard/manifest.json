@@ -1,0 +1,470 @@
+{
+ "batch_id": "league-20261219-b-ab2-qwen-hard",
+ "created": "2026-12-19T12:11:14",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "league-20261219-b-ab2-qwen-hard",
+  "_doc": "bot profiles (harness/profiles.py): qwen35-rusher, scripted:hard; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "qwen35-rusher_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s1",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 410.992,
+   "summary": {
+    "winner": 1,
+    "ticks": 8097,
+    "wall_ms": 409936,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__hs__s1",
+    "final_hash_hex": "00000000b746d66a",
+    "returns": [
+     -1.5845,
+     6.51049999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 59,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6853.08474576271,
+      "avg_cost_ticks": 137.542372881356,
+      "total_cost_ticks": 8115,
+      "commands": 85,
+      "rejected": 3,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 386,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 193,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s2",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 408.2,
+   "summary": {
+    "winner": 1,
+    "ticks": 8108,
+    "wall_ms": 407236,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s2.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__hs__s2",
+    "final_hash_hex": "00000000aa6c4ef9",
+    "returns": [
+     -1.6703,
+     6.53049999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 75,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5344.10666666667,
+      "avg_cost_ticks": 107.32,
+      "total_cost_ticks": 8049,
+      "commands": 161,
+      "rejected": 8,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 387,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 194,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s3",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 406.583,
+   "summary": {
+    "winner": 1,
+    "ticks": 8099,
+    "wall_ms": 405562,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s3.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__hs__s3",
+    "final_hash_hex": "000000008da009a8",
+    "returns": [
+     -1.5239,
+     6.49649999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 68,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5868.70588235294,
+      "avg_cost_ticks": 117.897058823529,
+      "total_cost_ticks": 8017,
+      "commands": 116,
+      "rejected": 13,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 386,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 194,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s1",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 323.135,
+   "summary": {
+    "winner": 1,
+    "ticks": 6358,
+    "wall_ms": 322092,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__sh__s1",
+    "final_hash_hex": "000000000c367d72",
+    "returns": [
+     -1.1494,
+     4.58199999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 38,
+      "timeouts": 0,
+      "errors": 4,
+      "avg_latency_ms": 8336.76315789474,
+      "avg_cost_ticks": 167.289473684211,
+      "total_cost_ticks": 6357,
+      "commands": 71,
+      "rejected": 14,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 303,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 199,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s2",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 319.014,
+   "summary": {
+    "winner": 1,
+    "ticks": 6226,
+    "wall_ms": 317842,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s2.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__sh__s2",
+    "final_hash_hex": "00000000a4a94245",
+    "returns": [
+     -2.1288,
+     5.09239999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 22,
+      "timeouts": 1,
+      "errors": 11,
+      "avg_latency_ms": 14240.5,
+      "avg_cost_ticks": 285.545454545455,
+      "total_cost_ticks": 6282,
+      "commands": 16,
+      "rejected": 1,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 297,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 200,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s3",
+   "pairing": "qwen35-rusher_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/configs/qwen35-rusher_vs_scripted-hard__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/logs/qwen35-rusher_vs_scripted-hard__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 314.664,
+   "summary": {
+    "winner": 1,
+    "ticks": 6180,
+    "wall_ms": 313526,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s3.replay.json",
+    "match_id": "qwen35-rusher_vs_scripted-hard__sh__s3",
+    "final_hash_hex": "000000009e6cc8d4",
+    "returns": [
+     -1.3986,
+     4.93239999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 35,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 8802.97142857143,
+      "avg_cost_ticks": 176.6,
+      "total_cost_ticks": 6181,
+      "commands": 58,
+      "rejected": 12,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 295,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 201,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}
