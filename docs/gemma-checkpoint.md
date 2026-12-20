@@ -72,7 +72,13 @@ fixed league bracket (v2@12000 vs scripted normal+hard, seeds 1-3), and a
 rejection-taxonomy comparison. The question: did the DAgger rounds reduce
 state-tracking errors on Thor conditions, or only eval agreement?
 
-_(pending v2d/v2f files in downloads/)_
+Files landed (wide-acquire/, 2026-12-19): v2d q4_0 sha256 66da8ca6... verified
+against the HF etag by the coordinator after round-2 warm_models reported the
+tag missing from Ollama (acquisition was complete; the Ollama import was the
+missing step — imported as neon-brass-gemma-v2d, warm probe answered). v2f
+(v2f-c360) was already imported as neon-brass-gemma-v2f.
+
+_(screening pending seat (a) baseline battery)_
 
 ## Drills
 
