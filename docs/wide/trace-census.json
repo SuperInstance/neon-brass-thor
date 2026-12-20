@@ -1,0 +1,50 @@
+{
+ "wide-gemma": {
+  "profile": "gemma-sft-balanced",
+  "matches": 34,
+  "decisions": 10923,
+  "commands": 13686,
+  "rej_rate": 0.258,
+  "valid_decision_rate": 0.782,
+  "lat_med_ms": 1013,
+  "lat_p90_ms": 1920.0,
+  "timeouts": 0,
+  "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+ },
+ "wide-llama32": {
+  "profile": "llama32-turtle",
+  "matches": 32,
+  "decisions": 9208,
+  "commands": 7071,
+  "rej_rate": 0.418,
+  "valid_decision_rate": 0.429,
+  "lat_med_ms": 821.0,
+  "lat_p90_ms": 1205.0,
+  "timeouts": 0,
+  "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+ },
+ "wide-nemotron30": {
+  "profile": "nemotron30-balanced",
+  "matches": 32,
+  "decisions": 6748,
+  "commands": 2706,
+  "rej_rate": 0.798,
+  "valid_decision_rate": 0.079,
+  "lat_med_ms": 2169.0,
+  "lat_p90_ms": 3576.6,
+  "timeouts": 0,
+  "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+ },
+ "wide-qwen35": {
+  "profile": "qwen35-rusher",
+  "matches": 36,
+  "decisions": 3307,
+  "commands": 6273,
+  "rej_rate": 0.196,
+  "valid_decision_rate": 0.828,
+  "lat_med_ms": 5592,
+  "lat_p90_ms": 11515.0,
+  "timeouts": 5,
+  "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "wide-coder30b": {
+  "backend": "openai_compat",
+  "model": "Qwen3-Coder-30B-A3B-Instruct",
+  "window_open_utc": "2026-12-19T21:11:21Z",
+  "cold_load_s": null,
+  "note": "llama-server resident since 2026-12-17",
+  "footprint_rss_gb": 25.24,
+  "smoke_wall_s": 38.2,
+  "smoke_exit": 0,
+  "smoke": {
+   "decisions": 2,
+   "commands": 11,
+   "lat_med_ms": 14050.5,
+   "lat_p90_ms": 15478.9,
+   "rej_rate": 0.909,
+   "valid_decision_rate": 0.5,
+   "timeouts": 0,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "               wide-coder30b   0 - 0   scripted-easy                draws 2, avg 200.0 ticks"
+   ]
+  },
+  "seatable": true,
+  "probe_wall_s": 435.3,
+  "probe_exit": 0,
+  "overlap_match_started": false,
+  "probe60": {
+   "agreement": 0.0862,
+   "valid_call_rate": 0.8795,
+   "clean_rate": 0.7333,
+   "parse_rate": 1.0,
+   "plan_rate": 0.0333,
+   "items": 60,
+   "seed": 0,
+   "note": "recovered from stored stderr line; original run flagged parse_error on stdout JSON"
+  },
+  "lat_mean_ms_wall": 7254.4,
+  "seatable_basis": "smoke200 vs scripted:easy: 2 decisions, 11 commands, valid-decision rate 0.5 (smoke400 pending)"
+ },
+ "wide-vl30b": {
+  "backend": "openai_compat",
+  "model": "qwen3-vl-30b-a3b",
+  "window_open_utc": "2026-12-19T21:19:15Z",
+  "cold_load_s": null,
+  "note": "llama-server resident since 2026-12-17",
+  "footprint_rss_gb": 23.32,
+  "smoke_wall_s": 39.1,
+  "smoke_exit": 0,
+  "smoke": {
+   "decisions": 2,
+   "commands": 6,
+   "lat_med_ms": 15467.5,
+   "lat_p90_ms": 19093.5,
+   "rej_rate": 1.0,
+   "valid_decision_rate": 0.0,
+   "timeouts": 1,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "                  wide-vl30b   0 - 0   scripted-easy                draws 2, avg 200.0 ticks"
+   ]
+  },
+  "seatable": false,
+  "probe_wall_s": 822.5,
+  "probe_exit": 0,
+  "overlap_match_started": true,
+  "probe60": {
+   "agreement": 0.1217,
+   "valid_call_rate": 0.8628,
+   "clean_rate": 0.4833,
+   "parse_rate": 0.9667,
+   "plan_rate": 0.9833,
+   "items": 60,
+   "seed": 0,
+   "note": "recovered from stored stderr line; original run flagged parse_error on stdout JSON"
+  },
+  "lat_mean_ms_wall": 13707.9,
+  "seatable_basis": "smoke200 vs scripted:easy: 2 decisions, 6 commands, all rejected, 1 timeout (smoke400 re-check pending)"
+ },
+ "wide-nemotron-lightning": {
+  "backend": "ollama",
+  "model": "nemotron-3.5-lightning",
+  "cold_load_s": 681.69,
+  "cold_load_note": "Ollama load_duration from gapfill v1 warm at 2026-12-19T23:02:37Z; includes scheduler queue wait behind resident models (true load shorter; freed after unloading idle nemotron30). Recovered from census-wide0-gapfill.log after v1 was killed mid-probe before saving.",
+  "footprint_vram_gb": 25.61,
+  "ctx": 16384,
+  "probe60": {
+   "items": 20,
+   "seed": 0,
+   "partial": true,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 1.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.0,
+   "note": "partial (guarded harvest in progress); replies empty content + null tool_calls via Ollama OpenAI-compat path"
+  },
+  "seatable": null,
+  "seatable_basis": "pending smoke400 (no all-clear window yet); probe path produces no parseable calls",
+  "footprint_note": "VRAM not yet captured; GGUF disk size 25.43 GB (ollama tags)"
+ },
+ "wide-gemma": {
+  "backend": "ollama",
+  "model": "neon-brass-gemma",
+  "trace": {
+   "profile": "gemma-sft-balanced",
+   "matches": 34,
+   "decisions": 10923,
+   "commands": 13686,
+   "rej_rate": 0.258,
+   "valid_decision_rate": 0.782,
+   "lat_med_ms": 1013,
+   "lat_p90_ms": 1920.0,
+   "timeouts": 0,
+   "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+  },
+  "lat_med_ms": 1013,
+  "lat_p90_ms": 1920.0,
+  "rej_rate": 0.258,
+  "valid_decision_rate": 0.782,
+  "seatable": true,
+  "seatable_basis": "league record: 34 matches, 10923 decisions (rounds 1-2 traces)",
+  "footprint_vram_gb": 1.7,
+  "footprint_note": "Ollama size_vram, /api/ps 2026-12-19",
+  "cold_load_s": null
+ },
+ "wide-llama32": {
+  "backend": "ollama",
+  "model": "llama3.2:3b",
+  "trace": {
+   "profile": "llama32-turtle",
+   "matches": 32,
+   "decisions": 9208,
+   "commands": 7071,
+   "rej_rate": 0.418,
+   "valid_decision_rate": 0.429,
+   "lat_med_ms": 821.0,
+   "lat_p90_ms": 1205.0,
+   "timeouts": 0,
+   "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+  },
+  "lat_med_ms": 821.0,
+  "lat_p90_ms": 1205.0,
+  "rej_rate": 0.418,
+  "valid_decision_rate": 0.429,
+  "seatable": true,
+  "seatable_basis": "league record: 32 matches, 9208 decisions (rounds 1-2 traces)",
+  "footprint_note": "VRAM not yet captured; GGUF disk size 2.02 GB (ollama tags)",
+  "cold_load_s": null
+ },
+ "wide-nemotron30": {
+  "backend": "ollama",
+  "model": "nemotron-3-nano:30b",
+  "trace": {
+   "profile": "nemotron30-balanced",
+   "matches": 32,
+   "decisions": 6748,
+   "commands": 2706,
+   "rej_rate": 0.798,
+   "valid_decision_rate": 0.079,
+   "lat_med_ms": 2169.0,
+   "lat_p90_ms": 3576.6,
+   "timeouts": 0,
+   "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+  },
+  "lat_med_ms": 2169.0,
+  "lat_p90_ms": 3576.6,
+  "rej_rate": 0.798,
+  "valid_decision_rate": 0.079,
+  "seatable": true,
+  "seatable_basis": "league record: 32 matches, 6748 decisions (rounds 1-2 traces)",
+  "footprint_vram_gb": 24.44,
+  "footprint_note": "Ollama size_vram, /api/ps 2026-12-19",
+  "cold_load_s": null
+ },
+ "wide-qwen35": {
+  "backend": "ollama",
+  "model": "qwen3.5:9b",
+  "trace": {
+   "profile": "qwen35-rusher",
+   "matches": 36,
+   "decisions": 3307,
+   "commands": 6273,
+   "rej_rate": 0.196,
+   "valid_decision_rate": 0.828,
+   "lat_med_ms": 5592,
+   "lat_p90_ms": 11515.0,
+   "timeouts": 5,
+   "source": "league traces batches a+playtest+b+ab2 (player-index attribution)"
+  },
+  "lat_med_ms": 5592,
+  "lat_p90_ms": 11515.0,
+  "rej_rate": 0.196,
+  "valid_decision_rate": 0.828,
+  "seatable": true,
+  "seatable_basis": "league record: 36 matches, 3307 decisions (rounds 1-2 traces)",
+  "footprint_vram_gb": 6.15,
+  "footprint_note": "Ollama size_vram, /api/ps 2026-12-20",
+  "cold_load_s": null
+ },
+ "wide-qwen3-coder": {
+  "backend": "ollama",
+  "model": "qwen3-coder",
+  "footprint_note": "VRAM not yet captured; GGUF disk size 18.56 GB (ollama tags)",
+  "seatable": null,
+  "seatable_basis": "pending probe60 + smoke400 (guarded harvest in progress)"
+ }
+}
