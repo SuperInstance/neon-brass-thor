@@ -61,6 +61,19 @@ Verified so far (seat a): no context truncation on the Ollama route (item 0 = 5,
 
 _(baseline numbers pending)_
 
+## SFT-progression comparison (v2d / v2f vs v2g)
+
+Casey directed more candidate-model downloads on 2026-12-19; the wide-experiment
+programme owns them (serial, hash-gated), including the authors earlier SFT
+checkpoints v2d and v2f as GGUFs. This lane reuses those files rather than
+downloading separately. When they land: decision-eval screening (llama-server,
+thinking off, identical arm to v2g; full 3 seeds if within noise or better), the
+fixed league bracket (v2@12000 vs scripted normal+hard, seeds 1-3), and a
+rejection-taxonomy comparison. The question: did the DAgger rounds reduce
+state-tracking errors on Thor conditions, or only eval agreement?
+
+_(pending v2d/v2f files in downloads/)_
+
 ## Drills (10 seeds, v1 and v2)
 
 v2 drill files are ruleset-flipped copies of the v1 scenarios (same maps, units and goals). _(results pending)_
