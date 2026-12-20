@@ -1,1 +1,33 @@
-{}
+{
+ "wide-xlam3b": {
+  "backend": "llamaserver",
+  "model": "xlam-2-3b-fc-r",
+  "download": {
+   "source": "hf:Salesforce/xLAM-2-3b-fc-r-gguf",
+   "file": "xLAM-2-3B-fc-r-Q4_K_M.gguf",
+   "bytes": 1929902656,
+   "sha256": "bd1a0480eadf5eddced7159e4b7aa68cc3cb47715d7410c99d3b4c485e47ae43",
+   "verified": true
+  },
+  "window_open_utc": "2026-12-20T05:07:19Z",
+  "capabilities": [],
+  "think_supported": false,
+  "serving": {
+   "probe60_path": "llama-server --jinja :18081 via eval.py OpenAI-compat (max_tokens 384, enable_thinking=false)",
+   "smoke_path": "game harness openai_compat -> llama-server :18081 (tool_choice auto, temp 0.4)",
+   "route_note": "GGUF served by llama-server; Ollama import route evidenced separately where tried"
+  },
+  "ollama_path_evidence": {
+   "items": 5,
+   "parse_rate": 0.0,
+   "note": "Ollama-import route: prose replies, zero tool calls on all sampled items",
+   "excerpt": "{\"content\": \"Your current situation as the CORPORATE SUITS is quite stable. Your hq and barracks are well-populated, and you have a good supply of brass. However, you are lacking in the way of units, especially infantry and antiarmor. \\n\\nHere's a st"
+  },
+  "cold_load_s": 432.29,
+  "cold_load_contended": true,
+  "footprint_rss_gb": 3.06,
+  "ctx": 8192,
+  "match_live_at_probe_start": true,
+  "probe_deferred": "chunk 0: no league-clear window in 1800s"
+ }
+}
