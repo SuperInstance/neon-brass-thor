@@ -357,5 +357,88 @@
    11550.0,
    7440.0
   ]
+ },
+ "wide-hammer3b": {
+  "backend": "llamaserver",
+  "model": "hammer2.1-3b",
+  "download": {
+   "kind": "hf_gguf",
+   "repo": "Nekuromento/Hammer2.1-3b-Q4_K_M-GGUF",
+   "file": "hammer2.1-3b-q4_k_m.gguf",
+   "bytes": 1929441824,
+   "sha256": "297fb88cf656dc9866d11317723f258f029fd274e501517e84d0c230eff8789e",
+   "verified": true,
+   "serve": "llama-server:18082"
+  },
+  "window_open_utc": "2026-12-20T12:45:57Z",
+  "capabilities": [],
+  "think_supported": false,
+  "serving": {
+   "probe60_path": "llama-server --jinja :18082 via eval.py OpenAI-compat (max_tokens 384, enable_thinking=false)",
+   "smoke_path": "game harness openai_compat -> llama-server :18082 (tool_choice auto, temp 0.4)",
+   "route_note": "GGUF served by llama-server; Ollama import route evidenced separately where tried"
+  },
+  "cold_load_s": 124.09,
+  "cold_load_contended": true,
+  "footprint_rss_gb": 3.06,
+  "ctx": 8192,
+  "match_live_at_probe_start": true,
+  "probe_path": "eval.py OpenAI-compat path via llama-server --jinja",
+  "probe_wall_s": 775.2,
+  "match_live_at_probe_end": false,
+  "probe_contended_chunks": 0,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.034,
+   "valid_call_rate": 0.8291,
+   "clean_rate": 0.25,
+   "parse_rate": 0.4333,
+   "plan_rate": 0.0,
+   "errors": {
+    "bad_type": 7,
+    "no_ability": 5,
+    "unknown_unit": 5,
+    "cannot_train_here": 3
+   },
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 0.0,
+  "probe_lat_med_ms": 9640.0,
+  "probe_lat_p90_ms": 10650.0,
+  "probe_lat_basis": "6 uncontended chunks",
+  "probe_chunk_lats_ms": [
+   6360.0,
+   6790.0,
+   10350.0,
+   10030.0,
+   9250.0,
+   10950.0
+  ],
+  "smoke400": {
+   "wall_s": 71.1,
+   "exit": 0,
+   "decisions": 6,
+   "commands": 11,
+   "valid_decisions": 4,
+   "lat_med_ms": 10142.5,
+   "lat_p90_ms": 17366.5,
+   "rej_rate": 0.364,
+   "valid_decision_rate": 0.667,
+   "timeouts": 0,
+   "sample_errors": [
+    "timeout"
+   ],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "               wide-hammer3b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": "{\"ok\": false, \"error\": \"bad_placement\", \"detail\": \"footprint 1x1 at (5,13) overlaps another build you already queued\"}"
+  },
+  "seatable": true,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 6 decisions, 11 commands, 4 valid decisions, 0 timeouts",
+  "verdict": "seatable"
  }
 }
