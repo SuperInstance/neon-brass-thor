@@ -523,9 +523,9 @@ def probe60(seat, model, e, base_url=OLLAMA):
                     contended_chunks += 1
                 log(seat, "chunk", ci, "reused harvested chunk")
                 continue
-        if not wait_clear(f"{seat}/chunk{ci}", timeout=1800, league_only=True):
+        if not wait_clear(f"{seat}/chunk{ci}", timeout=3600, league_only=True):
             log(seat, "chunk", ci, "no league-clear window; probe deferred")
-            e["probe_deferred"] = f"chunk {ci}: no league-clear window in 1800s"
+            e["probe_deferred"] = f"chunk {ci}: no league-clear window in 3600s"
             return False
         chunk = items[ci * CHUNK_SIZE:(ci + 1) * CHUNK_SIZE]
         cf.write_text("\n".join(json.dumps(x) for x in chunk) + "\n")
@@ -793,10 +793,14 @@ def main():
         # (sustained=0, like gapfill's per-item waits): a sustained clear
         # may not occur for hours inside a 60-match batch. Contention
         # during the load is recorded, since Ollama load_duration can
-        # include scheduler queue wait behind resident models.
+        # include scheduler queue wait behind resident models. With two
+        # programmes running matches in parallel, handoff instants can
+        # vanish for hours; a cold load is seconds-long, so after the
+        # timeout it proceeds contended and says so (probe chunks and
+        # smokes keep the strict guard).
         if not wait_clear(seat + "/coldload", timeout=1800, sustained=0, league_only=True):
-            log(seat, "coldload window deferred to next pass")
-            results[seat] = e; save(results); continue
+            log(seat, "coldload proceeding contended (no handoff instant in 1800s)")
+            e["cold_load_window"] = "none in 1800s; loaded during live league match"
         need_gb = d.get("bytes", 3e9) / 1e9
         ram_guard(seat, model, need_gb)
         base_url = OLLAMA
