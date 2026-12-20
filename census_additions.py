@@ -725,8 +725,22 @@ def main():
     for seat, model, gguf, backend, port in SEATS:
         e = results.get(seat, {})
         if e.get("seatable") is not None and e.get("probe60"):
-            log(seat, "already complete, skip")
-            continue
+            # One smoke retest when the negative rests on <=2 all-timeout
+            # decisions but the probe shows the model emits valid calls:
+            # a 2-decision timeout sample is too thin to close a census.
+            sm0 = e.get("smoke400", {})
+            if (e.get("seatable") is False and not e.get("smoke_retest_done")
+                    and sm0.get("decisions", 99) <= 2
+                    and sm0.get("timeouts", 0) >= max(1, sm0.get("decisions", 0))
+                    and e.get("probe60", {}).get("parse_rate", 0) >= 0.8):
+                log(seat, "smoke retest: thin all-timeout negative vs strong probe")
+                e["smoke400_first"] = sm0
+                e.pop("smoke400", None)
+                e["seatable"] = None
+                e["smoke_retest_done"] = True
+            else:
+                log(seat, "already complete, skip")
+                continue
         d = dl.get(seat, {})
         if not d.get("verified"):
             log(seat, "download not verified yet, skip this pass")
