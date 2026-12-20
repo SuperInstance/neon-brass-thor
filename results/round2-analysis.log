@@ -1,0 +1,92 @@
+
+== round1-v1-6000: 32 counted matches, draws 15 (46.9%), median decisive ticks 5850
+  scripted:hard                    14W-0D-0L median 0.0 ms timeouts 0 rej 0.0014 kinds {'on_cooldown': 12}
+  profile:gemma-sft-balanced       3W-1D-2L median 1621 ms timeouts 0 rej 0.2807 kinds {'requires_building': 10, 'cant_afford': 158, 'no_such_entity': 2, 'queue_full': 31, 'not_applied': 8, 'pop_cap': 16, 'not_visible': 1, 'dead': 16, 'bad_args': 15, 'not_owner': 1}
+  profile:nemotron30-balanced      0W-6D-2L median 3606 ms timeouts 0 rej 0.4538 kinds {'cant_afford': 79, 'bad_args': 1, 'not_applied': 4, 'queue_full': 21, 'no_such_entity': 9, 'requires_building': 4}
+  scripted:easy                    0W-6D-2L median 0.0 ms timeouts 0 rej 0.0 kinds {}
+  profile:qwen35-rusher            0W-9D-5L median 5572 ms timeouts 0 rej 0.061 kinds {'bad_args': 14, 'not_applied': 25, 'queue_full': 10, 'dead': 8, 'not_owner': 3, 'cant_afford': 1}
+  profile:llama32-turtle           0W-8D-6L median 758.0 ms timeouts 0 rej 0.1025 kinds {'bad_args': 140, 'not_applied': 3, 'not_owner': 1, 'no_such_entity': 3}
+
+== round2-v2-league: 90 counted matches, draws 15 (16.7%), median decisive ticks 8428
+  scripted:hard                    28W-0D-2L median 0.0 ms timeouts 0 rej 0.0 kinds {}
+  scripted:normal                  26W-0D-4L median 0 ms timeouts 0 rej 0.0 kinds {}
+  profile:gemma-sft-balanced       16W-2D-12L median 978.0 ms timeouts 0 rej 0.2573 kinds {'cant_afford': 1923, 'pop_cap': 453, 'bad_args': 22, 'not_applied': 46, 'bad_placement': 207, 'queue_full': 188, 'dead': 117, 'not_visible': 41, 'not_owner': 17, 'on_cooldown': 1, 'no_ability': 2}
+  profile:qwen35-rusher            5W-8D-17L median 5216.0 ms timeouts 0 rej 0.2323 kinds {'cant_afford': 733, 'bad_args': 140, 'not_owner': 6, 'not_applied': 91, 'bad_placement': 31, 'dead': 8, 'requires_building': 17, 'no_such_entity': 8, 'queue_full': 29, 'pop_cap': 35, 'not_visible': 4}
+  profile:llama32-turtle           0W-10D-20L median 826.0 ms timeouts 0 rej 0.498 kinds {'bad_args': 2742, 'not_owner': 11, 'dead': 5, 'not_applied': 18, 'cant_afford': 10, 'no_ability': 2, 'no_such_entity': 6, 'bad_placement': 4, 'not_visible': 4, 'on_cooldown': 5}
+  profile:nemotron30-balanced      0W-10D-20L median 2141 ms timeouts 0 rej 0.8348 kinds {'queue_full': 108, 'cant_afford': 1654, 'bad_args': 114, 'requires_building': 79, 'dead': 7, 'no_such_entity': 4, 'not_applied': 9, 'pop_cap': 57, 'not_owner': 5, 'bad_placement': 5}
+
+== round2-ab-v2: 24 counted matches, draws 0 (0.0%), median decisive ticks 8292.5
+  profile:gemma-sft-balanced       12W-0D-0L median 1202 ms timeouts 0 rej 0.2244 kinds {'cant_afford': 495, 'pop_cap': 157, 'bad_placement': 80, 'queue_full': 49, 'not_applied': 11, 'bad_args': 10, 'dead': 2, 'not_visible': 1, 'not_owner': 5}
+  scripted:hard                    12W-0D-0L median 0.0 ms timeouts 0 rej 0.0 kinds {}
+  profile:qwen35-rusher            0W-0D-12L median 8000.0 ms timeouts 7 rej 0.1248 kinds {'cant_afford': 43, 'not_applied': 15, 'requires_building': 3, 'bad_placement': 2, 'queue_full': 1, 'bad_args': 1, 'not_owner': 1}
+  profile:qwen35-rusher-cap2s      0W-0D-12L median 2002.0 ms timeouts 12 rej None kinds {}
+
+== round2-v1-league: 60 counted matches, draws 10 (16.7%), median decisive ticks 7210.0
+  scripted:hard                    20W-0D-0L median 0.0 ms timeouts 0 rej 0.0 kinds {}
+  profile:gemma-sft-balanced       15W-0D-5L median 848.5 ms timeouts 0 rej 0.3617 kinds {'requires_building': 48, 'cant_afford': 1361, 'queue_full': 367, 'not_applied': 26, 'no_such_entity': 7, 'pop_cap': 219, 'dead': 92, 'bad_placement': 13, 'bad_args': 46, 'no_ability': 1, 'not_visible': 12, 'not_owner': 3}
+  scripted:easy                    13W-0D-7L median 0 ms timeouts 0 rej 0.0 kinds {}
+  profile:qwen35-rusher            2W-6D-12L median 9251.0 ms timeouts 11 rej 0.1056 kinds {'queue_full': 36, 'not_applied': 24, 'bad_args': 31, 'dead': 14, 'requires_building': 1, 'not_owner': 1}
+  profile:nemotron30-balanced      0W-8D-12L median 2437.0 ms timeouts 9 rej 0.4675 kinds {'cant_afford': 172, 'requires_building': 5, 'dead': 12, 'bad_args': 3, 'queue_full': 16, 'not_applied': 5, 'no_such_entity': 1, 'not_owner': 1, 'bad_placement': 1}
+  profile:llama32-turtle           0W-6D-14L median 642 ms timeouts 3 rej 0.1082 kinds {'bad_args': 286, 'not_owner': 39, 'no_such_entity': 12, 'no_ability': 2, 'not_applied': 7, 'dead': 4}
+
+== round2-ab-v1: 24 counted matches, draws 1 (4.2%), median decisive ticks 6478
+  profile:gemma-sft-balanced       12W-0D-0L median 2647.5 ms timeouts 0 rej 0.2331 kinds {'requires_building': 20, 'cant_afford': 199, 'pop_cap': 62, 'not_applied': 16, 'dead': 3, 'bad_args': 4, 'not_visible': 1, 'queue_full': 36, 'no_such_entity': 3}
+  scripted:hard                    11W-1D-0L median 0 ms timeouts 0 rej 0.0 kinds {}
+  profile:qwen35-rusher            0W-1D-11L median 9883 ms timeouts 5 rej 0.1137 kinds {'not_applied': 6, 'bad_args': 5, 'no_such_entity': 1, 'queue_full': 12, 'requires_building': 5, 'dead': 5}
+  profile:qwen35-rusher-cap2s      0W-0D-12L median 2002.0 ms timeouts 12 rej None kinds {}
+
+== A/B ab2 head-to-head
+  qwen35-rusher_vs_scripted-hard__hs__s1                       winner scripted:hard ticks 8097
+  qwen35-rusher_vs_scripted-hard__hs__s2                       winner scripted:hard ticks 8108
+  qwen35-rusher_vs_scripted-hard__hs__s3                       winner scripted:hard ticks 8099
+  qwen35-rusher_vs_scripted-hard__sh__s1                       winner scripted:hard ticks 6358
+  qwen35-rusher_vs_scripted-hard__sh__s2                       winner scripted:hard ticks 6226
+  qwen35-rusher_vs_scripted-hard__sh__s3                       winner scripted:hard ticks 6180
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s1                  winner profile:gemma-sft-balanced ticks 9856
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s2                  winner profile:gemma-sft-balanced ticks 9835
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s3                  winner profile:gemma-sft-balanced ticks 7594
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s1                  winner profile:gemma-sft-balanced ticks 8270
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s2                  winner profile:gemma-sft-balanced ticks 12000
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s3                  winner profile:gemma-sft-balanced ticks 8375
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s1                 winner scripted:hard ticks 8320
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s2                 winner scripted:hard ticks 8315
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s3                 winner scripted:hard ticks 8319
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s1                 winner scripted:hard ticks 6208
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s2                 winner scripted:hard ticks 6208
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s3                 winner scripted:hard ticks 6208
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1            winner profile:gemma-sft-balanced ticks 10170
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2            winner profile:gemma-sft-balanced ticks 12000
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3            winner profile:gemma-sft-balanced ticks 12000
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1            winner profile:gemma-sft-balanced ticks 9072
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2            winner profile:gemma-sft-balanced ticks 7109
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3            winner profile:gemma-sft-balanced ticks 9453
+
+== A/B ab1 head-to-head
+  qwen35-rusher_vs_scripted-hard__hs__s1                       winner scripted:hard ticks 5712
+  qwen35-rusher_vs_scripted-hard__hs__s2                       winner scripted:hard ticks 6478
+  qwen35-rusher_vs_scripted-hard__hs__s3                       winner scripted:hard ticks 6338
+  qwen35-rusher_vs_scripted-hard__sh__s1                       winner draw ticks 15000
+  qwen35-rusher_vs_scripted-hard__sh__s2                       winner scripted:hard ticks 7485
+  qwen35-rusher_vs_scripted-hard__sh__s3                       winner scripted:hard ticks 7395
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s1                  winner profile:gemma-sft-balanced ticks 6784
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s2                  winner profile:gemma-sft-balanced ticks 4455
+  qwen35-rusher_vs_gemma-sft-balanced__hs__s3                  winner profile:gemma-sft-balanced ticks 7656
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s1                  winner profile:gemma-sft-balanced ticks 8426
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s2                  winner profile:gemma-sft-balanced ticks 5380
+  qwen35-rusher_vs_gemma-sft-balanced__sh__s3                  winner profile:gemma-sft-balanced ticks 7122
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s1                 winner scripted:hard ticks 5712
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s2                 winner scripted:hard ticks 5690
+  qwen35-rusher-cap2s_vs_scripted-hard__hs__s3                 winner scripted:hard ticks 5642
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s1                 winner scripted:hard ticks 7487
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s2                 winner scripted:hard ticks 7398
+  qwen35-rusher-cap2s_vs_scripted-hard__sh__s3                 winner scripted:hard ticks 7390
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s1            winner profile:gemma-sft-balanced ticks 5510
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2            winner profile:gemma-sft-balanced ticks 5851
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3            winner profile:gemma-sft-balanced ticks 7885
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1            winner profile:gemma-sft-balanced ticks 5831
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2            winner profile:gemma-sft-balanced ticks 7004
+  qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3            winner profile:gemma-sft-balanced ticks 6183
+
+wrote /home/caseydigennaro/neon-brass-thor/system/results/round2-analysis.json
+dashboard data: /home/caseydigennaro/neon-brass-thor/system/dashboard/data.json
+FINISHER-DONE

@@ -1,0 +1,75 @@
+{
+ "matches": 6,
+ "ok": 6,
+ "failed": 0,
+ "avg_match_ticks": 6637.2,
+ "avg_match_minutes": 5.53,
+ "avg_wall_ms": 638755.2,
+ "draws": 0,
+ "by_controller": {
+  "profile:qwen35-rusher": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "decisions": 145,
+   "timeouts": 2,
+   "avg_think_ms": 13994.28,
+   "avg_cost_ticks": 280.607,
+   "win_rate": 0.0
+  },
+  "profile:gemma-sft-balanced": {
+   "matches": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 650,
+   "timeouts": 0,
+   "avg_think_ms": 2746.47,
+   "avg_cost_ticks": 55.423,
+   "win_rate": 1.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
+   "draws": 0,
+   "win_rate": 0.5
+  },
+  "suits": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
+   "draws": 0,
+   "win_rate": 0.5
+  }
+ },
+ "by_pairing": {
+  "qwen35-rusher_vs_gemma-sft-balanced": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 6637.2,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v1"
+ ],
+ "end_reasons": {
+  "hq": 6
+ },
+ "by_map": {
+  "district_one": {
+   "matches": 6,
+   "avg_minutes": 5.53
+  }
+ }
+}

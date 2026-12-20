@@ -155,9 +155,106 @@ Progress log (phase 1, v2 headline league):
   the error counts are examined in the final analysis.
   Phase 4 (think-cap A/B on v1) started immediately after.
 - Publication: phase 1+2 results pushed 2026-12-20 01:35 UTC
-  (commit f79a39c); phase 3 results pushed the same morning.
-  Further pushes follow each remaining phase and the final
-  analysis.
+  (commit f79a39c); phase 3 results pushed the same morning
+  (commit 683cd9b). Further pushes follow each remaining phase
+  and the final analysis.
+- 2026-12-20 14:31 UTC: phase 4 (think-cap A/B on v1) complete,
+  all four batches replay-verified 6/6; round 2 is finished
+  (198 matches, every replay re-verified to its recorded hash
+  before counting). The finisher's independent analysis
+  (`results/round2-analysis.log`) recomputed every table from
+  manifests and traces; the dashboard was regenerated from it
+  and verified answering 200 on the LAN with all five round
+  tables final.
+
+## Final results
+
+Draw rates: round 1 (v1, 6,000 ticks) 15/32 = 46.9%; round-2
+v2 league 15/90 = 16.7%; v1 long-budget league 10/60 = 16.7%;
+A/B on v2 0/24; A/B on v1 1/24 = 4.2%. Both remedies work:
+v2 at 12,000 ticks and v1 at 15,000 ticks each cut the draw
+rate by roughly two-thirds. The surviving draws concentrate
+in the weakest LLM pairings (qwen–nemotron and llama–nemotron
+drew all eight of their v1 meetings).
+
+Median decision latency (ms, pooled per bracket; scripted
+seats decide instantly and are omitted):
+
+| Seat | R1 v1 6k | R2 v2 12k | R2 v1 15k | A/B v2 | A/B v1 |
+|---|---|---|---|---|---|
+| gemma-sft-balanced | 1,621 | 978 | 849 | 1,202 | 2,648 |
+| qwen35-rusher | 5,572 | 5,216 | 9,251 | 8,000 | 9,883 |
+| qwen35-rusher-cap2s | — | — | — | 2,002 | 2,002 |
+| llama32-turtle | 758 | 826 | 642 | — | — |
+| nemotron30-balanced | 3,606 | 2,141 | 2,437 | — | — |
+
+Absolute latencies from phase 2 onward were measured under
+co-tenant load (see deficits) and are upper bounds; the A/B
+arms shared that contention, so the comparison stands. The
+gemma A/B-v1 median (2,648 ms vs 849 ms in the v1 league) is
+the clearest load artefact.
+
+### Think-cap A/B verdict
+
+The cap changed no outcome, on either ruleset. Uncapped qwen
+went 0W-0D-12L on v2 (0–6 vs hard, 0–6 vs gemma) and
+0W-1D-11L on v1 (the draw: vs hard, 15,000 ticks); capped
+qwen went 0W-0D-12L on both. Game lengths barely moved:
+v2 cap-vs-hard ended at 8,320/8,315/8,319 ticks (hs) against
+8,097/8,108/8,099 uncapped; v1 cap-vs-hard hs s1 ended at
+5,712 ticks, identical to the uncapped game.
+
+The trace record explains why. The capped arm's median
+decision latency is 2,002 ms — the cap binding on effectively
+every call — and it issued no commands at all (its rejection
+rate is undefined: zero commands submitted). At 2,000 ms the
+cap does not trade depth for speed on this hardware; it
+silences qwen, whose uncapped median (5,216 ms in the v2
+league, 8,000–9,883 ms in the A/B brackets under load) sits
+2.6–4.9× above the cap. Qwen playing blind lost no faster
+than qwen thinking for eight seconds a move, which is the
+sharper finding: against scripted:hard and the Gemma
+specialist, qwen's orders were not changing the result at
+either budget. A cap test that could discriminate needs a
+cap near qwen's natural median (~6 s) or a faster serving
+path; against weaker opposition (llama, nemotron — the seats
+qwen actually beats) the cap question remains open.
+
+### Gemma command-rejection, v2 vs v1
+
+Rejection = trace `results[]` entries with `ok:false` over
+all commands issued, same definition both rulesets. Gemma:
+v2 league 25.7%, v1 league 36.2%, round-1 v1 28.1%, A/B v2
+22.4%, A/B v1 23.3%. The ruleset-specific failure the
+playtest found disappears on v2 exactly as predicted:
+`requires_building` rejections are 48 in the v1 league and
+zero in the v2 league. What remains on both rulesets is
+over-issuing — `cant_afford` dominates everywhere (1,923 of
+~3,000 rejections on v2; 1,361 on v1), with `queue_full`
+and `pop_cap` behind it. The specialist spams orders it
+cannot pay for on its home ruleset too; that is a play-style
+property, not a ruleset mismatch. For context: nemotron's
+v2 rejection rate is 83.5% (mostly `cant_afford`) and
+llama's is 49.8% (mostly `bad_args` — malformed commands
+against v2's richer command set); qwen is the cleanest
+generalist at 23.2% on v2 and 10.6% on v1.
+
+### What round 2 settled
+
+- The draws were a budget problem, not a parity problem:
+  46.9% → 16.7% on both rulesets once games could finish.
+- The hierarchy is stable across rulesets and budgets:
+  scripted:hard > scripted:normal/easy > Gemma specialist >
+  qwen > {llama, nemotron}. No LLM seat beat a scripted seat
+  in round 2 except Gemma's single win over scripted:easy
+  (3–1 the other way) — and easy swept qwen, llama and
+  nemotron 4–0 each on v1.
+- Qwen's drill strength (41.8 mean, round 1) does not convert
+  against strong opposition at any think budget tried; its
+  wins come only against llama and nemotron.
+- Speed is not qwen's binding constraint against the top of
+  the table; decision quality is. The 2 s cap is below its
+  floor on this serving path and tested silence, not speed.
 
 ## Deficits and notes
 

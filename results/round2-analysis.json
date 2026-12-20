@@ -1,0 +1,499 @@
+{
+ "round1-v1-6000": {
+  "matches": 32,
+  "draws": 15,
+  "draw_rate": 0.4688,
+  "standings": [
+   {
+    "seat": "scripted:hard",
+    "played": 14,
+    "wins": 14,
+    "draws": 0,
+    "losses": 0,
+    "median_latency_ms": 0.0,
+    "timeouts": 0,
+    "decisions": 7220,
+    "rejection_rate": 0.0014,
+    "reject_kinds": {
+     "on_cooldown": 12
+    }
+   },
+   {
+    "seat": "profile:gemma-sft-balanced",
+    "played": 6,
+    "wins": 3,
+    "draws": 1,
+    "losses": 2,
+    "median_latency_ms": 1621,
+    "timeouts": 0,
+    "decisions": 745,
+    "rejection_rate": 0.2807,
+    "reject_kinds": {
+     "requires_building": 10,
+     "cant_afford": 158,
+     "no_such_entity": 2,
+     "queue_full": 31,
+     "not_applied": 8,
+     "pop_cap": 16,
+     "not_visible": 1,
+     "dead": 16,
+     "bad_args": 15,
+     "not_owner": 1
+    }
+   },
+   {
+    "seat": "profile:nemotron30-balanced",
+    "played": 8,
+    "wins": 0,
+    "draws": 6,
+    "losses": 2,
+    "median_latency_ms": 3606,
+    "timeouts": 0,
+    "decisions": 609,
+    "rejection_rate": 0.4538,
+    "reject_kinds": {
+     "cant_afford": 79,
+     "bad_args": 1,
+     "not_applied": 4,
+     "queue_full": 21,
+     "no_such_entity": 9,
+     "requires_building": 4
+    }
+   },
+   {
+    "seat": "scripted:easy",
+    "played": 8,
+    "wins": 0,
+    "draws": 6,
+    "losses": 2,
+    "median_latency_ms": 0.0,
+    "timeouts": 0,
+    "decisions": 1148,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:qwen35-rusher",
+    "played": 14,
+    "wins": 0,
+    "draws": 9,
+    "losses": 5,
+    "median_latency_ms": 5572,
+    "timeouts": 0,
+    "decisions": 661,
+    "rejection_rate": 0.061,
+    "reject_kinds": {
+     "bad_args": 14,
+     "not_applied": 25,
+     "queue_full": 10,
+     "dead": 8,
+     "not_owner": 3,
+     "cant_afford": 1
+    }
+   },
+   {
+    "seat": "profile:llama32-turtle",
+    "played": 14,
+    "wins": 0,
+    "draws": 8,
+    "losses": 6,
+    "median_latency_ms": 758.0,
+    "timeouts": 0,
+    "decisions": 1436,
+    "rejection_rate": 0.1025,
+    "reject_kinds": {
+     "bad_args": 140,
+     "not_applied": 3,
+     "not_owner": 1,
+     "no_such_entity": 3
+    }
+   }
+  ]
+ },
+ "round2-v2-league": {
+  "matches": 90,
+  "draws": 15,
+  "draw_rate": 0.1667,
+  "standings": [
+   {
+    "seat": "scripted:hard",
+    "played": 30,
+    "wins": 28,
+    "draws": 0,
+    "losses": 2,
+    "median_latency_ms": 0.0,
+    "timeouts": 0,
+    "decisions": 11970,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "scripted:normal",
+    "played": 30,
+    "wins": 26,
+    "draws": 0,
+    "losses": 4,
+    "median_latency_ms": 0,
+    "timeouts": 0,
+    "decisions": 12995,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:gemma-sft-balanced",
+    "played": 30,
+    "wins": 16,
+    "draws": 2,
+    "losses": 12,
+    "median_latency_ms": 978.0,
+    "timeouts": 0,
+    "decisions": 9296,
+    "rejection_rate": 0.2573,
+    "reject_kinds": {
+     "cant_afford": 1923,
+     "pop_cap": 453,
+     "bad_args": 22,
+     "not_applied": 46,
+     "bad_placement": 207,
+     "queue_full": 188,
+     "dead": 117,
+     "not_visible": 41,
+     "not_owner": 17,
+     "on_cooldown": 1,
+     "no_ability": 2
+    }
+   },
+   {
+    "seat": "profile:qwen35-rusher",
+    "played": 30,
+    "wins": 5,
+    "draws": 8,
+    "losses": 17,
+    "median_latency_ms": 5216.0,
+    "timeouts": 0,
+    "decisions": 2264,
+    "rejection_rate": 0.2323,
+    "reject_kinds": {
+     "cant_afford": 733,
+     "bad_args": 140,
+     "not_owner": 6,
+     "not_applied": 91,
+     "bad_placement": 31,
+     "dead": 8,
+     "requires_building": 17,
+     "no_such_entity": 8,
+     "queue_full": 29,
+     "pop_cap": 35,
+     "not_visible": 4
+    }
+   },
+   {
+    "seat": "profile:llama32-turtle",
+    "played": 30,
+    "wins": 0,
+    "draws": 10,
+    "losses": 20,
+    "median_latency_ms": 826.0,
+    "timeouts": 0,
+    "decisions": 7772,
+    "rejection_rate": 0.498,
+    "reject_kinds": {
+     "bad_args": 2742,
+     "not_owner": 11,
+     "dead": 5,
+     "not_applied": 18,
+     "cant_afford": 10,
+     "no_ability": 2,
+     "no_such_entity": 6,
+     "bad_placement": 4,
+     "not_visible": 4,
+     "on_cooldown": 5
+    }
+   },
+   {
+    "seat": "profile:nemotron30-balanced",
+    "played": 30,
+    "wins": 0,
+    "draws": 10,
+    "losses": 20,
+    "median_latency_ms": 2141,
+    "timeouts": 0,
+    "decisions": 6139,
+    "rejection_rate": 0.8348,
+    "reject_kinds": {
+     "queue_full": 108,
+     "cant_afford": 1654,
+     "bad_args": 114,
+     "requires_building": 79,
+     "dead": 7,
+     "no_such_entity": 4,
+     "not_applied": 9,
+     "pop_cap": 57,
+     "not_owner": 5,
+     "bad_placement": 5
+    }
+   }
+  ]
+ },
+ "round2-ab-v2": {
+  "matches": 24,
+  "draws": 0,
+  "draw_rate": 0.0,
+  "standings": [
+   {
+    "seat": "profile:gemma-sft-balanced",
+    "played": 12,
+    "wins": 12,
+    "draws": 0,
+    "losses": 0,
+    "median_latency_ms": 1202,
+    "timeouts": 0,
+    "decisions": 2921,
+    "rejection_rate": 0.2244,
+    "reject_kinds": {
+     "cant_afford": 495,
+     "pop_cap": 157,
+     "bad_placement": 80,
+     "queue_full": 49,
+     "not_applied": 11,
+     "bad_args": 10,
+     "dead": 2,
+     "not_visible": 1,
+     "not_owner": 5
+    }
+   },
+   {
+    "seat": "scripted:hard",
+    "played": 12,
+    "wins": 12,
+    "draws": 0,
+    "losses": 0,
+    "median_latency_ms": 0.0,
+    "timeouts": 0,
+    "decisions": 4132,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:qwen35-rusher",
+    "played": 12,
+    "wins": 0,
+    "draws": 0,
+    "losses": 12,
+    "median_latency_ms": 8000.0,
+    "timeouts": 7,
+    "decisions": 438,
+    "rejection_rate": 0.1248,
+    "reject_kinds": {
+     "cant_afford": 43,
+     "not_applied": 15,
+     "requires_building": 3,
+     "bad_placement": 2,
+     "queue_full": 1,
+     "bad_args": 1,
+     "not_owner": 1
+    }
+   },
+   {
+    "seat": "profile:qwen35-rusher-cap2s",
+    "played": 12,
+    "wins": 0,
+    "draws": 0,
+    "losses": 12,
+    "median_latency_ms": 2002.0,
+    "timeouts": 12,
+    "decisions": 2468,
+    "rejection_rate": null,
+    "reject_kinds": {}
+   }
+  ]
+ },
+ "round2-v1-league": {
+  "matches": 60,
+  "draws": 10,
+  "draw_rate": 0.1667,
+  "standings": [
+   {
+    "seat": "scripted:hard",
+    "played": 20,
+    "wins": 20,
+    "draws": 0,
+    "losses": 0,
+    "median_latency_ms": 0.0,
+    "timeouts": 0,
+    "decisions": 11534,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:gemma-sft-balanced",
+    "played": 20,
+    "wins": 15,
+    "draws": 0,
+    "losses": 5,
+    "median_latency_ms": 848.5,
+    "timeouts": 0,
+    "decisions": 4866,
+    "rejection_rate": 0.3617,
+    "reject_kinds": {
+     "requires_building": 48,
+     "cant_afford": 1361,
+     "queue_full": 367,
+     "not_applied": 26,
+     "no_such_entity": 7,
+     "pop_cap": 219,
+     "dead": 92,
+     "bad_placement": 13,
+     "bad_args": 46,
+     "no_ability": 1,
+     "not_visible": 12,
+     "not_owner": 3
+    }
+   },
+   {
+    "seat": "scripted:easy",
+    "played": 20,
+    "wins": 13,
+    "draws": 0,
+    "losses": 7,
+    "median_latency_ms": 0,
+    "timeouts": 0,
+    "decisions": 3869,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:qwen35-rusher",
+    "played": 20,
+    "wins": 2,
+    "draws": 6,
+    "losses": 12,
+    "median_latency_ms": 9251.0,
+    "timeouts": 11,
+    "decisions": 880,
+    "rejection_rate": 0.1056,
+    "reject_kinds": {
+     "queue_full": 36,
+     "not_applied": 24,
+     "bad_args": 31,
+     "dead": 14,
+     "requires_building": 1,
+     "not_owner": 1
+    }
+   },
+   {
+    "seat": "profile:nemotron30-balanced",
+    "played": 20,
+    "wins": 0,
+    "draws": 8,
+    "losses": 12,
+    "median_latency_ms": 2437.0,
+    "timeouts": 9,
+    "decisions": 1304,
+    "rejection_rate": 0.4675,
+    "reject_kinds": {
+     "cant_afford": 172,
+     "requires_building": 5,
+     "dead": 12,
+     "bad_args": 3,
+     "queue_full": 16,
+     "not_applied": 5,
+     "no_such_entity": 1,
+     "not_owner": 1,
+     "bad_placement": 1
+    }
+   },
+   {
+    "seat": "profile:llama32-turtle",
+    "played": 20,
+    "wins": 0,
+    "draws": 6,
+    "losses": 14,
+    "median_latency_ms": 642,
+    "timeouts": 3,
+    "decisions": 3185,
+    "rejection_rate": 0.1082,
+    "reject_kinds": {
+     "bad_args": 286,
+     "not_owner": 39,
+     "no_such_entity": 12,
+     "no_ability": 2,
+     "not_applied": 7,
+     "dead": 4
+    }
+   }
+  ]
+ },
+ "round2-ab-v1": {
+  "matches": 24,
+  "draws": 1,
+  "draw_rate": 0.0417,
+  "standings": [
+   {
+    "seat": "profile:gemma-sft-balanced",
+    "played": 12,
+    "wins": 12,
+    "draws": 0,
+    "losses": 0,
+    "median_latency_ms": 2647.5,
+    "timeouts": 0,
+    "decisions": 1086,
+    "rejection_rate": 0.2331,
+    "reject_kinds": {
+     "requires_building": 20,
+     "cant_afford": 199,
+     "pop_cap": 62,
+     "not_applied": 16,
+     "dead": 3,
+     "bad_args": 4,
+     "not_visible": 1,
+     "queue_full": 36,
+     "no_such_entity": 3
+    }
+   },
+   {
+    "seat": "scripted:hard",
+    "played": 12,
+    "wins": 11,
+    "draws": 1,
+    "losses": 0,
+    "median_latency_ms": 0,
+    "timeouts": 0,
+    "decisions": 7981,
+    "rejection_rate": 0.0,
+    "reject_kinds": {}
+   },
+   {
+    "seat": "profile:qwen35-rusher",
+    "played": 12,
+    "wins": 0,
+    "draws": 1,
+    "losses": 11,
+    "median_latency_ms": 9883,
+    "timeouts": 5,
+    "decisions": 361,
+    "rejection_rate": 0.1137,
+    "reject_kinds": {
+     "not_applied": 6,
+     "bad_args": 5,
+     "no_such_entity": 1,
+     "queue_full": 12,
+     "requires_building": 5,
+     "dead": 5
+    }
+   },
+   {
+    "seat": "profile:qwen35-rusher-cap2s",
+    "played": 12,
+    "wins": 0,
+    "draws": 0,
+    "losses": 12,
+    "median_latency_ms": 2002.0,
+    "timeouts": 12,
+    "decisions": 1854,
+    "rejection_rate": null,
+    "reject_kinds": {}
+   }
+  ]
+ }
+}

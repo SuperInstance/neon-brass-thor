@@ -1,0 +1,204 @@
+{
+ "standings": [
+  {
+   "seat": "profile:gemma-sft-balanced",
+   "played": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 39823,
+   "timeouts": 0,
+   "errors": 1,
+   "commands": 698,
+   "decisions": 650,
+   "avg_latency_ms": 2829.0,
+   "avg_ticks": 6637,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:qwen35-rusher",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "ticks": 39823,
+   "timeouts": 2,
+   "errors": 72,
+   "commands": 83,
+   "decisions": 145,
+   "avg_latency_ms": 14357.0,
+   "avg_ticks": 6637,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 6784,
+   "status": "ok",
+   "final_hash_hex": "0000000021077884",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 4455,
+   "status": "ok",
+   "final_hash_hex": "00000000243de790",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s3",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 7656,
+   "status": "ok",
+   "final_hash_hex": "00000000745b3890",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 8426,
+   "status": "ok",
+   "final_hash_hex": "000000008e6515ea",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 5380,
+   "status": "ok",
+   "final_hash_hex": "00000000cd3a8e8f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s3",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:gemma-sft-balanced"
+   ],
+   "winner": 1,
+   "ticks": 7122,
+   "status": "ok",
+   "final_hash_hex": "000000008725693c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 6637.2,
+  "avg_match_minutes": 5.53,
+  "avg_wall_ms": 638755.2,
+  "draws": 0,
+  "by_controller": {
+   "profile:qwen35-rusher": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 6,
+    "draws": 0,
+    "decisions": 145,
+    "timeouts": 2,
+    "avg_think_ms": 13994.28,
+    "avg_cost_ticks": 280.607,
+    "win_rate": 0.0
+   },
+   "profile:gemma-sft-balanced": {
+    "matches": 6,
+    "wins": 6,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 650,
+    "timeouts": 0,
+    "avg_think_ms": 2746.47,
+    "avg_cost_ticks": 55.423,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   }
+  },
+  "by_pairing": {
+   "qwen35-rusher_vs_gemma-sft-balanced": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 6,
+    "draws": 0,
+    "avg_ticks": 6637.2,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v1"
+  ],
+  "end_reasons": {
+   "hq": 6
+  },
+  "by_map": {
+   "district_one": {
+    "matches": 6,
+    "avg_minutes": 5.53
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab1-qwen-gemma",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "league-20261219-b-ab1-qwen-gemma",
+ "seeds": 3,
+ "max_ticks": 15000,
+ "ruleset": "v1"
+}

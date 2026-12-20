@@ -1,0 +1,76 @@
+{
+ "matches": 6,
+ "ok": 6,
+ "failed": 0,
+ "avg_match_ticks": 8068.0,
+ "avg_match_minutes": 6.72,
+ "avg_wall_ms": 412904.2,
+ "draws": 1,
+ "by_controller": {
+  "profile:qwen35-rusher": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 5,
+   "draws": 1,
+   "decisions": 216,
+   "timeouts": 3,
+   "avg_think_ms": 11347.97,
+   "avg_cost_ticks": 227.532,
+   "win_rate": 0.0
+  },
+  "scripted:hard": {
+   "matches": 6,
+   "wins": 5,
+   "losses": 0,
+   "draws": 1,
+   "decisions": 4404,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.8333
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 6,
+   "wins": 2,
+   "losses": 3,
+   "draws": 1,
+   "win_rate": 0.3333
+  },
+  "suits": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 2,
+   "draws": 1,
+   "win_rate": 0.5
+  }
+ },
+ "by_pairing": {
+  "qwen35-rusher_vs_scripted-hard": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 5,
+   "draws": 1,
+   "avg_ticks": 8068.0,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v1"
+ ],
+ "end_reasons": {
+  "hq": 5,
+  "tick_cap": 1
+ },
+ "by_map": {
+  "district_one": {
+   "matches": 6,
+   "avg_minutes": 6.72
+  }
+ }
+}

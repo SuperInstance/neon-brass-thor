@@ -27,3 +27,31 @@
 2026-12-20 09:23:13Z exit 0
 2026-12-20 09:23:13Z phase3-v1-league: replay verify 60/60
 2026-12-20 09:23:13Z courtesy: portal answered in 0.03s; proceeding
+2026-12-20 10:22:14Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id league-20261219-b-ab1-qwen-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20 11:03:46Z exit 0
+2026-12-20 11:04:04Z phase4-ab-v1: league-20261219-b-ab1-qwen-hard replay verify 6/6
+2026-12-20 11:04:14Z courtesy: portal check failed (timed out); proceeding
+2026-12-20 11:22:41Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher gemma-sft-balanced --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id league-20261219-b-ab1-qwen-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20 12:26:46Z exit 0
+2026-12-20 12:26:58Z phase4-ab-v1: league-20261219-b-ab1-qwen-gemma replay verify 6/6
+2026-12-20 12:26:58Z courtesy: portal answered in 0.01s; proceeding
+2026-12-20 12:45:38Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher-cap2s scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id league-20261219-b-ab1-cap-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20 13:17:52Z exit 0
+2026-12-20 13:18:06Z phase4-ab-v1: league-20261219-b-ab1-cap-hard replay verify 6/6
+2026-12-20 13:18:06Z courtesy: portal answered in 0.01s; proceeding
+2026-12-20 13:29:31Z + /usr/bin/python3 harness/profiles.py match qwen35-rusher-cap2s gemma-sft-balanced --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id league-20261219-b-ab1-cap-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20 14:31:16Z exit 0
+2026-12-20 14:31:27Z phase4-ab-v1: league-20261219-b-ab1-cap-gemma replay verify 6/6
+2026-12-20 14:31:31Z trace stats: league-20261219-b done
+2026-12-20 14:31:32Z trace stats: league-20261219-b-v1 done
+2026-12-20 14:31:32Z trace stats: league-20261219-b-ab2-qwen-hard done
+2026-12-20 14:31:33Z trace stats: league-20261219-b-ab2-qwen-gemma done
+2026-12-20 14:31:33Z trace stats: league-20261219-b-ab2-cap-hard done
+2026-12-20 14:31:33Z trace stats: league-20261219-b-ab2-cap-gemma done
+2026-12-20 14:31:33Z trace stats: league-20261219-b-ab1-qwen-hard done
+2026-12-20 14:31:33Z trace stats: league-20261219-b-ab1-qwen-gemma done
+2026-12-20 14:31:34Z trace stats: league-20261219-b-ab1-cap-hard done
+2026-12-20 14:31:34Z trace stats: league-20261219-b-ab1-cap-gemma done
+2026-12-20 14:31:34Z + /usr/bin/python3 /home/caseydigennaro/neon-brass-thor/system/league.py dashboard
+2026-12-20 14:31:41Z exit 0
+2026-12-20 14:31:41Z round2 driver done

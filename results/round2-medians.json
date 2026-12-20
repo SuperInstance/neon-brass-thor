@@ -1,0 +1,440 @@
+{
+ "league-20261219-b": {
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 978.0,
+   "mean_latency_ms": 1126.9,
+   "decisions": 9296,
+   "timeouts": 0,
+   "commands": 11726,
+   "rejected": 3017,
+   "rejection_rate": 0.2573,
+   "reject_kinds": {
+    "cant_afford": 1923,
+    "pop_cap": 453,
+    "bad_args": 22,
+    "not_applied": 46,
+    "bad_placement": 207,
+    "queue_full": 188,
+    "dead": 117,
+    "not_visible": 41,
+    "not_owner": 17,
+    "on_cooldown": 1,
+    "no_ability": 2
+   }
+  },
+  "profile:llama32-turtle": {
+   "median_latency_ms": 826.0,
+   "mean_latency_ms": 1161.5,
+   "decisions": 7772,
+   "timeouts": 0,
+   "commands": 5637,
+   "rejected": 2807,
+   "rejection_rate": 0.498,
+   "reject_kinds": {
+    "bad_args": 2742,
+    "not_owner": 11,
+    "dead": 5,
+    "not_applied": 18,
+    "cant_afford": 10,
+    "no_ability": 2,
+    "no_such_entity": 6,
+    "bad_placement": 4,
+    "not_visible": 4,
+    "on_cooldown": 5
+   }
+  },
+  "profile:nemotron30-balanced": {
+   "median_latency_ms": 2141,
+   "mean_latency_ms": 2306.9,
+   "decisions": 6139,
+   "timeouts": 0,
+   "commands": 2446,
+   "rejected": 2042,
+   "rejection_rate": 0.8348,
+   "reject_kinds": {
+    "queue_full": 108,
+    "cant_afford": 1654,
+    "bad_args": 114,
+    "requires_building": 79,
+    "dead": 7,
+    "no_such_entity": 4,
+    "not_applied": 9,
+    "pop_cap": 57,
+    "not_owner": 5,
+    "bad_placement": 5
+   }
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 5216.0,
+   "mean_latency_ms": 6338.4,
+   "decisions": 2264,
+   "timeouts": 0,
+   "commands": 4744,
+   "rejected": 1102,
+   "rejection_rate": 0.2323,
+   "reject_kinds": {
+    "cant_afford": 733,
+    "bad_args": 140,
+    "not_owner": 6,
+    "not_applied": 91,
+    "bad_placement": 31,
+    "dead": 8,
+    "requires_building": 17,
+    "no_such_entity": 8,
+    "queue_full": 29,
+    "pop_cap": 35,
+    "not_visible": 4
+   }
+  },
+  "scripted:hard": {
+   "median_latency_ms": 0.0,
+   "mean_latency_ms": 0,
+   "decisions": 11970,
+   "timeouts": 0,
+   "commands": 19671,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "scripted:normal": {
+   "median_latency_ms": 0,
+   "mean_latency_ms": 0,
+   "decisions": 12995,
+   "timeouts": 0,
+   "commands": 19069,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  }
+ },
+ "league-20261219-b-v1": {
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 848.5,
+   "mean_latency_ms": 1080.4,
+   "decisions": 4866,
+   "timeouts": 0,
+   "commands": 6069,
+   "rejected": 2195,
+   "rejection_rate": 0.3617,
+   "reject_kinds": {
+    "requires_building": 48,
+    "cant_afford": 1361,
+    "queue_full": 367,
+    "not_applied": 26,
+    "no_such_entity": 7,
+    "pop_cap": 219,
+    "dead": 92,
+    "bad_placement": 13,
+    "bad_args": 46,
+    "no_ability": 1,
+    "not_visible": 12,
+    "not_owner": 3
+   }
+  },
+  "profile:llama32-turtle": {
+   "median_latency_ms": 642,
+   "mean_latency_ms": 1020.4,
+   "decisions": 3185,
+   "timeouts": 3,
+   "commands": 3234,
+   "rejected": 350,
+   "rejection_rate": 0.1082,
+   "reject_kinds": {
+    "bad_args": 286,
+    "not_owner": 39,
+    "no_such_entity": 12,
+    "no_ability": 2,
+    "not_applied": 7,
+    "dead": 4
+   }
+  },
+  "profile:nemotron30-balanced": {
+   "median_latency_ms": 2437.0,
+   "mean_latency_ms": 8055.9,
+   "decisions": 1304,
+   "timeouts": 9,
+   "commands": 462,
+   "rejected": 216,
+   "rejection_rate": 0.4675,
+   "reject_kinds": {
+    "cant_afford": 172,
+    "requires_building": 5,
+    "dead": 12,
+    "bad_args": 3,
+    "queue_full": 16,
+    "not_applied": 5,
+    "no_such_entity": 1,
+    "not_owner": 1,
+    "bad_placement": 1
+   }
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 9251.0,
+   "mean_latency_ms": 10964.6,
+   "decisions": 880,
+   "timeouts": 11,
+   "commands": 1013,
+   "rejected": 107,
+   "rejection_rate": 0.1056,
+   "reject_kinds": {
+    "queue_full": 36,
+    "not_applied": 24,
+    "bad_args": 31,
+    "dead": 14,
+    "requires_building": 1,
+    "not_owner": 1
+   }
+  },
+  "scripted:easy": {
+   "median_latency_ms": 0,
+   "mean_latency_ms": 0,
+   "decisions": 3869,
+   "timeouts": 0,
+   "commands": 4935,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "scripted:hard": {
+   "median_latency_ms": 0.0,
+   "mean_latency_ms": 0,
+   "decisions": 11534,
+   "timeouts": 0,
+   "commands": 14127,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  }
+ },
+ "league-20261219-b-ab2-qwen-hard": {
+  "scripted:hard": {
+   "median_latency_ms": 0.0,
+   "mean_latency_ms": 0,
+   "decisions": 2054,
+   "timeouts": 0,
+   "commands": 3235,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 6005,
+   "mean_latency_ms": 7213.5,
+   "decisions": 297,
+   "timeouts": 1,
+   "commands": 529,
+   "rejected": 66,
+   "rejection_rate": 0.1248,
+   "reject_kinds": {
+    "cant_afford": 43,
+    "not_applied": 15,
+    "requires_building": 3,
+    "bad_placement": 2,
+    "queue_full": 1,
+    "bad_args": 1,
+    "not_owner": 1
+   }
+  }
+ },
+ "league-20261219-b-ab2-qwen-gemma": {
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 1168,
+   "mean_latency_ms": 1451.0,
+   "decisions": 1519,
+   "timeouts": 0,
+   "commands": 1886,
+   "rejected": 449,
+   "rejection_rate": 0.2381,
+   "reject_kinds": {
+    "cant_afford": 277,
+    "pop_cap": 90,
+    "bad_placement": 44,
+    "queue_full": 27,
+    "not_applied": 6,
+    "bad_args": 4,
+    "dead": 1
+   }
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 20002,
+   "mean_latency_ms": 20002.0,
+   "decisions": 141,
+   "timeouts": 6,
+   "commands": 0,
+   "rejected": 0,
+   "rejection_rate": null,
+   "reject_kinds": {}
+  }
+ },
+ "league-20261219-b-ab2-cap-hard": {
+  "scripted:hard": {
+   "median_latency_ms": 0.0,
+   "mean_latency_ms": 0,
+   "decisions": 2078,
+   "timeouts": 0,
+   "commands": 3254,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "profile:qwen35-rusher-cap2s": {
+   "median_latency_ms": 2002.0,
+   "mean_latency_ms": 2002.5,
+   "decisions": 1040,
+   "timeouts": 6,
+   "commands": 0,
+   "rejected": 0,
+   "rejection_rate": null,
+   "reject_kinds": {}
+  }
+ },
+ "league-20261219-b-ab2-cap-gemma": {
+  "profile:qwen35-rusher-cap2s": {
+   "median_latency_ms": 2002.0,
+   "mean_latency_ms": 2002.2,
+   "decisions": 1428,
+   "timeouts": 6,
+   "commands": 0,
+   "rejected": 0,
+   "rejection_rate": null,
+   "reject_kinds": {}
+  },
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 1240.5,
+   "mean_latency_ms": 1701.4,
+   "decisions": 1402,
+   "timeouts": 0,
+   "commands": 1724,
+   "rejected": 361,
+   "rejection_rate": 0.2094,
+   "reject_kinds": {
+    "cant_afford": 218,
+    "queue_full": 22,
+    "pop_cap": 67,
+    "bad_args": 6,
+    "bad_placement": 36,
+    "not_applied": 5,
+    "not_visible": 1,
+    "dead": 1,
+    "not_owner": 5
+   }
+  }
+ },
+ "league-20261219-b-ab1-qwen-hard": {
+  "scripted:hard": {
+   "median_latency_ms": 0.0,
+   "mean_latency_ms": 0,
+   "decisions": 4404,
+   "timeouts": 0,
+   "commands": 5480,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 9156.5,
+   "mean_latency_ms": 11348.0,
+   "decisions": 216,
+   "timeouts": 3,
+   "commands": 213,
+   "rejected": 16,
+   "rejection_rate": 0.0751,
+   "reject_kinds": {
+    "not_applied": 3,
+    "bad_args": 1,
+    "no_such_entity": 1,
+    "queue_full": 6,
+    "requires_building": 5
+   }
+  }
+ },
+ "league-20261219-b-ab1-qwen-gemma": {
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 2240.5,
+   "mean_latency_ms": 2746.5,
+   "decisions": 650,
+   "timeouts": 0,
+   "commands": 867,
+   "rejected": 185,
+   "rejection_rate": 0.2134,
+   "reject_kinds": {
+    "requires_building": 16,
+    "cant_afford": 110,
+    "pop_cap": 43,
+    "not_applied": 7,
+    "dead": 2,
+    "bad_args": 3,
+    "not_visible": 1,
+    "queue_full": 3
+   }
+  },
+  "profile:qwen35-rusher": {
+   "median_latency_ms": 20000,
+   "mean_latency_ms": 13994.3,
+   "decisions": 145,
+   "timeouts": 2,
+   "commands": 86,
+   "rejected": 18,
+   "rejection_rate": 0.2093,
+   "reject_kinds": {
+    "bad_args": 4,
+    "not_applied": 3,
+    "dead": 5,
+    "queue_full": 6
+   }
+  }
+ },
+ "league-20261219-b-ab1-cap-hard": {
+  "scripted:hard": {
+   "median_latency_ms": 0,
+   "mean_latency_ms": 0,
+   "decisions": 3577,
+   "timeouts": 0,
+   "commands": 4382,
+   "rejected": 0,
+   "rejection_rate": 0.0,
+   "reject_kinds": {}
+  },
+  "profile:qwen35-rusher-cap2s": {
+   "median_latency_ms": 2002.0,
+   "mean_latency_ms": 2002.2,
+   "decisions": 940,
+   "timeouts": 6,
+   "commands": 0,
+   "rejected": 0,
+   "rejection_rate": null,
+   "reject_kinds": {}
+  }
+ },
+ "league-20261219-b-ab1-cap-gemma": {
+  "profile:qwen35-rusher-cap2s": {
+   "median_latency_ms": 2002.0,
+   "mean_latency_ms": 2002.2,
+   "decisions": 914,
+   "timeouts": 6,
+   "commands": 0,
+   "rejected": 0,
+   "rejection_rate": null,
+   "reject_kinds": {}
+  },
+  "profile:gemma-sft-balanced": {
+   "median_latency_ms": 5722.0,
+   "mean_latency_ms": 4226.8,
+   "decisions": 436,
+   "timeouts": 0,
+   "commands": 609,
+   "rejected": 159,
+   "rejection_rate": 0.2611,
+   "reject_kinds": {
+    "cant_afford": 89,
+    "queue_full": 33,
+    "not_applied": 9,
+    "requires_building": 4,
+    "no_such_entity": 3,
+    "bad_args": 1,
+    "pop_cap": 19,
+    "dead": 1
+   }
+  }
+ }
+}
