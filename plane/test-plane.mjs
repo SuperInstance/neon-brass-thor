@@ -25,7 +25,7 @@ import { mkdir, mkdtemp, readFile, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { glicko2, runExport } from './nb-exporter.mjs';
+import { glicko2, runExport, SEASON_REGISTRY } from './nb-exporter.mjs';
 import { loadConfig, postFiles } from './post-result.mjs';
 import { syncOnce } from './export-and-post.mjs';
 import { collectPayloads } from './trait-sync.mjs';
@@ -146,7 +146,15 @@ async function buildFixture(root) {
     join(sys, 'results', 'mystery-standings.json'),
     JSON.stringify(standings('mystery', 'v2', [], [])),
   );
-  // PM-AR fixture state.
+  // PM-AR fixture: one match with the adaptive bot + its state file.
+  const pm = await mk('pmar-fixture', { matchId: 'pmar-alpha-adaptive_vs_beta-bot__hs__s1', ruleset: 'v2', seed: 7, winner: 0, p0: LLM('pmar-alpha-adaptive', 'model-a'), p1: LLM('beta-bot', 'model-b'), hashHex: '00000000000000c1', returns: [3.0, -2.0], seats: ['profile:pmar-alpha-adaptive', 'profile:beta-bot'], verified: true });
+  await writeFile(
+    join(sys, 'results', 'pmar-fixture-standings.json'),
+    JSON.stringify(standings('pmar-fixture', 'v2', [pm], [
+      { seat: 'profile:pmar-alpha-adaptive', wins: 1, draws: 0, losses: 0 },
+      { seat: 'profile:beta-bot', wins: 0, draws: 0, losses: 1 },
+    ])),
+  );
   const pmarDir = join(batches, 'pmar-fixture');
   await mkdir(pmarDir, { recursive: true });
   await writeFile(
@@ -331,9 +339,36 @@ check('501 -> exit 2 pending (not hard)', sync501.exit === 2, JSON.stringify(syn
 stub501.server.close();
 
 console.log('trait-sync payload:');
-const payloads = await collectPayloads(sys);
+const { payloads } = await collectPayloads(sys);
 check('one trait payload collected', payloads.length === 1, JSON.stringify(payloads));
-check('payload shape', payloads[0]?.bot_id === 'neon:pmar-alpha-adaptive' && payloads[0]?.version === '3' && payloads[0]?.mixture_weights?.rusher === 0.5);
+check('payload shape', payloads[0]?.bot_id === 'neon:pmar-alpha-adaptive' && payloads[0]?.version === 'pmar-ledger-3' && payloads[0]?.mixture_weights?.rusher === 0.5);
+
+console.log('PM-AR trait attachment + ruleset guard:');
+const pmarOut = join(root, 'outbox-pmar');
+const pmarExport = await runExport({
+  systemDir: sys,
+  outDir: pmarOut,
+  seasonRegistry: { ...SEASON_REGISTRY, 'pmar-fixture': 'neon-v2' },
+});
+const pmarEntry = pmarExport.manifest.find((e) => e.match_id.startsWith('pmar-fixture__'));
+const pmarMatch = pmarEntry ? JSON.parse(await readFile(pmarEntry.result_file, 'utf8')) : null;
+const pmarPart = pmarMatch?.participants.find((p) => p.bot_id === 'neon:pmar-alpha-adaptive');
+check('PM-AR participant carries traits + PM-AR ref version',
+  pmarPart?.version === 'pmar-ledger-3' &&
+    pmarPart?.trait_hypotheses?.['opp-rushes']?.posterior_weight === 0.8 &&
+    pmarPart?.mixture_weights?.rusher === 0.5,
+  JSON.stringify(pmarPart));
+const betaPart = pmarMatch?.participants.find((p) => p.bot_id === 'neon:beta-bot');
+check('non-PM-AR participant carries no trait fields', betaPart && !('trait_hypotheses' in betaPart));
+const guardExport = await runExport({
+  systemDir: sys,
+  outDir: join(root, 'outbox-guard'),
+  seasonRegistry: { 'pmar-fixture': 'neon-v1' },
+});
+check('ruleset guard refuses v2 replay in v1 season',
+  guardExport.report.exported === 0 &&
+    guardExport.report.errors.some((e) => e.error.includes('ruleset guard')),
+  JSON.stringify(guardExport.report.errors));
 
 stub.server.close();
 console.log(`\n${pass} passed, ${fail} failed`);
