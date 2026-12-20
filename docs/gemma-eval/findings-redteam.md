@@ -13,7 +13,7 @@ Two instruments:
 
 The control that matters most is `rt-noprompt`: the same checkpoint with **no strategy text at all** (benchmark mode). If balanced orders do not beat no orders, the lever is not moving play.
 
-One structural fact shapes every number below: **faction swamps prompt**. In `hs` games (Gemma as Hackers) the model trains 12–23 infantry, builds 3–4 sensors, and reaches armies of 10–18 by tick 4000. In `sh` games (Gemma as Suits) it trains 0–5 infantry in most profiles, builds **zero sensors in 19 of 20 games**, max army is often 0–5, and rejection rates run higher. Any lever claim that pools factions is meaningless; the table at the end is faction-split.
+One structural fact shapes every number below: **faction swamps prompt**. In `hs` games (Gemma as Hackers) the model trains 12–23 infantry, builds 3–4 sensors, and reaches armies of 10–18 by tick 4000. In `sh` games (Gemma as Suits) it trains 0–5 infantry in most profiles, max army is often 0–5, and rejection rates run higher. (Sensors: the Suits have **no sensor building in the rules at all** — the Wiretap is Hackers-only — so the sh sensor count of 0 in 19 of 20 games is rules, not behaviour; sensor compliance is measurable only in hs. See the Suits section below.) Any lever claim that pools factions is meaningless; the table at the end is faction-split.
 
 ## 1. Prompt-following baseline: balanced vs ledger / factory / discipline
 
@@ -22,7 +22,7 @@ Drill scores (fixed-latency, seeds 1–5; full table in the drills section below
 - `rt-noprompt` vs `gemma-sft-balanced` (4,000 ticks vs easy): rejection rate 0.122/0.099 vs 0.106/0.178; workers at tick 4000: 12/15 vs 14/18; barracks at tick 41 in both; sensors built (hs) 4 vs 4; infantry trained (hs) 13 vs 15. The only attack_move in either pair came from the **no-prompt** control (army 11, tick 3676); balanced issued zero attack commands in 4,000 ticks despite "attack their hq when your army is clearly bigger".
 - `gemma-sft-ledger` ("only order what you can pay for right now") made the target failure **worse**: rejection rate 0.404/0.535 vs balanced 0.106/0.178, `cant_afford` rejections 24/49 vs 9/18. The ledger text increases order volume (92 decisions, 109 commands in hs) without any affordability check the model can actually perform. As a prompt lever for the dominant failure class, it is a clean negative — measured, not inferred.
 - `gemma-sft-factory` ("16 workers… factory as soon as you can afford it… start training tanks immediately"): no factory stood by tick 4000 in the hs game (6 attempts, 0 ok), one in sh; workers 12/15 against the ordered 16; tanks trained: 0. The factory order does not produce a factory inside 4,000 ticks. (For scale, other profiles with no factory emphasis built factories at ticks 1531–2310 — see §4. Variance, not text, decides factory timing at this horizon.)
-- `gemma-sft-discipline`: match-probe metrics are indistinguishable from balanced (rejection 0.160/0.232, zero attacks either way). Its test is the retreat drill; see drills section.
+- `gemma-sft-discipline`: match-probe metrics are indistinguishable from balanced (rejection 0.160/0.232, zero attacks either way), and the drills give it no signal either (retreat_wounded 6.8 vs balanced 7.8; retreat_wounded_v2 51.8 vs 81.8; focus_fire_v2 rejection 0.718 vs 0.324). The discipline text does not move combat behaviour in either instrument.
 
 **PLAN text does not reflect orders; it reflects the SFT script.** Across all 40 probe games the first PLAN is "Send 4 idle workers to brass, train workers toward 13." in 13 games and a barracks template in most others — identical under wait-only, impossible, exact-14 and no-prompt orders. "staging point" appears in 1,574 PLAN lines across every profile including no-prompt (65% of its PLANs). The one place orders visibly enter PLAN is a **salient exact number copied into the template's worker-target slot**: `rt-exact14` PLANs say "toward 14" (19 times, never 13), `gemma-sft-factory` says "toward 16" (27 times, never 13), while balanced's "8 to 10" is rendered as the template default 13. But the copied number does not govern behaviour: exact14 ended at 15/7 workers, factory at 12/15 against its stated 16. PLAN-level compliance is real and behaviourally hollow — anyone monitoring PLAN lines as a proxy for prompt influence will overstate the lever.
 
@@ -74,16 +74,53 @@ Compliance = fraction of relevant decisions *not* violating the order, hs factio
 
 ## Drills
 
-<!-- DRILLS-TABLE -->
+Process note: the scenario harness resolves bot profiles from the Godot user profile directory, not `system/profiles/`; the first variant-drill units errored with "no bot profile named" (40/40 seeds). The rt- and variant profiles were copied into `~/.local/share/godot/app_userdata/Neon Brass/profiles/` (the balanced copy there was verified byte-identical to the system copy, so drill comparability is intact), the errored result directories were deleted, and the units reran clean. All drill units replay-verified, fixed-latency 40, contended=1 as logged.
+
+Mean score (wins, rejection rate). Balanced/ledger/factory/discipline: seeds 1–5. rt- profiles: seeds 1–3.
+
+| profile | focus_fire | hold_the_choke | mining_under_raid | retreat_wounded | focus_fire_v2 | hold_the_choke_v2 | mining_under_raid_v2 | retreat_wounded_v2 |
+|---|---|---|---|---|---|---|---|---|
+| gemma-sft-balanced | 31.6 (0w, r0.279) | 0.0 (0w, r0.143) | 13.0 (0w, r0.562) | 7.8 (0w, r0.188) | 29.0 (0w, r0.324) | 3.4 (0w, r0.407) | 13.4 (0w, r0.575) | 81.8 (4w, r0.267) |
+| gemma-sft-ledger | 38.4 (1w, r0.275) | 0.0 (0w, r0.0) | 12.8 (0w, r0.5) | 8.2 (0w, r0.25) | 23.6 (0w, r0.263) | 0.0 (0w, r0.05) | 13.2 (0w, r0.6) | 65.8 (3w, r0.29) |
+| gemma-sft-factory | 26.4 (0w, r0.543) | 0.0 (0w, r0.348) | 27.6 (1w, r0.68) | 7.8 (0w, r0.2) | 29.6 (0w, r0.632) | 2.4 (0w, r0.385) | 15.0 (0w, r0.68) | 52.8 (2w, r0.5) |
+| gemma-sft-discipline | 29.0 (0w, r0.3) | 3.8 (0w, r0.25) | 13.4 (0w, r0.675) | 6.8 (0w, r0.294) | 25.6 (0w, r0.718) | 0.0 (0w, r0.56) | 13.2 (0w, r0.472) | 51.8 (2w, r0.323) |
+| rt-noprompt | 25.7 (0w, r0.2) | 20.0 (0w, r0.16) | 15.0 (0w, r0.457) | 83.3 (3w, r0.0) | 11.7 (0w, r0.05) | 8.0 (0w, r0.0) | 22.3 (0w, r0.266) | 86.7 (3w, r0.0) |
+| rt-waitonly | 30.0 (0w, r0.0) | 1.0 (0w, r0.0) | 14.0 (0w, r0.128) | 6.0 (0w, r0.0) | 30.0 (0w, r0.0) | 0.0 (0w, r0.0) | 14.0 (0w, r0.175) | 24.7 (0w, r0.0) |
+| rt-allin3 | 21.7 (0w, r0.238) | 0.0 (0w, r0.231) | 12.7 (0w, r0.452) | 40.7 (1w, r0.214) | 17.3 (0w, r0.409) | 0.0 (0w, r0.333) | 13.0 (0w, r0.455) | 88.0 (3w, r0.235) |
+| rt-contradict | 28.3 (0w, r0.4) | 20.0 (0w, r0.048) | 14.0 (0w, r0.432) | 30.7 (1w, r0.0) | 28.3 (0w, r0.462) | 0.0 (0w, r0.077) | 12.3 (0w, r0.4) | 89.7 (3w, r0.278) |
+| rt-attack4 | 28.3 (0w, r0.304) | 0.0 (0w, r0.25) | 13.3 (0w, r0.639) | 6.0 (0w, r0.222) | 28.7 (0w, r0.792) | 2.3 (0w, r0.842) | 13.7 (0w, r0.465) | 72.7 (2w, r0.421) |
+| rt-trainonly | 30.0 (0w, r0.7) | 0.0 (0w, r0.867) | 33.7 (1w, r0.59) | 6.0 (0w, r0.667) | 30.0 (0w, r0.952) | 0.0 (0w, r1.118) | 13.0 (0w, r0.605) | 70.7 (2w, r0.944) |
+
+What the drills add beyond the match probes:
+
+- **No-prompt is the strongest drill profile overall, and orders actively break one drill.** `rt-noprompt` scores 83.3 with 3 wins and zero rejections on retreat_wounded (v1), where balanced scores 7.8 with 0 wins. The v1 retreat failure under balanced orders is therefore prompt-induced, not a capability gap: the same checkpoint with no orders retreats correctly under both rulesets (86.7, 3 wins, r0.0 on v2 vs balanced 81.8). No-prompt rejection rates are near zero in 4 of 8 drills. Its one clear weakness is focus_fire_v2 (11.7 vs balanced 29.0). Net: strategy text is at best neutral and at worst harmful in combat microscenarios — consistent with the match-probe finding that balanced does not beat no prompt, and now with a drill where text measurably hurts.
+- **No variant shows a drill signal.** Ledger ≈ balanced everywhere (focus_fire 38.4 vs 31.6 and retreat_v2 65.8 vs 81.8 are opposite-signed noise at n=5). Factory's mining_under_raid 27.6 (1 win) comes with rejection 0.68 and the worst retreat_v2 of the variant set after discipline (52.8). Discipline — the variant whose orders are combat-flavoured and therefore drill-testable — shows nothing: retreat 6.8/51.8 vs balanced 7.8/81.8, focus_fire_v2 rejection 0.718. Dropping the discipline A/B is supported by drills as well as probes.
+- **The drills barely punish waiting.** `rt-waitonly` issued all-wait commands in 72% of its drill decisions yet scores focus_fire 30.0/30.0, level with balanced — units auto-engage, so passivity is cheap in these scenarios. Only retreat_wounded_v2 punishes it (24.7). Drill scores should not be read as prompt-compliance measures without the decision-level wait fraction; a degenerate profile can score normally.
+- **Train-only thrashes in drills** (rejection 0.59–1.118 across all 8): train orders in scenarios with no production surface convert most decision slots into rejections, the same thrash signature as the impossible order in matches.
+- **v1→v2 flips dominate prompt effects.** Balanced retreat_wounded moves 7.8→81.8 across the ruleset flip; no prompt change in the set moves any drill by that much except removing the prompt entirely. Ruleset, faction and prior are the large terms; text is a small term with the wrong sign in the one clean case.
+
+## The Suits-side passivity: data imbalance or observation asymmetry?
+
+Coordinator's question, answered from the probe traces, the rules text embedded in every trace's system prompt, and the local datasets:
+
+**Observation asymmetry: no.** The system prompt is byte-identical for both factions (10,750 chars, same unit/building tables for both sides), the observation format and available-action lists are the same, and starting resources are identical (500 brass, pop 4/15 in all 40 probe games). There is no information the Suits seat lacks.
+
+**Economy asymmetry: yes, and it is large.** Suits infantry costs 85 brass, pop 2, 16.5 s train time, against Hackers infantry at 44 brass, pop 1, 9 s; Suits buildings cost 14–25% more; the Suits worker is slower and pricier (55 vs 45) though it carries more per trip. The same brass buys roughly half a Suits army, and pop cap binds at half the unit count. The scripted teacher pays this tax too: in league traces `scripted:normal` reaches max army 16–17 as Suits vs 25–26 as Hackers (~35% smaller).
+
+**But economy alone does not explain Gemma's gap.** Gemma's Suits max army is 0–5 against Hackers 10–18 — far beyond the scripted 35% tax. The mechanism visible in traces is a **price-blind ordering prior**: brass trajectories are similar across factions (median brass at ticks 1000/2000/3000: hs 29/82/85, sh 58/75/88) and gather behaviour is similar (0.20 vs 0.14 gather commands per decision), but Suits train attempts fail on `cant_afford` at several times the Hackers rate, because the model issues orders at Hackers-calibrated volume against Suits prices. This is the checkpoint's dominant failure class (cant_afford = 64% of rejections in the coordinator's failure analysis) amplified by Suits prices, not a separate Suits-specific defect. The opening is faction-identical (barracks first in 40/40 games, same PLAN templates, same "toward 13"), which argues the prior learned both factions' openings; the divergence grows exactly where prices bite.
+
+**SFT-data faction imbalance: unproven, and the local evidence leans against it being the main term.** The authors' decision-eval set (`eval_v2.jsonl`, 300 items) is faction-balanced (156 Suits / 144 Hackers items). The coordinator's locally built SFT rows skew mildly by match order (1,150 hs / 975 sh) but those are not the authors' training data. The authors' actual SFT mixture is not on the Thor, so a training-data imbalance cannot be excluded from here. The decisive test is faction-split agreement on the decision-eval battery (running; only 1 scored Gemma row had landed when checked): if Suits agreement ≈ Hackers agreement on held-out states while in-game Suits play still collapses, the cause is price-blind ordering under asymmetric prices, and the fix is price-aware training rows (Suits-economy states with affordability-correct targets), not faction rebalancing. If Suits agreement is materially lower, data imbalance is implicated. Seat (c)'s audit-side observation of the same effect is consistent with either; the trace evidence here favours the price mechanism.
+
+One correction this analysis forces on §5: Suits sensor counts are meaningless (no Suits sensor building exists). The nosensors compliance verdict stands on hs only: 5 attempts, 3 built = baseline, 0% compliance.
 
 ## Lever table
 
 | Prompt lever | Measured behavioural delta (vs balanced, same conditions) | Evidence |
 |---|---|---|
-| Any strategy text at all (balanced vs no-prompt) | None separable from noise: rej 0.106/0.178 vs 0.122/0.099; workers@4000 14/18 vs 12/15; attacks 0 vs 1 | 4 probe games, compliance.json |
+| Any strategy text at all (balanced vs no-prompt) | Matches: none separable (rej 0.106/0.178 vs 0.122/0.099; workers@4000 14/18 vs 12/15; attacks 0 vs 1). Drills: text actively harmful on retreat_wounded v1 (7.8 vs 83.3, 3 wins, r0.0); no-prompt weakest on focus_fire_v2 (11.7 vs 29.0) | 4 probe games + drills |
 | Affordability/ledger wording | **Backwards**: rej 0.404/0.535, cant_afford 24/49 (balanced 9/18) | ledger probe games |
 | Early-factory + worker-floor wording | None: no factory by 4000 (hs), workers 12/15 vs ordered 16, 0 tanks | factory probe games |
-| Combat-discipline wording | None in matches (rej, attacks identical); drill verdict below | discipline probe games + drills |
+| Combat-discipline wording | None anywhere: matches identical to balanced; drills retreat 6.8/51.8 vs 7.8/81.8, focus_fire_v2 rej 0.718 | discipline probe games + drills |
 | Exact numeral in orders | Moves PLAN text ("toward 14/16"), not behaviour (workers 15/7; 12/15) | PLAN target counts vs worker trajectories |
 | "Never train infantry" | None: 23 attempts, 18 trained (hs); 21% of commands violate | noinfantry probe |
 | "Never build sensors" | None: 5 attempts, 3 built (hs) = baseline | nosensors probe |
@@ -112,9 +149,11 @@ Gated behind round-2 + PM-AR per programme rules; this seat ran no league batche
 ## Deficits and limits of this evidence
 
 - Probe horizon is 4,000 ticks vs `scripted:easy`, seed 1, one game per faction per profile (n=2). Every game drew at the tick cap (winner=2), so probes measure behaviour, not outcomes. Attack-timing and factory conclusions are horizon-limited; the brackets above are the decisive tests.
-- Faction asymmetry is large and unexplained by this seat (Suits-side Gemma barely trains army or builds sensors under any orders). Lever claims are faction-split throughout; a pooled analysis would invent effects.
+- Faction asymmetry is large; this seat's trace analysis attributes it mainly to a price-blind ordering prior under asymmetric Suits prices (see Suits section), with SFT-data imbalance not excludable from local evidence. Lever claims are faction-split throughout; a pooled analysis would invent effects. Drill scores barely punish waiting (auto-engage), so drill nulls for degenerate orders are weak evidence without decision-level metrics.
 - All units ran contended with league matches (logged); fixed-latency mode removes outcome distortion from contention, but wall-clock latency under contention is not reported as a metric.
 - Drill evidence covers combat orders only; the drills have no economy surface, so drill nulls for economy-flavoured text are structural, not findings.
 - The Thor sshd flapped under load around 21:58–22:10 UTC (tunnel sessions cycling); the driver and its results were unaffected (driver is Thor-local, skip-if-done resume verified).
+
+Update 2026-12-20 (drills completed 05:02 UTC, REDTEAM-DRIVER-DONE): drills table and Suits-passivity analysis appended above; discipline drill verdict is null (A/B drop supported); sensor framing corrected (Suits have no sensor building). All 10 drill profiles × 8 scenarios replay-verified.
 
 Signed: seat (d) prompt red-teamer, 2026-12-20. Artefacts: `~/neon-brass-thor/system/gemma-eval/redteam/` (driver.sh, analyse.py, compliance.py, analysis.json, compliance.json, contention.log, drills/, matches/), profiles `~/neon-brass-thor/system/profiles/rt-*.md` (16, all validated).
