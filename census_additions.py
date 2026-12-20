@@ -407,6 +407,82 @@ def stop_llamaserver(seat, gguf, port):
 
 CHUNK_N, CHUNK_SIZE = 6, 10
 
+def tool_list_text(tools):
+    """Replicate game tools.gd tool_list_text() from the eval schemas:
+    '- name(arg:type, arg?:type): desc' per tool."""
+    lines = []
+    for t in tools:
+        f = t.get("function", t)
+        params = f.get("parameters", {})
+        props = params.get("properties", {})
+        required = set(params.get("required", []))
+        parts = []
+        for name, spec in props.items():
+            if "enum" in spec:
+                ty = "|".join(str(v) for v in spec["enum"])
+            elif spec.get("type") == "array":
+                items = spec.get("items", {})
+                if "enum" in items:
+                    ty = "[%s]" % "|".join(str(v) for v in items["enum"])
+                else:
+                    ty = "[id]"
+            elif spec.get("type") == "integer":
+                ty = "int"
+            elif spec.get("type") == "number":
+                ty = "num"
+            elif spec.get("type") == "boolean":
+                ty = "bool"
+            else:
+                ty = "str"
+            parts.append("%s%s:%s" % (name, "" if name in required else "?", ty))
+        lines.append("- %s(%s): %s" % (f.get("name", "?"), ", ".join(parts),
+                                       f.get("description", "")))
+    return "\n".join(lines)
+
+TEXT_BLOCK_TMPL = ("\n\nTOOLS\n%s\n\nOUTPUT FORMAT: the PLAN line, then one block per "
+                   "command exactly like:\n<tool_call>{\"name\": \"gather\", \"arguments\": "
+                   "{\"units\": [21, 22], \"node\": 55}}</tool_call>\n"
+                   "Output nothing after the last </tool_call>.")
+
+def harvest_chunk_text(seat, model, chunk):
+    """Text-protocol probe chunk for Ollama models without native tool
+    support (e.g. gemma3): the eval OpenAI path returns HTTP 400 for
+    these. Replicates the game's text protocol (prompt.gd): TOOLS block
+    appended to the system prompt, native /api/chat without tools,
+    scored with the authors' score.py. Returns (rows, secs)."""
+    sys_path = str(EVALDIR)
+    if sys_path not in __import__("sys").path:
+        __import__("sys").path.insert(0, sys_path)
+    from score import load_tools, score_item, tools_by_name  # noqa: E402
+    tools = load_tools("v2")
+    spec = tools_by_name(tools)
+    block = TEXT_BLOCK_TMPL % tool_list_text(tools)
+    rows, secs = [], 0.0
+    for it in chunk:
+        msgs = []
+        for m in it["messages"]:
+            if m["role"] == "system":
+                msgs.append({"role": "system", "content": m["content"] + block})
+            else:
+                msgs.append(m)
+        body = json.dumps({"model": model, "messages": msgs, "stream": False,
+                           "options": {"temperature": 0.7, "num_predict": 1024,
+                                       "num_ctx": 8192}}).encode()
+        req = urllib.request.Request(f"{OLLAMA}/api/chat", data=body,
+                                     headers={"Content-Type": "application/json"})
+        t0 = time.time()
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                d = json.loads(r.read())
+            msg = d.get("message", {})
+            reply = {"content": msg.get("content", ""), "tool_calls": msg.get("tool_calls") or []}
+            secs += (d.get("total_duration") or 0) / 1e9 or (time.time() - t0)
+        except Exception as ex:
+            reply = {"content": "", "tool_calls": [], "error": str(ex)[:120]}
+            secs += time.time() - t0
+        rows.append(score_item(it, reply, spec))
+    return rows, round(secs, 1)
+
 def probe60(seat, model, e, base_url=OLLAMA):
     items = [json.loads(l) for l in ITEMS.read_text().splitlines() if l.strip()][:60]
     chunkdir = ACQ / f"probe-{seat}"
@@ -415,6 +491,18 @@ def probe60(seat, model, e, base_url=OLLAMA):
     e["match_live_at_probe_start"] = match_live()
     t_all = time.time()
     contended_chunks = 0
+    text_path = (e.get("backend") == "ollama" and base_url == OLLAMA
+                 and "tools" not in model_capabilities(model))
+    path_tag = "ollama-text" if text_path else "eval-openai"
+    if text_path:
+        e["probe_path"] = ("ollama native /api/chat text protocol (model lacks native "
+                           "tool support; eval OpenAI path returns HTTP 400); TOOLS block "
+                           "replicates game prompt.gd; scored with authors' score.py")
+        log(seat, "text-protocol probe path (no native tools capability)")
+    elif e.get("backend") == "ollama":
+        e["probe_path"] = "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)"
+    else:
+        e["probe_path"] = "eval.py OpenAI-compat path via llama-server --jinja"
     for ci in range(CHUNK_N):
         cf = chunkdir / f"chunk{ci}.jsonl"
         of = chunkdir / f"chunk{ci}-out.jsonl"
@@ -422,7 +510,10 @@ def probe60(seat, model, e, base_url=OLLAMA):
         if mf.exists() and of.exists():
             meta = json.loads(mf.read_text())
             crows = [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
-            if len(crows) == CHUNK_SIZE and meta.get("chunk_size") == CHUNK_SIZE:
+            err_rows = sum(1 for r in crows
+                           if isinstance(r.get("reply"), dict) and r["reply"].get("error"))
+            if (len(crows) == CHUNK_SIZE and meta.get("chunk_size") == CHUNK_SIZE
+                    and meta.get("path", "eval-openai") == path_tag and err_rows == 0):
                 rows += crows
                 if meta.get("secs") is not None:
                     chunk_lats.append(meta["secs"] * 1000 / CHUNK_SIZE)
@@ -438,6 +529,21 @@ def probe60(seat, model, e, base_url=OLLAMA):
             return False
         chunk = items[ci * CHUNK_SIZE:(ci + 1) * CHUNK_SIZE]
         cf.write_text("\n".join(json.dumps(x) for x in chunk) + "\n")
+        if text_path:
+            crows, secs = harvest_chunk_text(seat, model, chunk)
+            of.write_text("\n".join(json.dumps(r) for r in crows) + "\n")
+            exit_code = 0
+            contended = league_live()
+            if contended:
+                contended_chunks += 1
+            chunk_lats.append(secs * 1000 / CHUNK_SIZE)
+            if not contended:
+                clean_lats.append(secs * 1000 / CHUNK_SIZE)
+            mf.write_text(json.dumps({"secs": secs, "contended": contended, "exit": 0,
+                                      "chunk_size": CHUNK_SIZE, "path": path_tag}))
+            rows += crows
+            log(seat, "chunk", ci, "text-path secs", secs, "rows", len(rows), "contended", contended)
+            continue
         r = subprocess.run(["python3", "eval.py", "--backend", "openai", "--base-url", base_url,
                             "--model", model, "--items", str(cf), "--seeds", "0",
                             "--limit", str(CHUNK_SIZE), "--parallel", "1", "--out", str(of)],
@@ -456,13 +562,21 @@ def probe60(seat, model, e, base_url=OLLAMA):
             if not contended:
                 clean_lats.append(secs * 1000 / CHUNK_SIZE)
         mf.write_text(json.dumps({"secs": secs, "contended": contended, "exit": r.returncode,
-                                  "chunk_size": CHUNK_SIZE}))
+                                  "chunk_size": CHUNK_SIZE, "path": path_tag}))
         if of.exists():
             rows += [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
         log(seat, "chunk", ci, "exit", r.returncode, "secs", secs, "rows", len(rows), "contended", contended)
     e["probe_wall_s"] = round(time.time() - t_all, 1)
     e["match_live_at_probe_end"] = match_live()
     e["probe_contended_chunks"] = contended_chunks
+    err_rows = sum(1 for r in rows
+                   if isinstance(r.get("reply"), dict) and r["reply"].get("error"))
+    if rows and err_rows > len(rows) // 2:
+        e["probe_error"] = (f"{err_rows}/{len(rows)} probe rows are transport errors "
+                            f"(first: {next((r['reply']['error'] for r in rows if isinstance(r.get('reply'), dict) and r['reply'].get('error')), '?')}); "
+                            "probe invalid, retry next pass")
+        log(seat, "probe invalid:", e["probe_error"])
+        return False
     if rows:
         agg = aggregate(rows)
         agg["seed"] = 0
