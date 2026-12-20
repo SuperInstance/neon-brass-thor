@@ -22,32 +22,37 @@ A seat is *seatable* if its smoke shows
 real decisions with at least one accepted command. Footprint is
 Ollama `size_vram` when loaded; cold load is Ollama `load_duration`
 after unload. Downloads were serial, smallest first, digest/sha256
-verified before use. Running total: **13.55 GB of the 40 GB cap**.
+verified before use. Running total: **36.18 GB of the 40 GB cap**.
 
 | Seat | Model | Size GB | Digest/sha256 | Footprint GiB | Cold load s | Probe60 agree/valid/parse/plan | Probe lat med/p90 ms | Smoke rej % | Valid-dec % | Seatable? | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | wide-xlam3b | xlam-2-3b-fc-r | 1.93 | bd1a0480eadf | 3.06 | 432.29 | — | — | — | — | pending | — |
-| wide-hammer3b | hammer2.1-3b | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-smollm3 | smollm3 | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-phi4mini | phi4-mini | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-qwen3-4b | qwen3:4b | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-gemma-v2d | neon-brass-gemma-v2d | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-gemma-v2f | neon-brass-gemma-v2f | 3.35 | 3806607465d6 | — | — | pending | — | — | — | pending | census pending |
+| wide-hammer3b | hammer2.1-3b | 1.93 | 297fb88cf656 | — | — | pending | — | — | — | pending | census pending |
+| wide-smollm3 | smollm3 | 1.92 | 8334b850b7bd | 3.32 | 87.65 | 0.000/0.000/0.000/0.283 | 38675/84340 | — | 0.0 | **No** | not seatable — see evidence |
+| wide-phi4mini | phi4-mini | 2.49 | 78fad5d182a7 | — | — | pending | — | — | — | pending | census pending |
+| wide-qwen3-4b | qwen3:4b | 2.50 | 359d7dd4bcda | — | — | pending | — | — | — | pending | census pending |
+| wide-gemma-v2d | neon-brass-gemma-v2d | 3.35 | 66da8ca6579c | — | — | pending | — | — | — | pending | census pending |
+| wide-gemma-v2f | neon-brass-gemma-v2f | 3.35 | 3806607465d6 | 1.71 | 5.98 | — | — | — | — | pending | — |
 | wide-gemma3-4b | gemma3:4b | 3.35 | 68ceab7e468a | — | — | pending | — | — | — | pending | census pending |
 | wide-llama31-8b | llama3.1:8b | 4.92 | 46e0c10c039e | — | — | pending | — | — | — | pending | census pending |
-| wide-qwen3-8b | qwen3:8b | — | — | — | — | pending | — | — | — | pending | census pending |
-| wide-deepseek-r1-8b | deepseek-r1:8b | — | — | — | — | pending | — | — | — | pending | census pending |
+| wide-qwen3-8b | qwen3:8b | 5.23 | 500a1f067a9f | — | — | pending | — | — | — | pending | census pending |
+| wide-deepseek-r1-8b | deepseek-r1:8b | 5.23 | 6995872bfe4c | — | — | pending | — | — | — | pending | census pending |
 
 ## Evidence and negatives
 
 - **wide-xlam3b** (xlam-2-3b-fc-r): 
   - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: —
 - **wide-hammer3b**: census pending.
-- **wide-smollm3**: census pending.
+- **wide-smollm3** (smollm3): smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts
+  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: 6 uncontended chunks
+  - probe empty-reply rate: 0.633
+  - think-off diagnostic (native /api/chat, 10 items): parse 0.0, valid 0.0, agreement 0.0
+  - empty-reply evidence: `{"content": "", "tool_calls": null}`
 - **wide-phi4mini**: census pending.
 - **wide-qwen3-4b**: census pending.
 - **wide-gemma-v2d**: census pending.
-- **wide-gemma-v2f**: census pending.
+- **wide-gemma-v2f** (neon-brass-gemma-v2f): 
+  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: —
 - **wide-gemma3-4b**: census pending.
 - **wide-llama31-8b**: census pending.
 - **wide-qwen3-8b**: census pending.
