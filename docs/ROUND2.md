@@ -138,6 +138,26 @@ Progress log (phase 1, v2 headline league):
   ones (timeout rate under the cap, decisions issued, game
   length), computed in the final analysis. Phase 3 (v1 league,
   15,000 ticks) started immediately after.
+- 2026-12-20 09:23 UTC: phase 3 (v1 long-budget league,
+  league-20261219-b-v1) complete, replay verify 60/60. Final
+  table: scripted:hard 20W-0D-0L, gemma-sft-balanced 15W-0D-5L,
+  scripted:easy 13W-0D-7L, qwen35-rusher 2W-6D-12L,
+  llama32-turtle 0W-6D-14L, nemotron30-balanced 0W-8D-12L.
+  Draws 10/60 = 16.7% (round 1 at 6,000 ticks: 46.9%) — the
+  long budget resolves most draws on v1 too, but the LLM-vs-LLM
+  tail persists: qwen–nemotron drew all four, llama–nemotron
+  drew all four. Gemma swept every LLM seat (4–0 ×3) and beat
+  easy 3–1, losing only to hard (0–4) and once to easy. Easy
+  swept qwen, llama and nemotron 4–0 each — the weakest scripted
+  bot beats every generalist LLM on v1 at 15,000 ticks. Qwen
+  recorded 11 decision timeouts and 206 errors across the
+  bracket (nemotron 9 timeouts / 83 errors, llama 3 / 2);
+  the error counts are examined in the final analysis.
+  Phase 4 (think-cap A/B on v1) started immediately after.
+- Publication: phase 1+2 results pushed 2026-12-20 01:35 UTC
+  (commit f79a39c); phase 3 results pushed the same morning.
+  Further pushes follow each remaining phase and the final
+  analysis.
 
 ## Deficits and notes
 

@@ -1,0 +1,1179 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:hard",
+   "played": 20,
+   "wins": 20,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 126776,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 2593,
+   "decisions": 11534,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 6339,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:gemma-sft-balanced",
+   "played": 20,
+   "wins": 15,
+   "losses": 5,
+   "draws": 0,
+   "ticks": 135352,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 4879,
+   "decisions": 4866,
+   "avg_latency_ms": 1176.1,
+   "avg_ticks": 6768,
+   "win_rate": 0.75
+  },
+  {
+   "seat": "scripted:easy",
+   "played": 20,
+   "wins": 13,
+   "losses": 7,
+   "draws": 0,
+   "ticks": 158254,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1066,
+   "decisions": 3869,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 7913,
+   "win_rate": 0.65
+  },
+  {
+   "seat": "profile:qwen35-rusher",
+   "played": 20,
+   "wins": 2,
+   "losses": 12,
+   "draws": 6,
+   "ticks": 191750,
+   "timeouts": 11,
+   "errors": 206,
+   "commands": 983,
+   "decisions": 880,
+   "avg_latency_ms": 12243.5,
+   "avg_ticks": 9588,
+   "win_rate": 0.1
+  },
+  {
+   "seat": "profile:llama32-turtle",
+   "played": 20,
+   "wins": 0,
+   "losses": 14,
+   "draws": 6,
+   "ticks": 200778,
+   "timeouts": 3,
+   "errors": 2,
+   "commands": 2359,
+   "decisions": 3185,
+   "avg_latency_ms": 1031.0,
+   "avg_ticks": 10039,
+   "win_rate": 0.0
+  },
+  {
+   "seat": "profile:nemotron30-balanced",
+   "played": 20,
+   "wins": 0,
+   "losses": 12,
+   "draws": 8,
+   "ticks": 206742,
+   "timeouts": 9,
+   "errors": 83,
+   "commands": 430,
+   "decisions": 1304,
+   "avg_latency_ms": 25388.7,
+   "avg_ticks": 10337,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "gemma-sft-balanced_vs_llama32-turtle__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 5154,
+   "status": "ok",
+   "final_hash_hex": "00000000cb8836c3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_llama32-turtle__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_llama32-turtle__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_llama32-turtle__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 5836,
+   "status": "ok",
+   "final_hash_hex": "00000000cbb57f49",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_llama32-turtle__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_llama32-turtle__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_llama32-turtle__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 6402,
+   "status": "ok",
+   "final_hash_hex": "000000001184039a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_llama32-turtle__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_llama32-turtle__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_llama32-turtle__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 6762,
+   "status": "ok",
+   "final_hash_hex": "000000002f21327f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_llama32-turtle__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_llama32-turtle__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_nemotron30-balanced__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 0,
+   "ticks": 7746,
+   "status": "ok",
+   "final_hash_hex": "00000000fb93e14a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_nemotron30-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_nemotron30-balanced__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_nemotron30-balanced__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 0,
+   "ticks": 7300,
+   "status": "ok",
+   "final_hash_hex": "00000000cb152d6f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_nemotron30-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_nemotron30-balanced__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_nemotron30-balanced__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 0,
+   "ticks": 7120,
+   "status": "ok",
+   "final_hash_hex": "0000000084e75935",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_nemotron30-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_nemotron30-balanced__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_nemotron30-balanced__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 0,
+   "ticks": 6039,
+   "status": "ok",
+   "final_hash_hex": "00000000b7b25b94",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_nemotron30-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_nemotron30-balanced__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:qwen35-rusher"
+   ],
+   "winner": 0,
+   "ticks": 5540,
+   "status": "ok",
+   "final_hash_hex": "000000006ea950d4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:qwen35-rusher"
+   ],
+   "winner": 0,
+   "ticks": 4366,
+   "status": "ok",
+   "final_hash_hex": "00000000359c9103",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:qwen35-rusher"
+   ],
+   "winner": 0,
+   "ticks": 5272,
+   "status": "ok",
+   "final_hash_hex": "00000000e30cad41",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "profile:qwen35-rusher"
+   ],
+   "winner": 0,
+   "ticks": 6555,
+   "status": "ok",
+   "final_hash_hex": "00000000f09a3e4e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 9604,
+   "status": "ok",
+   "final_hash_hex": "00000000b2de3b52",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:easy"
+   ],
+   "winner": 0,
+   "ticks": 7409,
+   "status": "ok",
+   "final_hash_hex": "00000000060672ca",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:easy"
+   ],
+   "winner": 0,
+   "ticks": 11075,
+   "status": "ok",
+   "final_hash_hex": "000000008e6ae3bc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:easy"
+   ],
+   "winner": 0,
+   "ticks": 10871,
+   "status": "ok",
+   "final_hash_hex": "000000002a0f70ec",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-hard__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5004,
+   "status": "ok",
+   "final_hash_hex": "00000000a4d037a8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5197,
+   "status": "ok",
+   "final_hash_hex": "00000000eb7c083a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-hard__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5800,
+   "status": "ok",
+   "final_hash_hex": "00000000415a5630",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 6300,
+   "status": "ok",
+   "final_hash_hex": "0000000080d3e405",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_nemotron30-balanced__hs__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "000000000d6bb3de",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_nemotron30-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_nemotron30-balanced__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_nemotron30-balanced__hs__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "0000000057fc9203",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_nemotron30-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_nemotron30-balanced__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_nemotron30-balanced__sh__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "000000008197d80e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_nemotron30-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_nemotron30-balanced__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_nemotron30-balanced__sh__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000d8e8bbe3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_nemotron30-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_nemotron30-balanced__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8069,
+   "status": "ok",
+   "final_hash_hex": "00000000a8fcdfb2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8036,
+   "status": "ok",
+   "final_hash_hex": "000000009efeaad0",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8208,
+   "status": "ok",
+   "final_hash_hex": "0000000047aac263",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8114,
+   "status": "ok",
+   "final_hash_hex": "00000000b61b4319",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-hard__hs__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 4896,
+   "status": "ok",
+   "final_hash_hex": "00000000a65f0de8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5726,
+   "status": "ok",
+   "final_hash_hex": "00000000887e27c8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-hard__sh__s1",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 10781,
+   "status": "ok",
+   "final_hash_hex": "00000000d479a3f6",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "llama32-turtle_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:llama32-turtle",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 10610,
+   "status": "ok",
+   "final_hash_hex": "0000000024220e50",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/llama32-turtle_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/llama32-turtle_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8600,
+   "status": "ok",
+   "final_hash_hex": "000000002a5072d8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8021,
+   "status": "ok",
+   "final_hash_hex": "0000000056abc8a1",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8220,
+   "status": "ok",
+   "final_hash_hex": "0000000044dc1a67",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8097,
+   "status": "ok",
+   "final_hash_hex": "00000000cb196848",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-hard__hs__s1",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5361,
+   "status": "ok",
+   "final_hash_hex": "00000000e5224e04",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5343,
+   "status": "ok",
+   "final_hash_hex": "00000000301abbf7",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-hard__sh__s1",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 7487,
+   "status": "ok",
+   "final_hash_hex": "00000000db8a1fc0",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:nemotron30-balanced",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 7408,
+   "status": "ok",
+   "final_hash_hex": "0000000084dfc24c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000a6c0f135",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 13612,
+   "status": "ok",
+   "final_hash_hex": "0000000023ed47f9",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 8572,
+   "status": "ok",
+   "final_hash_hex": "00000000fbe9a694",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000b64a5085",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000e17f4103",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000f80242bd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000b17a76c3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "0000000070e4d2b3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8026,
+   "status": "ok",
+   "final_hash_hex": "000000003c13777e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8018,
+   "status": "ok",
+   "final_hash_hex": "0000000045448c5a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8213,
+   "status": "ok",
+   "final_hash_hex": "0000000095a83566",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8193,
+   "status": "ok",
+   "final_hash_hex": "0000000056ea317f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5712,
+   "status": "ok",
+   "final_hash_hex": "0000000046403361",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5478,
+   "status": "ok",
+   "final_hash_hex": "000000004988c0e2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 6785,
+   "status": "ok",
+   "final_hash_hex": "000000009363b056",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 7408,
+   "status": "ok",
+   "final_hash_hex": "0000000052d3219f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5021,
+   "status": "ok",
+   "final_hash_hex": "0000000099164696",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s2",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 4937,
+   "status": "ok",
+   "final_hash_hex": "0000000089d02194",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5850,
+   "status": "ok",
+   "final_hash_hex": "0000000024b147e5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s2",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5672,
+   "status": "ok",
+   "final_hash_hex": "000000004048ede1",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 60,
+  "ok": 60,
+  "failed": 0,
+  "avg_match_ticks": 8497.1,
+  "avg_match_minutes": 7.08,
+  "avg_wall_ms": 481008.9,
+  "draws": 10,
+  "by_controller": {
+   "profile:gemma-sft-balanced": {
+    "matches": 20,
+    "wins": 15,
+    "losses": 5,
+    "draws": 0,
+    "decisions": 4866,
+    "timeouts": 0,
+    "avg_think_ms": 1080.4,
+    "avg_cost_ticks": 22.103,
+    "win_rate": 0.75
+   },
+   "profile:llama32-turtle": {
+    "matches": 20,
+    "wins": 0,
+    "losses": 14,
+    "draws": 6,
+    "decisions": 3185,
+    "timeouts": 3,
+    "avg_think_ms": 1020.36,
+    "avg_cost_ticks": 20.918,
+    "win_rate": 0.0
+   },
+   "profile:nemotron30-balanced": {
+    "matches": 20,
+    "wins": 0,
+    "losses": 12,
+    "draws": 8,
+    "decisions": 1304,
+    "timeouts": 9,
+    "avg_think_ms": 8055.91,
+    "avg_cost_ticks": 161.64,
+    "win_rate": 0.0
+   },
+   "profile:qwen35-rusher": {
+    "matches": 20,
+    "wins": 2,
+    "losses": 12,
+    "draws": 6,
+    "decisions": 880,
+    "timeouts": 11,
+    "avg_think_ms": 10964.58,
+    "avg_cost_ticks": 219.877,
+    "win_rate": 0.1
+   },
+   "scripted:easy": {
+    "matches": 20,
+    "wins": 13,
+    "losses": 7,
+    "draws": 0,
+    "decisions": 3869,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 0.65
+   },
+   "scripted:hard": {
+    "matches": 20,
+    "wins": 20,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 11534,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 60,
+    "wins": 24,
+    "losses": 26,
+    "draws": 10,
+    "win_rate": 0.4
+   },
+   "suits": {
+    "matches": 60,
+    "wins": 26,
+    "losses": 24,
+    "draws": 10,
+    "win_rate": 0.4333
+   }
+  },
+  "by_pairing": {
+   "gemma-sft-balanced_vs_llama32-turtle": {
+    "matches": 4,
+    "p0_wins": 4,
+    "p1_wins": 0,
+    "draws": 0,
+    "avg_ticks": 6038.5,
+    "p0_win_rate": 1.0
+   },
+   "gemma-sft-balanced_vs_nemotron30-balanced": {
+    "matches": 4,
+    "p0_wins": 4,
+    "p1_wins": 0,
+    "draws": 0,
+    "avg_ticks": 7051.2,
+    "p0_win_rate": 1.0
+   },
+   "gemma-sft-balanced_vs_qwen35-rusher": {
+    "matches": 4,
+    "p0_wins": 4,
+    "p1_wins": 0,
+    "draws": 0,
+    "avg_ticks": 5433.2,
+    "p0_win_rate": 1.0
+   },
+   "gemma-sft-balanced_vs_scripted-easy": {
+    "matches": 4,
+    "p0_wins": 3,
+    "p1_wins": 1,
+    "draws": 0,
+    "avg_ticks": 9739.8,
+    "p0_win_rate": 0.75
+   },
+   "gemma-sft-balanced_vs_scripted-hard": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 5575.2,
+    "p0_win_rate": 0.0
+   },
+   "llama32-turtle_vs_nemotron30-balanced": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 0,
+    "draws": 4,
+    "avg_ticks": 15000.0,
+    "p0_win_rate": 0.0
+   },
+   "llama32-turtle_vs_scripted-easy": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 8106.8,
+    "p0_win_rate": 0.0
+   },
+   "llama32-turtle_vs_scripted-hard": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 8003.2,
+    "p0_win_rate": 0.0
+   },
+   "nemotron30-balanced_vs_scripted-easy": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 8234.5,
+    "p0_win_rate": 0.0
+   },
+   "nemotron30-balanced_vs_scripted-hard": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 6399.8,
+    "p0_win_rate": 0.0
+   },
+   "qwen35-rusher_vs_llama32-turtle": {
+    "matches": 4,
+    "p0_wins": 2,
+    "p1_wins": 0,
+    "draws": 2,
+    "avg_ticks": 13046.0,
+    "p0_win_rate": 0.5
+   },
+   "qwen35-rusher_vs_nemotron30-balanced": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 0,
+    "draws": 4,
+    "avg_ticks": 15000.0,
+    "p0_win_rate": 0.0
+   },
+   "qwen35-rusher_vs_scripted-easy": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 8112.5,
+    "p0_win_rate": 0.0
+   },
+   "qwen35-rusher_vs_scripted-hard": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 6345.8,
+    "p0_win_rate": 0.0
+   },
+   "scripted-easy_vs_scripted-hard": {
+    "matches": 4,
+    "p0_wins": 0,
+    "p1_wins": 4,
+    "draws": 0,
+    "avg_ticks": 5370.0,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v1"
+  ],
+  "end_reasons": {
+   "elimination": 3,
+   "hq": 47,
+   "tick_cap": 10
+  },
+  "by_map": {
+   "district_one": {
+    "matches": 60,
+    "avg_minutes": 7.08
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1",
+ "verify": {
+  "checked": 60,
+  "passed": 60
+ },
+ "batch_id": "league-20261219-b-v1",
+ "league_exit": 0,
+ "seeds": 2,
+ "max_ticks": 15000,
+ "ruleset": "v1"
+}

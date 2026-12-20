@@ -1,0 +1,50 @@
+{
+ "map": "res://data/maps/district_one.json",
+ "max_ticks": 15000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "seed": 2,
+ "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s2",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "qwen3.5:9b",
+    "plan": true,
+    "profile": "qwen35-rusher",
+    "prompt": "rules",
+    "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 60000,
+    "mode": "strategy",
+    "model": "nemotron-3-nano:30b",
+    "plan": true,
+    "profile": "nemotron30-balanced",
+    "prompt": "rules",
+    "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+    "type": "llm"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__sh__s2.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s2.replay.json"
+}

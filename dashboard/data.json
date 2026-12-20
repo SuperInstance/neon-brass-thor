@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20 01:31 UTC",
+ "generated_at": "2026-12-20 09:26 UTC",
  "roster": [
   {
    "name": "gemma-cap1000",
@@ -260,9 +260,45 @@
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   },
   {
+   "name": "wide-deepseek-r1-8b",
+   "model": "ollama:deepseek-r1:8b",
+   "description": "Wide sweep seat: DeepSeek-R1 8B reasoning contrast on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-gemma-v2d",
+   "model": "ollama:neon-brass-gemma-v2d",
+   "description": "Wide sweep seat: authors' Gemma4 E2B SFT v2d (q4_0 GGUF via Ollama) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-gemma-v2f",
+   "model": "ollama:neon-brass-gemma-v2f",
+   "description": "Wide sweep seat: authors' Gemma4 E2B SFT v2f c360 (q4_0 GGUF via Ollama) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
    "name": "wide-gemma",
    "model": "ollama:neon-brass-gemma",
    "description": "Wide sweep seat: neon-brass-gemma on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-gemma3-4b",
+   "model": "ollama:gemma3:4b",
+   "description": "Wide sweep seat: Gemma3 4B base control on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-hammer3b",
+   "model": "openai_compat:hammer2.1-3b",
+   "description": "Wide sweep seat: Hammer2.1-3B function-calling specialist (Q4_K_M GGUF, llama-server --jinja :18082) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-llama31-8b",
+   "model": "ollama:llama3.1:8b",
+   "description": "Wide sweep seat: Llama 3.1 8B on the shared balanced strategy.",
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   },
   {
@@ -284,6 +320,24 @@
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   },
   {
+   "name": "wide-phi4mini",
+   "model": "ollama:phi4-mini",
+   "description": "Wide sweep seat: Phi-4-mini on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-qwen3-4b",
+   "model": "ollama:qwen3:4b",
+   "description": "Wide sweep seat: Qwen3 4B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-qwen3-8b",
+   "model": "ollama:qwen3:8b",
+   "description": "Wide sweep seat: Qwen3 8B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
    "name": "wide-qwen3-coder",
    "model": "ollama:qwen3-coder",
    "description": "Wide sweep seat: Qwen3-Coder (Ollama) on the shared balanced strategy.",
@@ -296,26 +350,38 @@
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   },
   {
+   "name": "wide-smollm3",
+   "model": "ollama:smollm3",
+   "description": "Wide sweep seat: SmolLM3 3B on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
    "name": "wide-vl30b",
    "model": "openai_compat:qwen3-vl-30b-a3b",
    "description": "Wide sweep seat: Qwen3-VL-30B-A3B (llama-server :8002) on the shared balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide-xlam3b",
+   "model": "openai_compat:xlam-2-3b-fc-r",
+   "description": "Wide sweep seat: xLAM-2-3B-fc-r function-calling specialist (Q4_K_M GGUF, llama-server --jinja :18081) on the shared balanced strategy.",
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   }
  ],
  "standings": [
   {
    "seat": "scripted:hard",
-   "played": 56,
-   "wins": 54,
+   "played": 76,
+   "wins": 74,
    "losses": 2,
    "draws": 0,
    "timeouts": 0,
    "errors": 0,
-   "commands": 11605,
-   "decisions": 23322,
+   "commands": 14198,
+   "decisions": 34856,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 7447,
-   "win_rate": 0.964
+   "avg_ticks": 7156,
+   "win_rate": 0.974
   },
   {
    "seat": "scripted:normal",
@@ -333,58 +399,72 @@
   },
   {
    "seat": "profile:gemma-sft-balanced",
-   "played": 49,
-   "wins": 32,
-   "losses": 14,
+   "played": 68,
+   "wins": 46,
+   "losses": 19,
    "draws": 3,
    "timeouts": 0,
    "errors": 0,
-   "commands": 12056,
-   "decisions": 13105,
-   "avg_latency_ms": 1412.1,
-   "avg_ticks": 8965,
-   "win_rate": 0.653
+   "commands": 16778,
+   "decisions": 17828,
+   "avg_latency_ms": 1339.0,
+   "avg_ticks": 8369,
+   "win_rate": 0.676
+  },
+  {
+   "seat": "scripted:easy",
+   "played": 34,
+   "wins": 13,
+   "losses": 9,
+   "draws": 12,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1372,
+   "decisions": 5057,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 6080,
+   "win_rate": 0.382
   },
   {
    "seat": "profile:qwen35-rusher",
-   "played": 57,
-   "wins": 5,
-   "losses": 35,
-   "draws": 17,
-   "timeouts": 7,
-   "errors": 154,
-   "commands": 6131,
-   "decisions": 3402,
-   "avg_latency_ms": 8228.9,
-   "avg_ticks": 8360,
-   "win_rate": 0.088
+   "played": 76,
+   "wins": 7,
+   "losses": 46,
+   "draws": 23,
+   "timeouts": 18,
+   "errors": 360,
+   "commands": 7058,
+   "decisions": 4243,
+   "avg_latency_ms": 9300.1,
+   "avg_ticks": 8720,
+   "win_rate": 0.092
   },
   {
    "seat": "profile:llama32-turtle",
-   "played": 44,
+   "played": 64,
    "wins": 0,
-   "losses": 26,
-   "draws": 18,
-   "timeouts": 0,
-   "errors": 0,
-   "commands": 6181,
-   "decisions": 9208,
-   "avg_latency_ms": 1134.7,
-   "avg_ticks": 8355,
+   "losses": 40,
+   "draws": 24,
+   "timeouts": 3,
+   "errors": 2,
+   "commands": 8540,
+   "decisions": 12393,
+   "avg_latency_ms": 1102.3,
+   "avg_ticks": 8881,
    "win_rate": 0.0
   },
   {
    "seat": "profile:nemotron30-balanced",
-   "played": 38,
+   "played": 58,
    "wins": 0,
-   "losses": 22,
-   "draws": 16,
-   "timeouts": 0,
-   "errors": 0,
-   "commands": 2657,
-   "decisions": 6748,
-   "avg_latency_ms": 2686.5,
-   "avg_ticks": 8935,
+   "losses": 34,
+   "draws": 24,
+   "timeouts": 9,
+   "errors": 83,
+   "commands": 3087,
+   "decisions": 8052,
+   "avg_latency_ms": 10514.8,
+   "avg_ticks": 9419,
    "win_rate": 0.0
   },
   {
@@ -416,6 +496,20 @@
    "win_rate": 0.0
   },
   {
+   "seat": "profile:wide-nemotron-lightning",
+   "played": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "timeouts": 2,
+   "errors": 0,
+   "commands": 0,
+   "decisions": 2,
+   "avg_latency_ms": 20000.0,
+   "avg_ticks": 400,
+   "win_rate": 0.0
+  },
+  {
    "seat": "profile:wide-vl30b",
    "played": 2,
    "wins": 0,
@@ -428,23 +522,37 @@
    "avg_latency_ms": 15467.5,
    "avg_ticks": 200,
    "win_rate": 0.0
-  },
-  {
-   "seat": "scripted:easy",
-   "played": 12,
-   "wins": 0,
-   "losses": 2,
-   "draws": 10,
-   "timeouts": 0,
-   "errors": 0,
-   "commands": 290,
-   "decisions": 1168,
-   "avg_latency_ms": 0.0,
-   "avg_ticks": 3973,
-   "win_rate": 0.0
   }
  ],
  "recent_matches": [
+  {
+   "match_id": "wide-nemotron-lightning_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide-nemotron-lightning",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 400,
+   "status": "ok",
+   "final_hash_hex": "00000000a622c409",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke400-wide-nemotron-lightning/wide-nemotron-lightning_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke400-wide-nemotron-lightning/replays/wide-nemotron-lightning_vs_scripted-easy__sh__s1.replay.json",
+   "verified": null
+  },
+  {
+   "match_id": "wide-nemotron-lightning_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide-nemotron-lightning",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 400,
+   "status": "ok",
+   "final_hash_hex": "00000000cadf4d15",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke400-wide-nemotron-lightning/wide-nemotron-lightning_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide0-smoke400-wide-nemotron-lightning/replays/wide-nemotron-lightning_vs_scripted-easy__hs__s1.replay.json",
+   "verified": null
+  },
   {
    "match_id": "wide-vl30b_vs_scripted-easy__sh__s1",
    "seats": [
@@ -670,31 +778,59 @@
    "verified": true
   },
   {
-   "match_id": "gemma-sft-balanced_vs_qwen35-rusher__hs__s1",
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s2",
    "seats": [
-    "profile:gemma-sft-balanced",
-    "profile:qwen35-rusher"
-   ],
-   "winner": 0,
-   "ticks": 5540,
-   "status": "ok",
-   "final_hash_hex": "000000006ea950d4",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_qwen35-rusher__hs__s1.replay.json",
-   "verified": null
-  },
-  {
-   "match_id": "qwen35-rusher_vs_scripted-hard__sh__s3",
-   "seats": [
-    "profile:qwen35-rusher",
+    "scripted:easy",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6180,
+   "ticks": 5672,
    "status": "ok",
-   "final_hash_hex": "000000009e6cc8d4",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s3.replay.json",
+   "final_hash_hex": "000000004048ede1",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__sh__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5850,
+   "status": "ok",
+   "final_hash_hex": "0000000024b147e5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s2",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 4937,
+   "status": "ok",
+   "final_hash_hex": "0000000089d02194",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-easy_vs_scripted-hard__hs__s1",
+   "seats": [
+    "scripted:easy",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 5021,
+   "status": "ok",
+   "final_hash_hex": "0000000099164696",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/scripted-easy_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/scripted-easy_vs_scripted-hard__hs__s1.replay.json",
    "verified": true
   },
   {
@@ -704,11 +840,11 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6226,
+   "ticks": 7408,
    "status": "ok",
-   "final_hash_hex": "00000000a4a94245",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s2.replay.json",
+   "final_hash_hex": "0000000052d3219f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__sh__s2.replay.json",
    "verified": true
   },
   {
@@ -718,25 +854,11 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6358,
+   "ticks": 6785,
    "status": "ok",
-   "final_hash_hex": "000000000c367d72",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher_vs_scripted-hard__hs__s3",
-   "seats": [
-    "profile:qwen35-rusher",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8099,
-   "status": "ok",
-   "final_hash_hex": "000000008da009a8",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s3.replay.json",
+   "final_hash_hex": "000000009363b056",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__sh__s1.replay.json",
    "verified": true
   },
   {
@@ -746,11 +868,11 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 8108,
+   "ticks": 5478,
    "status": "ok",
-   "final_hash_hex": "00000000aa6c4ef9",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s2.replay.json",
+   "final_hash_hex": "000000004988c0e2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__hs__s2.replay.json",
    "verified": true
   },
   {
@@ -760,249 +882,207 @@
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 8097,
+   "ticks": 5712,
    "status": "ok",
-   "final_hash_hex": "00000000b746d66a",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-hard/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
+   "final_hash_hex": "0000000046403361",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-hard__hs__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s3",
+   "match_id": "qwen35-rusher_vs_scripted-easy__sh__s2",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "scripted:easy"
    ],
    "winner": 1,
-   "ticks": 8375,
+   "ticks": 8193,
    "status": "ok",
-   "final_hash_hex": "00000000199021cc",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s3.replay.json",
+   "final_hash_hex": "0000000056ea317f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__sh__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s2",
+   "match_id": "qwen35-rusher_vs_scripted-easy__sh__s1",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "scripted:easy"
    ],
    "winner": 1,
-   "ticks": 12000,
+   "ticks": 8213,
    "status": "ok",
-   "final_hash_hex": "000000000a6afd0e",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s2.replay.json",
+   "final_hash_hex": "0000000095a83566",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__sh__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__sh__s1",
+   "match_id": "qwen35-rusher_vs_scripted-easy__hs__s2",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "scripted:easy"
    ],
    "winner": 1,
-   "ticks": 8270,
+   "ticks": 8018,
    "status": "ok",
-   "final_hash_hex": "0000000042ccb74f",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__sh__s1.replay.json",
+   "final_hash_hex": "0000000045448c5a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__hs__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s3",
+   "match_id": "qwen35-rusher_vs_scripted-easy__hs__s1",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "scripted:easy"
    ],
    "winner": 1,
-   "ticks": 7594,
+   "ticks": 8026,
    "status": "ok",
-   "final_hash_hex": "0000000017c4845c",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s3.replay.json",
+   "final_hash_hex": "000000003c13777e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_scripted-easy__hs__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s2",
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s2",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "profile:nemotron30-balanced"
    ],
-   "winner": 1,
-   "ticks": 9835,
+   "winner": 2,
+   "ticks": 15000,
    "status": "ok",
-   "final_hash_hex": "00000000fcba2c11",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s2.replay.json",
+   "final_hash_hex": "0000000070e4d2b3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher_vs_gemma-sft-balanced__hs__s1",
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__sh__s1",
    "seats": [
     "profile:qwen35-rusher",
-    "profile:gemma-sft-balanced"
+    "profile:nemotron30-balanced"
    ],
-   "winner": 1,
-   "ticks": 9856,
+   "winner": 2,
+   "ticks": 15000,
    "status": "ok",
-   "final_hash_hex": "000000006f1e3445",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-qwen-gemma/replays/qwen35-rusher_vs_gemma-sft-balanced__hs__s1.replay.json",
+   "final_hash_hex": "00000000b17a76c3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__sh__s1.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s3",
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__hs__s2",
    "seats": [
-    "profile:qwen35-rusher-cap2s",
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000f80242bd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_nemotron30-balanced__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:nemotron30-balanced"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000e17f4103",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_nemotron30-balanced__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_nemotron30-balanced__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000b64a5085",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__sh__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 8572,
+   "status": "ok",
+   "final_hash_hex": "00000000fbe9a694",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s2",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 0,
+   "ticks": 13612,
+   "status": "ok",
+   "final_hash_hex": "0000000023ed47f9",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "qwen35-rusher_vs_llama32-turtle__hs__s1",
+   "seats": [
+    "profile:qwen35-rusher",
+    "profile:llama32-turtle"
+   ],
+   "winner": 2,
+   "ticks": 15000,
+   "status": "ok",
+   "final_hash_hex": "00000000a6c0f135",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/qwen35-rusher_vs_llama32-turtle__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "nemotron30-balanced_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:nemotron30-balanced",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6208,
+   "ticks": 7408,
    "status": "ok",
-   "final_hash_hex": "000000009cd33ec8",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s3.replay.json",
+   "final_hash_hex": "0000000084dfc24c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__sh__s2.replay.json",
    "verified": true
   },
   {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s2",
+   "match_id": "nemotron30-balanced_vs_scripted-hard__sh__s1",
    "seats": [
-    "profile:qwen35-rusher-cap2s",
+    "profile:nemotron30-balanced",
     "scripted:hard"
    ],
    "winner": 1,
-   "ticks": 6208,
+   "ticks": 7487,
    "status": "ok",
-   "final_hash_hex": "0000000058c4ff88",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__sh__s1",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 6208,
-   "status": "ok",
-   "final_hash_hex": "0000000016b5a9a8",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s3",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8319,
-   "status": "ok",
-   "final_hash_hex": "000000001c435563",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s2",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8315,
-   "status": "ok",
-   "final_hash_hex": "000000002df29046",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_scripted-hard__hs__s1",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8320,
-   "status": "ok",
-   "final_hash_hex": "000000006f45a029",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/qwen35-rusher-cap2s_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-hard/replays/qwen35-rusher-cap2s_vs_scripted-hard__hs__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "profile:gemma-sft-balanced"
-   ],
-   "winner": 1,
-   "ticks": 9453,
-   "status": "ok",
-   "final_hash_hex": "0000000087c7d2c5",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "profile:gemma-sft-balanced"
-   ],
-   "winner": 1,
-   "ticks": 7109,
-   "status": "ok",
-   "final_hash_hex": "000000006744291e",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "profile:gemma-sft-balanced"
-   ],
-   "winner": 1,
-   "ticks": 9072,
-   "status": "ok",
-   "final_hash_hex": "00000000afbfa84f",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "profile:gemma-sft-balanced"
-   ],
-   "winner": 1,
-   "ticks": 12000,
-   "status": "ok",
-   "final_hash_hex": "00000000cef22687",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2",
-   "seats": [
-    "profile:qwen35-rusher-cap2s",
-    "profile:gemma-sft-balanced"
-   ],
-   "winner": 1,
-   "ticks": 12000,
-   "status": "ok",
-   "final_hash_hex": "00000000c6695a49",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-ab2-cap-gemma/replays/qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s2.replay.json",
+   "final_hash_hex": "00000000db8a1fc0",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/nemotron30-balanced_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/nemotron30-balanced_vs_scripted-hard__sh__s1.replay.json",
    "verified": true
   }
  ],
@@ -1176,8 +1256,8 @@
    }
   }
  },
- "batch_id": "league-20261219-a, league-20261219-b, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, playtest-20261219, pmar-ab-20261219, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b",
- "in_progress": true,
+ "batch_id": "league-20261219-a, league-20261219-b, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, playtest-20261219, pmar-ab-20261219, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-nemotron-lightning",
+ "in_progress": false,
  "rounds": [
   {
    "name": "Round 1 \u2014 v1, 6,000-tick league (2026-12-18/19)",
@@ -1463,39 +1543,99 @@
    ],
    "standings": [
     {
-     "seat": "profile:gemma-sft-balanced",
-     "played": 1,
-     "wins": 1,
+     "seat": "scripted:hard",
+     "played": 20,
+     "wins": 20,
      "losses": 0,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 157,
-     "decisions": 143,
-     "avg_latency_ms": 1661.3,
-     "avg_ticks": 5540,
+     "commands": 2593,
+     "decisions": 11534,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 6339,
      "win_rate": 1.0,
-     "median_latency_ms": 1501
+     "median_latency_ms": 0.0
     },
     {
-     "seat": "profile:qwen35-rusher",
-     "played": 1,
-     "wins": 0,
-     "losses": 1,
+     "seat": "profile:gemma-sft-balanced",
+     "played": 20,
+     "wins": 15,
+     "losses": 5,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 56,
-     "decisions": 39,
-     "avg_latency_ms": 7109.5,
-     "avg_ticks": 5540,
+     "commands": 4879,
+     "decisions": 4866,
+     "avg_latency_ms": 1176.1,
+     "avg_ticks": 6768,
+     "win_rate": 0.75,
+     "median_latency_ms": 848.5
+    },
+    {
+     "seat": "scripted:easy",
+     "played": 20,
+     "wins": 13,
+     "losses": 7,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 1066,
+     "decisions": 3869,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 7913,
+     "win_rate": 0.65,
+     "median_latency_ms": 0
+    },
+    {
+     "seat": "profile:qwen35-rusher",
+     "played": 20,
+     "wins": 2,
+     "losses": 12,
+     "draws": 6,
+     "timeouts": 11,
+     "errors": 206,
+     "commands": 983,
+     "decisions": 880,
+     "avg_latency_ms": 12243.5,
+     "avg_ticks": 9588,
+     "win_rate": 0.1,
+     "median_latency_ms": 9251.0
+    },
+    {
+     "seat": "profile:llama32-turtle",
+     "played": 20,
+     "wins": 0,
+     "losses": 14,
+     "draws": 6,
+     "timeouts": 3,
+     "errors": 2,
+     "commands": 2359,
+     "decisions": 3185,
+     "avg_latency_ms": 1031.0,
+     "avg_ticks": 10039,
      "win_rate": 0.0,
-     "median_latency_ms": 6221
+     "median_latency_ms": 642
+    },
+    {
+     "seat": "profile:nemotron30-balanced",
+     "played": 20,
+     "wins": 0,
+     "losses": 12,
+     "draws": 8,
+     "timeouts": 9,
+     "errors": 83,
+     "commands": 430,
+     "decisions": 1304,
+     "avg_latency_ms": 25388.7,
+     "avg_ticks": 10337,
+     "win_rate": 0.0,
+     "median_latency_ms": 2437.0
     }
    ],
-   "matches": 1,
-   "draws": 0,
-   "draw_rate": 0.0
+   "matches": 60,
+   "draws": 10,
+   "draw_rate": 0.167
   }
  ]
 }

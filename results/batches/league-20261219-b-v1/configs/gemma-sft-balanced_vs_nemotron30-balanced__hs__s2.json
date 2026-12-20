@@ -1,0 +1,50 @@
+{
+ "map": "res://data/maps/district_one.json",
+ "max_ticks": 15000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "seed": 2,
+ "match_id": "gemma-sft-balanced_vs_nemotron30-balanced__hs__s2",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma",
+    "plan": true,
+    "profile": "gemma-sft-balanced",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 60000,
+    "mode": "strategy",
+    "model": "nemotron-3-nano:30b",
+    "plan": true,
+    "profile": "nemotron30-balanced",
+    "prompt": "rules",
+    "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+    "type": "llm"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/gemma-sft-balanced_vs_nemotron30-balanced__hs__s2.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/league-20261219-b-v1/replays/gemma-sft-balanced_vs_nemotron30-balanced__hs__s2.replay.json"
+}

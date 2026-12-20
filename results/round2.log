@@ -24,3 +24,6 @@
 2026-12-20 01:16:25Z phase2-ab-v2: league-20261219-b-ab2-cap-gemma replay verify 6/6
 2026-12-20 01:16:25Z courtesy: portal answered in 0.03s; proceeding
 2026-12-20 01:16:25Z + /usr/bin/python3 /home/caseydigennaro/neon-brass-thor/system/league.py league --seeds 2 --max-ticks 15000 --ruleset v1 --batch-id league-20261219-b-v1 --seats gemma-sft-balanced qwen35-rusher llama32-turtle nemotron30-balanced scripted:easy scripted:hard
+2026-12-20 09:23:13Z exit 0
+2026-12-20 09:23:13Z phase3-v1-league: replay verify 60/60
+2026-12-20 09:23:13Z courtesy: portal answered in 0.03s; proceeding
