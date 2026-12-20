@@ -29,7 +29,7 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
 | wide-xlam3b | xlam-2-3b-fc-r | 1.93 | bd1a0480eadf | 3.06 | 432.29 | 0.000/0.000/0.000/0.483 | 17395/20560 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-hammer3b | hammer2.1-3b | 1.93 | 297fb88cf656 | 3.06 | 124.09 | 0.034/0.829/0.433/0.000 | 9640/10650 | 36.4 | 66.7 | **Yes** | seatable |
 | wide-smollm3 | smollm3 | 1.92 | 8334b850b7bd | 3.32 | 87.65 | 0.000/0.000/0.000/0.283 | 38675/84340 | — | 0.0 | **No** | not seatable — see evidence |
-| wide-phi4mini | phi4-mini | 2.49 | 78fad5d182a7 | — | — | pending | — | — | — | pending | census pending |
+| wide-phi4mini | phi4-mini | 2.49 | 78fad5d182a7 | 4.82 | 2.93 | 0.000/0.000/0.017/0.983 | 7945/15020 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-qwen3-4b | qwen3:4b | 2.50 | 359d7dd4bcda | — | — | pending | — | — | — | pending | census pending |
 | wide-gemma-v2d | neon-brass-gemma-v2d | 3.35 | 66da8ca6579c | — | — | pending | — | — | — | pending | census pending |
 | wide-gemma-v2f | neon-brass-gemma-v2f | 3.35 | 3806607465d6 | 1.71 | 5.98 | 0.087/0.931/0.317/0.317 | 27540/34640 | — | 0.0 | **Yes** | seatable with thinking-off serving only |
@@ -52,7 +52,9 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
   - probe empty-reply rate: 0.633
   - think-off diagnostic (native /api/chat, 10 items): parse 0.0, valid 0.0, agreement 0.0
   - empty-reply evidence: `{"content": "", "tool_calls": null}`
-- **wide-phi4mini**: census pending.
+- **wide-phi4mini** (phi4-mini): smoke400 vs scripted:easy (harness native Ollama, think default): 6 decisions, 0 commands, 0 valid decisions, 0 timeouts
+  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities ['completion', 'tools']; probe latency basis: all 6 chunks (5 contended)
+  - probe empty-reply rate: 0.0
 - **wide-qwen3-4b**: census pending.
 - **wide-gemma-v2d**: census pending.
 - **wide-gemma-v2f** (neon-brass-gemma-v2f): smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts; think-on failed, think:false smoke seated: 7 decisions, 5 valid
