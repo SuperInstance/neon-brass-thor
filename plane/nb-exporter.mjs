@@ -22,8 +22,11 @@
 //                    any filename, including the contract's .jsonl name
 //                    (proven 2026-12-20: verify ok on a .jsonl copy).
 //   participants     config.players[]: bot_id neon:<slug>, version =
+//                    PM-AR ref (pmar-ledger-<n>) for PM-AR bots, else
 //                    sha256(profile .md)[:12] for profile bots, sim tag for
-//                    scripted seats; author_model = controller.model;
+//                    scripted seats; PM-AR participants also carry
+//                    trait_hypotheses + mixture_weights (D1 neon_pmar_traits
+//                    upsert on ingest); author_model = controller.model;
 //                    placement winner 1 / loser 2 / draw 1-1; score =
 //                    trace match_end returns[i]; ratings = Glicko-2 computed
 //                    here (Thor is the rating authority; the Worker never
@@ -67,7 +70,16 @@ export const SEASON_REGISTRY = {
   'league-20261219-b-ab1-cap-hard': 'neon-v1',
   'league-20261219-b-ab1-qwen-gemma': 'neon-v1',
   'league-20261219-b-ab1-qwen-hard': 'neon-v1',
+  // PM-AR adaptive-vs-static A/B (E2). Registered ahead of its standings
+  // landing; the ruleset guard below refuses to file a match whose replay
+  // ruleset disagrees with its season era, so a wrong registration here
+  // fails loudly instead of misfiling.
+  'pmar-ab-20261219': 'neon-v2',
 };
+
+// Season -> replay ruleset era. A match whose replay.config.ruleset does
+// not match its season's era is an error, never a silent misfile.
+export const SEASON_RULESET = { 'neon-v1': 'v1', 'neon-v2': 'v2' };
 
 const GLICKO_SEED = { rating: 1200, rd: 350, vol: 0.06 };
 const GLICKO_TAU = 0.5;
@@ -173,6 +185,41 @@ async function profileVersion(systemDir, profile, cache, warnings) {
   return version;
 }
 
+// PM-AR trait state (plane slice 1b): D1 neon_pmar_traits is authoritative
+// cross-device and trait state rides match ingest as participant fields
+// (trait_hypotheses / mixture_weights; docs/SLICE1B.md in thor-arena — no
+// separate traits endpoint yet). The PM-AR programme writes
+// results/batches/<batch>/pmar_state.json; the exporter attaches the
+// current trait payload to that bot's participants and stamps its version
+// as the PM-AR ref (pmar-ledger-<ledger_version>). opponent_posterior and
+// the rest of the state stay Thor-side; D1 carries the two contract fields.
+export async function loadPmarTraits(systemDir, warnings = []) {
+  const traits = new Map();
+  const batchesDir = join(systemDir, 'results', 'batches');
+  if (!existsSync(batchesDir)) return traits;
+  for (const batch of (await readdir(batchesDir)).sort()) {
+    const path = join(batchesDir, batch, 'pmar_state.json');
+    if (!existsSync(path)) continue;
+    try {
+      const s = await readJson(path);
+      if (!s.user_id || !Number.isInteger(s.ledger_version)) {
+        warnings.push(`pmar_state ${batch}: missing user_id/ledger_version; ignored`);
+        continue;
+      }
+      traits.set(`neon:${slugify(s.user_id)}`, {
+        version: `pmar-ledger-${s.ledger_version}`,
+        trait_hypotheses: s.traits ?? {},
+        mixture_weights: s.weights ?? {},
+        updated_at: s.updated ?? null,
+        batch_id: batch,
+      });
+    } catch (e) {
+      warnings.push(`pmar_state ${batch}: unreadable (${e.message}); ignored`);
+    }
+  }
+  return traits;
+}
+
 function participantFromPlayer(playerCfg, simVersion) {
   const c = playerCfg.controller ?? {};
   if (c.type === 'scripted') {
@@ -223,6 +270,7 @@ export async function runExport(opts) {
   const skipped = [];
   const unregistered = [];
   const versionCache = new Map();
+  const pmarTraits = await loadPmarTraits(systemDir, warnings);
 
   const standingsFiles = (await readdir(resultsDir))
     .filter((f) => f.endsWith('-standings.json'))
@@ -287,6 +335,14 @@ export async function runExport(opts) {
       }
 
       const cfg = replay.config ?? {};
+      const era = SEASON_RULESET[seasonId];
+      if (era && cfg.ruleset && cfg.ruleset !== era) {
+        errors.push({
+          match_id: planeId,
+          error: `ruleset guard: replay ruleset ${cfg.ruleset} != season ${seasonId} era ${era}; fix the registry, not the data`,
+        });
+        continue;
+      }
       const players = cfg.players ?? [];
       if (players.length !== 2) {
         errors.push({ match_id: planeId, error: `expected 2 players, got ${players.length}` });
@@ -297,6 +353,12 @@ export async function runExport(opts) {
         const p = participantFromPlayer(players[i], simVersion);
         if (p.version === null) {
           p.version = await profileVersion(systemDir, p.profile, versionCache, warnings);
+        }
+        const tr = pmarTraits.get(p.bot_id);
+        if (tr) {
+          p.version = tr.version; // PM-AR ref
+          p.trait_hypotheses = tr.trait_hypotheses;
+          p.mixture_weights = tr.mixture_weights;
         }
         parts.push(p);
       }
@@ -340,6 +402,9 @@ export async function runExport(opts) {
           artifact_ref: p.artifact_ref,
           placement: isDraw ? 1 : winnerIdx === i ? 1 : 2,
           score: returns[i] ?? null,
+          ...(p.trait_hypotheses
+            ? { trait_hypotheses: p.trait_hypotheses, mixture_weights: p.mixture_weights }
+            : {}),
           _idx: i,
         })),
       });
@@ -426,6 +491,9 @@ export async function runExport(opts) {
         rating_after: p.rating_after,
         rd_after: p.rd_after,
         vol_after: p.vol_after,
+        ...(p.trait_hypotheses
+          ? { trait_hypotheses: p.trait_hypotheses, mixture_weights: p.mixture_weights }
+          : {}),
       })),
     };
     const text = JSON.stringify(payload, null, 2) + '\n';
