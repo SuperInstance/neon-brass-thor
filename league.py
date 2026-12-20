@@ -317,6 +317,8 @@ ROUND_DEFS = [
                  "league-20261219-b-ab2-cap-hard", "league-20261219-b-ab2-cap-gemma"]},
     {"name": "Round 2 — v1 long-budget league, 15,000 ticks",
      "batches": ["league-20261219-b-v1"]},
+    {"name": "PM-AR league bracket — adaptive bot vs the neon-v2 field (v2, 12,000 ticks)",
+     "batches": ["pmar-bracket-qwen-e2"]},
     {"name": "Round 2 — think-cap A/B on v1",
      "batches": ["league-20261219-b-ab1-qwen-hard", "league-20261219-b-ab1-qwen-gemma",
                  "league-20261219-b-ab1-cap-hard", "league-20261219-b-ab1-cap-gemma"]},
