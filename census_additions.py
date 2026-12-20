@@ -351,14 +351,28 @@ def probe60(seat, model, e):
     t_all = time.time()
     contended_chunks = 0
     for ci in range(12):
+        cf = chunkdir / f"chunk{ci}.jsonl"
+        of = chunkdir / f"chunk{ci}-out.jsonl"
+        mf = chunkdir / f"chunk{ci}-meta.json"
+        if mf.exists() and of.exists():
+            meta = json.loads(mf.read_text())
+            crows = [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
+            if len(crows) == 5:
+                rows += crows
+                if meta.get("secs") is not None:
+                    chunk_lats.append(meta["secs"] * 1000 / 5)
+                    if not meta.get("contended"):
+                        clean_lats.append(meta["secs"] * 1000 / 5)
+                if meta.get("contended"):
+                    contended_chunks += 1
+                log(seat, "chunk", ci, "reused harvested chunk")
+                continue
         if not wait_clear(f"{seat}/chunk{ci}", timeout=1800, league_only=True):
             log(seat, "chunk", ci, "no league-clear window; probe deferred")
             e["probe_deferred"] = f"chunk {ci}: no league-clear window in 1800s"
             return False
         chunk = items[ci * 5:(ci + 1) * 5]
-        cf = chunkdir / f"chunk{ci}.jsonl"
         cf.write_text("\n".join(json.dumps(x) for x in chunk) + "\n")
-        of = chunkdir / f"chunk{ci}-out.jsonl"
         r = subprocess.run(["python3", "eval.py", "--backend", "openai", "--base-url", OLLAMA,
                             "--model", model, "--items", str(cf), "--seeds", "0",
                             "--limit", "5", "--parallel", "1", "--out", str(of)],
@@ -376,6 +390,7 @@ def probe60(seat, model, e):
             chunk_lats.append(secs * 1000 / 5)
             if not contended:
                 clean_lats.append(secs * 1000 / 5)
+        mf.write_text(json.dumps({"secs": secs, "contended": contended, "exit": r.returncode}))
         if of.exists():
             rows += [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
         log(seat, "chunk", ci, "exit", r.returncode, "secs", secs, "rows", len(rows), "contended", contended)
@@ -564,16 +579,21 @@ def main():
         need_gb = d.get("bytes", 3e9) / 1e9
         ram_guard(seat, model, need_gb)
         try:
-            loaded = [m["name"] for m in ollama_ps()]
-            if any(model.split(":")[0] in n for n in loaded):
-                ollama_gen(model, 0); time.sleep(3)
-            wall, load_s = ollama_gen(model, "30m")
-            e["cold_load_s"] = round(load_s, 2)
-            e["cold_load_wall_s"] = round(wall, 2)
-            e["cold_load_contended"] = league_live()
-            if e["cold_load_contended"]:
-                e["cold_load_note"] = ("league match live during load; load_duration may "
-                                       "include Ollama scheduler queue wait")
+            if e.get("cold_load_s") is not None:
+                # cold load already measured on an earlier pass; just ensure residency
+                wall, load_s = ollama_gen(model, "30m")
+                log(seat, "residency warm (cold load already recorded)")
+            else:
+                loaded = [m["name"] for m in ollama_ps()]
+                if any(model.split(":")[0] in n for n in loaded):
+                    ollama_gen(model, 0); time.sleep(3)
+                wall, load_s = ollama_gen(model, "30m")
+                e["cold_load_s"] = round(load_s, 2)
+                e["cold_load_wall_s"] = round(wall, 2)
+                e["cold_load_contended"] = league_live()
+                if e["cold_load_contended"]:
+                    e["cold_load_note"] = ("league match live during load; load_duration may "
+                                           "include Ollama scheduler queue wait")
         except Exception as ex:
             e["error"] = f"warm failed: {ex}"
             e["seatable"] = False
