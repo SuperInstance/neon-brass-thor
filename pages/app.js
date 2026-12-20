@@ -16,6 +16,11 @@ function fmtDate(iso) {
   return Number.isNaN(d.getTime()) ? esc(iso) : d.toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' });
 }
 
+function fmtTime(iso) {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('en-GB', { timeStyle: 'medium' });
+}
+
 async function renderLadder() {
   const tbody = document.querySelector('#ladder-table tbody');
   const seasonLine = document.querySelector('#season-line');
@@ -64,34 +69,62 @@ async function renderHighlights() {
   }
 }
 
+// Recent matches: live from the plane's matches-list API
+// (GET /api/<game>/matches, PLANE-CONTRACT maintenance round 1).
+// Smoke fixtures are excluded by the API unless explicitly requested.
+let recentSeason = '';
+
+function matchRow(m) {
+  const parts = [...(m.participants ?? [])].sort((a, b) => (a.placement ?? 99) - (b.placement ?? 99));
+  const nameOf = (p) => esc(p.name ?? String(p.bot_id ?? '').replace(/^neon:/, ''));
+  const vs =
+    parts.map((p) => (p.bot_id === m.winner_bot_id ? `<strong>${nameOf(p)}</strong>` : nameOf(p))).join(' vs ') ||
+    esc(m.match_id);
+  const winner = m.winner_bot_id ? `winner: ${esc(m.winner_bot_id.replace(/^neon:/, ''))}` : 'draw';
+  const ratings = parts
+    .filter((p) => p.rating_after != null)
+    .map((p) => `${nameOf(p)} ${esc(p.rating_after)}`)
+    .join(' · ');
+  const replayUrl = m.replay_url ? (m.replay_url.startsWith('http') ? m.replay_url : PLANE + m.replay_url) : '';
+  const matchUrl = `${PLANE}/neon-brass/matches/${encodeURIComponent(m.match_id)}`;
+  return `<article class="match-row">
+    <div class="match-main">
+      <p class="match-title">${vs}</p>
+      <p class="muted small">${esc(m.map_family ?? '')} · ${esc(m.season_id ?? '')} · ${fmtDate(m.played_at)} · ${winner}${ratings ? ` · ratings ${ratings}` : ''}</p>
+      <p class="mono tiny muted hash-line">replay sha256 ${esc(String(m.replay_sha256 ?? '').slice(0, 16))}… · final hash ${esc(m.final_state_hash ?? '')}</p>
+    </div>
+    <p class="card-links"><a href="${esc(matchUrl)}">Match</a>${replayUrl ? ` · <a href="${esc(replayUrl)}">Replay ↓</a>` : ''}</p>
+  </article>`;
+}
+
 async function renderRecent() {
   const wrap = document.querySelector('#recent-list');
+  const meta = document.querySelector('#recent-meta');
+  const q = new URLSearchParams({ limit: '20' });
+  if (recentSeason) q.set('season', recentSeason);
   try {
-    // Bundled at deploy (the plane exposes no matches-list API yet);
-    // the ladder above is live.
-    const data = await getJson('recent.json');
+    const data = await getJson(`/api/neon-brass/matches?${q}`);
     const list = data.matches ?? [];
-    if (!list.length) {
-      wrap.innerHTML = '<p class="muted">No matches yet.</p>';
-      return;
-    }
-    wrap.innerHTML = list
-      .map((m) => {
-        const parts = m.participants ?? [];
-        const vs = parts.map((p) => esc(p.name ?? p.bot_id)).join(' vs ');
-        const winner = m.winner_bot_id ? `winner: ${esc(m.winner_bot_id.replace(/^neon:/, ''))}` : 'draw';
-        return `<article class="match-row">
-          <div>
-            <p class="match-title">${vs}</p>
-            <p class="muted small">${esc(m.map_family ?? '')} · ${fmtDate(m.played_at)} · ${winner}</p>
-          </div>
-          <p class="card-links"><a href="${esc(m.match_url)}">Match</a> · <a href="${esc(m.replay_url)}">Replay ↓</a></p>
-        </article>`;
-      })
-      .join('');
+    meta.textContent = `Live from the plane · ${list.length} match${list.length === 1 ? '' : 'es'}${recentSeason ? ` in ${recentSeason}` : ''} · updated ${fmtTime(data.generated_at)}`;
+    wrap.innerHTML = list.length
+      ? list.map(matchRow).join('')
+      : '<p class="muted">No matches in this season yet.</p>';
   } catch (e) {
+    meta.textContent = 'Live results unavailable right now.';
     wrap.innerHTML = `<p class="muted">Recent matches unavailable (${esc(e.message)}). See the <a href="${PLANE}/neon-brass/">plane ladder</a>.</p>`;
   }
+}
+
+function wireSeasonFilter() {
+  const buttons = document.querySelectorAll('.chip[data-season]');
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      recentSeason = btn.dataset.season ?? '';
+      buttons.forEach((b) => b.classList.toggle('is-active', b === btn));
+      document.querySelector('#recent-list').innerHTML = '<p class="muted">Loading matches…</p>';
+      renderRecent();
+    });
+  });
 }
 
 async function renderStats() {
@@ -104,7 +137,14 @@ async function renderStats() {
   }
 }
 
-renderLadder();
+function refreshLive() {
+  renderLadder();
+  renderRecent();
+  renderStats();
+}
+
+wireSeasonFilter();
 renderHighlights();
-renderRecent();
-renderStats();
+refreshLive();
+// Spectate surface: keep the live sections current without a reload.
+setInterval(refreshLive, 60_000);
