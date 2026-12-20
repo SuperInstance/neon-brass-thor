@@ -13,8 +13,11 @@ later play slice lands in.
   `gen-highlights.mjs` (house losses, closest finish, marathon, Qwen's
   wins). Every entry links its match page + R2 replay with the replay
   sha256 prefix.
-- **Recent matches** — `recent.json`, bundled at deploy (the plane has no
-  matches-list API yet; labelled as a bundle in the UI).
+- **Recent matches** — live from `/api/neon-brass/matches`
+  (PLANE-CONTRACT, maintenance round 1): newest first, season filter
+  (`neon-v1` / `neon-v2`), smoke fixtures excluded, refreshed every
+  minute. The deploy-time `recent.json` bundle was retired 2026-12-19
+  when the matches-list API landed.
 - Bot/match detail and replay downloads link to the plane Worker pages.
 
 ## Plane access
@@ -35,12 +38,14 @@ keys, per docs/SLICE1B.md in thor-arena).
 ## Deploy
 
 ```sh
-# regenerate bundles from the Thor outbox, then:
+# regenerate the highlights bundle from the Thor outbox, then:
 npx wrangler pages deploy . --project-name neon-brass-spectate
 ```
 
-Bundles regenerate with:
+Highlights regenerate with:
 
 ```sh
 node gen-highlights.mjs --outbox results/plane-outbox --results results --out highlights.json
 ```
+
+Recent matches need no regeneration — they are fetched live.
