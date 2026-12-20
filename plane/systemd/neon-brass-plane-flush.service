@@ -1,0 +1,8 @@
+[Unit]
+Description=Neon Brass plane poster spool flush
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/caseydigennaro/.nvm/versions/node/v24.22.2/bin/node /home/caseydigennaro/neon-brass-thor/system/plane/post-result.mjs --flush-spool
+SuccessExitStatus=2
