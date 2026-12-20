@@ -389,7 +389,12 @@ def _merge_rows(rows_list):
 
 def _rounds():
     rounds = []
-    for rd in ROUND_DEFS:
+    defs = list(ROUND_DEFS)
+    _w1 = sorted(p.name for p in (RESULTS / "batches").glob("wide1-*") if p.is_dir())
+    if _w1:
+        defs.append({"name": "Wide programme Wave 1 \u2014 fleet model sweep (v2, 12,000 ticks, vs scripted baselines)",
+                     "batches": _w1})
+    for rd in defs:
         rows_list, medians, matches, draws = [], {}, 0, 0
         present = []
         for bname in rd["batches"]:

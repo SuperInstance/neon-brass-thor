@@ -1,0 +1,440 @@
+#!/usr/bin/env python3
+"""Wave 1 gated serial runner: fleet model sweep (neon-brass-wide lane).
+
+Waits for a real box window, then runs one 12-match league block per
+seatable model (v2@12000, scripted:hard + scripted:normal, seeds 1-3),
+replay-verifying every match before it counts. Resumable: completed
+blocks are skipped; a partial batch is quarantined and rerun fresh.
+
+Gates (never forced; stalls are flagged for the owning agent):
+  A  results/round2.done exists (round-2 driver fully finished; the v1
+     batch ending alone does not open a window because phase 4 follows).
+  B  PM-AR E2 window closed: replays exist under
+     batches/pmar-ab-20261219/replays AND the e2_series process is gone.
+  C  Census verdicts settled (bounded 120 min wait): pending Wave 0
+     seats verdicted; additions seats verdicted or download-failed.
+
+Yield: portal courtesy check (:8100) before every block; PAUSE/STOP
+files honoured between blocks. Heartbeat state in results/wide1-state.json.
+Run on the Thor: setsid python3 wide1_runner.py
+"""
+import json, os, re, subprocess, sys, time, urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+SYS = Path.home() / "neon-brass-thor/system"
+ROOT = Path.home() / "neon-brass-thor"
+NB = ROOT / "neon-brass"
+RESULTS = SYS / "results"
+BATCHES = RESULTS / "batches"
+PROFILES = SYS / "profiles"
+DOCS_WIDE = SYS / "docs/wide"
+STATE = RESULTS / "wide1-state.json"
+STALL = RESULTS / "wide1-stall.json"
+LOGF = RESULTS / "wide1-runner.log"
+PAUSE = RESULTS / "wide1-PAUSE"
+STOP = RESULTS / "wide1-STOP"
+
+sys.path.insert(0, str(SYS))
+import league  # noqa: E402  parse_batch, verify_batch_replays
+
+CONFIRMED = ["wide-llama32", "wide-gemma", "wide-nemotron30",
+             "wide-qwen35", "wide-coder30b"]
+CONDITIONAL = ["wide-qwen3-coder", "wide-nemotron-lightning", "wide-vl30b"]
+EXPECTED_MATCHES = 12
+BLOCK_TIMEOUT_S = 4 * 3600
+START = time.time()
+
+
+def now():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def log(msg):
+    line = f"{now()} {msg}"
+    print(line, flush=True)
+    with open(LOGF, "a") as f:
+        f.write(line + "\n")
+
+
+state = {"started_at": now(), "phase": "init", "current_block": None,
+         "completed_blocks": [], "roster": {}, "gates": {}, "updated_at": now()}
+
+
+def save_state(**kw):
+    state.update(kw)
+    state["updated_at"] = now()
+    STATE.write_text(json.dumps(state, indent=1))
+
+
+def stall(reason, detail):
+    rec = {"reason": reason, "detail": detail, "since": now(),
+           "phase": state.get("phase")}
+    existing = {}
+    if STALL.exists():
+        try:
+            existing = json.loads(STALL.read_text())
+        except Exception:
+            existing = {}
+    if existing.get("reason") != reason:
+        STALL.write_text(json.dumps(rec, indent=1))
+        log(f"STALL flagged: {reason} — {detail}")
+
+
+def clear_stall():
+    if STALL.exists():
+        STALL.unlink()
+        log("stall flag cleared")
+
+
+def pgrep(pattern):
+    r = subprocess.run(["pgrep", "-af", pattern], capture_output=True, text=True)
+    return [ln for ln in r.stdout.splitlines() if ln.strip()]
+
+
+def batch_match_count(batch_id):
+    mf = BATCHES / batch_id / "manifest.json"
+    if not mf.exists():
+        return 0
+    try:
+        return len(json.loads(mf.read_text()).get("matches", []))
+    except Exception:
+        return 0
+
+
+def block_done(batch_id):
+    if batch_match_count(batch_id) < EXPECTED_MATCHES:
+        return False
+    sf = RESULTS / f"{batch_id}-standings.json"
+    if not sf.exists():
+        return False
+    try:
+        v = json.loads(sf.read_text()).get("verify") or {}
+        return (v.get("checked") or 0) >= EXPECTED_MATCHES
+    except Exception:
+        return False
+
+
+def courtesy_wait():
+    for attempt in range(5):
+        t0 = time.time()
+        try:
+            with urllib.request.urlopen("http://127.0.0.1:8100/", timeout=10) as r:
+                r.read(64)
+            dt = time.time() - t0
+        except Exception as e:  # noqa: BLE001
+            log(f"courtesy: portal check failed ({e}); proceeding")
+            return
+        if dt < 1.5:
+            log(f"courtesy: portal answered in {dt:.2f}s; proceeding")
+            return
+        log(f"courtesy: portal slow ({dt:.2f}s); waiting 120s (attempt {attempt + 1}/5)")
+        time.sleep(120)
+    log("courtesy: portal still slow after waits; proceeding (serial, light)")
+
+
+def wait_pause_stop():
+    while PAUSE.exists():
+        log("PAUSE file present; waiting 300s")
+        save_state(phase="paused")
+        time.sleep(300)
+    if STOP.exists():
+        log("STOP file present; exiting cleanly")
+        save_state(phase="stopped")
+        sys.exit(0)
+
+
+def profile_meta(seat):
+    meta = {}
+    p = PROFILES / f"{seat}.md"
+    if not p.exists():
+        return meta
+    in_meta = False
+    for line in p.read_text().splitlines():
+        if line.strip() == "---":
+            in_meta = not in_meta
+            continue
+        if in_meta and ":" in line:
+            k, v = line.split(":", 1)
+            meta[k.strip()] = v.strip()
+    return meta
+
+
+def warm_seat(seat):
+    meta = profile_meta(seat)
+    model = meta.get("model", "")
+    backend = meta.get("backend", "")
+    base = meta.get("base_url", "http://127.0.0.1:11434")
+    try:
+        if backend == "ollama" or base.rstrip("/").endswith("11434"):
+            name = model.split(":", 1)[1] if model.startswith("ollama:") else model
+            req = urllib.request.Request(
+                "http://127.0.0.1:11434/api/generate",
+                data=json.dumps({"model": name, "prompt": "warm",
+                                 "stream": False, "keep_alive": "30m"}).encode(),
+                headers={"Content-Type": "application/json"})
+            t0 = time.time()
+            with urllib.request.urlopen(req, timeout=600) as r:
+                r.read(256)
+            log(f"warm {seat} ({name}) in {time.time() - t0:.1f}s")
+        else:
+            url = base.rstrip("/") + "/models"
+            with urllib.request.urlopen(url, timeout=30) as r:
+                r.read(256)
+            log(f"warm {seat}: {url} answered")
+    except Exception as e:  # noqa: BLE001 - a failed warm is logged, match still runs
+        log(f"warm {seat} FAILED ({e}); proceeding (first-match latency may include load)")
+
+
+def run_block(seat):
+    batch_id = f"wide1-{seat}"
+    if block_done(batch_id):
+        log(f"block {seat}: already complete+verified; skipping")
+        return True
+    n = batch_match_count(batch_id)
+    if n > 0:
+        quarantine = BATCHES / f"{batch_id}-partial-{datetime.now(timezone.utc).strftime('%H%M%S')}"
+        (BATCHES / batch_id).rename(quarantine)
+        log(f"block {seat}: partial batch ({n} matches) quarantined to {quarantine.name}; rerunning fresh")
+    wait_pause_stop()
+    courtesy_wait()
+    warm_seat(seat)
+    save_state(phase="blocks", current_block=seat)
+    env = dict(os.environ)
+    env["GODOT"] = str(ROOT / "tools/godot")
+    cmd = [sys.executable, "harness/profiles.py", "league", seat,
+           "scripted:hard", "scripted:normal",
+           "--dir", str(PROFILES), "--seeds", "3", "--seed-start", "1",
+           "--max-ticks", "12000", "--ruleset", "v2", "--parallel", "1",
+           "--batch-id", batch_id, "--out", str(BATCHES)]
+    log(f"block {seat}: {' '.join(cmd)}")
+    t0 = time.time()
+    try:
+        r = subprocess.run(cmd, cwd=str(NB), env=env,
+                           timeout=BLOCK_TIMEOUT_S,
+                           capture_output=True, text=True)
+        tail = "\n".join((r.stdout or "").splitlines()[-8:])
+        log(f"block {seat}: league exit {r.returncode} in {time.time() - t0:.0f}s\n{tail}")
+        if r.returncode != 0:
+            log(f"block {seat}: stderr tail: {(r.stderr or '')[-500:]}")
+    except subprocess.TimeoutExpired:
+        stall("block-timeout", f"{seat} league exceeded {BLOCK_TIMEOUT_S}s; block aborted")
+        log(f"block {seat}: TIMEOUT after {BLOCK_TIMEOUT_S}s")
+        return False
+    # Replay-verify every finished match before it counts.
+    batch_dir = BATCHES / batch_id
+    agg = league.parse_batch(batch_dir)
+    checked, passed = league.verify_batch_replays(batch_dir, agg)
+    agg["verify"] = {"checked": checked, "passed": passed}
+    agg["batch_id"] = batch_id
+    agg["wave"] = "wide1"
+    agg["seat"] = seat
+    (RESULTS / f"{batch_id}-standings.json").write_text(json.dumps(agg, indent=1))
+    log(f"block {seat}: replay verify {passed}/{checked}")
+    if checked == 0:
+        stall("verify-zero", f"{seat}: verify checked 0 matches — verify path broken, wave paused")
+        save_state(phase="verify-failed", current_block=seat)
+        return False
+    if passed < checked:
+        log(f"block {seat}: WARNING {checked - passed} replay(s) failed verification; "
+            "those matches are listed but not counted")
+    subprocess.run([sys.executable, str(SYS / "wide1_metrics.py")],
+                   capture_output=True, text=True)
+    subprocess.run([sys.executable, str(SYS / "league.py"), "dashboard"],
+                   capture_output=True, text=True)
+    (RESULTS / f"wide1-block-{seat}.done").write_text(now() + "\n")
+    if seat not in state["completed_blocks"]:
+        state["completed_blocks"].append(seat)
+    save_state(current_block=None)
+    log(f"block {seat}: DONE ({len(state['completed_blocks'])} blocks complete)")
+    return True
+
+
+def gate_a():
+    save_state(phase="gate-a")
+    while not (RESULTS / "round2.done").exists():
+        v1 = batch_match_count("league-20261219-b-v1")
+        state["gates"]["v1_matches"] = v1
+        save_state()
+        if time.time() - START > 12 * 3600:
+            stall("gate-a-12h", f"round2.done absent 12h after runner start; v1 at {v1}/60")
+        time.sleep(120)
+    state["gates"]["round2_done_at"] = now()
+    save_state()
+    clear_stall()
+    log("gate A open: round2.done exists")
+
+
+def pmar_replays():
+    d = BATCHES / "pmar-ab-20261219" / "replays"
+    return sorted(d.glob("*.replay.json")) if d.exists() else []
+
+
+def pmar_step():
+    p = BATCHES / "pmar-ab-20261219" / "pmar_state.json"
+    try:
+        return json.loads(p.read_text()).get("step", 0)
+    except Exception:
+        return 0
+
+
+PMAR_BUSY = r"league\.py|round2\.py|harness/profiles\.py|harness/scenarios\.py|tools/godot|census"
+PMAR_WAITERS = ("run-post-round2", "run_league_phase", "round2-finisher",
+                "e2_series", "pmar")
+
+
+def gate_b():
+    save_state(phase="gate-b")
+    gate_a_at = time.time()
+    e2_absent_since = None
+    while True:
+        replays = pmar_replays()
+        e2 = pgrep("e2_series")
+        step = pmar_step()
+        state["gates"].update({"pmar_replays": len(replays),
+                               "pmar_step": step, "e2_alive": bool(e2)})
+        save_state()
+        if replays and not e2:
+            log(f"gate B open: {len(replays)} PM-AR replays, e2_series finished (step {step})")
+            break
+        if not e2:
+            if e2_absent_since is None:
+                e2_absent_since = time.time()
+            absent_for = time.time() - e2_absent_since
+            if step > 0 and absent_for > 1800:
+                log(f"gate B open (window closed): e2 absent {absent_for:.0f}s, step {step}, replays {len(replays)}")
+                break
+            if step == 0 and not replays and absent_for > 3600:
+                stall("gate-b-e2-absent",
+                      "e2_series absent 1h after gate A with step 0 and no replays; "
+                      "PM-AR window state unknown — owner decision needed")
+        else:
+            e2_absent_since = None
+            busy = [ln for ln in pgrep(PMAR_BUSY)
+                    if not any(m in ln for m in PMAR_WAITERS)]
+            if busy and all("census" in ln for ln in busy) and time.time() - gate_a_at > 2 * 3600:
+                stall("gate-b-blocked-by-census-waiters",
+                      "PM-AR e2 waits only on census-pattern processes (guarded census "
+                      "waiters yield to matches internally); e2 busy-pattern fix is the "
+                      "PM-AR lane's call — Wave 1 will not force contention")
+            if time.time() - gate_a_at > 6 * 3600:
+                stall("gate-b-6h", f"gate B closed 6h after gate A; replays={len(replays)} step={step}")
+        time.sleep(120)
+    state["gates"]["gate_b_open_at"] = now()
+    save_state()
+    clear_stall()
+
+
+def census_settled():
+    try:
+        census = json.loads((DOCS_WIDE / "census.json").read_text())
+    except Exception:
+        census = {}
+    pending = [s for s in CONDITIONAL
+               if (census.get(s) or {}).get("seatable") is None]
+    additions = {}
+    try:
+        additions = json.loads((DOCS_WIDE / "census-additions.json").read_text())
+    except Exception:
+        pass
+    downloads = {}
+    try:
+        downloads = json.loads((RESULTS / "wide-acquire/downloads.json").read_text())
+    except Exception:
+        pass
+    add_pending = []
+    for seat, row in additions.items():
+        if isinstance(row, dict) and row.get("seatable") is None:
+            dl = downloads.get(seat) or {}
+            if not (dl.get("verified") is False and dl.get("error")):
+                add_pending.append(seat)
+    return pending, add_pending, census, additions
+
+
+def gate_c():
+    save_state(phase="census-settle")
+    deadline = time.time() + 120 * 60
+    while time.time() < deadline:
+        pending, add_pending, _, _ = census_settled()
+        state["gates"].update({"census_pending": pending,
+                               "additions_pending": add_pending})
+        save_state()
+        if not pending and not add_pending:
+            log("gate C: census verdicts settled")
+            return
+        time.sleep(300)
+    pending, add_pending, _, _ = census_settled()
+    log(f"gate C: settle bound reached; pending={pending} additions_pending={add_pending}; "
+        "proceeding with verdicted seats (additions re-checked before their phase)")
+
+
+def additions_roster():
+    _, _, _, additions = census_settled()
+    seatable = []
+    for seat, row in additions.items():
+        if isinstance(row, dict) and row.get("seatable") is True:
+            lat = row.get("lat_med_ms") or row.get("probe_lat_med_ms") or 999999
+            seatable.append((lat, seat))
+    return [s for _, s in sorted(seatable)]
+
+
+def main():
+    log("wide1 runner start")
+    if STATE.exists():
+        try:
+            prev = json.loads(STATE.read_text())
+            state["completed_blocks"] = prev.get("completed_blocks", [])
+            log(f"resuming; completed blocks: {state['completed_blocks']}")
+        except Exception:
+            pass
+    save_state()
+    gate_a()
+    gate_b()
+    gate_c()
+    _, _, census, _ = census_settled()
+    conditional = [s for s in CONDITIONAL
+                   if (census.get(s) or {}).get("seatable") is True]
+    excluded = {s: (census.get(s) or {}).get("seatable_basis")
+                for s in CONDITIONAL if s not in conditional}
+    state["roster"] = {"confirmed": CONFIRMED, "conditional": conditional,
+                       "conditional_excluded": excluded}
+    save_state()
+    log(f"roster: confirmed={CONFIRMED} conditional={conditional} excluded={excluded}")
+
+    for seat in CONFIRMED:
+        if not run_block(seat):
+            log(f"confirmed block {seat} failed; stopping wave for owner review")
+            save_state(phase="block-failed", current_block=seat)
+            return
+    (RESULTS / "wide1-confirmed5.done").write_text(now() + "\n")
+    log("CONFIRMED-5 COMPLETE")
+
+    for seat in conditional:
+        if not run_block(seat):
+            log(f"conditional block {seat} failed; continuing to next seat")
+            stall("conditional-block-failed", f"{seat} block failed; wave continues")
+
+    adds = additions_roster()
+    state["roster"]["additions"] = adds
+    save_state()
+    log(f"additions roster (seatable): {adds}")
+    for seat in adds:
+        if not run_block(seat):
+            log(f"additions block {seat} failed; continuing")
+            stall("additions-block-failed", f"{seat} block failed; wave continues")
+
+    save_state(phase="highlights")
+    r = subprocess.run([sys.executable, str(SYS / "wide1_highlights.py")],
+                       capture_output=True, text=True)
+    log(f"highlights exit {r.returncode}: {(r.stdout or '')[-800:]} {(r.stderr or '')[-400:]}")
+    subprocess.run([sys.executable, str(SYS / "wide1_metrics.py")],
+                   capture_output=True, text=True)
+    subprocess.run([sys.executable, str(SYS / "league.py"), "dashboard"],
+                   capture_output=True, text=True)
+    (RESULTS / "wide1.done").write_text(now() + "\n")
+    save_state(phase="done", current_block=None)
+    log("WAVE 1 COMPLETE")
+
+
+if __name__ == "__main__":
+    main()
