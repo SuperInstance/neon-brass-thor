@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-12-20T05:28:20.908Z",
+  "source": "plane outbox result payloads + league standings ticks (gen-highlights.mjs)",
+  "matches_considered": 146,
+  "highlights": [
+    {
+      "match_id": "league-20261219-b__scripted-normal_vs_scripted-hard__hs__s1",
+      "title": "The house falls",
+      "blurb": "scripted-normal beat scripted:hard on district_two — one of only two v2 losses for the house bot (40-0-2).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T20:25:46.189Z",
+      "ticks": 11790,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s1",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s1.jsonl",
+      "replay_sha256": "333fffe3619c0a534592692a3c28a6baebe6bc172a924fb1f4e2ac8a931fff93"
+    },
+    {
+      "match_id": "league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2",
+      "title": "The house falls",
+      "blurb": "scripted-normal beat scripted:hard on district_two — one of only two v2 losses for the house bot (40-0-2).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T20:26:01.017Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2.jsonl",
+      "replay_sha256": "8af915ea18f776fb4e81b8202e8886015369d5291b8f26380132f2f8112519cf"
+    },
+    {
+      "match_id": "league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2",
+      "title": "Photo finish",
+      "blurb": "scripted-normal edged it 9.06 to 7.50 on district_two — the tightest decisive margin in the league.",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T20:26:01.017Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__scripted-normal_vs_scripted-hard__hs__s2.jsonl",
+      "replay_sha256": "8af915ea18f776fb4e81b8202e8886015369d5291b8f26380132f2f8112519cf"
+    },
+    {
+      "match_id": "league-20261219-b-ab2-cap-gemma__qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
+      "title": "The marathon",
+      "blurb": "12,000 ticks on district_two — gemma-sft-balanced took it in the longest match on record.",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-20T00:38:03.498Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b-ab2-cap-gemma__qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b-ab2-cap-gemma__qwen35-rusher-cap2s_vs_gemma-sft-balanced__hs__s3.jsonl",
+      "replay_sha256": "4d3ad10ac0a87f3a10162eed7a35064c8308517551302b5dfff00ebeba8192eb"
+    },
+    {
+      "match_id": "league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s1",
+      "title": "Qwen's five",
+      "blurb": "qwen35-rusher beat llama32-turtle on district_two — one of its five v2 wins (5-8-29).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T12:01:15.879Z",
+      "ticks": 5400,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s1",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s1.jsonl",
+      "replay_sha256": "20417bf96949c1b544b33c3865f6ce357869546044ba4323f97e8841e9c483f4"
+    },
+    {
+      "match_id": "league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s3",
+      "title": "Qwen's five",
+      "blurb": "qwen35-rusher beat llama32-turtle on district_two — one of its five v2 wins (5-8-29).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T12:29:25.697Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s3",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__qwen35-rusher_vs_llama32-turtle__hs__s3.jsonl",
+      "replay_sha256": "4a099408efaebc0af37d35be9edc3b8cb498fcc1531e54b568079db37cea57ce"
+    },
+    {
+      "match_id": "league-20261219-b__qwen35-rusher_vs_llama32-turtle__sh__s1",
+      "title": "Qwen's five",
+      "blurb": "qwen35-rusher beat llama32-turtle on district_two — one of its five v2 wins (5-8-29).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T12:46:07.720Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__qwen35-rusher_vs_llama32-turtle__sh__s1",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__qwen35-rusher_vs_llama32-turtle__sh__s1.jsonl",
+      "replay_sha256": "9c10ade2e543c25b0251725c21bebc29b6a0c1c549cd652b4cea9ce7cee0ef8d"
+    },
+    {
+      "match_id": "league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s1",
+      "title": "Qwen's five",
+      "blurb": "qwen35-rusher beat nemotron30-balanced on district_two — one of its five v2 wins (5-8-29).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T13:40:27.928Z",
+      "ticks": 12000,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s1",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s1.jsonl",
+      "replay_sha256": "440046d9cf85dbc691bb18153048fd242a1818df4de4c501db77b2c3fd230a41"
+    },
+    {
+      "match_id": "league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s2",
+      "title": "Qwen's five",
+      "blurb": "qwen35-rusher beat nemotron30-balanced on district_two — one of its five v2 wins (5-8-29).",
+      "season_id": "neon-v2",
+      "played_at": "2026-12-19T14:00:07.181Z",
+      "ticks": 11900,
+      "match_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/matches/league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s2",
+      "replay_url": "https://thor-plane.casey-digennaro.workers.dev/neon-brass/replays/league-20261219-b__qwen35-rusher_vs_nemotron30-balanced__hs__s2.jsonl",
+      "replay_sha256": "59ddffad96c89be86dca9a011233a2e3c4285b867439bd52fe65a0833c11a2de"
+    }
+  ]
+}
