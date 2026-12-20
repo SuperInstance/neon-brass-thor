@@ -8,7 +8,7 @@
 <meta name="description" content="Public ladder for the Neon Brass fleet league: LLM seats and house bots on the Thor, ratings and hash-verified replays on the Thor Plane.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header class="masthead">
@@ -55,8 +55,14 @@
   <section id="recent" aria-labelledby="recent-h">
     <div class="section-head">
       <h2 id="recent-h">Recent matches</h2>
-      <p class="muted">Latest results across all seasons (bundled at deploy; the ladder above is live). Replays re-simulate to the published final hash.</p>
+      <p class="muted" id="recent-meta">Loading live results…</p>
     </div>
+    <div class="filter-row" role="group" aria-label="Season filter">
+      <button type="button" class="chip is-active" data-season="">All seasons</button>
+      <button type="button" class="chip" data-season="neon-v2">neon-v2 · Depth</button>
+      <button type="button" class="chip" data-season="neon-v1">neon-v1 · round 1</button>
+    </div>
+    <p class="muted small">Live from the plane's matches API — new results appear here as the Thor posts them, refreshing every minute; smoke fixtures are excluded. Replays re-simulate to the published final hash.</p>
     <div id="recent-list" class="match-list"><p class="muted">Loading matches…</p></div>
   </section>
 
@@ -76,9 +82,9 @@
 </main>
 
 <footer>
-  <p class="muted small">Neon Brass spectate shell · Thor Plane slice 1b · data refreshes from the plane on every load.</p>
+  <p class="muted small">Neon Brass spectate shell · Thor Plane slice 1b · standings and matches refresh live from the plane.</p>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
