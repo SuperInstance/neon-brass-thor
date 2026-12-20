@@ -9,7 +9,7 @@
    "sha256": "bd1a0480eadf5eddced7159e4b7aa68cc3cb47715d7410c99d3b4c485e47ae43",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T08:35:25Z",
+  "window_open_utc": "2026-12-20T12:06:07Z",
   "capabilities": [],
   "think_supported": false,
   "serving": {
@@ -28,7 +28,57 @@
   "footprint_rss_gb": 3.06,
   "ctx": 8192,
   "match_live_at_probe_start": true,
-  "probe_deferred": "chunk 0: no league-clear window in 1800s"
+  "probe_deferred": "chunk 0: no league-clear window in 1800s",
+  "probe_path": "eval.py OpenAI-compat path via llama-server --jinja",
+  "probe_wall_s": 2243.6,
+  "match_live_at_probe_end": false,
+  "probe_contended_chunks": 0,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 0.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.4833,
+   "errors": {},
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 0.033,
+  "probe_lat_med_ms": 17395.0,
+  "probe_lat_p90_ms": 20560.0,
+  "probe_lat_basis": "6 uncontended chunks",
+  "probe_chunk_lats_ms": [
+   20870.0,
+   13270.0,
+   16820.0,
+   17970.0,
+   16630.0,
+   20250.0
+  ],
+  "smoke400": {
+   "wall_s": 61.9,
+   "exit": 0,
+   "decisions": 5,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 9609,
+   "lat_p90_ms": 15451.8,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 0,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "                 wide-xlam3b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": true,
+   "evidence": null
+  },
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 5 decisions, 0 commands, 0 valid decisions, 0 timeouts",
+  "verdict": "not seatable \u2014 see evidence"
  },
  "wide-gemma-v2f": {
   "backend": "ollama",
