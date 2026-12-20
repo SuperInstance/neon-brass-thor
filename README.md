@@ -160,6 +160,15 @@ The upstream game clone lives beside this at `~/neon-brass-thor/neon-brass`
 and is not modified; profiles are copied into the game's user profiles
 folder so the clone stays clean.
 
+## PM-AR adaptation R&D
+
+[SuperInstance/pm-ar](https://github.com/SuperInstance/pm-ar) builds a
+precision-mapped agentic runtime on this simulator: opponent-archetype
+identification from traces, entropy-gated trait learning between
+matches, and a divergence-budgeted strategy mixture — A/B-tested
+against static twins in the league batches here. The dashboard's
+PM-AR panel (`/pmar.html`) shows live adaptation state.
+
 ## Licence
 
 This system (profiles, runner, dashboard, docs) is MIT. Neon Brass
