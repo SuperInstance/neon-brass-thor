@@ -88,7 +88,7 @@ hard 0).
 | Public plane page from outside the LAN | 200; headline season `neon-v2` |
 | Public standings == Thor disk | PASS — W-D-L recomputed independently from raw standings files (7/7 bots exact); rating chain == posted `rating_after` chain (7/7 exact) |
 | R2 replay hash chain | PASS — `x-replay-sha256` header == downloaded body sha256 == match record `replay_sha256` (`affc66da…`); replay `final_hash_hex` == record `final_state_hash` (`0000000087c7d2c5`) |
-| R2 replay re-simulation | Godot `--verify-replay` on the downloaded bytes: see Deficits (Thor under fleet load; hash chain + league-side verified gate stand meanwhile) |
+| R2 replay re-simulation | PASS — downloaded `playtest-20261219__gemma-sft-balanced_vs_scripted-hard__hs__s1` from R2 (sha256 `63ed5b7c…` == record), re-simulated with the league's verify invocation: `{"ok":true,"expected":"0000000006739a13","got":"0000000006739a13","ticks":4813,"winner":1,"recorded_winner":1}` — final hash and winner match the public record |
 | Poster idempotency | PASS — re-sync posts 0; force re-post of a posted match dedups (matches/replays unchanged 147/147) |
 | Tenant 501 → 200 | PASS — health reports neon-brass enabled, DB ok; pages render |
 | iPad viewports | PASS — headless Chromium screenshots at 1024×768 and 768×1024 for both the plane page and the Pages shell; standings, highlights and recent matches render without overflow |
@@ -98,14 +98,13 @@ hard 0).
 
 ## Deficits / open
 
-- **Re-simulation cell incomplete at record time**: two `--verify-replay`
-  runs on the Thor timed out (180 s, then a 900 s nice'd retry) under
-  fleet load (round-3 + league programmes sharing the box). The hash
-  chain is fully proven and every exported match passed the league's
-  own replay re-run gate (`verified === true`) before export; the
-  cold-user re-simulation from R2 bytes is the remaining inch, to be
-  re-run when the box is quiet. An unloaded run completed in 3.4 s
-  during development.
+- **Re-simulation took three attempts (owned)**: the first two verify
+  runs hung at the engine banner — my invocation was wrong (bare
+  `--verify-replay <file>` with no project path; Godot starts and waits
+  forever). The league's form
+  (`--headless --path neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=<file>`)
+  completed in 1.2 s wall under the same fleet load. Lesson recorded:
+  mirror the league runner's invocation, never improvise engine flags.
 - **Ingest p99**: script-level p99 15.76 ms in the backfill window
   exceeds the 10 ms Workers-Free per-request CPU guidance on some path
   (likely page renders, not ingest — ingest recorded zero server
