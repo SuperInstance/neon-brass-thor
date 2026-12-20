@@ -28,7 +28,7 @@ CENSUS = OUT / "census-additions.json"
 # seat, ollama model, hf gguf file (None = registry pull)
 SEATS = [
     ("wide-xlam3b", "xlam-2-3b-fc-r", "xLAM-2-3B-fc-r-Q4_K_M.gguf"),
-    ("wide-smollm3", "smollm3", None),
+    ("wide-smollm3", "smollm3", "SmolLM3-Q4_K_M.gguf"),  # Ollama library 404; ggml-org GGUF import
     ("wide-phi4mini", "phi4-mini", None),
     ("wide-qwen3-4b", "qwen3:4b", None),
     ("wide-gemma-v2d", "neon-brass-gemma-v2d", "neon-brass-e2b-sft-v2d_q4_0.gguf"),
