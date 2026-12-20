@@ -41,7 +41,7 @@ import league  # noqa: E402  parse_batch, verify_batch_replays
 CONFIRMED = ["wide-llama32", "wide-gemma", "wide-nemotron30",
              "wide-qwen35", "wide-coder30b"]
 CONDITIONAL = ["wide-qwen3-coder", "wide-nemotron-lightning", "wide-vl30b"]
-EXPECTED_MATCHES = 12
+EXPECTED_MATCHES = 18  # 3 pairings (seat-vs-hard, seat-vs-normal, hard-vs-normal control) x 3 seeds x 2 orders
 BLOCK_TIMEOUT_S = 4 * 3600
 START = time.time()
 
@@ -186,6 +186,47 @@ def warm_seat(seat):
         log(f"warm {seat} FAILED ({e}); proceeding (first-match latency may include load)")
 
 
+def foreign_match_procs(own_batch_id=None):
+    """Live match processes belonging to other lanes (contention source).
+
+    Decision latency feeds cost_ticks, so a foreign match sharing the
+    box silently changes Wave 1 outcomes (matrix section 1). Matches
+    are identified by the godot cli_main --match= argument; our own
+    batch's matches carry our batch id in the config path.
+    """
+    out = []
+    for ln in pgrep(r"cli_main\.gd -- --match="):
+        if own_batch_id and own_batch_id in ln:
+            continue
+        out.append(ln)
+    return out
+
+
+def wait_clean_window(own_batch_id=None, cap_s=3 * 3600):
+    t0 = time.time()
+    while True:
+        foreign = foreign_match_procs(own_batch_id)
+        if not foreign:
+            return True
+        if time.time() - t0 > cap_s:
+            stall("foreign-match-window",
+                  f"foreign match processes present for {cap_s}s before block; "
+                  f"sample: {foreign[0][:160]}")
+            return False
+        log(f"clean-window: {len(foreign)} foreign match proc(s); waiting 60s")
+        save_state(phase="waiting-clean-window")
+        time.sleep(60)
+
+
+def ollama_ps_snapshot():
+    try:
+        with urllib.request.urlopen("http://127.0.0.1:11434/api/ps", timeout=10) as r:
+            d = json.loads(r.read())
+        return [m.get("name") for m in d.get("models", [])]
+    except Exception:
+        return []
+
+
 def run_block(seat, profile=None):
     profile = profile or seat
     batch_id = f"wide1-{seat}"
@@ -198,9 +239,12 @@ def run_block(seat, profile=None):
         (BATCHES / batch_id).rename(quarantine)
         log(f"block {seat}: partial batch ({n} matches) quarantined to {quarantine.name}; rerunning fresh")
     wait_pause_stop()
+    if not wait_clean_window(batch_id):
+        return False
     courtesy_wait()
     warm_seat(profile)
     save_state(phase="blocks", current_block=seat)
+    log(f"block {seat}: ollama resident at start: {ollama_ps_snapshot()}")
     env = dict(os.environ)
     env["GODOT"] = str(ROOT / "tools/godot")
     cmd = [sys.executable, "harness/profiles.py", "league", profile,
@@ -209,6 +253,20 @@ def run_block(seat, profile=None):
            "--max-ticks", "12000", "--ruleset", "v2", "--parallel", "1",
            "--batch-id", batch_id, "--out", str(BATCHES)]
     log(f"block {seat}: {' '.join(cmd)}")
+    # Watch for foreign matches overlapping this block; overlap beyond
+    # 60 s contaminates decision latency (cost_ticks) and invalidates
+    # the cell — the batch is quarantined and rerun in a clean window.
+    import threading
+    overlap = {"seconds": 0, "stop": False}
+
+    def watch():
+        while not overlap["stop"]:
+            if foreign_match_procs(batch_id):
+                overlap["seconds"] += 20
+            time.sleep(20)
+
+    watcher = threading.Thread(target=watch, daemon=True)
+    watcher.start()
     t0 = time.time()
     try:
         r = subprocess.run(cmd, cwd=str(NB), env=env,
@@ -219,9 +277,26 @@ def run_block(seat, profile=None):
         if r.returncode != 0:
             log(f"block {seat}: stderr tail: {(r.stderr or '')[-500:]}")
     except subprocess.TimeoutExpired:
+        overlap["stop"] = True
         stall("block-timeout", f"{seat} league exceeded {BLOCK_TIMEOUT_S}s; block aborted")
         log(f"block {seat}: TIMEOUT after {BLOCK_TIMEOUT_S}s")
         return False
+    overlap["stop"] = True
+    watcher.join(timeout=25)
+    log(f"block {seat}: foreign-match overlap {overlap['seconds']}s; "
+        f"ollama resident at end: {ollama_ps_snapshot()}")
+    if overlap["seconds"] > 60:
+        ts = datetime.now(timezone.utc).strftime("%H%M%S")
+        (BATCHES / batch_id).rename(BATCHES / f"contended-{batch_id}-{ts}")
+        sf = RESULTS / f"{batch_id}-standings.json"
+        if sf.exists():
+            sf.rename(RESULTS / f"contended-{batch_id}-{ts}-standings.json")
+        stall("block-contended",
+              f"{seat}: foreign matches overlapped {overlap['seconds']}s; batch "
+              f"quarantined as contended-{batch_id}-{ts}, rerun queued")
+        log(f"block {seat}: CONTENDED ({overlap['seconds']}s foreign overlap); quarantined, will rerun")
+        save_state(current_block=None)
+        return "contended"
     # Replay-verify every finished match before it counts.
     batch_dir = BATCHES / batch_id
     agg = league.parse_batch(batch_dir)
@@ -405,6 +480,21 @@ def additions_roster():
     return [(s, p) for _, s, p in sorted(seatable)]
 
 
+def run_block_retry(seat, profile=None, attempts=3):
+    for attempt in range(1, attempts + 1):
+        res = run_block(seat, profile)
+        if res is True:
+            return True
+        if res == "contended":
+            log(f"block {seat}: contended attempt {attempt}/{attempts}; "
+                "waiting for a clean window to rerun")
+            continue
+        return False
+    stall("block-contended-exhausted",
+          f"{seat}: {attempts} contended attempts; seat deferred")
+    return False
+
+
 def main():
     log("wide1 runner start")
     if STATE.exists():
@@ -429,7 +519,7 @@ def main():
     log(f"roster: confirmed={CONFIRMED} conditional={conditional} excluded={excluded}")
 
     for seat in CONFIRMED:
-        if not run_block(seat):
+        if not run_block_retry(seat):
             log(f"confirmed block {seat} failed; stopping wave for owner review")
             save_state(phase="block-failed", current_block=seat)
             return
@@ -437,7 +527,7 @@ def main():
     log("CONFIRMED-5 COMPLETE")
 
     for seat in conditional:
-        if not run_block(seat):
+        if not run_block_retry(seat):
             log(f"conditional block {seat} failed; continuing to next seat")
             stall("conditional-block-failed", f"{seat} block failed; wave continues")
 
@@ -446,7 +536,7 @@ def main():
     save_state()
     log(f"additions roster (seatable): {adds}")
     for seat, profile in adds:
-        if not run_block(seat, profile):
+        if not run_block_retry(seat, profile):
             log(f"additions block {seat} failed; continuing")
             stall("additions-block-failed", f"{seat} block failed; wave continues")
 

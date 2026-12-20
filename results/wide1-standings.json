@@ -1,0 +1,65 @@
+{
+ "generated_at": "2026-12-20T22:21:19Z",
+ "batches": [],
+ "seats": {},
+ "correlations": {
+  "lat_vs_score": null,
+  "valid_vs_score": null,
+  "rej_vs_score": null,
+  "workers_vs_score": null,
+  "n_seats": 0
+ },
+ "unverified_matches": [],
+ "excluded_seats": {
+  "wide-nemotron-lightning": {
+   "seatable": false,
+   "basis": "pending smoke400 (no all-clear window yet); probe path produces no parseable calls",
+   "source": "census.json"
+  },
+  "wide-qwen3-coder": {
+   "seatable": false,
+   "basis": "pending probe60 + smoke400 (guarded harvest in progress)",
+   "source": "census.json"
+  },
+  "wide-xlam3b": {
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 5 decisions, 0 commands, 0 valid decisions, 0 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-smollm3": {
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-phi4mini": {
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 6 decisions, 0 commands, 0 valid decisions, 0 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-qwen3-4b": {
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-gemma-v2d": {
+   "seatable": null,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-llama31-8b": {
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+   "source": "census-additions.json"
+  },
+  "wide-qwen3-8b": {
+   "seatable": null,
+   "basis": "no verdict recorded",
+   "source": "census-additions.json"
+  },
+  "wide-deepseek-r1-8b": {
+   "seatable": null,
+   "basis": "no verdict recorded",
+   "source": "census-additions.json"
+  }
+ }
+}
