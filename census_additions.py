@@ -165,7 +165,18 @@ def write_md(results):
         "run as 12 chunks of 5 so per-chunk backend seconds give a latency",
         "median/p90; scores aggregated from per-item rows with `score.py`'s",
         "exact math) plus a 400-tick smoke match vs `scripted:easy` (ruleset",
-        "v2) in a match-free window. A seat is *seatable* if its smoke shows",
+        "v2) in a sustained all-clear window. Probes and smokes run under the",
+        "Wave 0 gapfill guard (fast polling, scripted-only matches exempt for",
+        "probes, 30 s sustained clear for smokes) because the round-2 league",
+        "hands off matches sub-second; contended chunks are flagged and",
+        "excluded from latency medians when enough clean chunks exist.",
+        "Serving paths are recorded per seat: probe60 is Ollama's",
+        "OpenAI-compat endpoint via eval.py (max_tokens 384); smokes use the",
+        "game harness's native Ollama /api/chat (thinking on by default when",
+        "the model supports it). A reasoning model that fails think-on is",
+        "retried with `think: false` before any negative verdict, and an",
+        "empty-reply probe signature triggers a native think-off diagnostic.",
+        "A seat is *seatable* if its smoke shows",
         "real decisions with at least one accepted command. Footprint is",
         "Ollama `size_vram` when loaded; cold load is Ollama `load_duration`",
         "after unload. Downloads were serial, smallest first, digest/sha256",
@@ -202,6 +213,18 @@ def write_md(results):
             lines.append(f"- **{seat}**: census pending.")
             continue
         lines.append(f"- **{seat}** ({model}): {e.get('seatable_basis','')}")
+        lines.append(f"  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, "
+                     f"enable_thinking=false requested); smoke = harness native Ollama /api/chat "
+                     f"(think {'supported, default on' if e.get('think_supported') else 'not supported'}); "
+                     f"capabilities {e.get('capabilities')}; probe latency basis: {e.get('probe_lat_basis','—')}")
+        if e.get("probe_empty_rate") is not None:
+            lines.append(f"  - probe empty-reply rate: {e['probe_empty_rate']}")
+        if e.get("diag_thinkoff"):
+            dg = e["diag_thinkoff"]
+            lines.append(f"  - think-off diagnostic (native /api/chat, 10 items): parse {dg['parse_rate']}, "
+                         f"valid {dg['valid_call_rate']}, agreement {dg['agreement']}")
+        if e.get("empty_reply_evidence"):
+            lines.append(f"  - empty-reply evidence: `{e['empty_reply_evidence']}`")
         for err in e.get("smoke400", {}).get("sample_errors", [])[:2]:
             lines.append(f"  - smoke error: `{err}`")
         if e.get("negative_evidence"):
@@ -248,34 +271,90 @@ def ram_guard(seat, model, need_gb):
         if avail >= need_gb + 3:
             break
 
-def wait_league_clear(tag, timeout=1800):
-    t0 = time.time()
-    while league_live():
-        if time.time() - t0 > timeout:
-            log(tag, "league guard timeout; proceeding flagged")
-            return False
-        time.sleep(20)
-    return True
+def wait_clear(tag, timeout=3600, sustained=0, league_only=False):
+    """Gapfill-style guard (census_gapfill_wide0.py): the round-2 league
+    hands off matches sub-second, so poll fast and require a sustained
+    clear before starting work that latency would corrupt."""
+    t0 = time.time(); clear_since = None
+    while True:
+        live = league_live() if league_only else match_live()
+        if live:
+            clear_since = None
+            if time.time() - t0 > timeout:
+                log(tag, "no window in", timeout); return False
+            time.sleep(0.15 if league_only else 0.7)
+        else:
+            if clear_since is None:
+                clear_since = time.time()
+            if time.time() - clear_since >= sustained:
+                log(tag, "window after", int(time.time() - t0), "s")
+                return True
+            time.sleep(0.5)
 
-def wait_window(tag, timeout=2700):
-    t0 = time.time()
-    while match_live():
-        if time.time() - t0 > timeout:
-            log(tag, "no all-clear window in", timeout)
-            return False
-        time.sleep(15)
-    log(tag, "window after", int(time.time() - t0), "s")
-    return True
+def model_capabilities(model):
+    try:
+        body = json.dumps({"model": model}).encode()
+        req = urllib.request.Request(f"{OLLAMA}/api/show", data=body,
+                                     headers={"Content-Type": "application/json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read()).get("capabilities", [])
+    except Exception:
+        return []
+
+def reply_empty(reply):
+    if reply is None:
+        return True
+    if isinstance(reply, str):
+        return not reply.strip()
+    if isinstance(reply, dict):
+        content = reply.get("content") or ""
+        calls = reply.get("tool_calls") or []
+        return not str(content).strip() and not calls
+    return False
+
+def diag_thinkoff(seat, model, items):
+    """Native /api/chat probe with think:false on 10 items, scored with
+    the authors' score.py. Distinguishes OpenAI-path budget exhaustion
+    (empty replies) from a model that cannot emit calls at all."""
+    sys_path = str(EVALDIR)
+    if sys_path not in __import__("sys").path:
+        __import__("sys").path.insert(0, sys_path)
+    from score import load_tools, score_item, tools_by_name  # noqa: E402
+    tools = load_tools("v2")
+    spec = tools_by_name(tools)
+    rows = []
+    for it in items[:10]:
+        body = json.dumps({"model": model, "messages": it["messages"], "tools": tools,
+                           "stream": False, "think": False,
+                           "options": {"temperature": 0.7, "num_predict": 1024}}).encode()
+        req = urllib.request.Request(f"{OLLAMA}/api/chat", data=body,
+                                     headers={"Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                d = json.loads(r.read())
+            msg = d.get("message", {})
+            reply = {"content": msg.get("content", ""), "tool_calls": msg.get("tool_calls") or []}
+        except Exception as ex:
+            reply = {"content": "", "tool_calls": [], "error": str(ex)[:120]}
+        rows.append(score_item(it, reply, spec))
+    agg = aggregate(rows)
+    agg["path"] = "ollama native /api/chat, think:false, num_predict 1024"
+    log(seat, "diag_thinkoff", json.dumps(agg))
+    return agg
 
 def probe60(seat, model, e):
     items = [json.loads(l) for l in ITEMS.read_text().splitlines() if l.strip()][:60]
     chunkdir = ACQ / f"probe-{seat}"
     chunkdir.mkdir(exist_ok=True)
-    rows, chunk_lats = [], []
+    rows, chunk_lats, clean_lats = [], [], []
     e["match_live_at_probe_start"] = match_live()
-    e["league_clear_at_probe_start"] = wait_league_clear(seat + "/probe60")
     t_all = time.time()
+    contended_chunks = 0
     for ci in range(12):
+        if not wait_clear(f"{seat}/chunk{ci}", timeout=1800, league_only=True):
+            log(seat, "chunk", ci, "no league-clear window; probe deferred")
+            e["probe_deferred"] = f"chunk {ci}: no league-clear window in 1800s"
+            return False
         chunk = items[ci * 5:(ci + 1) * 5]
         cf = chunkdir / f"chunk{ci}.jsonl"
         cf.write_text("\n".join(json.dumps(x) for x in chunk) + "\n")
@@ -284,6 +363,9 @@ def probe60(seat, model, e):
                             "--model", model, "--items", str(cf), "--seeds", "0",
                             "--limit", "5", "--parallel", "1", "--out", str(of)],
                            cwd=EVALDIR, capture_output=True, text=True, timeout=3600)
+        contended = league_live()
+        if contended:
+            contended_chunks += 1
         secs = None
         try:
             summary = json.loads(r.stdout)
@@ -292,11 +374,14 @@ def probe60(seat, model, e):
             log(seat, "chunk", ci, "stdout parse failed", r.stderr.strip().splitlines()[-2:])
         if secs is not None:
             chunk_lats.append(secs * 1000 / 5)
+            if not contended:
+                clean_lats.append(secs * 1000 / 5)
         if of.exists():
             rows += [json.loads(l) for l in of.read_text().splitlines() if l.strip()]
-        log(seat, "chunk", ci, "exit", r.returncode, "secs", secs, "rows", len(rows))
+        log(seat, "chunk", ci, "exit", r.returncode, "secs", secs, "rows", len(rows), "contended", contended)
     e["probe_wall_s"] = round(time.time() - t_all, 1)
     e["match_live_at_probe_end"] = match_live()
+    e["probe_contended_chunks"] = contended_chunks
     if rows:
         agg = aggregate(rows)
         agg["seed"] = 0
@@ -304,22 +389,29 @@ def probe60(seat, model, e):
         e["probe60"] = agg
         out_jsonl = OUT / f"census-additions-{seat}-eval60.jsonl"
         out_jsonl.write_text("\n".join(json.dumps(r) for r in rows) + "\n")
-    if chunk_lats:
-        e["probe_lat_med_ms"] = round(statistics.median(chunk_lats), 1)
-        e["probe_lat_p90_ms"] = pct(chunk_lats, 0.9)
+        empties = sum(1 for r in rows if reply_empty(r.get("reply")))
+        e["probe_empty_rate"] = round(empties / len(rows), 3)
+        if agg["parse_rate"] == 0 or e["probe_empty_rate"] >= 0.5:
+            log(seat, "empty-reply signature; running think-off diagnostic")
+            e["diag_thinkoff"] = diag_thinkoff(seat, model, items)
+            first = next((r.get("reply") for r in rows if reply_empty(r.get("reply"))), None)
+            e["empty_reply_evidence"] = json.dumps(first)[:200] if first is not None else "all replies empty"
+    lat_src = clean_lats if len(clean_lats) >= 6 else chunk_lats
+    if lat_src:
+        e["probe_lat_med_ms"] = round(statistics.median(lat_src), 1)
+        e["probe_lat_p90_ms"] = pct(lat_src, 0.9)
+        e["probe_lat_basis"] = (f"{len(clean_lats)} uncontended chunks" if lat_src is clean_lats
+                                else f"all {len(chunk_lats)} chunks ({contended_chunks} contended)")
         e["probe_chunk_lats_ms"] = [round(x, 1) for x in chunk_lats]
     log(seat, "probe60", json.dumps(e.get("probe60")), "lat_med", e.get("probe_lat_med_ms"))
+    return True
 
-def smoke400(seat, model, e):
-    if not wait_window(seat + "/smoke400"):
-        e["smoke400"] = {"pending": "no all-clear window"}
-        return False
+def run_smoke(profile_name, batch):
     env = dict(os.environ)
     env["GODOT"] = str(GODOT)
     env["PATH"] = f"{GODOT.parent}:{env.get('PATH','')}"
-    batch = f"wide-add-smoke400-{seat}"
     t0 = time.time()
-    r = subprocess.run(["python3", "harness/profiles.py", "league", seat, "scripted:easy",
+    r = subprocess.run(["python3", "harness/profiles.py", "league", profile_name, "scripted:easy",
                         "--dir", str(SYS / "profiles"), "--seeds", "1", "--max-ticks", "400",
                         "--ruleset", "v2", "--parallel", "1", "--batch-id", batch,
                         "--out", str(SYS / "results/batches")],
@@ -355,9 +447,9 @@ def smoke400(seat, model, e):
                 errs.append(str(raw["error"])[:160])
                 if evidence is None:
                     evidence = str(raw["error"])[:200]
-    e["smoke400"] = {
+    stats = {
         "wall_s": round(time.time() - t0, 1), "exit": r.returncode,
-        "decisions": decisions, "commands": cmds,
+        "decisions": decisions, "commands": cmds, "valid_decisions": valid_dec,
         "lat_med_ms": round(statistics.median(lats), 1) if lats else None,
         "lat_p90_ms": pct(lats, 0.9),
         "rej_rate": round(rej / cmds, 3) if cmds else None,
@@ -365,13 +457,48 @@ def smoke400(seat, model, e):
         "timeouts": timeouts, "sample_errors": errs[:3],
         "stderr_tail": r.stderr.strip().splitlines()[-3:],
         "overlap_match_started": match_live(),
+        "evidence": evidence,
     }
-    e["seatable"] = bool(decisions and valid_dec > 0)
-    e["seatable_basis"] = (f"smoke400 vs scripted:easy: {decisions} decisions, {cmds} commands, "
-                           f"{valid_dec} valid decisions, {timeouts} timeouts")
-    if not e["seatable"] and evidence:
-        e["negative_evidence"] = evidence
-    log(seat, "smoke400", json.dumps(e["smoke400"]), "seatable", e["seatable"])
+    log(profile_name, "smoke", json.dumps(stats))
+    return stats
+
+def smoke400(seat, model, e):
+    if not wait_clear(seat + "/smoke400", timeout=2700, sustained=30):
+        e["smoke400"] = {"pending": "no sustained all-clear window"}
+        return False
+    stats = run_smoke(seat, f"wide-add-smoke400-{seat}")
+    e["smoke400"] = stats
+    seatable = bool(stats["decisions"] and stats["valid_decisions"] > 0)
+    e["seatable"] = seatable
+    e["seatable_basis"] = (f"smoke400 vs scripted:easy (harness native Ollama, think default): "
+                           f"{stats['decisions']} decisions, {stats['commands']} commands, "
+                           f"{stats['valid_decisions']} valid decisions, {stats['timeouts']} timeouts")
+    if not seatable and stats.get("evidence"):
+        e["negative_evidence"] = stats["evidence"]
+    # Reasoning-model guard: a think-on failure is not yet a census
+    # negative. Retry once with thinking off (profile think: false).
+    if not seatable and e.get("think_supported"):
+        log(seat, "think-on smoke failed; retrying with think:false profile")
+        base = (SYS / "profiles" / f"{seat}.md").read_text()
+        nothink = base.replace(f"name: {seat}", f"name: {seat}-nothink")
+        nothink = nothink.replace("description:", "think: false\ndescription:", 1)
+        nf = SYS / "profiles" / f"{seat}-nothink.md"
+        nf.write_text(nothink)
+        env = dict(os.environ); env["GODOT"] = str(GODOT)
+        v = subprocess.run(["python3", "harness/profiles.py", "validate", str(nf)],
+                           cwd=NB, env=env, capture_output=True, text=True)
+        log(seat, "nothink profile validate exit", v.returncode)
+        if v.returncode == 0 and wait_clear(seat + "/smoke400-nothink", timeout=2700, sustained=30):
+            stats2 = run_smoke(f"{seat}-nothink", f"wide-add-smoke400-{seat}-nothink")
+            e["smoke400_nothink"] = stats2
+            if stats2["decisions"] and stats2["valid_decisions"] > 0:
+                e["seatable"] = True
+                e["seatable_basis"] += (f"; think-on failed, think:false smoke seated: "
+                                        f"{stats2['decisions']} decisions, {stats2['valid_decisions']} valid")
+                e.pop("negative_evidence", None)
+            elif stats2.get("evidence"):
+                e["negative_evidence"] = stats2["evidence"]
+    log(seat, "smoke400 seatable", e["seatable"])
     return True
 
 def verdict(e):
@@ -381,6 +508,8 @@ def verdict(e):
     sm = e.get("smoke400", {})
     if not e["seatable"]:
         return "not seatable — see evidence"
+    if e.get("smoke400_nothink"):
+        return "seatable with thinking-off serving only"
     if (sm.get("rej_rate") or 1) > 0.6:
         return "seatable, marginal (high rejection)"
     if p.get("agreement", 0) >= 0.2:
@@ -405,8 +534,15 @@ def main():
             log(seat, "download not verified yet, skip this pass")
             continue
         log("===", seat, model)
+        caps = model_capabilities(model)
         e.update({"backend": "ollama", "model": model,
-                  "download": d, "window_open_utc": time.strftime("%FT%TZ", time.gmtime())})
+                  "download": d, "window_open_utc": time.strftime("%FT%TZ", time.gmtime()),
+                  "capabilities": caps, "think_supported": "thinking" in caps,
+                  "serving": {
+                      "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+                      "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+                      "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)",
+                  }})
         if gguf:
             tag = ensure_import(seat, model, gguf)
             if not tag:
@@ -417,7 +553,10 @@ def main():
                 results[seat] = e; save(results); continue
             e["ollama_digest"] = tag["digest"]
             e["ollama_bytes"] = tag["size"]
-        # cold load + footprint
+        # cold load + footprint (guarded: loads queue behind residents)
+        if not wait_clear(seat + "/coldload", timeout=3600, sustained=15, league_only=True):
+            log(seat, "coldload window deferred to next pass")
+            results[seat] = e; save(results); continue
         need_gb = d.get("bytes", 3e9) / 1e9
         ram_guard(seat, model, need_gb)
         try:
@@ -440,7 +579,10 @@ def main():
                 e["ctx"] = m.get("context_length")
         log(seat, "cold_load", e.get("cold_load_s"), "footprint", e.get("footprint_vram_gb"))
         if not e.get("probe60"):
-            probe60(seat, model, e)
+            if not probe60(seat, model, e):
+                results[seat] = e; save(results)
+                log(seat, "probe deferred; seat retries next pass")
+                continue
             results[seat] = e; save(results)
             log(seat, "PUSH-READY probe")
         if not smoke400(seat, model, e):
