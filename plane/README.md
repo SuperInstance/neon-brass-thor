@@ -11,7 +11,7 @@ The seam between the Neon Brass league store on the Thor
 | `nb-exporter.mjs` | league store -> CONTRACT result JSONs + manifest + report |
 | `post-result.mjs` | poster: replay-then-match POSTs, retry, spool (per-tenant secret) |
 | `export-and-post.mjs` | sync driver: flush spool, export, post unposted, record state |
-| `trait-sync.mjs` | PM-AR trait state -> plane (`neon_pmar_traits`); no-op safe |
+| `trait-sync.mjs` | PM-AR trait pre-flight validator: traits ride match ingest into `neon_pmar_traits` (no separate endpoint — docs/SLICE1B.md in thor-arena); no-op safe |
 | `test-plane.mjs` | stub-Worker E2E proof (27 checks) |
 | `systemd/` | user units: export timer 10m, spool flush 5m, trait sync 15m |
 
