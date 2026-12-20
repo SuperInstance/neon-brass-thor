@@ -26,7 +26,7 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
 
 | Seat | Model | Size GB | Digest/sha256 | Footprint GiB | Cold load s | Probe60 agree/valid/parse/plan | Probe lat med/p90 ms | Smoke rej % | Valid-dec % | Seatable? | Verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| wide-xlam3b | xlam-2-3b-fc-r | 1.93 | bd1a0480eadf | 3.06 | 432.29 | — | — | — | — | pending | — |
+| wide-xlam3b | xlam-2-3b-fc-r | 1.93 | bd1a0480eadf | 3.06 | 432.29 | 0.000/0.000/0.000/0.483 | 17395/20560 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-hammer3b | hammer2.1-3b | 1.93 | 297fb88cf656 | — | — | pending | — | — | — | pending | census pending |
 | wide-smollm3 | smollm3 | 1.92 | 8334b850b7bd | 3.32 | 87.65 | 0.000/0.000/0.000/0.283 | 38675/84340 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-phi4mini | phi4-mini | 2.49 | 78fad5d182a7 | — | — | pending | — | — | — | pending | census pending |
@@ -40,8 +40,9 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
 
 ## Evidence and negatives
 
-- **wide-xlam3b** (xlam-2-3b-fc-r): 
-  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: —
+- **wide-xlam3b** (xlam-2-3b-fc-r): smoke400 vs scripted:easy (harness native Ollama, think default): 5 decisions, 0 commands, 0 valid decisions, 0 timeouts
+  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: 6 uncontended chunks
+  - probe empty-reply rate: 0.033
 - **wide-hammer3b**: census pending.
 - **wide-smollm3** (smollm3): smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts
   - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities []; probe latency basis: 6 uncontended chunks
