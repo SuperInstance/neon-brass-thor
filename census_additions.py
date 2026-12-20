@@ -360,7 +360,16 @@ def ensure_llamaserver(seat, gguf, port, alias):
     pid = server_pid_on_port(port, gguf)
     if pid:
         subprocess.run(["kill", str(pid)], capture_output=True)
-        time.sleep(3)
+        # wait until the old server is really gone (port free), else the
+        # health check below answers from the dying process and the new
+        # one dies on bind
+        for _ in range(60):
+            if server_pid_on_port(port, gguf) is None:
+                try:
+                    urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=2)
+                except Exception:
+                    break
+            time.sleep(1)
     logf = open(ACQ / f"server-{seat}.log", "ab")
     t0 = time.time()
     proc = subprocess.Popen([str(LLAMA_BIN), "-m", str(DLDIR / gguf), "--host", "127.0.0.1",
@@ -368,6 +377,8 @@ def ensure_llamaserver(seat, gguf, port, alias):
                              "--jinja", "--alias", alias],
                             stdout=logf, stderr=logf, start_new_session=True)
     while time.time() - t0 < 600:
+        if proc.poll() is not None:
+            raise RuntimeError(f"llama-server on {port} exited early rc={proc.returncode}")
         try:
             with urllib.request.urlopen(f"http://127.0.0.1:{port}/health", timeout=5) as r:
                 if json.loads(r.read()).get("status") == "ok":
@@ -376,6 +387,7 @@ def ensure_llamaserver(seat, gguf, port, alias):
             time.sleep(2)
     else:
         raise RuntimeError(f"llama-server on {port} did not become healthy")
+    time.sleep(2)  # let RSS settle after load
     cold = round(time.time() - t0, 2)
     rss = None
     try:
