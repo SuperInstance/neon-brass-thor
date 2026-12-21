@@ -670,7 +670,7 @@
    "verified": true,
    "note": "repair pass after Thor DNS i/o timeouts in serial run"
   },
-  "window_open_utc": "2026-12-20T21:06:20Z",
+  "window_open_utc": "2026-12-21T07:02:39Z",
   "capabilities": [
    "completion",
    "tools",
@@ -731,9 +731,9 @@
    9400.0,
    8950.0
   ],
-  "verdict": "census pending",
-  "seatable": null,
-  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "verdict": "seatable, marginal (high rejection)",
+  "seatable": true,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 15 decisions, 23 commands, 15 valid decisions, 0 timeouts",
   "smoke400_first": {
    "wall_s": 48.8,
    "exit": 0,
@@ -777,7 +777,24 @@
   "smoke_retest_done": true,
   "cold_load_window": "none in 1800s; loaded during live league match",
   "smoke400": {
-   "pending": "no sustained league-clear window"
+   "wall_s": 37.4,
+   "exit": 0,
+   "decisions": 15,
+   "commands": 23,
+   "valid_decisions": 15,
+   "lat_med_ms": 556,
+   "lat_p90_ms": 2851.8,
+   "rej_rate": 0.0,
+   "valid_decision_rate": 1.0,
+   "timeouts": 0,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "              wide-gemma-v2d   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": true,
+   "evidence": null
   }
  },
  "wide-llama31-8b": {
@@ -893,7 +910,7 @@
    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
    "verified": true
   },
-  "window_open_utc": "2026-12-20T22:21:32Z",
+  "window_open_utc": "2026-12-21T07:49:52Z",
   "capabilities": [
    "completion",
    "tools",
@@ -910,11 +927,50 @@
   "cold_load_wall_s": 60.09,
   "cold_load_contended": true,
   "cold_load_note": "league match live during load; load_duration may include Ollama scheduler queue wait",
-  "footprint_vram_gb": 5.86,
-  "ctx": 8192,
-  "match_live_at_probe_start": true,
+  "footprint_vram_gb": 7.54,
+  "ctx": 16384,
+  "match_live_at_probe_start": false,
   "probe_path": "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)",
-  "probe_deferred": "chunk 5: no league-clear window in 3600s"
+  "probe_deferred": "chunk 5: no league-clear window in 3600s",
+  "probe_wall_s": 249.8,
+  "match_live_at_probe_end": true,
+  "probe_contended_chunks": 6,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 0.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.0,
+   "errors": {},
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 1.0,
+  "diag_thinkoff": {
+   "items": 10,
+   "agreement": 0.0,
+   "valid_call_rate": 0.913,
+   "clean_rate": 0.8,
+   "parse_rate": 1.0,
+   "plan_rate": 0.4,
+   "errors": {
+    "unknown_node": 2
+   },
+   "path": "ollama native /api/chat, think:false, num_predict 1024"
+  },
+  "empty_reply_evidence": "{\"content\": \"\", \"tool_calls\": null}",
+  "probe_lat_med_ms": 24380.0,
+  "probe_lat_p90_ms": 30770.0,
+  "probe_lat_basis": "all 6 chunks (6 contended)",
+  "probe_chunk_lats_ms": [
+   35030.0,
+   14590.0,
+   26510.0,
+   19330.0,
+   23790.0,
+   24970.0
+  ]
  },
  "wide-deepseek-r1-8b": {
   "backend": "ollama",
@@ -981,6 +1037,10 @@
    21570.0,
    22070.0,
    19520.0
-  ]
+  ],
+  "smoke400": {
+   "pending": "no sustained league-clear window"
+  },
+  "verdict": "census pending"
  }
 }
