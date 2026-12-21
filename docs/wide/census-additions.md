@@ -31,12 +31,12 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
 | wide-smollm3 | smollm3 | 1.92 | 8334b850b7bd | 3.32 | 87.65 | 0.000/0.000/0.000/0.283 | 38675/84340 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-phi4mini | phi4-mini | 2.49 | 78fad5d182a7 | 4.82 | 2.93 | 0.000/0.000/0.017/0.983 | 7945/15020 | — | 0.0 | **No** | not seatable — see evidence |
 | wide-qwen3-4b | qwen3:4b | 2.50 | 359d7dd4bcda | 5.1 | 2.43 | 0.000/0.000/0.000/0.000 | 21465/24760 | — | 0.0 | **No** | not seatable — see evidence |
-| wide-gemma-v2d | neon-brass-gemma-v2d | 3.35 | 66da8ca6579c | 1.71 | 7.86 | 0.063/0.958/0.267/0.317 | 11610/13755 | — | — | pending | census pending |
+| wide-gemma-v2d | neon-brass-gemma-v2d | 3.35 | 66da8ca6579c | 1.71 | 7.86 | 0.063/0.958/0.267/0.317 | 11610/13755 | 0.0 | 100.0 | **Yes** | seatable, marginal (high rejection) |
 | wide-gemma-v2f | neon-brass-gemma-v2f | 3.35 | 3806607465d6 | 1.71 | 5.98 | 0.087/0.931/0.317/0.317 | 27540/34640 | — | 0.0 | **Yes** | seatable with thinking-off serving only |
 | wide-gemma3-4b | gemma3:4b | 3.35 | 68ceab7e468a | 3.06 | 4.44 | 0.011/0.546/0.833/0.783 | 11550/35558 | 0.0 | 33.3 | **Yes** | seatable, marginal (high rejection) |
 | wide-llama31-8b | llama3.1:8b | 4.92 | 46e0c10c039e | 7.04 | 6.59 | 0.035/0.873/1.000/0.050 | 5225/5380 | — | 0.0 | **No** | not seatable — see evidence |
-| wide-qwen3-8b | qwen3:8b | 5.23 | 500a1f067a9f | 5.86 | 40.62 | — | — | — | — | pending | — |
-| wide-deepseek-r1-8b | deepseek-r1:8b | 5.23 | 6995872bfe4c | 7.54 | 31.97 | 0.000/0.000/0.000/0.000 | 21960/30465 | — | — | pending | — |
+| wide-qwen3-8b | qwen3:8b | 5.23 | 500a1f067a9f | 7.54 | 40.62 | 0.000/0.000/0.000/0.000 | 24380/30770 | — | — | pending | — |
+| wide-deepseek-r1-8b | deepseek-r1:8b | 5.23 | 6995872bfe4c | 7.54 | 31.97 | 0.000/0.000/0.000/0.000 | 21960/30465 | — | — | pending | census pending |
 
 ## Evidence and negatives
 
@@ -60,7 +60,7 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
   - probe empty-reply rate: 1.0
   - think-off diagnostic (native /api/chat, 10 items): parse 0.0, valid 0.0, agreement 0.0
   - empty-reply evidence: `{"content": "", "tool_calls": null}`
-- **wide-gemma-v2d** (neon-brass-gemma-v2d): smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts
+- **wide-gemma-v2d** (neon-brass-gemma-v2d): smoke400 vs scripted:easy (harness native Ollama, think default): 15 decisions, 23 commands, 15 valid decisions, 0 timeouts
   - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think supported, default on); capabilities ['completion', 'tools', 'thinking']; probe latency basis: all 6 chunks (6 contended)
   - probe empty-reply rate: 0.667
   - think-off diagnostic (native /api/chat, 10 items): parse 1.0, valid 1.0, agreement 0.25
@@ -80,7 +80,10 @@ verified before use. Running total: **36.18 GB of the 40 GB cap**.
   - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think not supported); capabilities ['completion', 'tools']; probe latency basis: 6 uncontended chunks
   - probe empty-reply rate: 0.0
 - **wide-qwen3-8b** (qwen3:8b): 
-  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think supported, default on); capabilities ['completion', 'tools', 'thinking']; probe latency basis: —
+  - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think supported, default on); capabilities ['completion', 'tools', 'thinking']; probe latency basis: all 6 chunks (6 contended)
+  - probe empty-reply rate: 1.0
+  - think-off diagnostic (native /api/chat, 10 items): parse 1.0, valid 0.913, agreement 0.0
+  - empty-reply evidence: `{"content": "", "tool_calls": null}`
 - **wide-deepseek-r1-8b** (deepseek-r1:8b): 
   - serving: probe60 = Ollama OpenAI-compat via eval.py (max_tokens 384, enable_thinking=false requested); smoke = harness native Ollama /api/chat (think supported, default on); capabilities ['tools', 'thinking', 'completion']; probe latency basis: all 6 chunks (5 contended)
   - probe empty-reply rate: 1.0
