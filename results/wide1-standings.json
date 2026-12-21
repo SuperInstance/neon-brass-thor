@@ -1,8 +1,9 @@
 {
- "generated_at": "2026-12-21T16:16:26Z",
+ "generated_at": "2026-12-21T17:46:37Z",
  "batches": [
   "wide1-wide-gemma",
-  "wide1-wide-llama32"
+  "wide1-wide-llama32",
+  "wide1-wide-nemotron30"
  ],
  "seats": {
   "wide-gemma": {
@@ -378,6 +379,193 @@
      "first_attack_tick": null
     }
    ]
+  },
+  "wide-nemotron30": {
+   "seat": "wide-nemotron30",
+   "batch": "wide1-wide-nemotron30",
+   "profile": "wide-nemotron30",
+   "played": 12,
+   "wins": 0,
+   "draws": 0,
+   "losses": 12,
+   "score": 0.0,
+   "vs": {
+    "scripted:hard": {
+     "W": 0,
+     "D": 0,
+     "L": 6,
+     "score": 0.0
+    },
+    "scripted:normal": {
+     "W": 0,
+     "D": 0,
+     "L": 6,
+     "score": 0.0
+    }
+   },
+   "lat_med_ms": 2146.0,
+   "lat_p90_ms": 2761.1,
+   "rej_rate": 0.6749,
+   "valid_decision_rate": 0.1459,
+   "decisions_per_match": 163.3,
+   "timeouts": 1,
+   "cost_ticks_share": 0.9818,
+   "workers_2000_med": 8.0,
+   "workers_4000_med": 8.0,
+   "army_max_med": 0.0,
+   "first_attack_tick_med": null,
+   "attacked_frac": 0.0,
+   "tank_share_end_med": 0.0,
+   "verify": {
+    "checked": 18,
+    "passed": 18
+   },
+   "matches": [
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__hs__s1",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 8325,
+     "verified": true,
+     "final_hash_hex": "00000000295eef4c",
+     "decisions": 110,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__hs__s2",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 8847,
+     "verified": true,
+     "final_hash_hex": "00000000217e54b6",
+     "decisions": 177,
+     "workers_4000": 10,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__hs__s3",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 8121,
+     "verified": true,
+     "final_hash_hex": "00000000a8a8d96e",
+     "decisions": 186,
+     "workers_4000": 6,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__sh__s1",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6412,
+     "verified": true,
+     "final_hash_hex": "00000000d585d3ab",
+     "decisions": 139,
+     "workers_4000": 6,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__sh__s2",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6194,
+     "verified": true,
+     "final_hash_hex": "00000000ca22132d",
+     "decisions": 141,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-hard__sh__s3",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6259,
+     "verified": true,
+     "final_hash_hex": "00000000e00f20fd",
+     "decisions": 128,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__hs__s1",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 9180,
+     "verified": true,
+     "final_hash_hex": "0000000040bc52ed",
+     "decisions": 204,
+     "workers_4000": 15,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__hs__s2",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 8661,
+     "verified": true,
+     "final_hash_hex": "000000006ad85687",
+     "decisions": 191,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__hs__s3",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 9258,
+     "verified": true,
+     "final_hash_hex": "0000000057541533",
+     "decisions": 188,
+     "workers_4000": 15,
+     "army_max": 19,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__sh__s1",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 7075,
+     "verified": true,
+     "final_hash_hex": "00000000c2517afd",
+     "decisions": 156,
+     "workers_4000": 12,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__sh__s2",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 7278,
+     "verified": true,
+     "final_hash_hex": "00000000e36879b1",
+     "decisions": 176,
+     "workers_4000": 14,
+     "army_max": 0,
+     "first_attack_tick": null
+    },
+    {
+     "match_id": "wide-nemotron30_vs_scripted-normal__sh__s3",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 6982,
+     "verified": true,
+     "final_hash_hex": "00000000d45c70ef",
+     "decisions": 164,
+     "workers_4000": 12,
+     "army_max": 0,
+     "first_attack_tick": null
+    }
+   ]
   }
  },
  "correlations": {
@@ -385,7 +573,7 @@
   "valid_vs_score": null,
   "rej_vs_score": null,
   "workers_vs_score": null,
-  "n_seats": 2
+  "n_seats": 3
  },
  "unverified_matches": [],
  "excluded_seats": {
