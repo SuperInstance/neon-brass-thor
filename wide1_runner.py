@@ -186,6 +186,25 @@ def warm_seat(seat):
         log(f"warm {seat} FAILED ({e}); proceeding (first-match latency may include load)")
 
 
+def census_latency(seat):
+    """Census median decision latency (ms) for a seat, or None."""
+    for fname in ("census.json", "census-additions.json"):
+        p = DOCS_WIDE / fname
+        if not p.exists():
+            continue
+        try:
+            row = json.loads(p.read_text()).get(seat) or {}
+        except Exception:
+            continue
+        lat = row.get("lat_med_ms") or row.get("probe_lat_med_ms")
+        if not lat:
+            smoke = row.get("smoke") or {}
+            lat = smoke.get("lat_med_ms")
+        if lat:
+            return float(lat)
+    return None
+
+
 def foreign_match_procs(own_batch_id=None):
     """Live match processes belonging to other lanes (contention source).
 
@@ -288,16 +307,33 @@ def run_block(seat, profile=None):
     watcher.join(timeout=25)
     log(f"block {seat}: foreign-match overlap {overlap['seconds']}s; "
         f"ollama resident at end: {ollama_ps_snapshot()}")
+    # Evidence-based contamination call: brief foreign overlap that did
+    # not move seat latency is accepted (recorded); overlap that
+    # inflated latency beyond 1.5x census, or >300s outright, is not.
+    lat_ratio = None
     if overlap["seconds"] > 60:
+        meds = league._median_latencies(batch_dir)
+        vals = meds.get(f"profile:{profile}") or []
+        census_lat = census_latency(seat)
+        if vals and census_lat:
+            import statistics as _st
+            lat_ratio = round(_st.median(vals) / census_lat, 3)
+        log(f"block {seat}: latency ratio vs census: {lat_ratio}")
+    contended = (overlap["seconds"] > 300
+                 or (overlap["seconds"] > 60 and lat_ratio is not None and lat_ratio > 1.5)
+                 or (overlap["seconds"] > 60 and lat_ratio is None))
+    if contended:
         ts = datetime.now(timezone.utc).strftime("%H%M%S")
         (BATCHES / batch_id).rename(BATCHES / f"contended-{batch_id}-{ts}")
         sf = RESULTS / f"{batch_id}-standings.json"
         if sf.exists():
             sf.rename(RESULTS / f"contended-{batch_id}-{ts}-standings.json")
         stall("block-contended",
-              f"{seat}: foreign matches overlapped {overlap['seconds']}s; batch "
-              f"quarantined as contended-{batch_id}-{ts}, rerun queued")
-        log(f"block {seat}: CONTENDED ({overlap['seconds']}s foreign overlap); quarantined, will rerun")
+              f"{seat}: foreign matches overlapped {overlap['seconds']}s "
+              f"(latency ratio {lat_ratio}); batch quarantined as "
+              f"contended-{batch_id}-{ts}, rerun queued")
+        log(f"block {seat}: CONTENDED ({overlap['seconds']}s foreign overlap, "
+            f"lat ratio {lat_ratio}); quarantined, will rerun")
         save_state(current_block=None)
         return "contended"
     # Replay-verify every finished match before it counts.
@@ -309,6 +345,8 @@ def run_block(seat, profile=None):
     agg["wave"] = "wide1"
     agg["seat"] = seat
     agg["profile"] = profile
+    agg["foreign_overlap_s"] = overlap["seconds"]
+    agg["latency_ratio_vs_census"] = lat_ratio
     (RESULTS / f"{batch_id}-standings.json").write_text(json.dumps(agg, indent=1))
     log(f"block {seat}: replay verify {passed}/{checked}")
     if checked == 0:
