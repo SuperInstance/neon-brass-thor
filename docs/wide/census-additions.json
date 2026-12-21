@@ -379,7 +379,7 @@
    "overlap_match_started": false,
    "evidence": "timeout"
   },
-  "verdict": "seatable, marginal (high rejection)",
+  "verdict": "seatable",
   "seatable": true,
   "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 3 decisions, 6 commands, 1 valid decisions, 1 timeouts"
  },
@@ -731,7 +731,7 @@
    9400.0,
    8950.0
   ],
-  "verdict": "seatable, marginal (high rejection)",
+  "verdict": "seatable",
   "seatable": true,
   "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 15 decisions, 23 commands, 15 valid decisions, 0 timeouts",
   "smoke400_first": {
@@ -970,7 +970,30 @@
    19330.0,
    23790.0,
    24970.0
-  ]
+  ],
+  "smoke400": {
+   "wall_s": 49.6,
+   "exit": 0,
+   "decisions": 4,
+   "commands": 7,
+   "valid_decisions": 2,
+   "lat_med_ms": 8738.5,
+   "lat_p90_ms": 17419.1,
+   "rej_rate": 0.429,
+   "valid_decision_rate": 0.5,
+   "timeouts": 1,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "               wide-qwen3-8b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": "{\"ok\": false, \"error\": \"no_such_entity\", \"detail\": \"node 0\"}"
+  },
+  "seatable": true,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 4 decisions, 7 commands, 2 valid decisions, 1 timeouts",
+  "verdict": "seatable"
  },
  "wide-deepseek-r1-8b": {
   "backend": "ollama",
@@ -982,7 +1005,7 @@
    "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
    "verified": true
   },
-  "window_open_utc": "2026-12-21T03:29:23Z",
+  "window_open_utc": "2026-12-21T07:57:45Z",
   "capabilities": [
    "tools",
    "thinking",
@@ -1039,8 +1062,47 @@
    19520.0
   ],
   "smoke400": {
-   "pending": "no sustained league-clear window"
+   "wall_s": 58.3,
+   "exit": 0,
+   "decisions": 3,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 18215,
+   "lat_p90_ms": 19643.0,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 1,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    "         wide-deepseek-r1-8b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
   },
-  "verdict": "census pending"
+  "verdict": "not seatable \u2014 see evidence",
+  "seatable": false,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 3 decisions, 0 commands, 0 valid decisions, 1 timeouts",
+  "smoke400_nothink": {
+   "wall_s": 57.4,
+   "exit": 0,
+   "decisions": 3,
+   "commands": 0,
+   "valid_decisions": 0,
+   "lat_med_ms": 17327,
+   "lat_p90_ms": 19465.4,
+   "rej_rate": null,
+   "valid_decision_rate": 0.0,
+   "timeouts": 1,
+   "sample_errors": [],
+   "stderr_tail": [
+    "",
+    "head to head (wins left - right, both faction orders):",
+    " wide-deepseek-r1-8b-nothink   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"
+   ],
+   "overlap_match_started": false,
+   "evidence": null
+  }
  }
 }
