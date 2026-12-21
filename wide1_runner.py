@@ -245,21 +245,48 @@ def foreign_match_procs(own_batch_id=None):
     return out
 
 
+def foreign_series_procs(own_batch_id=None):
+    """Live foreign match-series drivers (not just a live match).
+
+    A series between matches shows no match process for seconds, so a
+    momentary all-clear is not a window: series drivers (run_batch,
+    league_bracket, other lanes' profiles league, census harvesters)
+    must be absent too. Waiters (run_league_phase, guarded evals) do
+    not drive matches and are excluded.
+    """
+    out = []
+    for pat in (r"run_batch\.py", r"league_bracket", r"e2_series",
+                r"profiles\.py league", r"census_gapfill", r"scenarios\.py"):
+        for ln in pgrep(pat):
+            if own_batch_id and own_batch_id in ln:
+                continue
+            if "wide1_runner" in ln:
+                continue
+            out.append(ln)
+    return out
+
+
 def wait_clean_window(own_batch_id=None, cap_s=3 * 3600):
     t0 = time.time()
+    clean_since = None
     while True:
-        foreign = foreign_match_procs(own_batch_id)
+        foreign = foreign_match_procs(own_batch_id) + foreign_series_procs(own_batch_id)
         if not foreign:
-            return True
-        if time.time() - t0 > cap_s:
-            # Flag for the owner but keep waiting: a foreign lane's
-            # window closing late must not kill the wave; forcing a
-            # contended block is the only forbidden move.
-            stall("foreign-match-window",
-                  f"foreign match processes present for {cap_s}s before block; "
-                  f"sample: {foreign[0][:160]}")
-            t0 = time.time()
-        log(f"clean-window: {len(foreign)} foreign match proc(s); waiting 60s")
+            if clean_since is None:
+                clean_since = time.time()
+            elif time.time() - clean_since >= 300:
+                return True
+        else:
+            clean_since = None
+            if time.time() - t0 > cap_s:
+                # Flag for the owner but keep waiting: a foreign lane's
+                # window closing late must not kill the wave; forcing a
+                # contended block is the only forbidden move.
+                stall("foreign-match-window",
+                      f"foreign match processes present for {cap_s}s before block; "
+                      f"sample: {foreign[0][:160]}")
+                t0 = time.time()
+            log(f"clean-window: {len(foreign)} foreign proc(s); waiting 60s")
         save_state(phase="waiting-clean-window")
         time.sleep(60)
 
@@ -276,6 +303,7 @@ def ollama_ps_snapshot():
 def run_block(seat, profile=None):
     profile = profile or seat
     batch_id = f"wide1-{seat}"
+    batch_dir = BATCHES / batch_id
     if block_done(batch_id):
         log(f"block {seat}: already complete+verified; skipping")
         return True
