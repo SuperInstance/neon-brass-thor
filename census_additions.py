@@ -708,7 +708,10 @@ def verdict(e):
         return "not seatable — see evidence"
     if e.get("smoke400_nothink"):
         return "seatable with thinking-off serving only"
-    if (sm.get("rej_rate") or 1) > 0.6:
+    rej = sm.get("rej_rate")
+    if rej is None:
+        rej = e.get("smoke400_nothink", {}).get("rej_rate")
+    if rej is not None and rej > 0.6:
         return "seatable, marginal (high rejection)"
     if p.get("agreement", 0) >= 0.2:
         return "seatable, strong probe agreement"
@@ -880,6 +883,11 @@ def main():
             log(seat, "PUSH-READY seatable=", e.get("seatable"))
             if sdef[3] == "llamaserver":
                 stop_llamaserver(seat, sdef[2], sdef[4])
+    # Final render: recompute verdicts for complete seats and rewrite docs
+    for seat, e in results.items():
+        if e.get("seatable") is not None:
+            e["verdict"] = verdict(e)
+    save(results)
     log("CENSUS-ADDITIONS DONE")
 
 if __name__ == "__main__":
