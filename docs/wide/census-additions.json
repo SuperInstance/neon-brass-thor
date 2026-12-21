@@ -670,7 +670,7 @@
    "verified": true,
    "note": "repair pass after Thor DNS i/o timeouts in serial run"
   },
-  "window_open_utc": "2026-12-20T19:07:09Z",
+  "window_open_utc": "2026-12-20T21:06:20Z",
   "capabilities": [
    "completion",
    "tools",
@@ -731,7 +731,10 @@
    9400.0,
    8950.0
   ],
-  "smoke400": {
+  "verdict": "census pending",
+  "seatable": null,
+  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
+  "smoke400_first": {
    "wall_s": 48.8,
    "exit": 0,
    "decisions": 2,
@@ -751,10 +754,7 @@
    "overlap_match_started": false,
    "evidence": null
   },
-  "verdict": "not seatable \u2014 see evidence",
-  "seatable": false,
-  "seatable_basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts",
-  "smoke400_nothink": {
+  "smoke400_nothink_first": {
    "wall_s": 48.7,
    "exit": 0,
    "decisions": 2,
@@ -773,6 +773,11 @@
    ],
    "overlap_match_started": false,
    "evidence": null
+  },
+  "smoke_retest_done": true,
+  "cold_load_window": "none in 1800s; loaded during live league match",
+  "smoke400": {
+   "pending": "no sustained league-clear window"
   }
  },
  "wide-llama31-8b": {
@@ -877,5 +882,105 @@
    "overlap_match_started": false,
    "evidence": null
   }
+ },
+ "wide-qwen3-8b": {
+  "backend": "ollama",
+  "model": "qwen3:8b",
+  "download": {
+   "source": "ollama",
+   "tag": "qwen3:8b",
+   "bytes": 5225388164,
+   "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+   "verified": true
+  },
+  "window_open_utc": "2026-12-20T22:21:32Z",
+  "capabilities": [
+   "completion",
+   "tools",
+   "thinking"
+  ],
+  "think_supported": true,
+  "serving": {
+   "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+   "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+   "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)"
+  },
+  "cold_load_window": "none in 1800s; loaded during live league match",
+  "cold_load_s": 40.62,
+  "cold_load_wall_s": 60.09,
+  "cold_load_contended": true,
+  "cold_load_note": "league match live during load; load_duration may include Ollama scheduler queue wait",
+  "footprint_vram_gb": 5.86,
+  "ctx": 8192,
+  "match_live_at_probe_start": true,
+  "probe_path": "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)",
+  "probe_deferred": "chunk 5: no league-clear window in 3600s"
+ },
+ "wide-deepseek-r1-8b": {
+  "backend": "ollama",
+  "model": "deepseek-r1:8b",
+  "download": {
+   "source": "ollama",
+   "tag": "deepseek-r1:8b",
+   "bytes": 5225376047,
+   "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+   "verified": true
+  },
+  "window_open_utc": "2026-12-21T03:29:23Z",
+  "capabilities": [
+   "tools",
+   "thinking",
+   "completion"
+  ],
+  "think_supported": true,
+  "serving": {
+   "probe60_path": "ollama OpenAI-compat via eval.py (max_tokens 384, chat_template_kwargs enable_thinking=false)",
+   "smoke_path": "game harness native ollama /api/chat (think default on when supported, num_predict 4096, temp 0.4)",
+   "smoke_nothink_path": "same harness path with profile think: false (num_predict 1024)"
+  },
+  "cold_load_s": 31.97,
+  "cold_load_wall_s": 46.45,
+  "cold_load_contended": false,
+  "footprint_vram_gb": 7.54,
+  "ctx": 16384,
+  "match_live_at_probe_start": false,
+  "probe_path": "eval.py OpenAI-compat path via Ollama /v1 (Wave 0 basis)",
+  "probe_wall_s": 2672.1,
+  "match_live_at_probe_end": true,
+  "probe_contended_chunks": 5,
+  "probe60": {
+   "items": 60,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 0.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.0,
+   "errors": {},
+   "seed": 0,
+   "chunks": "6x10"
+  },
+  "probe_empty_rate": 1.0,
+  "diag_thinkoff": {
+   "items": 10,
+   "agreement": 0.0,
+   "valid_call_rate": 0.0,
+   "clean_rate": 0.0,
+   "parse_rate": 0.0,
+   "plan_rate": 0.0,
+   "errors": {},
+   "path": "ollama native /api/chat, think:false, num_predict 1024"
+  },
+  "empty_reply_evidence": "{\"content\": \"\", \"tool_calls\": null}",
+  "probe_lat_med_ms": 21960.0,
+  "probe_lat_p90_ms": 30465.0,
+  "probe_lat_basis": "all 6 chunks (5 contended)",
+  "probe_chunk_lats_ms": [
+   33820.0,
+   27110.0,
+   21850.0,
+   21570.0,
+   22070.0,
+   19520.0
+  ]
  }
 }
