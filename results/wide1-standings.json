@@ -1,9 +1,197 @@
 {
- "generated_at": "2026-12-21T07:57:55Z",
+ "generated_at": "2026-12-21T16:16:26Z",
  "batches": [
+  "wide1-wide-gemma",
   "wide1-wide-llama32"
  ],
  "seats": {
+  "wide-gemma": {
+   "seat": "wide-gemma",
+   "batch": "wide1-wide-gemma",
+   "profile": "wide-gemma",
+   "played": 12,
+   "wins": 0,
+   "draws": 0,
+   "losses": 12,
+   "score": 0.0,
+   "vs": {
+    "scripted:hard": {
+     "W": 0,
+     "D": 0,
+     "L": 6,
+     "score": 0.0
+    },
+    "scripted:normal": {
+     "W": 0,
+     "D": 0,
+     "L": 6,
+     "score": 0.0
+    }
+   },
+   "lat_med_ms": 990.0,
+   "lat_p90_ms": 1559.0,
+   "rej_rate": 0.2509,
+   "valid_decision_rate": 0.7814,
+   "decisions_per_match": 297.0,
+   "timeouts": 0,
+   "cost_ticks_share": 0.7507,
+   "workers_2000_med": 10.0,
+   "workers_4000_med": 13.5,
+   "army_max_med": 13.0,
+   "first_attack_tick_med": 3145.0,
+   "attacked_frac": 1.0,
+   "tank_share_end_med": 0.0,
+   "verify": {
+    "checked": 18,
+    "passed": 18
+   },
+   "matches": [
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__hs__s1",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 9681,
+     "verified": true,
+     "final_hash_hex": "0000000084e93875",
+     "decisions": 299,
+     "workers_4000": 14,
+     "army_max": 32,
+     "first_attack_tick": 1886
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__hs__s2",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 9709,
+     "verified": true,
+     "final_hash_hex": "0000000019e730bc",
+     "decisions": 310,
+     "workers_4000": 18,
+     "army_max": 37,
+     "first_attack_tick": 1634
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__hs__s3",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 9742,
+     "verified": true,
+     "final_hash_hex": "000000009c8ccd48",
+     "decisions": 327,
+     "workers_4000": 12,
+     "army_max": 17,
+     "first_attack_tick": 5273
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__sh__s1",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6426,
+     "verified": true,
+     "final_hash_hex": "0000000041a96a3c",
+     "decisions": 234,
+     "workers_4000": 14,
+     "army_max": 2,
+     "first_attack_tick": 2992
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__sh__s2",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6997,
+     "verified": true,
+     "final_hash_hex": "00000000167ee1f9",
+     "decisions": 244,
+     "workers_4000": 11,
+     "army_max": 3,
+     "first_attack_tick": 3203
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-hard__sh__s3",
+     "opponent": "scripted:hard",
+     "outcome": "L",
+     "ticks": 6480,
+     "verified": true,
+     "final_hash_hex": "000000005390fb01",
+     "decisions": 236,
+     "workers_4000": 17,
+     "army_max": 1,
+     "first_attack_tick": 5271
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__hs__s1",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 11672,
+     "verified": true,
+     "final_hash_hex": "00000000b71cfb81",
+     "decisions": 368,
+     "workers_4000": 12,
+     "army_max": 39,
+     "first_attack_tick": 3087
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__hs__s2",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 11353,
+     "verified": true,
+     "final_hash_hex": "000000002cceb4f7",
+     "decisions": 346,
+     "workers_4000": 18,
+     "army_max": 42,
+     "first_attack_tick": 3017
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__hs__s3",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 10961,
+     "verified": true,
+     "final_hash_hex": "00000000c16db6e3",
+     "decisions": 353,
+     "workers_4000": 15,
+     "army_max": 38,
+     "first_attack_tick": 3044
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__sh__s1",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 9198,
+     "verified": true,
+     "final_hash_hex": "000000007e9f89fa",
+     "decisions": 309,
+     "workers_4000": 11,
+     "army_max": 9,
+     "first_attack_tick": 6471
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__sh__s2",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 7928,
+     "verified": true,
+     "final_hash_hex": "000000003b674077",
+     "decisions": 251,
+     "workers_4000": 11,
+     "army_max": 5,
+     "first_attack_tick": 3351
+    },
+    {
+     "match_id": "wide-gemma_vs_scripted-normal__sh__s3",
+     "opponent": "scripted:normal",
+     "outcome": "L",
+     "ticks": 7846,
+     "verified": true,
+     "final_hash_hex": "00000000d1b5897c",
+     "decisions": 287,
+     "workers_4000": 13,
+     "army_max": 3,
+     "first_attack_tick": 5434
+    }
+   ]
+  },
   "wide-llama32": {
    "seat": "wide-llama32",
    "batch": "wide1-wide-llama32",
@@ -197,7 +385,7 @@
   "valid_vs_score": null,
   "rej_vs_score": null,
   "workers_vs_score": null,
-  "n_seats": 1
+  "n_seats": 2
  },
  "unverified_matches": [],
  "excluded_seats": {
@@ -237,8 +425,8 @@
    "source": "census-additions.json"
   },
   "wide-deepseek-r1-8b": {
-   "seatable": null,
-   "basis": "census pending",
+   "seatable": false,
+   "basis": "smoke400 vs scripted:easy (harness native Ollama, think default): 3 decisions, 0 commands, 0 valid decisions, 1 timeouts",
    "source": "census-additions.json"
   }
  }

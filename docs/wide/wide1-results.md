@@ -4,6 +4,7 @@ Design: every seatable model vs `scripted:hard` + `scripted:normal`, v2@12000, s
 
 | Seat | vs hard W-D-L | vs normal W-D-L | Score | Lat med/p90 ms | Rej | Valid-dec | Dec/match | Workers@4000 | Army max | First atk | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide-gemma | 0-0-6 | 0-0-6 | 0.0 | 990.0 / 1559.0 | 0.2509 | 0.7814 | 297.0 | 13.5 | 13.0 | 3145.0 | 18/18 |
 | wide-llama32 | 0-0-6 | 0-0-6 | 0.0 | 711.0 / 923.7 | 0.5656 | 0.4051 | 333.7 | 4.0 | 0.0 | None | 18/18 |
 
 ## Falsifiable-question numbers
@@ -15,7 +16,7 @@ Design: every seatable model vs `scripted:hard` + `scripted:normal`, v2@12000, s
 
 ## Excluded / pending seats
 
-- **wide-deepseek-r1-8b**: seatable=None — census pending (census-additions.json)
+- **wide-deepseek-r1-8b**: seatable=False — smoke400 vs scripted:easy (harness native Ollama, think default): 3 decisions, 0 commands, 0 valid decisions, 1 timeouts (census-additions.json)
 - **wide-llama31-8b**: seatable=False — smoke400 vs scripted:easy (harness native Ollama, think default): 2 decisions, 0 commands, 0 valid decisions, 2 timeouts (census-additions.json)
 - **wide-nemotron-lightning**: seatable=False — pending smoke400 (no all-clear window yet); probe path produces no parseable calls (census.json)
 - **wide-phi4mini**: seatable=False — smoke400 vs scripted:easy (harness native Ollama, think default): 6 decisions, 0 commands, 0 valid decisions, 0 timeouts (census-additions.json)
