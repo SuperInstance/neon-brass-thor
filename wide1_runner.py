@@ -209,10 +209,13 @@ def wait_clean_window(own_batch_id=None, cap_s=3 * 3600):
         if not foreign:
             return True
         if time.time() - t0 > cap_s:
+            # Flag for the owner but keep waiting: a foreign lane's
+            # window closing late must not kill the wave; forcing a
+            # contended block is the only forbidden move.
             stall("foreign-match-window",
                   f"foreign match processes present for {cap_s}s before block; "
                   f"sample: {foreign[0][:160]}")
-            return False
+            t0 = time.time()
         log(f"clean-window: {len(foreign)} foreign match proc(s); waiting 60s")
         save_state(phase="waiting-clean-window")
         time.sleep(60)
