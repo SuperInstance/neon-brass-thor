@@ -41,6 +41,8 @@ import league  # noqa: E402  parse_batch, verify_batch_replays
 CONFIRMED = ["wide-llama32", "wide-gemma", "wide-nemotron30",
              "wide-qwen35", "wide-coder30b"]
 CONDITIONAL = ["wide-qwen3-coder", "wide-nemotron-lightning", "wide-vl30b"]
+# SFT checkpoints seated think-off (acquisition track direction).
+NOTHINK_SEATS = {"wide-gemma-v2d", "wide-gemma-v2f"}
 EXPECTED_MATCHES = 18  # 3 pairings (seat-vs-hard, seat-vs-normal, hard-vs-normal control) x 3 seeds x 2 orders
 BLOCK_TIMEOUT_S = 4 * 3600
 START = time.time()
@@ -196,11 +198,14 @@ def census_latency(seat):
             row = json.loads(p.read_text()).get(seat) or {}
         except Exception:
             continue
+        if not row:
+            continue
         # Prefer the smoke latency on the serving path the seat uses
         # (think:false SFT seats have a *_nothink smoke variant).
-        basis = str(row.get("basis") or "")
+        basis = str(row.get("basis") or "") + str(row.get("seatable_basis") or "")
         serving = row.get("serving") or {}
-        want_nothink = "think:false" in basis or serving.get("think") is False
+        want_nothink = (seat in NOTHINK_SEATS or "think:false" in basis
+                        or serving.get("think") is False)
         cands = []
         for key in ("smoke400_nothink", "smoke400", "smoke"):
             sm = row.get(key) or {}
@@ -211,6 +216,12 @@ def census_latency(seat):
                 for key, lat in cands:
                     if "nothink" in key:
                         return lat
+                # No valid nothink smoke latency (e.g. v2d first nothink
+                # smoke timed out): fall back to probe latency so the
+                # ratio test stays meaningful for think-off serving.
+                lat = row.get("probe_lat_med_ms")
+                if lat:
+                    return float(lat)
             return cands[0][1]
         lat = row.get("lat_med_ms") or row.get("probe_lat_med_ms")
         if lat:
@@ -528,7 +539,10 @@ def additions_roster():
             basis = str(row.get("seatable_basis") or "")
             profile = seat
             nothink = f"{seat}-nothink"
-            if "think:false" in basis and (PROFILES / f"{nothink}.md").exists():
+            # SFT checkpoints (v2d/v2f) seat think-off per acquisition
+            # track direction; v2f think-on timed out 2/2.
+            if (seat in NOTHINK_SEATS or "think:false" in basis) \
+                    and (PROFILES / f"{nothink}.md").exists():
                 profile = nothink
             seatable.append((lat, seat, profile))
     return [(s, p) for _, s, p in sorted(seatable)]
@@ -550,6 +564,14 @@ def run_block_retry(seat, profile=None, attempts=3):
 
 
 def main():
+    # Single-instance guard: duplicate runners race blocks and state.
+    import fcntl
+    lock_fh = open(RESULTS / "wide1-runner.lock", "w")
+    try:
+        fcntl.flock(lock_fh, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        log("another wide1 runner holds the lock; exiting")
+        return
     log("wide1 runner start")
     if STATE.exists():
         try:
