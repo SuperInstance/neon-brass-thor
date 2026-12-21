@@ -12,16 +12,16 @@ scripted:hard, seeds 1-3, replay-verified) unless labelled otherwise.
 
 | Variant | Eval agreement | Valid | Parse | Drills v2 mean | League W-D-L (fixed bracket) | ms/decision (median, league) | TTFT / tok-s (probe) | Memory (VRAM/RSS) | Cold load | Thermals (sustained) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ollama q4_0, thinking ON (baseline as-run; authors' GGUF) | | | | | 0-12-0 vs scripted (round-2 cells) | 978 (p99 3,353) | decode ~90 tok/s visible (trace slope; reasoning tokens extra) | see memory note | tick-0 1,380 ms (cold prefix) | GPU ~73 C plateau, no throttling evidence in window |
-| Ollama q4_0, thinking OFF (harness think key) | | | | | | | | | | |
-| llama-server q4_0, flash-attn on, KV f16, ctx 8192, thinking off | | | | | | | decode 15.9 tok/s on one eval item (contended; seat b to settle) | | | |
+| Ollama q4_0, league route (thinking OFF by controller default; authors' GGUF) | | | | | 0-12-0 vs scripted (round-2 cells) | 978 (p99 3,353) = 428 prefill-side + 550 decode | decode 89.0 tok/s (11.11 ms/tok, R2=0.996); cold prefill 0.54 ms/tok upper bound | see memory note | tick-0 1,380 ms; cold load 24.9 s from evicted (~27.5 s penalty; tail to 282 s under memory pressure) | GPU med 65.0 C, p90 70.6, max 76.9 over 34.9 h; no throttling evidence |
+| Ollama q4_0, thinking OFF explicit (harness think key) | | | | | null predicted vs baseline (league already off) | | think:true costs ~7x wall on eval-style prompts (25.3 s vs 3.6 s) | | | |
+| llama-server q4_0, flash-attn ON, KV f16, ctx 16384, thinking off (recommended server flags: -c 16384 -np 1 --flash-attn on) | | | | | | | FA-off costs +47% resident prefill (corrected blocks, cmdlines verified) | q4_0 baseline 1,652 MiB GPU | quiet start-to-ready 5.5-6.8 s | |
 | llama-server q4_0, flash-attn off | | | | | | | | | | |
-| llama-server q4_0, KV q8_0 | | | | | | | | | | |
-| llama-server q8_0 (local convert, 4.95 GB) | | | | | | | | | | |
-| llama-server q5_k_m (local convert, 3.62 GB) | | | | | | | | | | |
-| llama-server q4_k_m (local convert, 3.42 GB) | | | | | | | | | | |
+| llama-server q4_0, KV q8_0 | | | | | | | latency-neutral vs f16 | saves 26-48 MiB; ctx16384 +34 MiB (q8) / +56 MiB (f16), speed-free | | |
+| llama-server q8_0 (local convert, 4.95 GB) | | | | | | | speed unproven (window too light) | +982 MiB vs q4_0 | 30.33 s start under pressure | |
+| llama-server q5_k_m (local convert, 3.62 GB) | | | | | | | latency-neutral at matched decode gauge | +256 MiB vs q4_0 | | |
+| llama-server q4_k_m (local convert, 3.42 GB) | | | | | | | latency-neutral (rotate peval 1,003 ms; nonce 0.54 ms/tok) | +64 MiB vs q4_0 (1,716 MiB) | 5.54 s quiet start | |
 | llama-server f16 (local convert, 9.27 GB) | | | | | | | | | | |
-| Observation-trimmed prompts (T1 -12% / T2 -27% / T3 -50% state text) | | | | | | | | | | |
+| Observation-trimmed prompts (T1 -12% / T2 -27% / T3 -50% state text) | | | | | | | ~540 ms/1k tok saved cold-cache vs ~50 ms/1k cache-resident (tail trims only; prefix-moving trims backfire) | | | |
 | TensorRT-LLM | dead end on Jetson (vendor statement; no installable package) | | | | | | | | | |
 | TensorRT Edge-LLM FP16 (vendor Thor route) | | | | | | | TTFT 0.73/0.08 s cold/warm; decode 26-28 tok/s | 13.2 GB RSS | 33 s warm (2,173 s first serve) | |
 | TensorRT Edge-LLM INT4-AWQ | quality unverified (output lengths diverge from FP16) | | | | | | TTFT 0.92/0.07 s; decode 38-40 tok/s | 11.5-14.3 GB RSS | 45-60 s warm (918 s first serve) | |
@@ -43,9 +43,22 @@ codegen. All 72 spike bench reps ran under league contention (disclosed);
 seat (b) isolated probes anchor the llama.cpp side, and the 2.2x decode gap
 dwarfs contention effects. Full record: docs/gemma-eval/findings-trtspike.md.
 
-The remaining serving questions are within llama.cpp/Ollama: thinking on/off,
-flash-attn, KV type, quant (q4_0 vs q8_0/q5_k_m/q4_k_m/f16), and observation
-trimming — rows above fill as seat (a)/(b) measurements land.
+Seat (b) final (2026-12-21) settles the llama.cpp internals: flash-attn **on**
+(FA-off +47% resident prefill in the bias-against-conclusion comparison), KV
+type latency-neutral (q8_0 saves 26-48 MiB), ctx 16384 speed-free. Recommended
+server flags: `-c 16384 -np 1 --flash-attn on`. Quant choice is a
+memory/quality decision, not a latency one (q4_k_m/q5_k_m latency-neutral at
+matched gauge; q8_0 +982 MiB, speed unproven) — eval agreement decides.
+Trimming: halving a league prompt saves ~15% of the median decision **if the
+constant prefix is preserved** (tail/state trims only; trims that move the
+prefix backfire); completion discipline dominates (100 tokens ≈ 1.1 s). A 2 s
+think-cap is an ablation, not a lever (cap must clear the 3,353 ms p99).
+Thinking: the league route is already thinking-off (controller default;
+tokens.reasoning = 0 across 25,471 decisions — coordinator's earlier
+thinking-on claim corrected); the eval Ollama OpenAI route is thinking-on and
+is the arm to avoid for published-number comparisons. Remaining rows (eval
+agreement, drills, league brackets per variant) fill as seat (a) and the
+league programme land.
 
 ## Method notes
 
