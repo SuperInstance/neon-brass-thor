@@ -1,0 +1,104 @@
+{
+ "matches": 18,
+ "ok": 18,
+ "failed": 0,
+ "avg_match_ticks": 8510.8,
+ "avg_match_minutes": 7.09,
+ "avg_wall_ms": 258990.3,
+ "draws": 0,
+ "by_controller": {
+  "scripted:hard": {
+   "matches": 12,
+   "wins": 10,
+   "losses": 2,
+   "draws": 0,
+   "decisions": 4965,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.8333
+  },
+  "scripted:normal": {
+   "matches": 12,
+   "wins": 8,
+   "losses": 4,
+   "draws": 0,
+   "decisions": 5341,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.6667
+  },
+  "profile:wide-coder30b": {
+   "matches": 12,
+   "wins": 0,
+   "losses": 12,
+   "draws": 0,
+   "decisions": 584,
+   "timeouts": 0,
+   "avg_think_ms": 7720.57,
+   "avg_cost_ticks": 154.904,
+   "win_rate": 0.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 18,
+   "wins": 11,
+   "losses": 7,
+   "draws": 0,
+   "win_rate": 0.6111
+  },
+  "suits": {
+   "matches": 18,
+   "wins": 7,
+   "losses": 11,
+   "draws": 0,
+   "win_rate": 0.3889
+  }
+ },
+ "by_pairing": {
+  "scripted-hard_vs_scripted-normal": {
+   "matches": 6,
+   "p0_wins": 4,
+   "p1_wins": 2,
+   "draws": 0,
+   "avg_ticks": 10499.3,
+   "p0_win_rate": 0.6667
+  },
+  "wide-coder30b_vs_scripted-hard": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 6861.5,
+   "p0_win_rate": 0.0
+  },
+  "wide-coder30b_vs_scripted-normal": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 8171.7,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "elimination": 1,
+  "hq": 15,
+  "tick_cap": 2
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 18,
+   "avg_minutes": 7.09
+  }
+ }
+}

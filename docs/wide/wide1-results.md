@@ -4,6 +4,7 @@ Design: every seatable model vs `scripted:hard` + `scripted:normal`, v2@12000, s
 
 | Seat | vs hard W-D-L | vs normal W-D-L | Score | Lat med/p90 ms | Rej | Valid-dec | Dec/match | Workers@4000 | Army max | First atk | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide-coder30b | 0-0-6 | 0-0-6 | 0.0 | 7068.5 / 11895.8 | 0.5629 | 0.75 | 48.7 | 4.0 | 0.0 | 2620.5 | 18/18 |
 | wide-gemma | 0-0-6 | 0-0-6 | 0.0 | 990.0 / 1559.0 | 0.2509 | 0.7814 | 297.0 | 13.5 | 13.0 | 3145.0 | 18/18 |
 | wide-llama32 | 0-0-6 | 0-0-6 | 0.0 | 711.0 / 923.7 | 0.5656 | 0.4051 | 333.7 | 4.0 | 0.0 | None | 18/18 |
 | wide-nemotron30 | 0-0-6 | 0-0-6 | 0.0 | 2146.0 / 2761.1 | 0.6749 | 0.1459 | 163.3 | 8.0 | 0.0 | None | 18/18 |
