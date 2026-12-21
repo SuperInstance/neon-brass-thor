@@ -196,10 +196,23 @@ def census_latency(seat):
             row = json.loads(p.read_text()).get(seat) or {}
         except Exception:
             continue
+        # Prefer the smoke latency on the serving path the seat uses
+        # (think:false SFT seats have a *_nothink smoke variant).
+        basis = str(row.get("basis") or "")
+        serving = row.get("serving") or {}
+        want_nothink = "think:false" in basis or serving.get("think") is False
+        cands = []
+        for key in ("smoke400_nothink", "smoke400", "smoke"):
+            sm = row.get(key) or {}
+            if sm.get("lat_med_ms") and (sm.get("valid_decisions") or 1) > 0:
+                cands.append((key, float(sm["lat_med_ms"])))
+        if cands:
+            if want_nothink:
+                for key, lat in cands:
+                    if "nothink" in key:
+                        return lat
+            return cands[0][1]
         lat = row.get("lat_med_ms") or row.get("probe_lat_med_ms")
-        if not lat:
-            smoke = row.get("smoke") or {}
-            lat = smoke.get("lat_med_ms")
         if lat:
             return float(lat)
     return None
