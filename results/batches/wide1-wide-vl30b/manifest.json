@@ -1,0 +1,1295 @@
+{
+ "batch_id": "wide1-wide-vl30b",
+ "created": "2026-12-21T13:05:47",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide1-wide-vl30b",
+  "_doc": "bot profiles (harness/profiles.py): wide-vl30b, scripted:hard, scripted:normal; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide-vl30b_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "openai_compat",
+     "base_url": "http://127.0.0.1:8002/v1",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3-vl-30b-a3b",
+     "plan": true,
+     "profile": "wide-vl30b",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   },
+   {
+    "name": "wide-vl30b_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "openai_compat",
+     "base_url": "http://127.0.0.1:8002/v1",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3-vl-30b-a3b",
+     "plan": true,
+     "profile": "wide-vl30b",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   },
+   {
+    "name": "scripted-hard_vs_scripted-normal",
+    "p0": {
+     "type": "scripted",
+     "level": "hard"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s1",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 10.629,
+   "summary": {
+    "winner": 0,
+    "ticks": 9087,
+    "wall_ms": 9688,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "0000000048ca4fb5",
+    "returns": [
+     7.00109999999999,
+     3.53589999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 433,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 392,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 433,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 187,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s2",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 12.538,
+   "summary": {
+    "winner": 0,
+    "ticks": 10023,
+    "wall_ms": 11395,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "00000000b1633fc4",
+    "returns": [
+     7.91639999999999,
+     3.98159999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 478,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 455,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 478,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 214,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s3",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 11.307,
+   "summary": {
+    "winner": 0,
+    "ticks": 9570,
+    "wall_ms": 10325,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "0000000064a125e2",
+    "returns": [
+     7.50539999999999,
+     3.75959999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 456,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 411,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 456,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 190,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s1",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 14.394,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 13364,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "00000000a78af770",
+    "returns": [
+     7.12209999999997,
+     9.40689999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 321,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 344,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 14.492,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 13495,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "00000000afcc982d",
+    "returns": [
+     7.44599999999997,
+     8.74699999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 373,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 358,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s3",
+   "pairing": "scripted-hard_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "endpoints": [],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/scripted-hard_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/scripted-hard_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 12.646,
+   "summary": {
+    "winner": 0,
+    "ticks": 10316,
+    "wall_ms": 11617,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "scripted-hard_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "000000004fea73bc",
+    "returns": [
+     7.87209999999997,
+     5.40389999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "scripted",
+      "decisions": 492,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 295,
+      "rejected": 0,
+      "dropped": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 492,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 284,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s1",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 428.671,
+   "summary": {
+    "winner": 1,
+    "ticks": 8405,
+    "wall_ms": 427637,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s1.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__hs__s1",
+    "final_hash_hex": "000000005ea6fd7a",
+    "returns": [
+     -0.7055,
+     6.90549999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 75,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5578.68,
+      "avg_cost_ticks": 112.133333333333,
+      "total_cost_ticks": 8410,
+      "commands": 319,
+      "rejected": 177,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 401,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 204,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s2",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 413.044,
+   "summary": {
+    "winner": 1,
+    "ticks": 8169,
+    "wall_ms": 412027,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s2.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__hs__s2",
+    "final_hash_hex": "0000000046a864da",
+    "returns": [
+     -1.2741,
+     6.60449999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 77,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5233.32467532467,
+      "avg_cost_ticks": 105.233766233766,
+      "total_cost_ticks": 8103,
+      "commands": 287,
+      "rejected": 150,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 389,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 194,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s3",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 415.754,
+   "summary": {
+    "winner": 1,
+    "ticks": 8184,
+    "wall_ms": 414706,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s3.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__hs__s3",
+    "final_hash_hex": "000000009f7c3bcf",
+    "returns": [
+     -1.3063,
+     6.60649999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 71,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5728.92957746479,
+      "avg_cost_ticks": 115.056338028169,
+      "total_cost_ticks": 8169,
+      "commands": 320,
+      "rejected": 165,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 390,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 196,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s1",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 321.587,
+   "summary": {
+    "winner": 1,
+    "ticks": 6238,
+    "wall_ms": 320503,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s1.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__sh__s1",
+    "final_hash_hex": "00000000cd5c6932",
+    "returns": [
+     -0.7562,
+     4.9864
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 59,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5331.01694915254,
+      "avg_cost_ticks": 107.101694915254,
+      "total_cost_ticks": 6319,
+      "commands": 241,
+      "rejected": 161,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 298,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 202,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s2",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 323.627,
+   "summary": {
+    "winner": 1,
+    "ticks": 6395,
+    "wall_ms": 322586,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s2.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__sh__s2",
+    "final_hash_hex": "00000000b1de2d86",
+    "returns": [
+     -1.3611,
+     4.63909999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 56,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5647.26785714286,
+      "avg_cost_ticks": 113.392857142857,
+      "total_cost_ticks": 6350,
+      "commands": 275,
+      "rejected": 147,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 305,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 204,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s3",
+   "pairing": "wide-vl30b_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-hard__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-hard__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 325.312,
+   "summary": {
+    "winner": 1,
+    "ticks": 6360,
+    "wall_ms": 324231,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s3.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-hard__sh__s3",
+    "final_hash_hex": "00000000fe2fd6cd",
+    "returns": [
+     -1.981,
+     4.58199999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 64,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 4948.953125,
+      "avg_cost_ticks": 99.453125,
+      "total_cost_ticks": 6365,
+      "commands": 217,
+      "rejected": 126,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 303,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 199,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s1",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 470.338,
+   "summary": {
+    "winner": 1,
+    "ticks": 9184,
+    "wall_ms": 469299,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "000000008a976964",
+    "returns": [
+     -0.2896,
+     6.45999999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 78,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5887.57692307692,
+      "avg_cost_ticks": 118.179487179487,
+      "total_cost_ticks": 9218,
+      "commands": 355,
+      "rejected": 227,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 438,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s2",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 473.627,
+   "summary": {
+    "winner": 1,
+    "ticks": 9174,
+    "wall_ms": 472605,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "000000001f7439ef",
+    "returns": [
+     -0.9502,
+     6.45399999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 71,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 6526.11267605634,
+      "avg_cost_ticks": 131.0,
+      "total_cost_ticks": 9301,
+      "commands": 358,
+      "rejected": 214,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 437,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 164,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s3",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 490.052,
+   "summary": {
+    "winner": 1,
+    "ticks": 9539,
+    "wall_ms": 489002,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "0000000009387259",
+    "returns": [
+     0.0982000000000001,
+     7.01219999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 79,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 6050.12658227848,
+      "avg_cost_ticks": 121.493670886076,
+      "total_cost_ticks": 9598,
+      "commands": 346,
+      "rejected": 182,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 455,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 174,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s1",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 374.057,
+   "summary": {
+    "winner": 1,
+    "ticks": 7317,
+    "wall_ms": 372993,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "00000000273a06ec",
+    "returns": [
+     -0.6997,
+     4.99149999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 63,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5789.92063492064,
+      "avg_cost_ticks": 116.285714285714,
+      "total_cost_ticks": 7326,
+      "commands": 297,
+      "rejected": 174,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 349,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 176,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s2",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 381.07,
+   "summary": {
+    "winner": 1,
+    "ticks": 7335,
+    "wall_ms": 380043,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "000000008b2ba4d8",
+    "returns": [
+     -0.5912,
+     4.85139999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 60,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6199.51666666667,
+      "avg_cost_ticks": 124.483333333333,
+      "total_cost_ticks": 7469,
+      "commands": 305,
+      "rejected": 217,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 350,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 178,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s3",
+   "pairing": "wide-vl30b_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:8002/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/configs/wide-vl30b_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/logs/wide-vl30b_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 393.816,
+   "summary": {
+    "winner": 1,
+    "ticks": 7618,
+    "wall_ms": 392790,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "wide-vl30b_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "0000000008ca17d0",
+    "returns": [
+     -0.9912,
+     5.20419999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 63,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6096.34920634921,
+      "avg_cost_ticks": 122.460317460317,
+      "total_cost_ticks": 7715,
+      "commands": 343,
+      "rejected": 173,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 363,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 188,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

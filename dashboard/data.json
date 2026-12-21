@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 20:39 UTC",
+ "generated_at": "2026-12-21 22:29 UTC",
  "roster": [
   {
    "name": "gemma-cap1000",
@@ -419,17 +419,17 @@
  "standings": [
   {
    "seat": "scripted:hard",
-   "played": 199,
-   "wins": 180,
-   "losses": 18,
+   "played": 223,
+   "wins": 200,
+   "losses": 22,
    "draws": 1,
    "timeouts": 0,
    "errors": 0,
-   "commands": 47390,
-   "decisions": 89622,
+   "commands": 54259,
+   "decisions": 99792,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 8105,
-   "win_rate": 0.905
+   "avg_ticks": 8190,
+   "win_rate": 0.897
   },
   {
    "seat": "profile:gemma-sft-balanced",
@@ -447,17 +447,17 @@
   },
   {
    "seat": "scripted:normal",
-   "played": 138,
-   "wins": 102,
-   "losses": 36,
+   "played": 162,
+   "wins": 118,
+   "losses": 44,
    "draws": 0,
    "timeouts": 0,
    "errors": 0,
-   "commands": 29794,
-   "decisions": 61786,
+   "commands": 34961,
+   "decisions": 72484,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 9392,
-   "win_rate": 0.739
+   "avg_ticks": 9386,
+   "win_rate": 0.728
   },
   {
    "seat": "scripted:easy",
@@ -685,16 +685,16 @@
   },
   {
    "seat": "profile:wide-hammer3b",
-   "played": 2,
+   "played": 14,
    "wins": 0,
-   "losses": 0,
+   "losses": 12,
    "draws": 2,
    "timeouts": 0,
-   "errors": 1,
+   "errors": 1490,
    "commands": 10,
-   "decisions": 6,
-   "avg_latency_ms": 12067.2,
-   "avg_ticks": 400,
+   "decisions": 1495,
+   "avg_latency_ms": 1727.4,
+   "avg_ticks": 6614,
    "win_rate": 0.0
   },
   {
@@ -853,16 +853,16 @@
   },
   {
    "seat": "profile:wide-vl30b",
-   "played": 4,
+   "played": 16,
    "wins": 0,
-   "losses": 0,
+   "losses": 12,
    "draws": 4,
    "timeouts": 1,
-   "errors": 1,
-   "commands": 9,
-   "decisions": 6,
-   "avg_latency_ms": 16540.2,
-   "avg_ticks": 300,
+   "errors": 3,
+   "commands": 3672,
+   "decisions": 822,
+   "avg_latency_ms": 8448.7,
+   "avg_ticks": 5944,
    "win_rate": 0.0
   },
   {
@@ -881,6 +881,258 @@
   }
  ],
  "recent_matches": [
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s3",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7618,
+   "status": "ok",
+   "final_hash_hex": "0000000008ca17d0",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s2",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7335,
+   "status": "ok",
+   "final_hash_hex": "000000008b2ba4d8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__sh__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7317,
+   "status": "ok",
+   "final_hash_hex": "00000000273a06ec",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s3",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9539,
+   "status": "ok",
+   "final_hash_hex": "0000000009387259",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s2",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9174,
+   "status": "ok",
+   "final_hash_hex": "000000001f7439ef",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-normal__hs__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9184,
+   "status": "ok",
+   "final_hash_hex": "000000008a976964",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s3",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 6360,
+   "status": "ok",
+   "final_hash_hex": "00000000fe2fd6cd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s2",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 6395,
+   "status": "ok",
+   "final_hash_hex": "00000000b1de2d86",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__sh__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 6238,
+   "status": "ok",
+   "final_hash_hex": "00000000cd5c6932",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s3",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 8184,
+   "status": "ok",
+   "final_hash_hex": "000000009f7c3bcf",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s2",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 8169,
+   "status": "ok",
+   "final_hash_hex": "0000000046a864da",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide-vl30b_vs_scripted-hard__hs__s1",
+   "seats": [
+    "profile:wide-vl30b",
+    "scripted:hard"
+   ],
+   "winner": 1,
+   "ticks": 8405,
+   "status": "ok",
+   "final_hash_hex": "000000005ea6fd7a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/wide-vl30b_vs_scripted-hard__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/wide-vl30b_vs_scripted-hard__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s3",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 10316,
+   "status": "ok",
+   "final_hash_hex": "000000004fea73bc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000afcc982d",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s1",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000a78af770",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s3",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 9570,
+   "status": "ok",
+   "final_hash_hex": "0000000064a125e2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s2",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 10023,
+   "status": "ok",
+   "final_hash_hex": "00000000b1633fc4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s1",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 9087,
+   "status": "ok",
+   "final_hash_hex": "0000000048ca4fb5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/scripted-hard_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b/replays/scripted-hard_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
   {
    "match_id": "wide-qwen35_vs_scripted-normal__sh__s3",
    "seats": [
@@ -1188,258 +1440,6 @@
    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-normal__hs__s3.jsonl",
    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-normal__hs__s3.replay.json",
    "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-normal__hs__s2",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 8661,
-   "status": "ok",
-   "final_hash_hex": "000000006ad85687",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-normal__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-normal__hs__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-normal__hs__s1",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 9180,
-   "status": "ok",
-   "final_hash_hex": "0000000040bc52ed",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-normal__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-normal__hs__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__sh__s3",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 6259,
-   "status": "ok",
-   "final_hash_hex": "00000000e00f20fd",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__sh__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__sh__s2",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 6194,
-   "status": "ok",
-   "final_hash_hex": "00000000ca22132d",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__sh__s1",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 6412,
-   "status": "ok",
-   "final_hash_hex": "00000000d585d3ab",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__hs__s3",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8121,
-   "status": "ok",
-   "final_hash_hex": "00000000a8a8d96e",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__hs__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__hs__s2",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8847,
-   "status": "ok",
-   "final_hash_hex": "00000000217e54b6",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__hs__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-nemotron30_vs_scripted-hard__hs__s1",
-   "seats": [
-    "profile:wide-nemotron30",
-    "scripted:hard"
-   ],
-   "winner": 1,
-   "ticks": 8325,
-   "status": "ok",
-   "final_hash_hex": "00000000295eef4c",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/wide-nemotron30_vs_scripted-hard__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/wide-nemotron30_vs_scripted-hard__hs__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__sh__s3",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 0,
-   "ticks": 10316,
-   "status": "ok",
-   "final_hash_hex": "000000004fea73bc",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__sh__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 12000,
-   "status": "ok",
-   "final_hash_hex": "00000000afcc982d",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__sh__s1",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 12000,
-   "status": "ok",
-   "final_hash_hex": "00000000a78af770",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__hs__s3",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 0,
-   "ticks": 9570,
-   "status": "ok",
-   "final_hash_hex": "0000000064a125e2",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__hs__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__hs__s2",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 0,
-   "ticks": 10023,
-   "status": "ok",
-   "final_hash_hex": "00000000b1633fc4",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__hs__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "scripted-hard_vs_scripted-normal__hs__s1",
-   "seats": [
-    "scripted:hard",
-    "scripted:normal"
-   ],
-   "winner": 0,
-   "ticks": 9087,
-   "status": "ok",
-   "final_hash_hex": "0000000048ca4fb5",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/scripted-hard_vs_scripted-normal__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30/replays/scripted-hard_vs_scripted-normal__hs__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-llama32_vs_scripted-normal__sh__s3",
-   "seats": [
-    "profile:wide-llama32",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 7222,
-   "status": "ok",
-   "final_hash_hex": "00000000422f0f37",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/wide-llama32_vs_scripted-normal__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/replays/wide-llama32_vs_scripted-normal__sh__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-llama32_vs_scripted-normal__sh__s2",
-   "seats": [
-    "profile:wide-llama32",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 7344,
-   "status": "ok",
-   "final_hash_hex": "000000006607039d",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/wide-llama32_vs_scripted-normal__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/replays/wide-llama32_vs_scripted-normal__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-llama32_vs_scripted-normal__sh__s1",
-   "seats": [
-    "profile:wide-llama32",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 6992,
-   "status": "ok",
-   "final_hash_hex": "000000005f3db59f",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/wide-llama32_vs_scripted-normal__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/replays/wide-llama32_vs_scripted-normal__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide-llama32_vs_scripted-normal__hs__s3",
-   "seats": [
-    "profile:wide-llama32",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 9166,
-   "status": "ok",
-   "final_hash_hex": "00000000169df082",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/wide-llama32_vs_scripted-normal__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32/replays/wide-llama32_vs_scripted-normal__hs__s3.replay.json",
-   "verified": true
   }
  ],
  "drills": {
@@ -1612,7 +1612,7 @@
    }
   }
  },
- "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen35",
+ "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, invalid-server-down-wide1-wide-hammer3b-2215, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-gemma3-4b, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen35, wide1-wide-vl30b",
  "in_progress": true,
  "rounds": [
   {
@@ -2188,40 +2188,42 @@
    "batches": [
     "wide1-wide-coder30b",
     "wide1-wide-gemma",
+    "wide1-wide-gemma3-4b",
     "wide1-wide-llama32",
     "wide1-wide-nemotron30",
-    "wide1-wide-qwen35"
+    "wide1-wide-qwen35",
+    "wide1-wide-vl30b"
    ],
    "standings": [
     {
      "seat": "scripted:hard",
-     "played": 60,
-     "wins": 50,
-     "losses": 10,
+     "played": 72,
+     "wins": 60,
+     "losses": 12,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 17401,
-     "decisions": 25607,
+     "commands": 20847,
+     "decisions": 30696,
      "avg_latency_ms": 0.0,
-     "avg_ticks": 8952,
+     "avg_ticks": 8943,
      "win_rate": 0.833,
-     "median_latency_ms": 0
+     "median_latency_ms": 0.0
     },
     {
      "seat": "scripted:normal",
-     "played": 60,
-     "wins": 40,
-     "losses": 20,
+     "played": 72,
+     "wins": 48,
+     "losses": 24,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 13160,
-     "decisions": 27139,
+     "commands": 15782,
+     "decisions": 32534,
      "avg_latency_ms": 0.0,
-     "avg_ticks": 9489,
+     "avg_ticks": 9479,
      "win_rate": 0.667,
-     "median_latency_ms": 0
+     "median_latency_ms": 0.0
     },
     {
      "seat": "profile:wide-coder30b",
@@ -2297,9 +2299,24 @@
      "avg_ticks": 7767,
      "win_rate": 0.0,
      "median_latency_ms": 4737
+    },
+    {
+     "seat": "profile:wide-vl30b",
+     "played": 12,
+     "wins": 0,
+     "losses": 12,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 2,
+     "commands": 3663,
+     "decisions": 816,
+     "avg_latency_ms": 5751.5,
+     "avg_ticks": 7826,
+     "win_rate": 0.0,
+     "median_latency_ms": 5129.5
     }
    ],
-   "matches": 90,
+   "matches": 108,
    "draws": 0,
    "draw_rate": 0.0
   }

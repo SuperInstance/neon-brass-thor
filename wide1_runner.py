@@ -163,6 +163,10 @@ def profile_meta(seat):
 
 
 def warm_seat(seat):
+    """Warm the seat's serving path. Returns True when the model is
+    reachable. A dead specialist server must never produce a counted
+    block (the harness substitutes local wait commands on connect
+    failure, which reads as valid decisions)."""
     meta = profile_meta(seat)
     model = meta.get("model", "")
     backend = meta.get("backend", "")
@@ -176,16 +180,65 @@ def warm_seat(seat):
                                  "stream": False, "keep_alive": "30m"}).encode(),
                 headers={"Content-Type": "application/json"})
             t0 = time.time()
-            with urllib.request.urlopen(req, timeout=600) as r:
-                r.read(256)
-            log(f"warm {seat} ({name}) in {time.time() - t0:.1f}s")
-        else:
-            url = base.rstrip("/") + "/models"
+            try:
+                with urllib.request.urlopen(req, timeout=600) as r:
+                    r.read(256)
+                log(f"warm {seat} ({name}) in {time.time() - t0:.1f}s")
+                return True
+            except Exception as e:
+                # A load 500 is transient (model loads in-match); a dead
+                # Ollama API is not. Proceed only if the API answers.
+                try:
+                    with urllib.request.urlopen(
+                            "http://127.0.0.1:11434/api/ps", timeout=15) as r:
+                        r.read(256)
+                    log(f"warm {seat} generate failed ({e}); Ollama API up, "
+                        "proceeding (first-match latency may include load)")
+                    return True
+                except Exception:
+                    log(f"warm {seat}: Ollama API unreachable ({e})")
+                    return False
+        url = base.rstrip("/") + "/models"
+        try:
             with urllib.request.urlopen(url, timeout=30) as r:
                 r.read(256)
             log(f"warm {seat}: {url} answered")
-    except Exception as e:  # noqa: BLE001 - a failed warm is logged, match still runs
-        log(f"warm {seat} FAILED ({e}); proceeding (first-match latency may include load)")
+            return True
+        except Exception:
+            pass
+        # Specialist seat server down: start it (hammer llama-server).
+        if seat == "wide-hammer3b":
+            return start_hammer_server()
+        log(f"warm {seat}: {url} unreachable and no starter known")
+        return False
+    except Exception as e:  # noqa: BLE001
+        log(f"warm {seat} FAILED ({e})")
+        return False
+
+
+def start_hammer_server():
+    gguf = (Path.home() / "neon-brass-thor/downloads/wide-acquire"
+            / "hammer2.1-3b-q4_k_m.gguf")
+    binp = Path.home() / "llama.cpp/build/bin/llama-server"
+    logf = open(RESULTS / "wide1-hammer-server.log", "ab")
+    proc = subprocess.Popen(
+        [str(binp), "-m", str(gguf), "--host", "127.0.0.1", "--port", "18082",
+         "-ngl", "99", "-c", "8192", "--jinja", "--alias", "hammer2.1-3b"],
+        stdout=logf, stderr=logf, start_new_session=True)
+    t0 = time.time()
+    while time.time() - t0 < 600:
+        if proc.poll() is not None:
+            log(f"hammer llama-server exited early rc={proc.returncode}")
+            return False
+        try:
+            with urllib.request.urlopen("http://127.0.0.1:18082/health", timeout=5) as r:
+                if json.loads(r.read()).get("status") == "ok":
+                    log(f"hammer llama-server up pid {proc.pid} in {time.time()-t0:.1f}s")
+                    return True
+        except Exception:
+            time.sleep(2)
+    log("hammer llama-server did not become healthy in 600s")
+    return False
 
 
 def census_latency(seat):
@@ -316,7 +369,13 @@ def run_block(seat, profile=None):
     if not wait_clean_window(batch_id):
         return False
     courtesy_wait()
-    warm_seat(profile)
+    if not warm_seat(profile):
+        stall("warm-failed",
+              f"{seat}: serving path unreachable at warm; block not started")
+        log(f"block {seat}: warm failed; not starting (dead server would "
+            "fabricate valid wait decisions)")
+        save_state(current_block=None)
+        return False
     save_state(phase="blocks", current_block=seat)
     log(f"block {seat}: ollama resident at start: {ollama_ps_snapshot()}")
     env = dict(os.environ)
@@ -391,6 +450,29 @@ def run_block(seat, profile=None):
     # Replay-verify every finished match before it counts.
     batch_dir = BATCHES / batch_id
     agg = league.parse_batch(batch_dir)
+    # Dead-server guard: a seat whose every decision errored (harness
+    # substitutes local wait commands, which parse as valid) measured
+    # a dead serving path, not the model. Never count it.
+    seat_cmds = seat_errs = 0
+    try:
+        mf = json.loads((batch_dir / "manifest.json").read_text())
+        for m in mf.get("matches", []):
+            lab = m.get("labels") or []
+            if f"profile:{profile}" in lab:
+                p = ((m.get("summary") or {}).get("players") or [{}])[lab.index(f"profile:{profile}")]
+                seat_cmds += p.get("commands") or 0
+                seat_errs += p.get("errors") or 0
+    except Exception:
+        pass
+    if seat_cmds == 0 and seat_errs > 0:
+        ts = datetime.now(timezone.utc).strftime("%H%M%S")
+        batch_dir.rename(BATCHES / f"invalid-server-down-{batch_id}-{ts}")
+        stall("invalid-server-down",
+              f"{seat}: 0 commands / {seat_errs} errors across the block; "
+              "serving path was down; batch quarantined, rerun queued")
+        log(f"block {seat}: INVALID (dead server: 0 cmds, {seat_errs} errors); quarantined")
+        save_state(current_block=None)
+        return "contended"
     checked, passed = league.verify_batch_replays(batch_dir, agg)
     agg["verify"] = {"checked": checked, "passed": passed}
     agg["batch_id"] = batch_id
