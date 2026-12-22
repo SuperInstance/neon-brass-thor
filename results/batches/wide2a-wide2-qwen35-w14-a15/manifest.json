@@ -1,0 +1,130 @@
+{
+ "batch_id": "wide2a-wide2-qwen35-w14-a15",
+ "created": "2026-12-22T06:50:33",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide2a-wide2-qwen35-w14-a15",
+  "_doc": "bot profiles (harness/profiles.py): wide2-qwen35-w14-a15, scripted:normal; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide2-qwen35-w14-a15_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "wide2-qwen35-w14-a15",
+     "prompt": "rules",
+     "strategy": "Worker target: 14. Train workers before army units until you have 14 workers gathering brass, then stop training workers and spend brass on your army. If workers die, replace them back up to 14. Build a barracks early and a depot for population. Train infantry steadily. Do not build a factory and do not train tanks: infantry only. Keep your whole army together near your hq and defend if attacked. Do not attack until your army has at least 15 units; as soon as it reaches 15, attack their hq with your whole army. Replace losses, keep 14 workers, and keep training.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1",
+   "pairing": "wide2-qwen35-w14-a15_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-qwen35-w14-a15",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-qwen35-w14-a15/configs/wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-qwen35-w14-a15/logs/wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 473.971,
+   "summary": {
+    "winner": 1,
+    "ticks": 9222,
+    "wall_ms": 472948,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-qwen35-w14-a15/wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-qwen35-w14-a15/replays/wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "wide2-qwen35-w14-a15_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "0000000092b7bc95",
+    "returns": [
+     -1.5624,
+     6.47879999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 60,
+      "timeouts": 1,
+      "errors": 0,
+      "avg_latency_ms": 7754.16666666667,
+      "avg_cost_ticks": 155.55,
+      "total_cost_ticks": 9333,
+      "commands": 164,
+      "rejected": 52,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 440,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 166,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

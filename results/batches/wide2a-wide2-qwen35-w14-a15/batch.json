@@ -1,0 +1,47 @@
+{
+ "batch_id": "wide2a-wide2-qwen35-w14-a15",
+ "_doc": "bot profiles (harness/profiles.py): wide2-qwen35-w14-a15, scripted:normal; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 12000,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide2-qwen35-w14-a15_vs_scripted-normal",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "qwen3.5:9b",
+    "plan": true,
+    "profile": "wide2-qwen35-w14-a15",
+    "prompt": "rules",
+    "strategy": "Worker target: 14. Train workers before army units until you have 14 workers gathering brass, then stop training workers and spend brass on your army. If workers die, replace them back up to 14. Build a barracks early and a depot for population. Train infantry steadily. Do not build a factory and do not train tanks: infantry only. Keep your whole army together near your hq and defend if attacked. Do not attack until your army has at least 15 units; as soon as it reaches 15, attack their hq with your whole army. Replace losses, keep 14 workers, and keep training.",
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}
