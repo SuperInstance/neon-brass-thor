@@ -1,0 +1,17 @@
+{
+ "latency_chart": "docs/wide/wide1-latency-vs-score.png",
+ "validity_chart": "docs/wide/wide1-validity-vs-score.png",
+ "frame": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide1-best-newcomer-frame.png",
+ "frame_kind": "trace-rendered (obs state; game render unavailable)",
+ "frame_match": "wide-gemma-v2d-nothink_vs_scripted-normal__hs__s1",
+ "frame_seat": "wide-gemma-v2d",
+ "frame_why": "best newcomer moment",
+ "dashboard_screenshot": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide1-dashboard-ipad.png",
+ "correlations": {
+  "lat_vs_score": null,
+  "valid_vs_score": null,
+  "rej_vs_score": null,
+  "workers_vs_score": null,
+  "n_seats": 11
+ }
+}
