@@ -1,7 +1,213 @@
 {
- "generated_at": "2026-12-22T06:45:49Z",
- "cells": {},
- "main_effects_stageA": {},
+ "generated_at": "2026-12-22T07:24:20Z",
+ "cells": {
+  "wide2a-wide2-v2f-w10-a15": {
+   "profile": "wide2-v2f-w10-a15",
+   "meta": {
+    "stage": "A",
+    "model": "v2f",
+    "profile": "wide2-v2f-w10-a15",
+    "opponent": "scripted:normal",
+    "workers": 10,
+    "army": 15,
+    "tank": false,
+    "doctrine": null
+   },
+   "key": {
+    "model": "v2f",
+    "workers": 10,
+    "army": 15,
+    "tank": false
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 9436.0,
+    "survival_mean": 9699.167,
+    "workers_2000": 11.5,
+    "workers_4000": 17.5,
+    "workers_max": 23.0,
+    "army_max": 9.5,
+    "first_attack_tick": 3058.0,
+    "army_at_attack": 4.0,
+    "attacked_frac": 1.0,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.0,
+    "rejection_rate": 0.2995,
+    "valid_decision_rate": 0.7282,
+    "lat_med_ms": 907,
+    "lat_p90_ms": 1428.8,
+    "decisions_per_match": 342.2,
+    "timeouts": 0
+   },
+   "fidelity": {
+    "workers_2000_minus_target": 1.5,
+    "workers_4000_minus_target": 7.5,
+    "army_at_attack_minus_threshold": -11.0
+   },
+   "matches": [
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__hs__s1",
+     "outcome": "L",
+     "ticks": 9453,
+     "workers_2000": 12,
+     "workers_4000": 21,
+     "army_max": 9,
+     "first_attack_tick": 3004,
+     "army_at_attack": 2,
+     "tank_share_end": 0.0,
+     "decisions": 312,
+     "final_hash_hex": "000000009fb21fc6"
+    },
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__hs__s2",
+     "outcome": "L",
+     "ticks": 10224,
+     "workers_2000": 12,
+     "workers_4000": 21,
+     "army_max": 31,
+     "first_attack_tick": 3073,
+     "army_at_attack": 6,
+     "tank_share_end": 0.333,
+     "decisions": 354,
+     "final_hash_hex": "00000000fe82d040"
+    },
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__hs__s3",
+     "outcome": "L",
+     "ticks": 11862,
+     "workers_2000": 12,
+     "workers_4000": 19,
+     "army_max": 15,
+     "first_attack_tick": 3043,
+     "army_at_attack": 7,
+     "tank_share_end": 0.25,
+     "decisions": 387,
+     "final_hash_hex": "00000000307eb01e"
+    },
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__sh__s1",
+     "outcome": "L",
+     "ticks": 9419,
+     "workers_2000": 10,
+     "workers_4000": 15,
+     "army_max": 10,
+     "first_attack_tick": 2931,
+     "army_at_attack": 1,
+     "tank_share_end": 0.0,
+     "decisions": 321,
+     "final_hash_hex": "00000000534aa559"
+    },
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__sh__s2",
+     "outcome": "L",
+     "ticks": 8756,
+     "workers_2000": 9,
+     "workers_4000": 9,
+     "army_max": 6,
+     "first_attack_tick": 5682,
+     "army_at_attack": 6,
+     "tank_share_end": 0.0,
+     "decisions": 348,
+     "final_hash_hex": "00000000f8574cad"
+    },
+    {
+     "match_id": "wide2-v2f-w10-a15_vs_scripted-normal__sh__s3",
+     "outcome": "L",
+     "ticks": 8481,
+     "workers_2000": 11,
+     "workers_4000": 16,
+     "army_max": 8,
+     "first_attack_tick": 3421,
+     "army_at_attack": 1,
+     "tank_share_end": 0.0,
+     "decisions": 331,
+     "final_hash_hex": "0000000008f88937"
+    }
+   ]
+  }
+ },
+ "main_effects_stageA": {
+  "v2f": {
+   "workers": {
+    "10": {
+     "cells": 1,
+     "score": 0.0,
+     "survival_med": 9436.0,
+     "workers_4000": 17.5,
+     "army_max": 9.5,
+     "first_attack_tick": 3058.0
+    },
+    "hi_minus_lo": {
+     "score": 0.0,
+     "survival_med": 0.0,
+     "workers_4000": 0.0,
+     "army_max": 0.0,
+     "first_attack_tick": 0.0
+    }
+   },
+   "army": {
+    "15": {
+     "cells": 1,
+     "score": 0.0,
+     "survival_med": 9436.0,
+     "workers_4000": 17.5,
+     "army_max": 9.5,
+     "first_attack_tick": 3058.0
+    },
+    "hi_minus_lo": {
+     "score": 0.0,
+     "survival_med": 0.0,
+     "workers_4000": 0.0,
+     "army_max": 0.0,
+     "first_attack_tick": 0.0
+    }
+   }
+  },
+  "pooled": {
+   "workers": {
+    "10": {
+     "cells": 1,
+     "score": 0.0,
+     "survival_med": 9436.0,
+     "workers_4000": 17.5,
+     "army_max": 9.5,
+     "first_attack_tick": 3058.0
+    },
+    "hi_minus_lo": {
+     "score": 0.0,
+     "survival_med": 0.0,
+     "workers_4000": 0.0,
+     "army_max": 0.0,
+     "first_attack_tick": 0.0
+    }
+   },
+   "army": {
+    "15": {
+     "cells": 1,
+     "score": 0.0,
+     "survival_med": 9436.0,
+     "workers_4000": 17.5,
+     "army_max": 9.5,
+     "first_attack_tick": 3058.0
+    },
+    "hi_minus_lo": {
+     "score": 0.0,
+     "survival_med": 0.0,
+     "workers_4000": 0.0,
+     "army_max": 0.0,
+     "first_attack_tick": 0.0
+    }
+   }
+  }
+ },
  "selection_stageA": {},
  "unverified": []
 }
