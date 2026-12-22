@@ -36,6 +36,12 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 | wide2-v2f-w14-a15-tank | scripted:normal | 0-0-6 | 0.0 | 9808.0 | 11.0/18.0 (14) | 9.5 | 2950.5/2.5 (15) | 0.0/0.19 | 0.3459 | 917.5/1509.0 | 335.3 | 6/6 |
 | wide2-v2f-w6-a10-tank | scripted:normal | 0-0-6 | 0.0 | 8893.5 | 11.0/18.5 (6) | 8.5 | 3114.5/1.5 (10) | 0.0/0.0 | 0.321 | 918/1503.8 | 312.8 | 6/6 |
 
+## Stage C — define-bot doctrines
+
+| Cell (batch) | Opp | W-D-L | Score | Survival med | Workers@2000/4000 (target) | Army max | First atk tick/army (thr) | Tank share end/max | Rej | Lat med/p90 ms | Dec/m | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide2-bot-economy-max | scripted:normal | 0-0-6 | 0.0 | 9450.5 | 11.0/18.0 (—) | 5.5 | 3738.0/1.0 (—) | 0.0/0.0 | 0.3687 | 970.0/1552.1 | 316.7 | 6/6 |
+
 ## Stage A main effects (mean of cell means)
 
 ### v2f
