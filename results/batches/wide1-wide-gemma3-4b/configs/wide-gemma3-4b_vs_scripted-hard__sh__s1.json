@@ -1,0 +1,39 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "wide-gemma3-4b_vs_scripted-hard__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "gemma3:4b",
+    "plan": true,
+    "profile": "wide-gemma3-4b",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "hard"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma3-4b/wide-gemma3-4b_vs_scripted-hard__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma3-4b/replays/wide-gemma3-4b_vs_scripted-hard__sh__s1.replay.json"
+}
