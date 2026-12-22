@@ -30,6 +30,7 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 | Cell (batch) | Opp | W-D-L | Score | Survival med | Workers@2000/4000 (target) | Army max | First atk tick/army (thr) | Tank share end/max | Rej | Lat med/p90 ms | Dec/m | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | wide2-v2f-w6-a10 | scripted:easy | 0-1-5 | 0.083 | 10409.5 | 11.5/19.5 (6) | 12.5 | 6237.5/8.0 (10) | 0.0/0.15 | 0.3158 | 877/1370.8 | 377.2 | 6/6 |
+| wide2-v2f-w6-a10 | scripted:hard | 0-0-6 | 0.0 | 9573.5 | 11.0/19.0 (6) | 9.5 | 2967.0/1.0 (10) | 0.0/0.0 | 0.3186 | 945.0/1601.0 | 331.0 | 6/6 |
 | wide2-qwen35-w10-a6-tank | scripted:normal | 0-0-6 | 0.0 | 8957.0 | 4.0/4.0 (10) | 0.0 | —/— (6) | 0.0/0.0 | 0.2016 | 4552.5/9302.5 | 73.0 | 6/6 |
 | wide2-qwen35-w14-a15-tank | scripted:normal | 0-0-6 | 0.0 | 8275.0 | 4.0/4.0 (14) | 0.0 | —/— (15) | 0.0/0.0 | 0.2084 | 5099/11029.6 | 63.8 | 6/6 |
 | wide2-v2f-w14-a15-tank | scripted:normal | 0-0-6 | 0.0 | 9808.0 | 11.0/18.0 (14) | 9.5 | 2950.5/2.5 (15) | 0.0/0.19 | 0.3459 | 917.5/1509.0 | 335.3 | 6/6 |
