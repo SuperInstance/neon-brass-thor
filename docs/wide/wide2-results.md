@@ -13,21 +13,22 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 | wide2-v2f-w10-a15 | scripted:normal | 0-0-6 | 0.0 | 9436.0 | 11.5/17.5 (10) | 9.5 | 3058.0/4.0 (15) | 0.0/0.0 | 0.2995 | 907/1428.8 | 342.2 | 6/6 |
 | wide2-v2f-w14-a15 | scripted:normal | 0-0-6 | 0.0 | 9149.5 | 11.0/18.5 (14) | 9.5 | 3040.0/2.5 (15) | 0.0/0.0 | 0.348 | 912/1565 | 321.8 | 6/6 |
 | wide2-v2f-w14-a6 | scripted:normal | 0-0-6 | 0.0 | 9460.5 | 11.0/17.5 (14) | 10.5 | 2973.0/3.5 (6) | 0.0/0.0 | 0.3742 | 887.0/1556.1 | 328.3 | 6/6 |
+| wide2-v2f-w6-a10 | scripted:normal | 0-0-6 | 0.0 | 10456.5 | 11.0/18.5 (6) | 10.5 | 3010.5/1.5 (10) | 0.0/0.0 | 0.3309 | 891.0/1504.0 | 356.0 | 6/6 |
 | wide2-v2f-w6-a15 | scripted:normal | 0-0-6 | 0.0 | 9386.5 | 11.0/18.5 (6) | 11.5 | 2992.5/1.5 (15) | 0.0/0.12 | 0.3469 | 941.0/1579.1 | 320.7 | 6/6 |
 
 ## Stage A main effects (mean of cell means)
 
 ### v2f
-- workers: 6: score 0.0, survival 9386.5, workers@4000 18.5, army_max 11.5; 10: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': -81.5, 'workers_4000': -0.5, 'army_max': -1.5, 'first_attack_tick': 14.0}
-- army: 6: score 0.0, survival 9460.5, workers@4000 17.5, army_max 10.5; 15: score 0.0, survival 9324.0, workers@4000 18.167, army_max 10.167 | hi−lo: {'score': 0.0, 'survival_med': -136.5, 'workers_4000': 0.667, 'army_max': -0.333, 'first_attack_tick': 57.167}
+- workers: 6: score 0.0, survival 9921.5, workers@4000 18.5, army_max 11.0; 10: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': -616.5, 'workers_4000': -0.5, 'army_max': -1.0, 'first_attack_tick': 5.0}
+- army: 6: score 0.0, survival 9460.5, workers@4000 17.5, army_max 10.5; 10: score 0.0, survival 10456.5, workers@4000 18.5, army_max 10.5; 15: score 0.0, survival 9324.0, workers@4000 18.167, army_max 10.167 | hi−lo: {'score': 0.0, 'survival_med': -136.5, 'workers_4000': 0.667, 'army_max': -0.333, 'first_attack_tick': 57.167}
 
 ### qwen35
 - workers: 6: score 0.0, survival 8352.75, workers@4000 4.0, army_max 1.5; 10: score 0.0, survival 8486.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': 133.25, 'workers_4000': 0.0, 'army_max': -1.5, 'first_attack_tick': -480.25}
 - army: 6: score 0.0, survival 8482.5, workers@4000 4.0, army_max 0.5; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 8438.5, workers@4000 4.0, army_max 2.0 | hi−lo: {'score': 0.0, 'survival_med': -44.0, 'workers_4000': 0.0, 'army_max': 1.5, 'first_attack_tick': 1566.5}
 
 ### pooled
-- workers: 6: score 0.0, survival 8697.333, workers@4000 8.833, army_max 4.833; 10: score 0.0, survival 8802.667, workers@4000 8.5, army_max 3.167; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': 607.667, 'workers_4000': 9.167, 'army_max': 5.167, 'first_attack_tick': -1749.833}
-- army: 6: score 0.0, survival 8808.5, workers@4000 8.5, army_max 3.833; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 9102.625, workers@4000 14.625, army_max 8.125 | hi−lo: {'score': 0.0, 'survival_med': 294.125, 'workers_4000': 6.125, 'army_max': 4.292, 'first_attack_tick': -391.75}
+- workers: 6: score 0.0, survival 9137.125, workers@4000 11.25, army_max 6.25; 10: score 0.0, survival 8802.667, workers@4000 8.5, army_max 3.167; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': 167.875, 'workers_4000': 6.75, 'army_max': 3.75, 'first_attack_tick': -1313.375}
+- army: 6: score 0.0, survival 8808.5, workers@4000 8.5, army_max 3.833; 10: score 0.0, survival 9365.25, workers@4000 11.25, army_max 5.25; 15: score 0.0, survival 9102.625, workers@4000 14.625, army_max 8.125 | hi−lo: {'score': 0.0, 'survival_med': 294.125, 'workers_4000': 6.125, 'army_max': 4.292, 'first_attack_tick': -391.75}
 
 ## Unverified matches (listed, never counted)
 
