@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 23:41 UTC",
+ "generated_at": "2026-12-22 02:11 UTC",
  "roster": [
   {
    "name": "gemma-cap1000",
@@ -419,17 +419,17 @@
  "standings": [
   {
    "seat": "scripted:hard",
-   "played": 235,
-   "wins": 210,
-   "losses": 24,
+   "played": 247,
+   "wins": 220,
+   "losses": 26,
    "draws": 1,
    "timeouts": 0,
    "errors": 0,
-   "commands": 57675,
-   "decisions": 104878,
+   "commands": 61128,
+   "decisions": 109990,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 8225,
-   "win_rate": 0.894
+   "avg_ticks": 8260,
+   "win_rate": 0.891
   },
   {
    "seat": "profile:gemma-sft-balanced",
@@ -447,17 +447,17 @@
   },
   {
    "seat": "scripted:normal",
-   "played": 174,
-   "wins": 126,
-   "losses": 48,
+   "played": 186,
+   "wins": 134,
+   "losses": 52,
    "draws": 0,
    "timeouts": 0,
    "errors": 0,
-   "commands": 37501,
-   "decisions": 77797,
+   "commands": 40115,
+   "decisions": 83203,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 9379,
-   "win_rate": 0.724
+   "avg_ticks": 9383,
+   "win_rate": 0.72
   },
   {
    "seat": "scripted:easy",
@@ -685,16 +685,16 @@
   },
   {
    "seat": "profile:wide-hammer3b",
-   "played": 14,
+   "played": 26,
    "wins": 0,
-   "losses": 12,
+   "losses": 24,
    "draws": 2,
    "timeouts": 0,
-   "errors": 1490,
-   "commands": 10,
-   "decisions": 1495,
-   "avg_latency_ms": 1727.4,
-   "avg_ticks": 6614,
+   "errors": 1491,
+   "commands": 4314,
+   "decisions": 2267,
+   "avg_latency_ms": 2968.0,
+   "avg_ticks": 7201,
    "win_rate": 0.0
   },
   {
@@ -1612,7 +1612,7 @@
    }
   }
  },
- "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, invalid-server-down-wide1-wide-hammer3b-2215, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-gemma3-4b, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen35, wide1-wide-vl30b",
+ "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, invalid-server-down-wide1-wide-hammer3b-2215, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-gemma3-4b, wide1-wide-hammer3b, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen35, wide1-wide-vl30b",
  "in_progress": true,
  "rounds": [
   {
@@ -2189,6 +2189,7 @@
     "wide1-wide-coder30b",
     "wide1-wide-gemma",
     "wide1-wide-gemma3-4b",
+    "wide1-wide-hammer3b",
     "wide1-wide-llama32",
     "wide1-wide-nemotron30",
     "wide1-wide-qwen35",
@@ -2197,14 +2198,14 @@
    "standings": [
     {
      "seat": "scripted:hard",
-     "played": 84,
-     "wins": 70,
-     "losses": 14,
+     "played": 96,
+     "wins": 80,
+     "losses": 16,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 24263,
-     "decisions": 35782,
+     "commands": 27716,
+     "decisions": 40894,
      "avg_latency_ms": 0.0,
      "avg_ticks": 8935,
      "win_rate": 0.833,
@@ -2212,14 +2213,14 @@
     },
     {
      "seat": "scripted:normal",
-     "played": 84,
-     "wins": 56,
-     "losses": 28,
+     "played": 96,
+     "wins": 64,
+     "losses": 32,
      "draws": 0,
      "timeouts": 0,
      "errors": 0,
-     "commands": 18322,
-     "decisions": 37847,
+     "commands": 20936,
+     "decisions": 43253,
      "avg_latency_ms": 0.0,
      "avg_ticks": 9451,
      "win_rate": 0.667,
@@ -2269,6 +2270,21 @@
      "avg_ticks": 7676,
      "win_rate": 0.0,
      "median_latency_ms": 1447
+    },
+    {
+     "seat": "profile:wide-hammer3b",
+     "played": 12,
+     "wins": 0,
+     "losses": 12,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 1,
+     "commands": 4304,
+     "decisions": 772,
+     "avg_latency_ms": 4415.4,
+     "avg_ticks": 7885,
+     "win_rate": 0.0,
+     "median_latency_ms": 3069.5
     },
     {
      "seat": "profile:wide-llama32",
@@ -2331,7 +2347,7 @@
      "median_latency_ms": 5129.5
     }
    ],
-   "matches": 126,
+   "matches": 144,
    "draws": 0,
    "draw_rate": 0.0
   }
