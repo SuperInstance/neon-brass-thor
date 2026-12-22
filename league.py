@@ -396,6 +396,12 @@ def _rounds():
     if _w1:
         defs.append({"name": "Wide programme Wave 1 \u2014 fleet model sweep (v2, 12,000 ticks, vs scripted baselines)",
                      "batches": _w1})
+    _w2 = sorted(p.name for p in (RESULTS / "batches").glob("wide2*")
+                 if p.is_dir() and not p.name.startswith(("contended", "invalid"))
+                 and "-partial-" not in p.name)
+    if _w2:
+        defs.append({"name": "Wide programme Wave 2 \u2014 strategy space (v2, 12,000 ticks, economy x aggression x mix)",
+                     "batches": _w2})
     for rd in defs:
         rows_list, medians, matches, draws = [], {}, 0, 0
         present = []
