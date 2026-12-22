@@ -8,6 +8,7 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | wide2-qwen35-w10-a10 | scripted:normal | 0-0-6 | 0.0 | 8274.0 | 4.0/4.0 (10) | 0.0 | —/— (10) | 0.0/0.0 | 0.1466 | 4637.0/10448.1 | 66.7 | 6/6 |
 | wide2-qwen35-w10-a6 | scripted:normal | 0-0-6 | 0.0 | 8698.0 | 4.0/4.0 (10) | 0.0 | 5158/8 (6) | 0.0/0.0 | 0.0875 | 4484.5/9876.2 | 71.3 | 6/6 |
+| wide2-qwen35-w6-a15 | scripted:normal | 0-0-6 | 0.0 | 8438.5 | 4.0/4.0 (6) | 2.0 | 6522.5/10.5 (15) | 0.0/0.0 | 0.2166 | 4771/9797.8 | 67.8 | 6/6 |
 | wide2-qwen35-w6-a6 | scripted:normal | 0-0-6 | 0.0 | 8267.0 | 4.0/4.0 (6) | 1.0 | 4754/7 (6) | 0.0/0.0 | 0.1823 | 5085.5/10724.8 | 65.3 | 6/6 |
 | wide2-v2f-w10-a15 | scripted:normal | 0-0-6 | 0.0 | 9436.0 | 11.5/17.5 (10) | 9.5 | 3058.0/4.0 (15) | 0.0/0.0 | 0.2995 | 907/1428.8 | 342.2 | 6/6 |
 | wide2-v2f-w14-a15 | scripted:normal | 0-0-6 | 0.0 | 9149.5 | 11.0/18.5 (14) | 9.5 | 3040.0/2.5 (15) | 0.0/0.0 | 0.348 | 912/1565 | 321.8 | 6/6 |
@@ -21,12 +22,12 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 - army: 6: score 0.0, survival 9460.5, workers@4000 17.5, army_max 10.5; 15: score 0.0, survival 9324.0, workers@4000 18.167, army_max 10.167 | hi−lo: {'score': 0.0, 'survival_med': -136.5, 'workers_4000': 0.667, 'army_max': -0.333, 'first_attack_tick': 57.167}
 
 ### qwen35
-- workers: 6: score 0.0, survival 8267.0, workers@4000 4.0, army_max 1.0; 10: score 0.0, survival 8486.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': 219.0, 'workers_4000': 0.0, 'army_max': -1.0, 'first_attack_tick': 404}
-- army: 6: score 0.0, survival 8482.5, workers@4000 4.0, army_max 0.5; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': -208.5, 'workers_4000': 0.0, 'army_max': -0.5, 'first_attack_tick': None}
+- workers: 6: score 0.0, survival 8352.75, workers@4000 4.0, army_max 1.5; 10: score 0.0, survival 8486.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': 133.25, 'workers_4000': 0.0, 'army_max': -1.5, 'first_attack_tick': -480.25}
+- army: 6: score 0.0, survival 8482.5, workers@4000 4.0, army_max 0.5; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 8438.5, workers@4000 4.0, army_max 2.0 | hi−lo: {'score': 0.0, 'survival_med': -44.0, 'workers_4000': 0.0, 'army_max': 1.5, 'first_attack_tick': 1566.5}
 
 ### pooled
-- workers: 6: score 0.0, survival 8826.75, workers@4000 11.25, army_max 6.25; 10: score 0.0, survival 8802.667, workers@4000 8.5, army_max 3.167; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': 478.25, 'workers_4000': 6.75, 'army_max': 3.75, 'first_attack_tick': -866.75}
-- army: 6: score 0.0, survival 8808.5, workers@4000 8.5, army_max 3.833; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 9324.0, workers@4000 18.167, army_max 10.167 | hi−lo: {'score': 0.0, 'survival_med': 515.5, 'workers_4000': 9.667, 'army_max': 6.334, 'first_attack_tick': -1264.833}
+- workers: 6: score 0.0, survival 8697.333, workers@4000 8.833, army_max 4.833; 10: score 0.0, survival 8802.667, workers@4000 8.5, army_max 3.167; 14: score 0.0, survival 9305.0, workers@4000 18.0, army_max 10.0 | hi−lo: {'score': 0.0, 'survival_med': 607.667, 'workers_4000': 9.167, 'army_max': 5.167, 'first_attack_tick': -1749.833}
+- army: 6: score 0.0, survival 8808.5, workers@4000 8.5, army_max 3.833; 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 9102.625, workers@4000 14.625, army_max 8.125 | hi−lo: {'score': 0.0, 'survival_med': 294.125, 'workers_4000': 6.125, 'army_max': 4.292, 'first_attack_tick': -391.75}
 
 ## Unverified matches (listed, never counted)
 
