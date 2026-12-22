@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:46:27Z",
+ "generated_at": "2026-12-22T18:24:29Z",
  "cells": {
   "wide2a-wide2-qwen35-w10-a10": {
    "profile": "wide2-qwen35-w10-a10",
@@ -1453,6 +1453,138 @@
     }
    ]
   },
+  "wide2a-wide2-v2f-w14-a10": {
+   "profile": "wide2-v2f-w14-a10",
+   "meta": {
+    "stage": "A",
+    "model": "v2f",
+    "profile": "wide2-v2f-w14-a10",
+    "opponent": "scripted:normal",
+    "workers": 14,
+    "army": 10,
+    "tank": false,
+    "doctrine": null
+   },
+   "key": {
+    "model": "v2f",
+    "workers": 14,
+    "army": 10,
+    "tank": false
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 9245.0,
+    "survival_mean": 9215.167,
+    "workers_2000": 11.0,
+    "workers_4000": 18.0,
+    "workers_max": 27.5,
+    "army_max": 11.5,
+    "first_attack_tick": 2977.0,
+    "army_at_attack": 3.0,
+    "attacked_frac": 1.0,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.2,
+    "rejection_rate": 0.3022,
+    "valid_decision_rate": 0.7179,
+    "lat_med_ms": 917.0,
+    "lat_p90_ms": 1616.3,
+    "decisions_per_match": 325.0,
+    "timeouts": 0
+   },
+   "fidelity": {
+    "workers_2000_minus_target": -3.0,
+    "workers_4000_minus_target": 4.0,
+    "army_at_attack_minus_threshold": -7.0
+   },
+   "matches": [
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s1",
+     "outcome": "L",
+     "ticks": 10114,
+     "workers_2000": 12,
+     "workers_4000": 18,
+     "army_max": 18,
+     "first_attack_tick": 3047,
+     "army_at_attack": 6,
+     "tank_share_end": 0.0,
+     "decisions": 340,
+     "final_hash_hex": "000000008b3c1c01"
+    },
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s2",
+     "outcome": "L",
+     "ticks": 10192,
+     "workers_2000": 11,
+     "workers_4000": 20,
+     "army_max": 17,
+     "first_attack_tick": 2220,
+     "army_at_attack": 0,
+     "tank_share_end": 0.0,
+     "decisions": 358,
+     "final_hash_hex": "000000003bf6c580"
+    },
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s3",
+     "outcome": "L",
+     "ticks": 10027,
+     "workers_2000": 12,
+     "workers_4000": 21,
+     "army_max": 15,
+     "first_attack_tick": 3065,
+     "army_at_attack": 4,
+     "tank_share_end": 0.0,
+     "decisions": 328,
+     "final_hash_hex": "00000000a1a3efef"
+    },
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s1",
+     "outcome": "L",
+     "ticks": 8112,
+     "workers_2000": 11,
+     "workers_4000": 18,
+     "army_max": 8,
+     "first_attack_tick": 6248,
+     "army_at_attack": 8,
+     "tank_share_end": 0.0,
+     "decisions": 331,
+     "final_hash_hex": "000000003cbb10f0"
+    },
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s2",
+     "outcome": "L",
+     "ticks": 8463,
+     "workers_2000": 10,
+     "workers_4000": 16,
+     "army_max": 8,
+     "first_attack_tick": 2907,
+     "army_at_attack": 2,
+     "tank_share_end": 0.2,
+     "decisions": 298,
+     "final_hash_hex": "000000003ae27e1e"
+    },
+    {
+     "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s3",
+     "outcome": "L",
+     "ticks": 8383,
+     "workers_2000": 11,
+     "workers_4000": 17,
+     "army_max": 8,
+     "first_attack_tick": 2902,
+     "army_at_attack": 2,
+     "tank_share_end": 0.0,
+     "decisions": 295,
+     "final_hash_hex": "00000000831d7e3b"
+    }
+   ]
+  },
   "wide2a-wide2-v2f-w14-a15": {
    "profile": "wide2-v2f-w14-a15",
    "meta": {
@@ -2134,19 +2266,19 @@
      "first_attack_tick": 3038.5
     },
     "14": {
-     "cells": 2,
+     "cells": 3,
      "score": 0.0,
-     "survival_med": 9305.0,
+     "survival_med": 9285.0,
      "workers_4000": 18.0,
-     "army_max": 10.0,
-     "first_attack_tick": 3006.5
+     "army_max": 10.5,
+     "first_attack_tick": 2996.667
     },
     "hi_minus_lo": {
      "score": 0.0,
-     "survival_med": -461.5,
+     "survival_med": -481.5,
      "workers_4000": -0.333,
-     "army_max": -1.333,
-     "first_attack_tick": -31.5
+     "army_max": -0.833,
+     "first_attack_tick": -41.333
     }
    },
    "army": {
@@ -2159,12 +2291,12 @@
      "first_attack_tick": 3037.0
     },
     "10": {
-     "cells": 2,
+     "cells": 3,
      "score": 0.0,
-     "survival_med": 10024.5,
+     "survival_med": 9764.667,
      "workers_4000": 18.0,
-     "army_max": 11.0,
-     "first_attack_tick": 3020.5
+     "army_max": 11.167,
+     "first_attack_tick": 3006.0
     },
     "15": {
      "cells": 3,
@@ -2270,19 +2402,19 @@
      "first_attack_tick": 4214.8
     },
     "14": {
-     "cells": 4,
+     "cells": 5,
      "score": 0.0,
-     "survival_med": 8678.875,
-     "workers_4000": 11.0,
-     "army_max": 5.25,
-     "first_attack_tick": 4550.333
+     "survival_med": 8792.1,
+     "workers_4000": 12.4,
+     "army_max": 6.5,
+     "first_attack_tick": 4157.0
     },
     "hi_minus_lo": {
      "score": 0.0,
-     "survival_med": -369.125,
-     "workers_4000": -0.167,
-     "army_max": -0.917,
-     "first_attack_tick": -42.417
+     "survival_med": -255.9,
+     "workers_4000": 1.233,
+     "army_max": 0.333,
+     "first_attack_tick": -435.75
     }
    },
    "army": {
@@ -2295,12 +2427,12 @@
      "first_attack_tick": 3804.6
     },
     "10": {
-     "cells": 5,
+     "cells": 6,
      "score": 0.0,
-     "survival_med": 8935.7,
-     "workers_4000": 9.6,
-     "army_max": 4.4,
-     "first_attack_tick": 5211.25
+     "survival_med": 8987.25,
+     "workers_4000": 11.0,
+     "army_max": 5.583,
+     "first_attack_tick": 4764.4
     },
     "15": {
      "cells": 6,
@@ -2320,6 +2452,22 @@
    }
   }
  },
- "selection_stageA": {},
+ "selection_stageA": {
+  "v2f": {
+   "worst": "wide2a-wide2-v2f-w14-a15",
+   "best": "wide2a-wide2-v2f-w6-a10",
+   "ranking": [
+    "wide2a-wide2-v2f-w14-a15",
+    "wide2a-wide2-v2f-w14-a10",
+    "wide2a-wide2-v2f-w6-a15",
+    "wide2a-wide2-v2f-w10-a6",
+    "wide2a-wide2-v2f-w10-a15",
+    "wide2a-wide2-v2f-w6-a6",
+    "wide2a-wide2-v2f-w14-a6",
+    "wide2a-wide2-v2f-w10-a10",
+    "wide2a-wide2-v2f-w6-a10"
+   ]
+  }
+ },
  "unverified": []
 }

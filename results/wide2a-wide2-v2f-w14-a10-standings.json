@@ -1,0 +1,214 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:normal",
+   "played": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 55291,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1229,
+   "decisions": 2636,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 9215,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:wide2-v2f-w14-a10",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "ticks": 55291,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1797,
+   "decisions": 1950,
+   "avg_latency_ms": 1044.9,
+   "avg_ticks": 9215,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s1",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 10114,
+   "status": "ok",
+   "final_hash_hex": "000000008b3c1c01",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s2",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 10192,
+   "status": "ok",
+   "final_hash_hex": "000000003bf6c580",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__hs__s3",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 10027,
+   "status": "ok",
+   "final_hash_hex": "00000000a1a3efef",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s1",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 8112,
+   "status": "ok",
+   "final_hash_hex": "000000003cbb10f0",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s2",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 8463,
+   "status": "ok",
+   "final_hash_hex": "000000003ae27e1e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-v2f-w14-a10_vs_scripted-normal__sh__s3",
+   "seats": [
+    "profile:wide2-v2f-w14-a10",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 8383,
+   "status": "ok",
+   "final_hash_hex": "00000000831d7e3b",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/wide2-v2f-w14-a10_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10/replays/wide2-v2f-w14-a10_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 9215.2,
+  "avg_match_minutes": 7.68,
+  "avg_wall_ms": 352545.2,
+  "draws": 0,
+  "by_controller": {
+   "profile:wide2-v2f-w14-a10": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 6,
+    "draws": 0,
+    "decisions": 1950,
+    "timeouts": 0,
+    "avg_think_ms": 1048.22,
+    "avg_cost_ticks": 21.456,
+    "win_rate": 0.0
+   },
+   "scripted:normal": {
+    "matches": 6,
+    "wins": 6,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 2636,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   }
+  },
+  "by_pairing": {
+   "wide2-v2f-w14-a10_vs_scripted-normal": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 6,
+    "draws": 0,
+    "avg_ticks": 9215.2,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "hq": 6
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 7.68
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a10",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide2a-wide2-v2f-w14-a10",
+ "wave": "wide2",
+ "cell": {
+  "stage": "A",
+  "model": "v2f",
+  "profile": "wide2-v2f-w14-a10",
+  "opponent": "scripted:normal",
+  "workers": 14,
+  "army": 10,
+  "tank": false,
+  "doctrine": null
+ },
+ "foreign_overlap_s": 0,
+ "latency_ratio_vs_wave1": null
+}
