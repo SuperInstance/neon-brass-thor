@@ -1,0 +1,40 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "wide2-v2f-w14-a6_vs_scripted-normal__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma-v2f",
+    "plan": true,
+    "profile": "wide2-v2f-w14-a6",
+    "prompt": "rules",
+    "strategy": "Worker target: 14. Train workers before army units until you have 14 workers gathering brass, then stop training workers and spend brass on your army. If workers die, replace them back up to 14. Build a barracks early and a depot for population. Train infantry steadily. Do not build a factory and do not train tanks: infantry only. Keep your whole army together near your hq and defend if attacked. Do not attack until your army has at least 6 units; as soon as it reaches 6, attack their hq with your whole army. Replace losses, keep 14 workers, and keep training.",
+    "think": false,
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a6/wide2-v2f-w14-a6_vs_scripted-normal__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2a-wide2-v2f-w14-a6/replays/wide2-v2f-w14-a6_vs_scripted-normal__sh__s1.replay.json"
+}

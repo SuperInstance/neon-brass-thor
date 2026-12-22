@@ -6,6 +6,7 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 
 | Cell (batch) | Opp | W-D-L | Score | Survival med | Workers@2000/4000 (target) | Army max | First atk tick/army (thr) | Tank share end/max | Rej | Lat med/p90 ms | Dec/m | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide2-qwen35-w10-a10 | scripted:normal | 0-0-6 | 0.0 | 8274.0 | 4.0/4.0 (10) | 0.0 | —/— (10) | 0.0/0.0 | 0.1466 | 4637.0/10448.1 | 66.7 | 6/6 |
 | wide2-v2f-w10-a15 | scripted:normal | 0-0-6 | 0.0 | 9436.0 | 11.5/17.5 (10) | 9.5 | 3058.0/4.0 (15) | 0.0/0.0 | 0.2995 | 907/1428.8 | 342.2 | 6/6 |
 
 ## Stage A main effects (mean of cell means)
@@ -14,9 +15,13 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 - workers: 10: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': 0.0}
 - army: 15: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': 0.0}
 
+### qwen35
+- workers: 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': None}
+- army: 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': None}
+
 ### pooled
-- workers: 10: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': 0.0}
-- army: 15: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': 0.0}
+- workers: 10: score 0.0, survival 8855.0, workers@4000 10.75, army_max 4.75 | hi−lo: {'score': 0.0, 'survival_med': 0.0, 'workers_4000': 0.0, 'army_max': 0.0, 'first_attack_tick': 0.0}
+- army: 10: score 0.0, survival 8274.0, workers@4000 4.0, army_max 0.0; 15: score 0.0, survival 9436.0, workers@4000 17.5, army_max 9.5 | hi−lo: {'score': 0.0, 'survival_med': 1162.0, 'workers_4000': 13.5, 'army_max': 9.5, 'first_attack_tick': None}
 
 ## Unverified matches (listed, never counted)
 
