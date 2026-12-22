@@ -1,0 +1,39 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 2,
+ "match_id": "wide2-qwen35-w10-a6-tank_vs_scripted-normal__sh__s2",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "qwen3.5:9b",
+    "plan": true,
+    "profile": "wide2-qwen35-w10-a6-tank",
+    "prompt": "rules",
+    "strategy": "Worker target: 10. Train workers before army units until you have 10 workers gathering brass, then stop training workers and spend brass on your army. If workers die, replace them back up to 10. Build a barracks early, a depot, then a factory as soon as you can afford it. Once it is up, at least half of your new army units must be tanks, the rest infantry. Keep your whole army together near your hq and defend if attacked. Do not attack until your army has at least 6 units; as soon as it reaches 6, attack their hq with your whole army. Replace losses, keep 10 workers, and keep training.",
+    "type": "llm"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2b-wide2-qwen35-w10-a6-tank-best/wide2-qwen35-w10-a6-tank_vs_scripted-normal__sh__s2.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2b-wide2-qwen35-w10-a6-tank-best/replays/wide2-qwen35-w10-a6-tank_vs_scripted-normal__sh__s2.replay.json"
+}
