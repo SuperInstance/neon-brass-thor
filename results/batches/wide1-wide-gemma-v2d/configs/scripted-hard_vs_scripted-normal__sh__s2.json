@@ -1,0 +1,28 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 2,
+ "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "hard"
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma-v2d/scripted-hard_vs_scripted-normal__sh__s2.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma-v2d/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json"
+}
