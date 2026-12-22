@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:09:09Z",
+ "generated_at": "2026-12-22T19:45:10Z",
  "cells": {
   "wide2a-wide2-qwen35-w10-a10": {
    "profile": "wide2-qwen35-w10-a10",
@@ -2374,6 +2374,138 @@
      "tank_share_end": 0.0,
      "decisions": 346,
      "final_hash_hex": "000000009fd94d56"
+    }
+   ]
+  },
+  "wide2b-wide2-v2f-w6-a10-tank-best": {
+   "profile": "wide2-v2f-w6-a10-tank",
+   "meta": {
+    "stage": "B",
+    "model": "v2f",
+    "profile": "wide2-v2f-w6-a10-tank",
+    "opponent": "scripted:normal",
+    "workers": 6,
+    "army": 10,
+    "tank": true,
+    "doctrine": "tank-rerun-of-best"
+   },
+   "key": {
+    "model": "v2f",
+    "workers": 6,
+    "army": 10,
+    "tank": true
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 8893.5,
+    "survival_mean": 8842,
+    "workers_2000": 11.0,
+    "workers_4000": 18.5,
+    "workers_max": 22.5,
+    "army_max": 8.5,
+    "first_attack_tick": 3114.5,
+    "army_at_attack": 1.5,
+    "attacked_frac": 1.0,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.0,
+    "rejection_rate": 0.321,
+    "valid_decision_rate": 0.7118,
+    "lat_med_ms": 918,
+    "lat_p90_ms": 1503.8,
+    "decisions_per_match": 312.8,
+    "timeouts": 0
+   },
+   "fidelity": {
+    "workers_2000_minus_target": 5.0,
+    "workers_4000_minus_target": 12.5,
+    "army_at_attack_minus_threshold": -8.5
+   },
+   "matches": [
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__hs__s1",
+     "outcome": "L",
+     "ticks": 9939,
+     "workers_2000": 11,
+     "workers_4000": 19,
+     "army_max": 26,
+     "first_attack_tick": 3115,
+     "army_at_attack": 5,
+     "tank_share_end": 0.0,
+     "decisions": 328,
+     "final_hash_hex": "0000000077fd705d"
+    },
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__hs__s2",
+     "outcome": "L",
+     "ticks": 9519,
+     "workers_2000": 12,
+     "workers_4000": 19,
+     "army_max": 26,
+     "first_attack_tick": 3132,
+     "army_at_attack": 6,
+     "tank_share_end": 0.111,
+     "decisions": 306,
+     "final_hash_hex": "0000000009a9f8b2"
+    },
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__hs__s3",
+     "outcome": "L",
+     "ticks": 9434,
+     "workers_2000": 11,
+     "workers_4000": 18,
+     "army_max": 11,
+     "first_attack_tick": 3114,
+     "army_at_attack": 1,
+     "tank_share_end": 0.0,
+     "decisions": 313,
+     "final_hash_hex": "000000005a0b01a1"
+    },
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__sh__s1",
+     "outcome": "L",
+     "ticks": 7642,
+     "workers_2000": 11,
+     "workers_4000": 17,
+     "army_max": 4,
+     "first_attack_tick": 3696,
+     "army_at_attack": 2,
+     "tank_share_end": 0.0,
+     "decisions": 313,
+     "final_hash_hex": "0000000044109f3e"
+    },
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__sh__s2",
+     "outcome": "L",
+     "ticks": 8353,
+     "workers_2000": 5,
+     "workers_4000": 11,
+     "army_max": 5,
+     "first_attack_tick": 2960,
+     "army_at_attack": 1,
+     "tank_share_end": 0.0,
+     "decisions": 287,
+     "final_hash_hex": "00000000419f63a9"
+    },
+    {
+     "match_id": "wide2-v2f-w6-a10-tank_vs_scripted-normal__sh__s3",
+     "outcome": "L",
+     "ticks": 8165,
+     "workers_2000": 11,
+     "workers_4000": 19,
+     "army_max": 6,
+     "first_attack_tick": 2975,
+     "army_at_attack": 1,
+     "tank_share_end": 0.0,
+     "decisions": 330,
+     "final_hash_hex": "000000007ccda8af"
     }
    ]
   }

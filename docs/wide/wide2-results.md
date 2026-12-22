@@ -25,6 +25,12 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 | wide2-v2f-w6-a15 | scripted:normal | 0-0-6 | 0.0 | 9386.5 | 11.0/18.5 (6) | 11.5 | 2992.5/1.5 (15) | 0.0/0.12 | 0.3469 | 941.0/1579.1 | 320.7 | 6/6 |
 | wide2-v2f-w6-a6 | scripted:normal | 0-0-6 | 0.0 | 9456.5 | 11.0/18.0 (6) | 12.0 | 3111.0/2.0 (6) | 0.0/0.0 | 0.2768 | 929/1543.0 | 324.5 | 6/6 |
 
+## Stage B — unit mix + best-cell stretch
+
+| Cell (batch) | Opp | W-D-L | Score | Survival med | Workers@2000/4000 (target) | Army max | First atk tick/army (thr) | Tank share end/max | Rej | Lat med/p90 ms | Dec/m | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide2-v2f-w6-a10-tank | scripted:normal | 0-0-6 | 0.0 | 8893.5 | 11.0/18.5 (6) | 8.5 | 3114.5/1.5 (10) | 0.0/0.0 | 0.321 | 918/1503.8 | 312.8 | 6/6 |
+
 ## Stage A main effects (mean of cell means)
 
 ### v2f
