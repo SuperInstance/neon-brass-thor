@@ -527,8 +527,9 @@ Deviations, with reasons:
   thinking-chars median. Pareto curves (achieved latency vs score;
   latency vs survival) with all 15 cells + Wave 1 reference points.
 - **Execution**: `system/wide3_runner.py`, one match at a time,
-  foreign-match overlap quarantine (scenario/drill processes
-  included), replay-verify before counting, portal courtesy between
+  foreign-match overlap quarantine (gemma-lane scenario drills are
+  match-gated and yield once a match is live — Wave 2 rule),
+  replay-verify before counting, portal courtesy between
   cells (yield to Casey interactive), dashboard Wave 3 round via
   `league.py _rounds`, results pushed per cell/model-block.
 - **Cloudflare-plane candidates flagged, nothing built**: the Pareto

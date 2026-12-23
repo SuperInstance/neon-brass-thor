@@ -18,8 +18,9 @@ profiles.py league --dry-run, the cap is asserted/set in batch.json
 then run_batch.py executes it. Achieved latency/timeouts are measured
 per cell by wide3_metrics.py.
 
-One match at a time; foreign-match overlap quarantine (scenario/drill
-processes included); replay-verify every match before it counts;
+One match at a time; foreign-match overlap quarantine (gemma-lane
+scenario drills are match-gated and yield once a match is live;
+Wave 2 rule); replay-verify every match before it counts;
 metrics + dashboard regenerated per cell. Resumable: completed cells
 skipped, partial batches quarantined + rerun. PAUSE/STOP files honoured
 between cells. Portal courtesy between cells (yield to Casey
@@ -152,7 +153,7 @@ def wait_pause_stop():
 
 def foreign_procs(own_batch_id=None):
     out = []
-    for pat in (r"cli_main\.gd", r"run_batch\.py",
+    for pat in (r"cli_main\.gd -- --match=", r"run_batch\.py",
                 r"league_bracket", r"e2_series", r"profiles\.py league",
                 r"census_gapfill", r"scenarios\.py"):
         for ln in pgrep(pat):
@@ -280,7 +281,7 @@ def run_cell(cell):
             if foreign_procs(batch_id):
                 # only live foreign matches contaminate; series drivers
                 # between matches are noted via match procs they spawn
-                if [ln for ln in pgrep(r"cli_main\.gd")
+                if [ln for ln in pgrep(r"cli_main\.gd -- --match=")
                         if batch_id not in ln]:
                     overlap["seconds"] += 20
             time.sleep(20)
