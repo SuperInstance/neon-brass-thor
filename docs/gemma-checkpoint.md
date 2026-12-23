@@ -23,11 +23,16 @@ Round 2 phase 1 (v2 Depth, 12,000 ticks, seeds 1-3, both faction orders; reused 
 
 | Opponent | Gemma W-L-D | Mean return | Rejection rate |
 | --- | --- | --- | --- |
-| llama32-turtle | 5-0-1 | 4.26 | 39.9% |
-| nemotron30-balanced | 6-0-0 | 4.65 | 36.7% |
-| qwen35-rusher | 5-0-1 | 4.77 | 38.1% |
-| scripted:normal | 0-6-0 | 2.70 | 32.2% |
-| scripted:hard | 0-6-0 | 1.85 | 27.9% |
+| llama32-turtle | 5-0-1 | 4.26 | 28.5% |
+| nemotron30-balanced | 6-0-0 | 4.65 | 26.0% |
+| qwen35-rusher | 5-0-1 | 4.77 | 28.3% |
+| scripted:normal | 0-6-0 | 2.70 | 24.4% |
+| scripted:hard | 0-6-0 | 1.85 | 22.0% |
+
+Rejection rates are per-command, recomputed from traces 2026-12-23 (the first
+published column divided rejected by accepted instead of by total commands —
+W-L-D and mean returns were and are exact; seat (c) pooled v2|scripted 23.2%
+matches the corrected definition).
 
 Median decision latency 978 ms (seat (b), trace-mined over 9,296 v2 decisions; p99 3,353 ms — the thinnest tail of any LLM seat; zero timeouts in 10,041 decisions). The checkpoint dominates every LLM seat on its home ruleset and loses every game to the scripted bots — the same shape as the authors' L4 results, with better mean returns at our longer tick budget (normal 2.70 vs their 1.91; hard 1.85 vs 1.06). The LLM-seat wins flatter it: the LLM opponents' economies collapse harder (llama built 0 units in 7 of 8 matches; qwen built 82 barracks on 4 workers). Scripted matches are the only real test.
 
@@ -156,7 +161,7 @@ Serving-stack spike verdict (seat e2, complete 2026-12-20): **neither TensorRT E
 
 Cheapest first; every variant is measured on identical conditions against the `gemma-sft-balanced` baseline, replay-verified, and dropped as a clean negative if it does not beat baseline.
 
-0. **Thinking verification bracket** (reframed 2026-12-21): `gemma-sft-balanced-nothink` vs scripted normal+hard, pre-registered null (league already thinking-off by controller default). The live thinking question is on the eval route, where Ollama's OpenAI backend burns ~300/384 tokens on reasoning — measured by seat (a)'s llama-server arm.
+0. **Thinking verification bracket** (reframed 2026-12-21): `gemma-sft-balanced-nothink` vs scripted normal+hard, pre-registered null (league already thinking-off by controller default). Normal half landed 2026-12-23 (replay-verified 6/6): nothink 0-6-0, mean return 2.57, rejection 24.6%, median latency 1,034 ms vs baseline 0-6-0, 2.70, 24.4%, 979 ms — null holds. The live thinking question is on the eval route, where Ollama's OpenAI backend burns ~300/384 tokens on reasoning — measured by seat (a)'s llama-server arm.
 1. **Profile variants — largely falsified at probe horizon (seat d red-team, 2026-12-20).** Forty replay-verified probe games (4,000 ticks vs scripted:easy, both factions) show profile text is a weak lever on this checkpoint: balanced orders do not beat **no orders at all** (`rt-noprompt` control); `gemma-sft-ledger` makes its target failure **worse** (rejection 0.404/0.535 vs balanced 0.106/0.178 — the text raises order volume without any affordability check the model can perform); `gemma-sft-factory` produces no factory inside 4,000 ticks; prohibitions against trained behaviours have 0% compliance (infantry, sensors, attack timing); the opening build order is prompt-unaddressable (barracks first in 40/40 games). PLAN text copies exact numerals into template slots ("toward 14/16") without behaviour following — PLAN compliance is real and behaviourally hollow. The one hint of signal is terse imperative with numeric triggers (`rt-terse`: hs rejection 0.043, n=1/faction). League-horizon confirmation brackets replace the original A/B: `rt-noprompt` + `rt-terse` vs scripted normal+hard, ledger falsification vs normal, factory + `rt-nofactory` vs normal (all v2@12000, seeds 1-3). A faction asymmetry runs through every probe (seat (c) independently found Suits starving by not attempting infantry) — lever claims are faction-split throughout. Seat (d) closed the mechanism: not observation asymmetry (byte-identical prompts, identical starting resources), but the price-blind ordering prior amplified by Suits prices (infantry 85 brass / pop 2 / 16.5 s vs Hackers 44/1/9 s; scripted pays ~35% army tax as Suits, Gemma far more because cant_afford failures multiply at Suits prices). SFT-data faction imbalance is unproven; the decisive test is faction-split eval agreement from seat (a) battery (items are 156 Suits / 144 Hackers) — faction-equal agreement plus in-game Suits collapse would prescribe price-aware LoRA rows, not faction rebalancing. (Also corrected: Suits have no sensor building in the rules — Wiretap is Hackers-only — so zero Suits sensors was rules, not behaviour.) Full record: `docs/gemma-eval/findings-redteam.md`. Consequence: the failure classes are prior-level; improvement effort moves to decoding (thinking, caps, sampling) and weights (LoRA), with prompt text retained only for coarse posture.
 2. **Think-cap sweep**: `max_think_ms` 1000 / 2000 / 4000 / uncapped vs scripted:normal. Seat (b) trace evidence predicts the knee at ~4000 (Gemma p99 3,353 ms; a 2 s cap is an ablation — decisions at cap complete 0 tokens — not a lever). The sweep measures truncation damage below the knee and confirms 4000 ≈ uncapped above it.
 3. **Sampling grid**: temperature 0.2 / 0.7 / 1.0, with cap interaction at 0.7.
