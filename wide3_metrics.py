@@ -96,7 +96,9 @@ def parse_match(trace_path):
             s["lat"].append(r.get("latency_ms", 0))
             s["cost_ticks"] += r.get("cost_ticks", 0) or 0
             s["thinking_chars"].append(len(r.get("thinking") or ""))
-            if r.get("timed_out"):
+            raw = r.get("raw") or {}
+            if r.get("timed_out") or raw.get("timed_out") \
+                    or raw.get("error") == "timeout":
                 s["timeouts"] += 1
             uc = unit_counts(r.get("obs", {}) or {})
             army = sum(v for k, v in uc.items() if k != "worker")

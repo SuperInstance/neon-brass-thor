@@ -345,7 +345,34 @@ def run_cell(cell):
                 seat_errs += p.get("errors") or 0
     except Exception:
         pass
+    # Wave 3: a binding cap legitimately yields 0 commands (every
+    # decision aborts at the cap). Only call it a dead server when the
+    # seat's decisions are NOT mostly timeouts.
+    seat_dec = seat_timeouts = 0
     if seat_cmds == 0 and seat_errs > 0:
+        for tf in sorted(batch_dir.glob("*.jsonl")):
+            llm = None
+            for line in tf.read_text().splitlines():
+                try:
+                    r = json.loads(line)
+                except Exception:
+                    continue
+                if r.get("type") == "match_start":
+                    cs = r.get("controllers") or []
+                    idx = [i for i, c in enumerate(cs)
+                           if c.get("profile") == cell["profile"]]
+                    llm = idx[0] if idx else None
+                elif r.get("type") == "decision" and llm is not None \
+                        and r.get("player") == llm:
+                    seat_dec += 1
+                    raw = r.get("raw") or {}
+                    if r.get("timed_out") or raw.get("timed_out") \
+                            or raw.get("error") == "timeout":
+                        seat_timeouts += 1
+        log(f"cell {batch_id}: 0 cmds / {seat_errs} errors; seat "
+            f"decisions {seat_dec}, timeouts {seat_timeouts}")
+    if seat_cmds == 0 and seat_errs > 0 and not (
+            seat_dec and seat_timeouts >= 0.9 * seat_dec):
         ts = datetime.now(timezone.utc).strftime("%d%H%M%S")
         batch_dir.rename(BATCHES / f"invalid-server-down-{batch_id}-{ts}")
         stall("invalid-server-down", f"{batch_id}: 0 cmds / {seat_errs} errors")
