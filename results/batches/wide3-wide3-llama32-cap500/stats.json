@@ -1,0 +1,75 @@
+{
+ "matches": 1,
+ "ok": 1,
+ "failed": 0,
+ "avg_match_ticks": 9179.0,
+ "avg_match_minutes": 7.65,
+ "avg_wall_ms": 399491.0,
+ "draws": 0,
+ "by_controller": {
+  "profile:wide3-llama32-cap500": {
+   "matches": 1,
+   "wins": 0,
+   "losses": 1,
+   "draws": 0,
+   "decisions": 765,
+   "timeouts": 1,
+   "avg_think_ms": 502.45,
+   "avg_cost_ticks": 10.999,
+   "win_rate": 0.0
+  },
+  "scripted:normal": {
+   "matches": 1,
+   "wins": 1,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 438,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 1.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 1,
+   "wins": 0,
+   "losses": 1,
+   "draws": 0,
+   "win_rate": 0.0
+  },
+  "suits": {
+   "matches": 1,
+   "wins": 1,
+   "losses": 0,
+   "draws": 0,
+   "win_rate": 1.0
+  }
+ },
+ "by_pairing": {
+  "wide3-llama32-cap500_vs_scripted-normal": {
+   "matches": 1,
+   "p0_wins": 0,
+   "p1_wins": 1,
+   "draws": 0,
+   "avg_ticks": 9179.0,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "hq": 1
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 1,
+   "avg_minutes": 7.65
+  }
+ }
+}
