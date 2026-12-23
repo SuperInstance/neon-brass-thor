@@ -1,0 +1,471 @@
+{
+ "batch_id": "wide2c-wide2-bot-economy-max-vs-easy",
+ "created": "2026-12-22T15:39:24",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide2c-wide2-bot-economy-max-vs-easy",
+  "_doc": "bot profiles (harness/profiles.py): wide2-bot-economy-max, scripted:easy; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide2-bot-economy-max_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "neon-brass-gemma-v2f",
+     "plan": true,
+     "profile": "wide2-bot-economy-max",
+     "prompt": "rules",
+     "strategy": "Economy above everything. Train workers first until you have 16 workers gathering brass; only then build a barracks and a depot. Keep 16 workers at all times and replace any that die immediately. Then build a factory, train infantry and tanks steadily, and add a second barracks. Keep your army at your hq and defend. Attack their hq only when your army has at least 18 units, with everything. Never stop training workers back to 16 or army units.",
+     "think": false,
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s1",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 466.48,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 465456,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "000000005067f975",
+    "returns": [
+     4.6137,
+     5.83149999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 386,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1167.97150259067,
+      "avg_cost_ticks": 23.8186528497409,
+      "total_cost_ticks": 9194,
+      "commands": 372,
+      "rejected": 170,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 293,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 106,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s2",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 486.85,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 485860,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s2.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s2",
+    "final_hash_hex": "000000009726bba5",
+    "returns": [
+     5.5097,
+     6.21649999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 335,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1414.43880597015,
+      "avg_cost_ticks": 28.7582089552239,
+      "total_cost_ticks": 9634,
+      "commands": 380,
+      "rejected": 123,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 293,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 109,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s3",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 426.597,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 425691,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s3.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s3",
+    "final_hash_hex": "0000000096d04fb3",
+    "returns": [
+     4.6165,
+     5.85869999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 342,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1211.57894736842,
+      "avg_cost_ticks": 24.7046783625731,
+      "total_cost_ticks": 8449,
+      "commands": 269,
+      "rejected": 69,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 293,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 106,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s1",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 414.016,
+   "summary": {
+    "winner": 1,
+    "ticks": 11833,
+    "wall_ms": 413012,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "000000006cbf640e",
+    "returns": [
+     1.9437,
+     6.6507
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 411,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 970.267639902676,
+      "avg_cost_ticks": 19.8734793187348,
+      "total_cost_ticks": 8168,
+      "commands": 330,
+      "rejected": 158,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 289,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 141,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s2",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 491.206,
+   "summary": {
+    "winner": 1,
+    "ticks": 11905,
+    "wall_ms": 490130,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s2.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s2",
+    "final_hash_hex": "000000003eb40578",
+    "returns": [
+     2.0614,
+     6.92199999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 467,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1018.14561027837,
+      "avg_cost_ticks": 20.8415417558887,
+      "total_cost_ticks": 9733,
+      "commands": 477,
+      "rejected": 259,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 291,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 152,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s3",
+   "pairing": "wide2-bot-economy-max_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/configs/wide2-bot-economy-max_vs_scripted-easy__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/logs/wide2-bot-economy-max_vs_scripted-easy__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 474.836,
+   "summary": {
+    "winner": 1,
+    "ticks": 11914,
+    "wall_ms": 473824,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s3.replay.json",
+    "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s3",
+    "final_hash_hex": "0000000084a84f41",
+    "returns": [
+     2.269,
+     6.58839999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 458,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1003.33624454148,
+      "avg_cost_ticks": 20.5524017467249,
+      "total_cost_ticks": 9413,
+      "commands": 463,
+      "rejected": 241,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 291,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 173,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

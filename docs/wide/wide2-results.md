@@ -40,6 +40,7 @@ Design: Stage A economy floor (workers 6/10/14) × aggression timing (attack at 
 
 | Cell (batch) | Opp | W-D-L | Score | Survival med | Workers@2000/4000 (target) | Army max | First atk tick/army (thr) | Tank share end/max | Rej | Lat med/p90 ms | Dec/m | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| wide2-bot-economy-max | scripted:easy | 0-3-3 | 0.25 | 11957.0 | 11.0/17.0 (—) | 16.0 | 4421.5/2.0 (—) | 0.0/0.11 | 0.3384 | 983/1675.4 | 399.8 | 6/6 |
 | wide2-bot-economy-max | scripted:normal | 0-0-6 | 0.0 | 9450.5 | 11.0/18.0 (—) | 5.5 | 3738.0/1.0 (—) | 0.0/0.0 | 0.3687 | 970.0/1552.1 | 316.7 | 6/6 |
 
 ## Stage A main effects (mean of cell means)

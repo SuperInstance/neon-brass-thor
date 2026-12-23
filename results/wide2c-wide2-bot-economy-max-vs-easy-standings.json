@@ -1,0 +1,215 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:easy",
+   "played": 6,
+   "wins": 3,
+   "losses": 0,
+   "draws": 3,
+   "ticks": 71652,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 787,
+   "decisions": 1750,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 11942,
+   "win_rate": 0.5
+  },
+  {
+   "seat": "profile:wide2-bot-economy-max",
+   "played": 6,
+   "wins": 0,
+   "losses": 3,
+   "draws": 3,
+   "ticks": 71652,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 2291,
+   "decisions": 2399,
+   "avg_latency_ms": 1131.0,
+   "avg_ticks": 11942,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000005067f975",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000009726bba5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__hs__s3",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "0000000096d04fb3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 11833,
+   "status": "ok",
+   "final_hash_hex": "000000006cbf640e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 11905,
+   "status": "ok",
+   "final_hash_hex": "000000003eb40578",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-economy-max_vs_scripted-easy__sh__s3",
+   "seats": [
+    "profile:wide2-bot-economy-max",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 11914,
+   "status": "ok",
+   "final_hash_hex": "0000000084a84f41",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/wide2-bot-economy-max_vs_scripted-easy__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy/replays/wide2-bot-economy-max_vs_scripted-easy__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 11942.0,
+  "avg_match_minutes": 9.95,
+  "avg_wall_ms": 458995.5,
+  "draws": 3,
+  "by_controller": {
+   "profile:wide2-bot-economy-max": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 3,
+    "draws": 3,
+    "decisions": 2399,
+    "timeouts": 0,
+    "avg_think_ms": 1114.14,
+    "avg_cost_ticks": 22.756,
+    "win_rate": 0.0
+   },
+   "scripted:easy": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 0,
+    "draws": 3,
+    "decisions": 1750,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 0.5
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 0,
+    "draws": 3,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 3,
+    "draws": 3,
+    "win_rate": 0.0
+   }
+  },
+  "by_pairing": {
+   "wide2-bot-economy-max_vs_scripted-easy": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 3,
+    "draws": 3,
+    "avg_ticks": 11942.0,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "hq": 3,
+   "tick_cap": 3
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 9.95
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-economy-max-vs-easy",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide2c-wide2-bot-economy-max-vs-easy",
+ "wave": "wide2",
+ "cell": {
+  "stage": "C",
+  "model": "v2f",
+  "profile": "wide2-bot-economy-max",
+  "opponent": "scripted:easy",
+  "workers": null,
+  "army": null,
+  "tank": null,
+  "doctrine": "economy-max"
+ },
+ "foreign_overlap_s": 0,
+ "latency_ratio_vs_wave1": null
+}
