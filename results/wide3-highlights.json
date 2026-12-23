@@ -1,1 +1,10 @@
-{}
+{
+ "pareto": "docs/wide/wide3-pareto.png",
+ "frame": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide3-best-frame.png",
+ "frame_kind": "trace-rendered (obs state)",
+ "frame_batch": "wide3c-overall-best-vs-hard",
+ "frame_profile": "wide3-gemma-capuncapped",
+ "frame_match": "wide3-gemma-capuncapped_vs_scripted-hard__sh__s2",
+ "frame_why": "best Wave 3 moment (no LLM win)",
+ "dashboard_screenshot": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide3-dashboard-ipad.png"
+}
