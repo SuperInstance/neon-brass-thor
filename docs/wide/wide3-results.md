@@ -54,6 +54,14 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20000 | scripted:easy | 0-0-6 | 0.0 | 8384.5 | 711/930 | 0.0 (0) | 331.8 | 4.0 | 0.0 | 0.5377 | 0.4244 | 0.7295 | 0.0 | 6/6 |
 
+## Stage C — overall best vs scripted:hard
+
+### gemma
+
+| Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 | scripted:hard | 0-0-6 | 0.0 | 7873.0 | 4573/4658.0 | 0.0 (0) | 85.8 | 5.5 | 0.5 | 0.2919 | 0.2311 | 0.9754 | 1223.0 | 6/6 |
+
 ## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
 
 ```json
