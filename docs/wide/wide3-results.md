@@ -34,6 +34,14 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 | 4000 | scripted:normal | 0-0-6 | 0.0 | 8098.5 | 730.0/931.0 | 0.0382 (78) | 340.7 | 3.5 | 0.0 | 0.5721 | 0.3914 | 0.7601 | 0.0 | 6/6 |
 | 20000 | scripted:normal | 0-0-6 | 0.0 | 8099.5 | 718.0/921.0 | 0.0 (0) | 343.3 | 3.5 | 0.0 | 0.57 | 0.3835 | 0.8027 | 0.0 | 6/6 |
 
+## Stage B — best cell per model vs scripted:easy
+
+### qwen35
+
+| Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4000 | scripted:easy | 0-0-6 | 0.0 | 8319.5 | 4002/4003.0 | 0.7711 (485) | 104.8 | 4.0 | 0.0 | 0.0074 | 0.213 | 0.9864 | 95.75 | 6/6 |
+
 ## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
 
 ```json
