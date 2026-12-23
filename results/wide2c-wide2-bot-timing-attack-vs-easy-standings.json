@@ -1,0 +1,216 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:easy",
+   "played": 6,
+   "wins": 5,
+   "losses": 1,
+   "draws": 0,
+   "ticks": 68456,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 846,
+   "decisions": 1672,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 11409,
+   "win_rate": 0.833
+  },
+  {
+   "seat": "profile:wide2-bot-timing-attack",
+   "played": 6,
+   "wins": 1,
+   "losses": 5,
+   "draws": 0,
+   "ticks": 68456,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1994,
+   "decisions": 2334,
+   "avg_latency_ms": 1062.0,
+   "avg_ticks": 11409,
+   "win_rate": 0.167
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000005b9eb2b4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 10456,
+   "status": "ok",
+   "final_hash_hex": "000000005e9f6567",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__hs__s3",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000587f7b67",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 0,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000007041f359",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 10000,
+   "status": "ok",
+   "final_hash_hex": "00000000e66598f8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide2-bot-timing-attack_vs_scripted-easy__sh__s3",
+   "seats": [
+    "profile:wide2-bot-timing-attack",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000003e8c7b4d",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/wide2-bot-timing-attack_vs_scripted-easy__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy/replays/wide2-bot-timing-attack_vs_scripted-easy__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 11409.3,
+  "avg_match_minutes": 9.51,
+  "avg_wall_ms": 426497.5,
+  "draws": 0,
+  "by_controller": {
+   "profile:wide2-bot-timing-attack": {
+    "matches": 6,
+    "wins": 1,
+    "losses": 5,
+    "draws": 0,
+    "decisions": 2334,
+    "timeouts": 0,
+    "avg_think_ms": 1063.56,
+    "avg_cost_ticks": 21.757,
+    "win_rate": 0.1667
+   },
+   "scripted:easy": {
+    "matches": 6,
+    "wins": 5,
+    "losses": 1,
+    "draws": 0,
+    "decisions": 1672,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 0.8333
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 2,
+    "losses": 4,
+    "draws": 0,
+    "win_rate": 0.3333
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 4,
+    "losses": 2,
+    "draws": 0,
+    "win_rate": 0.6667
+   }
+  },
+  "by_pairing": {
+   "wide2-bot-timing-attack_vs_scripted-easy": {
+    "matches": 6,
+    "p0_wins": 1,
+    "p1_wins": 5,
+    "draws": 0,
+    "avg_ticks": 11409.3,
+    "p0_win_rate": 0.1667
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "elimination": 1,
+   "hq": 1,
+   "tick_cap": 4
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 9.51
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide2c-wide2-bot-timing-attack-vs-easy",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide2c-wide2-bot-timing-attack-vs-easy",
+ "wave": "wide2",
+ "cell": {
+  "stage": "C",
+  "model": "v2f",
+  "profile": "wide2-bot-timing-attack",
+  "opponent": "scripted:easy",
+  "workers": null,
+  "army": null,
+  "tank": null,
+  "doctrine": "timing-attack"
+ },
+ "foreign_overlap_s": 0,
+ "latency_ratio_vs_wave1": null
+}
