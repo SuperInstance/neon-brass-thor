@@ -28,6 +28,7 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 
 | Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 500 | scripted:normal | 0-0-6 | 0.0 | 8033.0 | 502.0/504.0 | 1.0 (4020) | 670.0 | 3.5 | 0.0 | — | 0.0 | 0.9169 | 0.0 | 6/6 |
 | 1000 | scripted:normal | 0-0-6 | 0.0 | 8033.0 | 1002.0/1003.0 | 1.0 (2196) | 366.0 | 3.5 | 0.0 | — | 0.0 | 0.9562 | 0.0 | 6/6 |
 | 2000 | scripted:normal | 0-0-6 | 0.0 | 8092.5 | 721.0/935.0 | 0.0334 (78) | 388.7 | 3.5 | 0.0 | 0.5828 | 0.3889 | 0.7879 | 0.0 | 6/6 |
 | 4000 | scripted:normal | 0-0-6 | 0.0 | 8098.5 | 730.0/931.0 | 0.0382 (78) | 340.7 | 3.5 | 0.0 | 0.5721 | 0.3914 | 0.7601 | 0.0 | 6/6 |
@@ -155,6 +156,15 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
   "knee_cap_score": null,
   "knee_cap_survival": null,
   "by_cap": {
+   "500": {
+    "score": 0.0,
+    "survival_med": 8033.0,
+    "lat_med_ms": 502.0,
+    "lat_cut_frac": 0.301,
+    "score_frac_of_uncapped": null,
+    "survival_frac_of_uncapped": 0.992,
+    "timeout_rate": 1.0
+   },
    "1000": {
     "score": 0.0,
     "survival_med": 8033.0,
@@ -219,6 +229,19 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
    "wide3-wide3-gemma-cap4000",
    "wide3-wide3-gemma-capuncapped"
   ]
+ },
+ "llama32": {
+  "best": "wide3-wide3-llama32-capuncapped",
+  "ranking": [
+   "wide3-wide3-llama32-cap1000",
+   "wide3-wide3-llama32-cap500",
+   "wide3-wide3-llama32-cap2000",
+   "wide3-wide3-llama32-cap4000",
+   "wide3-wide3-llama32-capuncapped"
+  ]
+ },
+ "overall": {
+  "best": "wide3-wide3-gemma-capuncapped"
  }
 }
 ```
