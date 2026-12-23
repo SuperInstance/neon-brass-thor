@@ -1,29 +1,29 @@
 {
- "matches": 2,
- "ok": 2,
+ "matches": 6,
+ "ok": 6,
  "failed": 0,
- "avg_match_ticks": 9153.5,
- "avg_match_minutes": 7.63,
- "avg_wall_ms": 454518.0,
+ "avg_match_ticks": 8189.3,
+ "avg_match_minutes": 6.82,
+ "avg_wall_ms": 407690.3,
  "draws": 0,
  "by_controller": {
   "profile:wide3-qwen35-cap4000": {
-   "matches": 2,
+   "matches": 6,
    "wins": 0,
-   "losses": 2,
+   "losses": 6,
    "draws": 0,
-   "decisions": 232,
-   "timeouts": 2,
-   "avg_think_ms": 3854.12,
-   "avg_cost_ticks": 77.897,
+   "decisions": 627,
+   "timeouts": 5,
+   "avg_think_ms": 3824.92,
+   "avg_cost_ticks": 77.297,
    "win_rate": 0.0
   },
   "scripted:normal": {
-   "matches": 2,
-   "wins": 2,
+   "matches": 6,
+   "wins": 6,
    "losses": 0,
    "draws": 0,
-   "decisions": 873,
+   "decisions": 2342,
    "timeouts": 0,
    "avg_think_ms": 0.0,
    "avg_cost_ticks": 0.0,
@@ -32,27 +32,27 @@
  },
  "by_faction": {
   "hackers": {
-   "matches": 2,
-   "wins": 0,
-   "losses": 2,
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
    "draws": 0,
-   "win_rate": 0.0
+   "win_rate": 0.5
   },
   "suits": {
-   "matches": 2,
-   "wins": 2,
-   "losses": 0,
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
    "draws": 0,
-   "win_rate": 1.0
+   "win_rate": 0.5
   }
  },
  "by_pairing": {
   "wide3-qwen35-cap4000_vs_scripted-normal": {
-   "matches": 2,
+   "matches": 6,
    "p0_wins": 0,
-   "p1_wins": 2,
+   "p1_wins": 6,
    "draws": 0,
-   "avg_ticks": 9153.5,
+   "avg_ticks": 8189.3,
    "p0_win_rate": 0.0
   }
  },
@@ -64,12 +64,12 @@
   "v2"
  ],
  "end_reasons": {
-  "hq": 2
+  "hq": 6
  },
  "by_map": {
   "district_two": {
-   "matches": 2,
-   "avg_minutes": 7.63
+   "matches": 6,
+   "avg_minutes": 6.82
   }
  }
 }

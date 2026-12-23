@@ -11,6 +11,7 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 | 500 | scripted:normal | 0-0-6 | 0.0 | 8033.0 | 502.0/504.0 | 1.0 (4020) | 670.0 | 3.5 | 0.0 | — | 0.0 | 0.9169 | 0.0 | 6/6 |
 | 1000 | scripted:normal | 0-0-6 | 0.0 | 8033.0 | 1002.0/1003.0 | 1.0 (2196) | 366.0 | 3.5 | 0.0 | — | 0.0 | 0.9562 | 0.0 | 6/6 |
 | 2000 | scripted:normal | 0-0-6 | 0.0 | 8033.0 | 2002.0/2004.0 | 1.0 (1150) | 191.7 | 3.5 | 0.0 | — | 0.0 | 0.9777 | 0.0 | 6/6 |
+| 4000 | scripted:normal | 0-0-6 | 0.0 | 8268.5 | 4002/4003.0 | 0.6683 (419) | 104.5 | 4.0 | 0.0 | 0.0106 | 0.2967 | 0.9863 | 214.5 | 6/6 |
 | 20000 | scripted:normal | 0-0-6 | 0.0 | 8259.0 | 4983/9458.4 | 0.0 (0) | 68.8 | 4.0 | 0.0 | 0.1422 | 0.8789 | 1.0006 | 242.25 | 6/6 |
 
 ## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
@@ -52,6 +53,15 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
     "survival_frac_of_uncapped": 0.973,
     "timeout_rate": 1.0
    },
+   "4000": {
+    "score": 0.0,
+    "survival_med": 8268.5,
+    "lat_med_ms": 4002,
+    "lat_cut_frac": 0.197,
+    "score_frac_of_uncapped": null,
+    "survival_frac_of_uncapped": 1.001,
+    "timeout_rate": 0.6683
+   },
    "20000": {
     "score": 0.0,
     "survival_med": 8259.0,
@@ -62,6 +72,23 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
     "timeout_rate": 0.0
    }
   }
+ }
+}
+```
+
+## Stage A selection (score, then survival, workers@4000, army_max)
+
+```json
+{
+ "qwen35": {
+  "best": "wide3-wide3-qwen35-cap4000",
+  "ranking": [
+   "wide3-wide3-qwen35-cap1000",
+   "wide3-wide3-qwen35-cap2000",
+   "wide3-wide3-qwen35-cap500",
+   "wide3-wide3-qwen35-capuncapped",
+   "wide3-wide3-qwen35-cap4000"
+  ]
  }
 }
 ```

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:59:17Z",
+ "generated_at": "2026-12-23T09:42:56Z",
  "cells": {
   "wide3-wide3-qwen35-cap1000": {
    "profile": "wide3-qwen35-cap1000",
@@ -260,6 +260,137 @@
      "decisions": 165,
      "timeouts": 165,
      "final_hash_hex": "00000000c93554df"
+    }
+   ]
+  },
+  "wide3-wide3-qwen35-cap4000": {
+   "profile": "wide3-qwen35-cap4000",
+   "meta": {
+    "stage": "A",
+    "model": "qwen35",
+    "profile": "wide3-qwen35-cap4000",
+    "opponent": "scripted:normal",
+    "cap_ms": 4000
+   },
+   "key": {
+    "model": "qwen35",
+    "cap_ms": 4000
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 8268.5,
+    "survival_mean": 8189.333,
+    "workers_2000": 4.0,
+    "workers_4000": 4.0,
+    "workers_max": 4.0,
+    "army_max": 0.0,
+    "first_attack_tick": null,
+    "army_at_attack": null,
+    "attacked_frac": 0.0,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.0,
+    "rejection_rate": 0.0106,
+    "valid_decision_rate": 0.2967,
+    "lat_med_ms": 4002,
+    "lat_p90_ms": 4003.0,
+    "decisions_per_match": 104.5,
+    "timeouts": 419,
+    "timeout_rate": 0.6683,
+    "cost_ticks_share": 0.9863,
+    "thinking_chars_med": 214.5
+   },
+   "matches": [
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__hs__s1",
+     "outcome": "L",
+     "ticks": 9149,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 115,
+     "timeouts": 85,
+     "final_hash_hex": "0000000083d71364"
+    },
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__hs__s2",
+     "outcome": "L",
+     "ticks": 9158,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 117,
+     "timeouts": 78,
+     "final_hash_hex": "0000000012c7d306"
+    },
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__hs__s3",
+     "outcome": "L",
+     "ticks": 9177,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 118,
+     "timeouts": 72,
+     "final_hash_hex": "00000000113d19ab"
+    },
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__sh__s1",
+     "outcome": "L",
+     "ticks": 7056,
+     "workers_2000": 4,
+     "workers_4000": 3,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 91,
+     "timeouts": 55,
+     "final_hash_hex": "0000000028132ca7"
+    },
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__sh__s2",
+     "outcome": "L",
+     "ticks": 7208,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 1,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 91,
+     "timeouts": 64,
+     "final_hash_hex": "0000000094aa0301"
+    },
+    {
+     "match_id": "wide3-qwen35-cap4000_vs_scripted-normal__sh__s3",
+     "outcome": "L",
+     "ticks": 7388,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 1,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 95,
+     "timeouts": 65,
+     "final_hash_hex": "0000000005b8f281"
     }
    ]
   },
@@ -526,7 +657,18 @@
    ]
   }
  },
- "selection_stageA": {},
+ "selection_stageA": {
+  "qwen35": {
+   "best": "wide3-wide3-qwen35-cap4000",
+   "ranking": [
+    "wide3-wide3-qwen35-cap1000",
+    "wide3-wide3-qwen35-cap2000",
+    "wide3-wide3-qwen35-cap500",
+    "wide3-wide3-qwen35-capuncapped",
+    "wide3-wide3-qwen35-cap4000"
+   ]
+  }
+ },
  "knee": {
   "qwen35": {
    "uncapped_score": 0.0,
@@ -562,6 +704,15 @@
      "score_frac_of_uncapped": null,
      "survival_frac_of_uncapped": 0.973,
      "timeout_rate": 1.0
+    },
+    "4000": {
+     "score": 0.0,
+     "survival_med": 8268.5,
+     "lat_med_ms": 4002,
+     "lat_cut_frac": 0.197,
+     "score_frac_of_uncapped": null,
+     "survival_frac_of_uncapped": 1.001,
+     "timeout_rate": 0.6683
     },
     "20000": {
      "score": 0.0,
