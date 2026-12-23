@@ -2,6 +2,40 @@
 
 Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v2g think:true, wide-llama32; wide-balanced text, v2@12000, scripted:normal primary (seeds 1–3, both sides, 6 matches/cell, 90 matches); best cell per model vs scripted:easy (18); overall best vs scripted:hard (6). Only replay-verified matches count. Updated per cell by wide3_metrics.py; deviations from the matrix are recorded in docs/wide-experiments.md §5.1. max_think_ms aborts the whole decision call (timeout = no commands, latency = cap); it does not truncate thinking. Achieved latency and timeout rate are therefore reported per cell, not just the requested cap.
 
+## Stage A — cap grid vs scripted:normal
+
+### qwen35
+
+| Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 | scripted:normal | 0-0-6 | 0.0 | 8259.0 | 4983/9458.4 | 0.0 (0) | 68.8 | 4.0 | 0.0 | 0.1422 | 0.8789 | 1.0006 | 242.25 | 6/6 |
+
+## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
+
+```json
+{
+ "qwen35": {
+  "uncapped_score": 0.0,
+  "uncapped_survival_med": 8259.0,
+  "uncapped_lat_med_ms": 4983,
+  "score_degenerate": true,
+  "knee_cap_score": null,
+  "knee_cap_survival": null,
+  "by_cap": {
+   "20000": {
+    "score": 0.0,
+    "survival_med": 8259.0,
+    "lat_med_ms": 4983,
+    "lat_cut_frac": 0.0,
+    "score_frac_of_uncapped": null,
+    "survival_frac_of_uncapped": 1.0,
+    "timeout_rate": 0.0
+   }
+  }
+ }
+}
+```
+
 ## Unverified matches (listed, never counted)
 
 - none
