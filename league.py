@@ -402,6 +402,12 @@ def _rounds():
     if _w2:
         defs.append({"name": "Wide programme Wave 2 \u2014 strategy space (v2, 12,000 ticks, economy x aggression x mix)",
                      "batches": _w2})
+    _w3 = sorted(p.name for p in (RESULTS / "batches").glob("wide3*")
+                 if p.is_dir() and not p.name.startswith(("contended", "invalid"))
+                 and "-partial-" not in p.name)
+    if _w3:
+        defs.append({"name": "Wide programme Wave 3 \u2014 think-cap Pareto (v2, 12,000 ticks, caps 500-uncapped x qwen35/gemma-v2g-think/llama32)",
+                     "batches": _w3})
     for rd in defs:
         rows_list, medians, matches, draws = [], {}, 0, 0
         present = []
