@@ -1,0 +1,48 @@
+{
+ "batch_id": "wide2c-wide2-bot-timing-attack-vs-easy",
+ "_doc": "bot profiles (harness/profiles.py): wide2-bot-timing-attack, scripted:easy; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 12000,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide2-bot-timing-attack_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma-v2f",
+    "plan": true,
+    "profile": "wide2-bot-timing-attack",
+    "prompt": "rules",
+    "strategy": "Hit a timing. Keep exactly 8 workers gathering brass. Build a barracks immediately and a depot, then train infantry nonstop and nothing else: no factory, no tanks, no extra workers. The moment your army reaches 8 infantry, attack their hq with all of it and keep attacking. Behind the attack keep training infantry and send every new unit to their hq. If your army is wiped out, rebuild to 8 and attack again. Replace dead workers back to 8.",
+    "think": false,
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}
