@@ -1,0 +1,211 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:normal",
+   "played": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 52148,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1175,
+   "decisions": 2487,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 8691,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:wide3-gemma-capuncapped",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "ticks": 52148,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 174,
+   "decisions": 591,
+   "avg_latency_ms": 4267.0,
+   "avg_ticks": 8691,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s1",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9431,
+   "status": "ok",
+   "final_hash_hex": "00000000ef219d81",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s2",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9210,
+   "status": "ok",
+   "final_hash_hex": "00000000eb566915",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s3",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9099,
+   "status": "ok",
+   "final_hash_hex": "00000000545b6848",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s1",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 8826,
+   "status": "ok",
+   "final_hash_hex": "000000002aa38ca3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s2",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7205,
+   "status": "ok",
+   "final_hash_hex": "0000000065491494",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s3",
+   "seats": [
+    "profile:wide3-gemma-capuncapped",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 8377,
+   "status": "ok",
+   "final_hash_hex": "000000005bf11c55",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/wide3-gemma-capuncapped_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped/replays/wide3-gemma-capuncapped_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 8691.3,
+  "avg_match_minutes": 7.24,
+  "avg_wall_ms": 428540.8,
+  "draws": 0,
+  "by_controller": {
+   "profile:wide3-gemma-capuncapped": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 6,
+    "draws": 0,
+    "decisions": 591,
+    "timeouts": 0,
+    "avg_think_ms": 4278.01,
+    "avg_cost_ticks": 86.046,
+    "win_rate": 0.0
+   },
+   "scripted:normal": {
+    "matches": 6,
+    "wins": 6,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 2487,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   }
+  },
+  "by_pairing": {
+   "wide3-gemma-capuncapped_vs_scripted-normal": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 6,
+    "draws": 0,
+    "avg_ticks": 8691.3,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "hq": 6
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 7.24
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide3-wide3-gemma-capuncapped",
+ "wave": "wide3",
+ "cell": {
+  "stage": "A",
+  "model": "gemma",
+  "profile": "wide3-gemma-capuncapped",
+  "opponent": "scripted:normal",
+  "cap_ms": 20000
+ },
+ "foreign_overlap_s": 0,
+ "latency_ratio_vs_wave1": null
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:20:13Z",
+ "generated_at": "2026-12-23T11:05:47Z",
  "cells": {
   "wide3-wide3-gemma-cap500": {
    "profile": "wide3-gemma-cap500",
@@ -129,6 +129,137 @@
      "decisions": 577,
      "timeouts": 577,
      "final_hash_hex": "00000000c93554df"
+    }
+   ]
+  },
+  "wide3-wide3-gemma-capuncapped": {
+   "profile": "wide3-gemma-capuncapped",
+   "meta": {
+    "stage": "A",
+    "model": "gemma",
+    "profile": "wide3-gemma-capuncapped",
+    "opponent": "scripted:normal",
+    "cap_ms": 20000
+   },
+   "key": {
+    "model": "gemma",
+    "cap_ms": 20000
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 8962.5,
+    "survival_mean": 8691.333,
+    "workers_2000": 5.5,
+    "workers_4000": 6.5,
+    "workers_max": 6.5,
+    "army_max": 2.0,
+    "first_attack_tick": 5914.5,
+    "army_at_attack": 2.0,
+    "attacked_frac": 0.333,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.0,
+    "rejection_rate": 0.2699,
+    "valid_decision_rate": 0.2369,
+    "lat_med_ms": 4603,
+    "lat_p90_ms": 4703,
+    "decisions_per_match": 98.5,
+    "timeouts": 0,
+    "timeout_rate": 0.0,
+    "cost_ticks_share": 0.9752,
+    "thinking_chars_med": 1221.75
+   },
+   "matches": [
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s1",
+     "outcome": "L",
+     "ticks": 9431,
+     "workers_2000": 6,
+     "workers_4000": 8,
+     "army_max": 2,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 102,
+     "timeouts": 0,
+     "final_hash_hex": "00000000ef219d81"
+    },
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s2",
+     "outcome": "L",
+     "ticks": 9210,
+     "workers_2000": 6,
+     "workers_4000": 9,
+     "army_max": 2,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 102,
+     "timeouts": 0,
+     "final_hash_hex": "00000000eb566915"
+    },
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__hs__s3",
+     "outcome": "L",
+     "ticks": 9099,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 3,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 100,
+     "timeouts": 0,
+     "final_hash_hex": "00000000545b6848"
+    },
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s1",
+     "outcome": "L",
+     "ticks": 8826,
+     "workers_2000": 4,
+     "workers_4000": 7,
+     "army_max": 2,
+     "first_attack_tick": 4028,
+     "army_at_attack": 2,
+     "tank_share_end": 0.0,
+     "decisions": 101,
+     "timeouts": 0,
+     "final_hash_hex": "000000002aa38ca3"
+    },
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s2",
+     "outcome": "L",
+     "ticks": 7205,
+     "workers_2000": 5,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 88,
+     "timeouts": 0,
+     "final_hash_hex": "0000000065491494"
+    },
+    {
+     "match_id": "wide3-gemma-capuncapped_vs_scripted-normal__sh__s3",
+     "outcome": "L",
+     "ticks": 8377,
+     "workers_2000": 6,
+     "workers_4000": 6,
+     "army_max": 2,
+     "first_attack_tick": 7801,
+     "army_at_attack": 2,
+     "tank_share_end": 0.0,
+     "decisions": 98,
+     "timeouts": 0,
+     "final_hash_hex": "000000005bf11c55"
     }
    ]
   },
@@ -849,6 +980,34 @@
      "score": 0.0,
      "survival_med": 8259.0,
      "lat_med_ms": 4983,
+     "lat_cut_frac": 0.0,
+     "score_frac_of_uncapped": null,
+     "survival_frac_of_uncapped": 1.0,
+     "timeout_rate": 0.0
+    }
+   }
+  },
+  "gemma": {
+   "uncapped_score": 0.0,
+   "uncapped_survival_med": 8962.5,
+   "uncapped_lat_med_ms": 4603,
+   "score_degenerate": true,
+   "knee_cap_score": 500,
+   "knee_cap_survival": null,
+   "by_cap": {
+    "500": {
+     "score": 0.0,
+     "survival_med": 8033.0,
+     "lat_med_ms": 502.0,
+     "lat_cut_frac": 0.891,
+     "score_frac_of_uncapped": null,
+     "survival_frac_of_uncapped": 0.896,
+     "timeout_rate": 1.0
+    },
+    "20000": {
+     "score": 0.0,
+     "survival_med": 8962.5,
+     "lat_med_ms": 4603,
      "lat_cut_frac": 0.0,
      "score_frac_of_uncapped": null,
      "survival_frac_of_uncapped": 1.0,
