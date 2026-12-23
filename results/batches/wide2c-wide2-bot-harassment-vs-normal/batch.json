@@ -1,0 +1,48 @@
+{
+ "batch_id": "wide2c-wide2-bot-harassment-vs-normal",
+ "_doc": "bot profiles (harness/profiles.py): wide2-bot-harassment, scripted:normal; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 12000,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide2-bot-harassment_vs_scripted-normal",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma-v2f",
+    "plan": true,
+    "profile": "wide2-bot-harassment",
+    "prompt": "rules",
+    "strategy": "Harass their economy. Keep 10 workers gathering brass, build a barracks early and a depot, and train infantry steadily; no factory, no tanks. As soon as you have 4 infantry, send them to attack their workers and brass line, not their hq. Keep sending small groups of 4-6 infantry at their workers whenever you have them, and pull back if a bigger army comes. Defend your own workers if attacked. Only attack their hq when your army has at least 12 units.",
+    "think": false,
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}
