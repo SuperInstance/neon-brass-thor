@@ -1,0 +1,76 @@
+{
+ "matches": 6,
+ "ok": 6,
+ "failed": 0,
+ "avg_match_ticks": 9687.7,
+ "avg_match_minutes": 8.07,
+ "avg_wall_ms": 477355.2,
+ "draws": 0,
+ "by_controller": {
+  "profile:wide3-gemma-capuncapped": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "decisions": 656,
+   "timeouts": 0,
+   "avg_think_ms": 4306.81,
+   "avg_cost_ticks": 86.637,
+   "win_rate": 0.0
+  },
+  "scripted:easy": {
+   "matches": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 1421,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 1.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
+   "draws": 0,
+   "win_rate": 0.5
+  },
+  "suits": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 3,
+   "draws": 0,
+   "win_rate": 0.5
+  }
+ },
+ "by_pairing": {
+  "wide3-gemma-capuncapped_vs_scripted-easy": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 9687.7,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "elimination": 1,
+  "hq": 5
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 6,
+   "avg_minutes": 8.07
+  }
+ }
+}
