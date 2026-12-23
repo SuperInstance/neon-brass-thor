@@ -29,6 +29,7 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 | Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 | scripted:normal | 0-0-6 | 0.0 | 8092.5 | 721.0/935.0 | 0.0334 (78) | 388.7 | 3.5 | 0.0 | 0.5828 | 0.3889 | 0.7879 | 0.0 | 6/6 |
+| 20000 | scripted:normal | 0-0-6 | 0.0 | 8099.5 | 718.0/921.0 | 0.0 (0) | 343.3 | 3.5 | 0.0 | 0.57 | 0.3835 | 0.8027 | 0.0 | 6/6 |
 
 ## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
 
@@ -137,6 +138,34 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
     "score": 0.0,
     "survival_med": 8962.5,
     "lat_med_ms": 4603,
+    "lat_cut_frac": 0.0,
+    "score_frac_of_uncapped": null,
+    "survival_frac_of_uncapped": 1.0,
+    "timeout_rate": 0.0
+   }
+  }
+ },
+ "llama32": {
+  "uncapped_score": 0.0,
+  "uncapped_survival_med": 8099.5,
+  "uncapped_lat_med_ms": 718.0,
+  "score_degenerate": true,
+  "knee_cap_score": null,
+  "knee_cap_survival": null,
+  "by_cap": {
+   "2000": {
+    "score": 0.0,
+    "survival_med": 8092.5,
+    "lat_med_ms": 721.0,
+    "lat_cut_frac": -0.004,
+    "score_frac_of_uncapped": null,
+    "survival_frac_of_uncapped": 0.999,
+    "timeout_rate": 0.0334
+   },
+   "20000": {
+    "score": 0.0,
+    "survival_med": 8099.5,
+    "lat_med_ms": 718.0,
     "lat_cut_frac": 0.0,
     "score_frac_of_uncapped": null,
     "survival_frac_of_uncapped": 1.0,

@@ -1,0 +1,470 @@
+{
+ "batch_id": "wide3-wide3-llama32-capuncapped",
+ "created": "2026-12-23T05:23:15",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide3-wide3-llama32-capuncapped",
+  "_doc": "bot profiles (harness/profiles.py): wide3-llama32-capuncapped, scripted:normal; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide3-llama32-capuncapped_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "wide3-llama32-capuncapped",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s1",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 391.446,
+   "summary": {
+    "winner": 1,
+    "ticks": 9154,
+    "wall_ms": 390498,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "00000000da6b7182",
+    "returns": [
+     -2.3508,
+     6.42399999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 418,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 909.854066985646,
+      "avg_cost_ticks": 18.6698564593301,
+      "total_cost_ticks": 7804,
+      "commands": 457,
+      "rejected": 216,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 436,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 166,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s2",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 414.757,
+   "summary": {
+    "winner": 1,
+    "ticks": 9149,
+    "wall_ms": 413781,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "000000006019e0a5",
+    "returns": [
+     -2.5273,
+     6.40549999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 472,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 853.832627118644,
+      "avg_cost_ticks": 17.5508474576271,
+      "total_cost_ticks": 8284,
+      "commands": 472,
+      "rejected": 155,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 436,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 166,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s3",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 400.433,
+   "summary": {
+    "winner": 1,
+    "ticks": 9177,
+    "wall_ms": 399360,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "00000000d5a9cafd",
+    "returns": [
+     -2.24,
+     6.46799999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 425,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 915.124705882353,
+      "avg_cost_ticks": 18.8,
+      "total_cost_ticks": 7990,
+      "commands": 483,
+      "rejected": 264,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 437,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s1",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 200.146,
+   "summary": {
+    "winner": 1,
+    "ticks": 7026,
+    "wall_ms": 199071,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "00000000f7df9c67",
+    "returns": [
+     -1.5254,
+     4.61979999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 197,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 975.045685279188,
+      "avg_cost_ticks": 20.0152284263959,
+      "total_cost_ticks": 3943,
+      "commands": 214,
+      "rejected": 164,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 335,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 156,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s2",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 290.297,
+   "summary": {
+    "winner": 1,
+    "ticks": 7050,
+    "wall_ms": 289329,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "0000000023ff260a",
+    "returns": [
+     -2.1106,
+     4.61979999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 315,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 892.596825396825,
+      "avg_cost_ticks": 18.3142857142857,
+      "total_cost_ticks": 5769,
+      "commands": 265,
+      "rejected": 234,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 336,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 158,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s3",
+   "pairing": "wide3-llama32-capuncapped_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/configs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/logs/wide3-llama32-capuncapped_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 258.953,
+   "summary": {
+    "winner": 1,
+    "ticks": 6933,
+    "wall_ms": 257840,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/wide3-llama32-capuncapped_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped/replays/wide3-llama32-capuncapped_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "wide3-llama32-capuncapped_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "00000000f7d01959",
+    "returns": [
+     -1.9832,
+     4.50879999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 233,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1075.81115879828,
+      "avg_cost_ticks": 22.0257510729614,
+      "total_cost_ticks": 5132,
+      "commands": 201,
+      "rejected": 179,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 331,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 156,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}
