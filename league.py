@@ -408,6 +408,12 @@ def _rounds():
     if _w3:
         defs.append({"name": "Wide programme Wave 3 \u2014 think-cap Pareto (v2, 12,000 ticks, caps 500-uncapped x qwen35/gemma-v2g-think/llama32)",
                      "batches": _w3})
+    _w4 = sorted(p.name for p in (RESULTS / "batches").glob("wide4*")
+                 if p.is_dir() and not p.name.startswith(("contended", "invalid", "wide4-quarantine"))
+                 and "-partial-" not in p.name and "-quarantine-" not in p.name)
+    if _w4:
+        defs.append({"name": "Wide programme Wave 4 — rejection-filtered SFT transfer (base gemma3:4b + LoRA, v2, 12,000 ticks)",
+                     "batches": _w4})
     for rd in defs:
         rows_list, medians, matches, draws = [], {}, 0, 0
         present = []
