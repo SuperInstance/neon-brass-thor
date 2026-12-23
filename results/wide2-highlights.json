@@ -1,0 +1,12 @@
+{
+ "economy_curves": "docs/wide/wide2-economy-curves.png",
+ "main_effects": "docs/wide/wide2-main-effects.png",
+ "frame": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide2-best-frame.png",
+ "frame_kind": "trace-rendered (obs state)",
+ "frame_batch": "wide2c-wide2-bot-timing-attack-vs-easy",
+ "frame_profile": "wide2-bot-timing-attack",
+ "frame_match": "wide2-bot-timing-attack_vs_scripted-easy__sh__s1",
+ "frame_why": "first LLM win of Wave 2",
+ "dashboard_screenshot": "docs/wide/wide2-dashboard-ipad.png",
+ "verdict": "docs/wide/wide2-verdict.md"
+}
