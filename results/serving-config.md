@@ -12,16 +12,16 @@ scripted:hard, seeds 1-3, replay-verified) unless labelled otherwise.
 
 | Variant | Eval agreement | Valid | Parse | Drills v2 mean | League W-D-L (fixed bracket) | ms/decision (median, league) | TTFT / tok-s (probe) | Memory (VRAM/RSS) | Cold load | Thermals (sustained) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Ollama q4_0, league route (thinking OFF by controller default; authors' GGUF) | | | | | 0-12-0 vs scripted (round-2 cells) | 978 (p99 3,353) = 428 prefill-side + 550 decode | decode 89.0 tok/s (11.11 ms/tok, R2=0.996); cold prefill 0.54 ms/tok upper bound | see memory note | tick-0 1,380 ms; cold load 24.9 s from evicted (~27.5 s penalty; tail to 282 s under memory pressure) | GPU med 65.0 C, p90 70.6, max 76.9 over 34.9 h; no throttling evidence |
+| Ollama q4_0, league route (thinking OFF by controller default; authors' GGUF) | 0.2391 native think:false (OpenAI route thinking-on: 0.0399 — never serve that way) | 0.9701 | 0.9900 | | 0-12-0 vs scripted (round-2 cells) | 978 (p99 3,353) = 428 prefill-side + 550 decode | decode 89.0 tok/s (11.11 ms/tok, R2=0.996); cold prefill 0.54 ms/tok upper bound | see memory note | tick-0 1,380 ms; cold load 24.9 s from evicted (~27.5 s penalty; tail to 282 s under memory pressure) | GPU med 65.0 C, p90 70.6, max 76.9 over 34.9 h; no throttling evidence |
 | Ollama q4_0, thinking OFF explicit (harness think key) | | | | | null predicted vs baseline (league already off) | | think:true costs ~7x wall on eval-style prompts (25.3 s vs 3.6 s) | | | |
-| llama-server q4_0, flash-attn ON, KV f16, ctx 16384, thinking off (recommended server flags: -c 16384 -np 1 --flash-attn on) | | | | | | | FA-off costs +47% resident prefill (corrected blocks, cmdlines verified) | q4_0 baseline 1,652 MiB GPU | quiet start-to-ready 5.5-6.8 s | |
-| llama-server q4_0, flash-attn off | | | | | | | | | | |
+| llama-server q4_0, flash-attn ON, KV f16, ctx 16384, thinking off (recommended server flags: -c 16384 -np 1 --flash-attn on) | 0.2324 | 0.9649 | 0.9989 | | | | FA-off costs +47% resident prefill (corrected blocks, cmdlines verified) | q4_0 baseline 1,652 MiB GPU | quiet start-to-ready 5.5-6.8 s | |
+| llama-server q4_0, flash-attn off | 0.2363 (neutral, validity-worse — rejected) | 0.9497 | 1.0000 | | | | | | | |
 | llama-server q4_0, KV q8_0 | | | | | | | latency-neutral vs f16 | saves 26-48 MiB; ctx16384 +34 MiB (q8) / +56 MiB (f16), speed-free | | |
-| llama-server q8_0 (local convert, 4.95 GB) | | | | | | | speed unproven (window too light) | +982 MiB vs q4_0 | 30.33 s start under pressure | |
-| llama-server q5_k_m (local convert, 3.62 GB) | | | | | | | latency-neutral at matched decode gauge | +256 MiB vs q4_0 | | |
-| llama-server q4_k_m (local convert, 3.42 GB) | | | | | | | latency-neutral (rotate peval 1,003 ms; nonce 0.54 ms/tok) | +64 MiB vs q4_0 (1,716 MiB) | 5.54 s quiet start | |
-| llama-server f16 (local convert, 9.27 GB) | | | | | | | | | | |
-| Observation-trimmed prompts (T1 -12% / T2 -27% / T3 -50% state text) | | | | | | | ~540 ms/1k tok saved cold-cache vs ~50 ms/1k cache-resident (tail trims only; prefix-moving trims backfire) | | | |
+| llama-server q8_0 (local convert, 4.95 GB) — RECOMMENDED QUANT | 0.3112 | 0.9828 | 1.0000 | | | | speed unproven (window too light) | +982 MiB vs q4_0 | 30.33 s start under pressure | |
+| llama-server q5_k_m (local convert, 3.62 GB) — memory-bound alternative | 0.2830 | 0.9740 | 1.0000 | | | | latency-neutral at matched decode gauge | +256 MiB vs q4_0 | | |
+| llama-server q4_k_m (local convert, 3.42 GB) | 0.2225 (q4_0-equivalent — rejected) | 0.9803 | 1.0000 | | | | latency-neutral (rotate peval 1,003 ms; nonce 0.54 ms/tok) | +64 MiB vs q4_0 (1,716 MiB) | 5.54 s quiet start | |
+| llama-server f16 (local convert, 9.27 GB) | 0.3066 | 0.9835 | 1.0000 | | | | | | | |
+| Observation-trimmed prompts (T1 -12% / T2 -27% / T3 -50% state text) | 0.1506 / 0.1406 / 0.1367 (s0) — REJECTED, history is load-bearing (-0.102 paired) | ~0.96/0.96/0.92 | 1.0000 | | | | ~540 ms/1k tok saved cold-cache vs ~50 ms/1k cache-resident (tail trims only; prefix-moving trims backfire) | | | |
 | TensorRT-LLM | dead end on Jetson (vendor statement; no installable package) | | | | | | | | | |
 | TensorRT Edge-LLM FP16 (vendor Thor route) | | | | | | | TTFT 0.73/0.08 s cold/warm; decode 26-28 tok/s | 13.2 GB RSS | 33 s warm (2,173 s first serve) | |
 | TensorRT Edge-LLM INT4-AWQ | quality unverified (output lengths diverge from FP16) | | | | | | TTFT 0.92/0.07 s; decode 38-40 tok/s | 11.5-14.3 GB RSS | 45-60 s warm (918 s first serve) | |
@@ -56,9 +56,16 @@ think-cap is an ablation, not a lever (cap must clear the 3,353 ms p99).
 Thinking: the league route is already thinking-off (controller default;
 tokens.reasoning = 0 across 25,471 decisions — coordinator's earlier
 thinking-on claim corrected); the eval Ollama OpenAI route is thinking-on and
-is the arm to avoid for published-number comparisons. Remaining rows (eval
-agreement, drills, league brackets per variant) fill as seat (a) and the
-league programme land.
+collapses agreement to 0.0399 — never serve this checkpoint that way under a
+tight token budget. Seat (a) eval verdicts (2026-12-23, paired CIs in
+findings-eval.md): quantization is the delta vs the authors' bf16 number
+(q4_0 -0.059); **serve q8_0** (0.3112 agreement, f16-equivalent paired +0.005
+at half the footprint, 61 tok/s) or q5_k_m where memory binds (0.2830,
+3.62 GB, 74.6 tok/s); q4_k_m is q4_0-equivalent and rejected; observation
+trims rejected (history load-bearing). Recommended Thor serving configuration:
+llama-server, q8_0 GGUF, `-c 16384 -np 1 --flash-attn on`, thinking off, full
+observation. Remaining rows (drills, league brackets per variant) fill as the
+league programme lands.
 
 ## Method notes
 

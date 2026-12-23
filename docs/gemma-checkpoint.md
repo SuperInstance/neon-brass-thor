@@ -61,7 +61,58 @@ Route: the authors' `halo_task` scoring (`score.py`/`items.py` unmodified), same
 
 Verified so far (seat a): no context truncation on the Ollama route (item 0 = 5,826 tokens vs 16,384 context); per-item seeding reproducible; trim levels built validity-preserving (T1 -12%, T2 -27%, T3 -50% of state text). Throughput is bounded by inter-match gaps until round 2 ends — no 300-item run completes inside round 2 (deficit D3 in findings-eval.md); completion is gated on `round2.done`, after which routes run at full speed (~3-10 s/item). Prefix agreement on accumulated rows is an unbiased early estimate (items verified shuffled) and is reported as signal only, never as a run result.
 
-_(baseline numbers pending)_
+Results (seat a, complete 2026-12-23; 39 run summaries; coordinator spot-recomputed
+seed means from rows — exact match). 3-seed means unless s0:
+
+| Arm | Agreement | Valid | Parse |
+| --- | --- | --- | --- |
+| authors bf16/H100 (thinking off) | 0.291 | 0.990 | 1.000 |
+| gemma Ollama OpenAI route (thinking on) | 0.0399 | 0.9436 | 0.2411 |
+| gemma Ollama native think:false | 0.2391 | 0.9701 | 0.9900 |
+| llama-server q4_0 base | 0.2324 | 0.9649 | 0.9989 |
+| llama-server fa-off | 0.2363 | 0.9497 | 1.0000 |
+| llama-server KV q8_0 (s0) / ctx16384 (s0) | 0.2549 / 0.2529 | 0.9491 / 0.9699 | 1.0000 |
+| trim T1/T2/T3 (s0) | 0.1506 / 0.1406 / 0.1367 | 0.962 / 0.958 / 0.916 | 1.0000 |
+| quant q4_k_m | 0.2225 | 0.9803 | 1.0000 |
+| quant q5_k_m | 0.2830 | 0.9740 | 1.0000 |
+| quant f16 | 0.3066 | 0.9835 | 1.0000 |
+| quant q8_0 | 0.3112 | 0.9828 | 1.0000 |
+| llama3.2:3b / qwen3.5:9b (context) | 0.0033 / 0.0031 | 0.0488 / 1.0000* | 0.9756 / 0.0111 |
+
+*qwen valid vacuous (10 calls in 900 replies — emission fails under thinking budget;
+llama fails type discipline, 879 bad_type pooled). The SFT is worth roughly +0.92
+valid rate and +0.20-0.25 agreement over generalist seats on identical conditions.
+
+Verdicts (paired per-item comparisons; CIs in findings-eval.md):
+
+1. **Thinking is the eval-route effect.** Thinking-on collapses to 0.0399 via
+   384-token budget starvation (~230/300 zero-call replies per seed); native
+   think:false recovers to 0.2391, paired vs llama-server +0.007 (CI -0.010..+0.023)
+   — stack residual ≈ 0. Never serve this checkpoint through a thinking-on route
+   with a tight token budget.
+2. **Quantization is the checkpoint delta** (-0.059 vs authors at q4_0). Paired
+   pooled recovery vs q4_0: f16 +0.074, q8_0 +0.079, q5_k_m +0.051 (about
+   two-thirds), q4_k_m -0.010 (q4_0-equivalent, rejected). **Serve q8_0**
+   (f16-equivalent paired +0.005 at half the footprint, 61 tok/s) or q5_k_m where
+   memory binds (-0.028 vs q8_0, 3.62 GB, 74.6 tok/s). Note q8_0 agreement
+   (0.3112) sits above the authors' bf16 number (0.291) — within seed noise of
+   it; the claim is recovery to bf16-class quality, not superiority.
+3. **Serving flags:** fa-off agreement-neutral, validity-worse, prefill-costly —
+   rejected. KV q8_0 neutral. ctx16384 generation-identical (300/300 replies).
+   Adopt seat (b) `-c 16384 -np 1 --flash-attn on`.
+4. **Observation trims rejected:** cliff at notes history (-0.102 paired), shelf
+   after (T2 -0.010, T3 -0.004 incremental). History is load-bearing; the ~15%
+   latency saving seat (b) priced is not worth a 0.10 agreement loss. A
+   history-preserving trim cell remains untested (bounded ~-0.014).
+5. **Faction decisive test:** every v2g arm's pooled Suits-Hackers residual
+   includes zero (tightest native +0.010, CI -0.033..+0.052; q8_0 +0.002) while
+   Suits collapse in game — seat (d) candidate (1), the price-blind prior
+   amplified by Suits prices, is supported over SFT-data imbalance. Caveat:
+   v2f's pooled residual +0.047 (CI +0.003..+0.089) excludes zero — the
+   intermediate checkpoint carried a faction asymmetry the shipped one does not
+   detectably show. LoRA prescription: price-aware rows + workers:move rows
+   (0/84 Suits workers at q4_0; reachable only at q5_k_m and above) + Suits
+   train rows.
 
 ## SFT-progression comparison (v2d / v2f vs v2g)
 
@@ -80,7 +131,12 @@ tag missing from Ollama (acquisition was complete; the Ollama import was the
 missing step — imported as neon-brass-gemma-v2d, warm probe answered). v2f
 (v2f-c360) was already imported as neon-brass-gemma-v2f.
 
-_(screening pending seat (a) baseline battery)_
+Screening complete (seat a): v2d 0.2032 (s0) -> v2f 0.2371 -> v2g 0.2324
+(llama-server q4_0, thinking off, identical arm). v2f-v2g paired +0.005
+(CI -0.017..+0.027): the DAgger rounds bought agreement and call discipline
+(v2d valid 0.9697 -> v2f 0.9781 at equal-or-better agreement); the last round
+is inside noise on eval agreement. Whether v2g's extra round bought league
+behaviour (rejection taxonomy, closing) is what the league brackets measure.
 
 ## Drills
 
