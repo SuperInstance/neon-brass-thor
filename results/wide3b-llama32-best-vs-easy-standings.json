@@ -1,0 +1,212 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:easy",
+   "played": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 49979,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 489,
+   "decisions": 1221,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 8330,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:wide3-llama32-capuncapped",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "ticks": 49979,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1974,
+   "decisions": 1991,
+   "avg_latency_ms": 912.7,
+   "avg_ticks": 8330,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s1",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8510,
+   "status": "ok",
+   "final_hash_hex": "00000000c12702cd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s2",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8436,
+   "status": "ok",
+   "final_hash_hex": "00000000e3d10149",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s3",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8369,
+   "status": "ok",
+   "final_hash_hex": "000000001796ed61",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s1",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8364,
+   "status": "ok",
+   "final_hash_hex": "00000000b65f87c2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s2",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 7900,
+   "status": "ok",
+   "final_hash_hex": "0000000075c713e7",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s3",
+   "seats": [
+    "profile:wide3-llama32-capuncapped",
+    "scripted:easy"
+   ],
+   "winner": 1,
+   "ticks": 8400,
+   "status": "ok",
+   "final_hash_hex": "0000000049c8bb9d",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/wide3-llama32-capuncapped_vs_scripted-easy__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy/replays/wide3-llama32-capuncapped_vs_scripted-easy__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 8329.8,
+  "avg_match_minutes": 6.94,
+  "avg_wall_ms": 301909.2,
+  "draws": 0,
+  "by_controller": {
+   "profile:wide3-llama32-capuncapped": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 6,
+    "draws": 0,
+    "decisions": 1991,
+    "timeouts": 0,
+    "avg_think_ms": 890.72,
+    "avg_cost_ticks": 18.312,
+    "win_rate": 0.0
+   },
+   "scripted:easy": {
+    "matches": 6,
+    "wins": 6,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 1221,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   }
+  },
+  "by_pairing": {
+   "wide3-llama32-capuncapped_vs_scripted-easy": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 6,
+    "draws": 0,
+    "avg_ticks": 8329.8,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "elimination": 1,
+   "hq": 5
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 6.94
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide3b-llama32-best-vs-easy",
+ "wave": "wide3",
+ "cell": {
+  "stage": "B",
+  "model": "llama32",
+  "profile": "wide3-llama32-capuncapped",
+  "opponent": "scripted:easy",
+  "cap_ms": 20000
+ },
+ "foreign_overlap_s": 0,
+ "latency_ratio_vs_wave1": null
+}

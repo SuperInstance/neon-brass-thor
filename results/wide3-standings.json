@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T17:54:35Z",
+ "generated_at": "2026-12-23T18:27:09Z",
  "cells": {
   "wide3-wide3-gemma-cap1000": {
    "profile": "wide3-gemma-cap1000",
@@ -2094,6 +2094,137 @@
      "decisions": 119,
      "timeouts": 0,
      "final_hash_hex": "000000002c782114"
+    }
+   ]
+  },
+  "wide3b-llama32-best-vs-easy": {
+   "profile": "wide3-llama32-capuncapped",
+   "meta": {
+    "stage": "B",
+    "model": "llama32",
+    "profile": "wide3-llama32-capuncapped",
+    "opponent": "scripted:easy",
+    "cap_ms": 20000
+   },
+   "key": {
+    "model": "llama32",
+    "cap_ms": 20000
+   },
+   "verify": {
+    "checked": 6,
+    "passed": 6
+   },
+   "agg": {
+    "played": 6,
+    "w": 0,
+    "d": 0,
+    "l": 6,
+    "score": 0.0,
+    "survival_med": 8384.5,
+    "survival_mean": 8329.833,
+    "workers_2000": 4.0,
+    "workers_4000": 4.0,
+    "workers_max": 4.0,
+    "army_max": 0.0,
+    "first_attack_tick": null,
+    "army_at_attack": null,
+    "attacked_frac": 0.0,
+    "tank_share_end": 0.0,
+    "tank_share_max": 0.0,
+    "rejection_rate": 0.5377,
+    "valid_decision_rate": 0.4244,
+    "lat_med_ms": 711,
+    "lat_p90_ms": 930,
+    "decisions_per_match": 331.8,
+    "timeouts": 0,
+    "timeout_rate": 0.0,
+    "cost_ticks_share": 0.7295,
+    "thinking_chars_med": 0.0
+   },
+   "matches": [
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s1",
+     "outcome": "L",
+     "ticks": 8510,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 352,
+     "timeouts": 0,
+     "final_hash_hex": "00000000c12702cd"
+    },
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s2",
+     "outcome": "L",
+     "ticks": 8436,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 370,
+     "timeouts": 0,
+     "final_hash_hex": "00000000e3d10149"
+    },
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__hs__s3",
+     "outcome": "L",
+     "ticks": 8369,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 410,
+     "timeouts": 0,
+     "final_hash_hex": "000000001796ed61"
+    },
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s1",
+     "outcome": "L",
+     "ticks": 8364,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 314,
+     "timeouts": 0,
+     "final_hash_hex": "00000000b65f87c2"
+    },
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s2",
+     "outcome": "L",
+     "ticks": 7900,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 330,
+     "timeouts": 0,
+     "final_hash_hex": "0000000075c713e7"
+    },
+    {
+     "match_id": "wide3-llama32-capuncapped_vs_scripted-easy__sh__s3",
+     "outcome": "L",
+     "ticks": 8400,
+     "workers_2000": 4,
+     "workers_4000": 4,
+     "army_max": 0,
+     "first_attack_tick": null,
+     "army_at_attack": null,
+     "tank_share_end": 0.0,
+     "decisions": 215,
+     "timeouts": 0,
+     "final_hash_hex": "0000000049c8bb9d"
     }
    ]
   },

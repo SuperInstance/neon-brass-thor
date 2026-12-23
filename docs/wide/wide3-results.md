@@ -48,6 +48,12 @@ Design: caps 500/1000/2000/4000/uncapped (20000 ms) × wide-qwen35, wide-gemma v
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20000 | scripted:easy | 0-0-6 | 0.0 | 9309.5 | 4577.5/4651.5 | 0.0 (0) | 109.3 | 5.0 | 1.0 | 0.3258 | 0.2165 | 0.9778 | 1204.25 | 6/6 |
 
+### llama32
+
+| Cap ms | Opp | W-D-L | Score | Survival med | Lat med/p90 ms | Timeout rate | Dec/m | Workers@4000 | Army max | Rej | Valid-dec | cost_ticks share | Think chars med | Verify |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 20000 | scripted:easy | 0-0-6 | 0.0 | 8384.5 | 711/930 | 0.0 (0) | 331.8 | 4.0 | 0.0 | 0.5377 | 0.4244 | 0.7295 | 0.0 | 6/6 |
+
 ## Knee analysis (pre-registered: ≥90% of uncapped score at ≥40% median-latency cut)
 
 ```json
