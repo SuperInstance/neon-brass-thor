@@ -1,0 +1,76 @@
+{
+ "matches": 6,
+ "ok": 6,
+ "failed": 0,
+ "avg_match_ticks": 11056.7,
+ "avg_match_minutes": 9.21,
+ "avg_wall_ms": 410009.8,
+ "draws": 2,
+ "by_controller": {
+  "profile:wide2-bot-harassment": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 4,
+   "draws": 2,
+   "decisions": 2281,
+   "timeouts": 0,
+   "avg_think_ms": 1043.39,
+   "avg_cost_ticks": 21.342,
+   "win_rate": 0.0
+  },
+  "scripted:easy": {
+   "matches": 6,
+   "wins": 4,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 1621,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.6667
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 6,
+   "wins": 2,
+   "losses": 2,
+   "draws": 2,
+   "win_rate": 0.3333
+  },
+  "suits": {
+   "matches": 6,
+   "wins": 2,
+   "losses": 2,
+   "draws": 2,
+   "win_rate": 0.3333
+  }
+ },
+ "by_pairing": {
+  "wide2-bot-harassment_vs_scripted-easy": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 4,
+   "draws": 2,
+   "avg_ticks": 11056.7,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "hq": 3,
+  "tick_cap": 3
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 6,
+   "avg_minutes": 9.21
+  }
+ }
+}
