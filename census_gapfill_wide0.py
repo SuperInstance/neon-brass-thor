@@ -75,7 +75,7 @@ def wait_clear(tag, timeout=6*3600, sustained=0, league_only=False):
             clear_since = None
             if time.time() - t0 > timeout:
                 log(tag, "no window in", timeout); return False
-            time.sleep(0.7)
+            time.sleep(0.15 if league_only else 0.7)
         else:
             if clear_since is None: clear_since = time.time()
             if time.time() - clear_since >= sustained: return True

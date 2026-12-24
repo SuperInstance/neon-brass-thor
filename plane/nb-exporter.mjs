@@ -75,7 +75,9 @@ export const SEASON_REGISTRY = {
   // ruleset disagrees with its season era, so a wrong registration here
   // fails loudly instead of misfiling.
   'pmar-ab-20261219': 'neon-v2',
+  'pmar-bracket-llama-e2': 'neon-v2', // PM-AR league bracket (experiments/league_bracket.py)
   'pmar-bracket-qwen-e2': 'neon-v2', // PM-AR league bracket (experiments/league_bracket.py)
+  'pmar-ab-llama-20261220': 'neon-v2', // PM-AR E2 A/B (experiments/e2_standings.py)
 };
 
 // Season -> replay ruleset era. A match whose replay.config.ruleset does

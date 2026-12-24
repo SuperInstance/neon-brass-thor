@@ -17,10 +17,10 @@ from peft import LoraConfig, get_peft_model, PeftModel
 
 SYS = Path.home() / "neon-brass-thor/system"
 BASE = SYS / "wide4/base-bf16"
-MAX_LEN = 6144
+MAX_LEN = 7168
 
 def match_live():
-    return subprocess.run(["pgrep", "-f", r"cli_main\.gd -- --match="],
+    return subprocess.run(["pgrep", "-f", r"cli_main\.gd -- --matc[h]="],
                           capture_output=True).returncode == 0
 
 def portal_wait():
@@ -63,10 +63,10 @@ class Rows(Dataset):
                 target = render_target(r["plan"], r["calls"])
                 pids = tok(prompt, add_special_tokens=True)["input_ids"]  # adds <bos>
                 tids = tok(target, add_special_tokens=False)["input_ids"]
-                ids = (pids + tids)[:MAX_LEN]
-                labels = ([-100] * len(pids) + tids)[:MAX_LEN]
-                if sum(1 for x in labels if x != -100) < 3:
-                    continue
+                if len(pids) + len(tids) > MAX_LEN:
+                    continue  # never train on a truncated target
+                ids = pids + tids
+                labels = [-100] * len(pids) + tids
                 self.data.append((ids, labels))
                 lens.append(len(ids))
         lens.sort()
@@ -94,16 +94,19 @@ def main():
     ap.add_argument("--epochs", type=int, default=2)
     ap.add_argument("--lr", type=float, default=1e-4)
     ap.add_argument("--init-adapter", default=None)
-    ap.add_argument("--micro-bs", type=int, default=2)
-    ap.add_argument("--accum", type=int, default=4)
+    ap.add_argument("--micro-bs", type=int, default=1)
+    ap.add_argument("--accum", type=int, default=8)
     a = ap.parse_args()
-    if match_live():
-        print("REFUSING: league match live"); return 2
+    # Match-aware ambient training: harvest match-free gaps, pause while
+    # any league match is live (decision latency feeds cost_ticks).
+    while match_live():
+        print("waiting: league match live", flush=True)
+        time.sleep(30)
     portal_wait()
     tok = AutoTokenizer.from_pretrained(BASE)
     ds = Rows(tok, a.rows)
     model = AutoModelForImageTextToText.from_pretrained(
-        BASE, dtype=torch.bfloat16, device_map="cuda")
+        BASE, dtype=torch.bfloat16, device_map="cuda", attn_implementation="sdpa")
     model.config.use_cache = False
     if a.init_adapter:
         model = PeftModel.from_pretrained(model, a.init_adapter, is_trainable=True)
@@ -113,6 +116,13 @@ def main():
             target_modules=r".*language_model.*\.(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$")
         model = get_peft_model(model, cfg)
     model.print_trainable_parameters()
+    model.gradient_checkpointing_enable(gradient_checkpointing_kwargs={"use_reentrant": False})
+    model.enable_input_require_grads()
+    # target-only logits: 262k vocab x 6k positions is the memory bomb;
+    # only ~80 target positions/row carry loss.
+    core = model.base_model.model  # Gemma3ForConditionalGeneration
+    text_model = core.model.language_model
+    lm_head = core.lm_head
     steps = math.ceil(len(ds) / (a.micro_bs * a.accum)) * a.epochs
     opt = torch.optim.AdamW((p for p in model.parameters() if p.requires_grad), lr=a.lr)
     sched = get_cosine_schedule_with_warmup(opt, int(0.03 * steps), steps)
@@ -130,15 +140,26 @@ def main():
             ds, batch_size=a.micro_bs, shuffle=True,
             collate_fn=lambda b: collate(b, pad_id))
         for i, (ids, lab, attn) in enumerate(dl):
+            while match_live():
+                print(f"paused at step {step}: league match live", flush=True)
+                while match_live():
+                    time.sleep(20)
+                time.sleep(5)
+                print(f"resumed at step {step}", flush=True)
             ids, lab, attn = ids.cuda(), lab.cuda(), attn.cuda()
-            outm = model(input_ids=ids, attention_mask=attn, labels=lab)
-            (outm.loss / a.accum).backward()
-            losses.append(outm.loss.item())
+            hidden = text_model(input_ids=ids, attention_mask=attn).last_hidden_state
+            shift_lab = lab[:, 1:]
+            mask = shift_lab != -100
+            sel = hidden[:, :-1][mask]
+            logits = lm_head(sel).float()
+            loss = torch.nn.functional.cross_entropy(logits, shift_lab[mask])
+            (loss / a.accum).backward()
+            losses.append(loss.item())
             if (i + 1) % a.accum == 0 or i == len(dl) - 1:
                 torch.nn.utils.clip_grad_norm_(
                     (p for p in model.parameters() if p.requires_grad), 1.0)
                 opt.step(); sched.step(); opt.zero_grad(); step += 1
-                if step % 20 == 0:
+                if step % 5 == 0:
                     print(f"epoch {epoch} step {step}/{steps} loss "
                           f"{sum(losses[-80:])/len(losses[-80:]):.4f} "
                           f"elapsed {time.time()-t0:.0f}s", flush=True)
