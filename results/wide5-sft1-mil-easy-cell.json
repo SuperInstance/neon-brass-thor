@@ -1,0 +1,9 @@
+{
+ "batch_id": "wide5-sft1-mil-easy",
+ "subject": "sft1",
+ "profile": "wide4-gemma3-sft1",
+ "ollama": "wide4-gemma3-sft1",
+ "script": "mil",
+ "opponent": "scripted:easy",
+ "phase": "sft1-easy"
+}
