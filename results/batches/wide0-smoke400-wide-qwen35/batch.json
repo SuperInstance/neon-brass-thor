@@ -1,0 +1,47 @@
+{
+ "batch_id": "wide0-smoke400-wide-qwen35",
+ "_doc": "bot profiles (harness/profiles.py): wide-qwen35, scripted:easy; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 400,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide-qwen35_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "qwen3.5:9b",
+    "plan": true,
+    "profile": "wide-qwen35",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 1
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "standings": [
+  {
+   "seat": "scripted:normal",
+   "played": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "ticks": 59257,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1348,
+   "decisions": 2825,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 9876,
+   "win_rate": 1.0
+  },
+  {
+   "seat": "profile:gemma-sft-balanced-nothink",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "ticks": 59257,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 2017,
+   "decisions": 1986,
+   "avg_latency_ms": 1117.0,
+   "avg_ticks": 9876,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__hs__s1",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 10046,
+   "status": "ok",
+   "final_hash_hex": "00000000b32b89cd",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__hs__s2",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000008b6caf4a",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__hs__s3",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000005d86df91",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__sh__s1",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7859,
+   "status": "ok",
+   "final_hash_hex": "00000000021a4c5d",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__sh__s2",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7896,
+   "status": "ok",
+   "final_hash_hex": "00000000247b989c",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-normal__sh__s3",
+   "seats": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9456,
+   "status": "ok",
+   "final_hash_hex": "000000002745e20e",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 9876.2,
+  "avg_match_minutes": 8.23,
+  "avg_wall_ms": 385220.8,
+  "draws": 0,
+  "by_controller": {
+   "profile:gemma-sft-balanced-nothink": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 6,
+    "draws": 0,
+    "decisions": 1986,
+    "timeouts": 0,
+    "avg_think_ms": 1120.43,
+    "avg_cost_ticks": 22.896,
+    "win_rate": 0.0
+   },
+   "scripted:normal": {
+    "matches": 6,
+    "wins": 6,
+    "losses": 0,
+    "draws": 0,
+    "decisions": 2825,
+    "timeouts": 0,
+    "avg_think_ms": 0.0,
+    "avg_cost_ticks": 0.0,
+    "win_rate": 1.0
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 3,
+    "draws": 0,
+    "win_rate": 0.5
+   }
+  },
+  "by_pairing": {
+   "gemma-sft-balanced-nothink_vs_scripted-normal": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 6,
+    "draws": 0,
+    "avg_ticks": 9876.2,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "hq": 4,
+   "tick_cap": 2
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 8.23
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "gemma-nothink-normal",
+ "seeds": 3,
+ "seed_start": 1,
+ "max_ticks": 12000,
+ "ruleset": "v2"
+}

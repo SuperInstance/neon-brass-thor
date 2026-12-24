@@ -1,0 +1,85 @@
+{
+  "wide-xlam3b": {
+    "source": "hf:Salesforce/xLAM-2-3b-fc-r-gguf",
+    "file": "xLAM-2-3B-fc-r-Q4_K_M.gguf",
+    "bytes": 1929902656,
+    "sha256": "bd1a0480eadf5eddced7159e4b7aa68cc3cb47715d7410c99d3b4c485e47ae43",
+    "verified": true
+  },
+  "wide-smollm3": {
+    "source": "hf:ggml-org/SmolLM3-3B-GGUF",
+    "file": "SmolLM3-Q4_K_M.gguf",
+    "bytes": 1915305312,
+    "sha256": "8334b850b7bd46238c16b0c550df2138f0889bf433809008cc17a8b05761863e",
+    "verified": true,
+    "substitute": "Ollama library has no smollm3 manifest (404); ggml-org GGUF imported to Ollama as smollm3"
+  },
+  "wide-phi4mini": {
+    "source": "ollama",
+    "tag": "phi4-mini:latest",
+    "bytes": 2491876774,
+    "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "verified": true,
+    "note": "second attempt; first died on DNS i/o timeout to R2 storage"
+  },
+  "wide-qwen3-4b": {
+    "source": "ollama",
+    "tag": "qwen3:4b",
+    "bytes": 2497293931,
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "verified": true,
+    "note": "repair pass after Thor DNS i/o timeouts in serial run"
+  },
+  "wide-gemma-v2d": {
+    "source": "hf:akshayrakheja/neon-brass-gemma4-e2b-sft-v2d-gguf",
+    "file": "neon-brass-e2b-sft-v2d_q4_0.gguf",
+    "bytes": 3349510208,
+    "sha256": "66da8ca6579cac4c65a5c96d3a9b0b0f42349a96babce66f8f50893bad47c24f",
+    "verified": true,
+    "note": "repair pass after Thor DNS i/o timeouts in serial run"
+  },
+  "wide-gemma-v2f": {
+    "source": "hf:akshayrakheja/neon-brass-gemma4-e2b-sft-v2f-c360-gguf",
+    "file": "neon-brass-e2b-sft-v2f-c360_q4_0.gguf",
+    "bytes": 3349510272,
+    "sha256": "3806607465d696216f3639cc31830fda87f5a517650982915ec18621ab663ef3",
+    "verified": true
+  },
+  "wide-gemma3-4b": {
+    "source": "ollama",
+    "tag": "gemma3:4b",
+    "bytes": 3350272403,
+    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "verified": true
+  },
+  "wide-llama31-8b": {
+    "source": "ollama",
+    "tag": "llama3.1:8b",
+    "bytes": 4920753328,
+    "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+    "verified": true
+  },
+  "wide-qwen3-8b": {
+    "source": "ollama",
+    "tag": "qwen3:8b",
+    "bytes": 5225388164,
+    "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+    "verified": true
+  },
+  "wide-deepseek-r1-8b": {
+    "source": "ollama",
+    "tag": "deepseek-r1:8b",
+    "bytes": 5225376047,
+    "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+    "verified": true
+  },
+  "wide-hammer3b": {
+    "kind": "hf_gguf",
+    "repo": "Nekuromento/Hammer2.1-3b-Q4_K_M-GGUF",
+    "file": "hammer2.1-3b-q4_k_m.gguf",
+    "bytes": 1929441824,
+    "sha256": "297fb88cf656dc9866d11317723f258f029fd274e501517e84d0c230eff8789e",
+    "verified": true,
+    "serve": "llama-server:18082"
+  }
+}

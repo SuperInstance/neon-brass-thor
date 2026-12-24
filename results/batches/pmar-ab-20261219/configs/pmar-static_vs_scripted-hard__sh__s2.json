@@ -1,0 +1,41 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 2,
+ "match_id": "pmar-static_vs_scripted-hard__sh__s2",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "qwen3.5:9b",
+    "plan": true,
+    "profile": "pmar-qwen-static",
+    "prompt": "rules",
+    "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+    "type": "llm",
+    "think": false,
+    "max_tokens": 384
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "hard"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-ab-20261219/pmar-static_vs_scripted-hard__sh__s2.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-ab-20261219/replays/pmar-static_vs_scripted-hard__sh__s2.replay.json"
+}

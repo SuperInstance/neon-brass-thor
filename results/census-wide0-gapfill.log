@@ -1,0 +1,140 @@
+2026-12-19T22:13:13Z gapfill start; initially loaded: ['nemotron-3-nano', 'neon-brass-gemma']
+2026-12-19T22:13:13Z === probe wide-nemotron-lightning nemotron-3.5-lightning
+2026-12-19T22:22:43Z gapfill start; initially loaded: ['nemotron-3-nano', 'neon-brass-gemma']
+2026-12-19T22:22:43Z === probe wide-nemotron-lightning nemotron-3.5-lightning
+2026-12-19T22:50:53Z gapfill start; initially loaded: ['nemotron-3-nano', 'neon-brass-gemma']
+2026-12-19T22:50:53Z === probe wide-nemotron-lightning nemotron-3.5-lightning
+2026-12-19T23:02:37Z wide-nemotron-lightning cold_load_s 681.69
+2026-12-19T23:02:53Z wide-nemotron-lightning item 0 wall_ms 16012.6
+2026-12-19T23:10:55Z gapfill v2 start; initially loaded: ['neon-brass-gemma']
+2026-12-19T23:10:55Z === probe wide-nemotron-lightning nemotron-3.5-lightning
+2026-12-19T23:45:55Z gapfill v2 start; initially loaded: []
+2026-12-19T23:45:55Z === probe wide-nemotron-lightning nemotron-3.5-lightning
+2026-12-19T23:45:55Z skip coldload wide-nemotron-lightning
+2026-12-19T23:46:35Z wide-nemotron-lightning item 10 wall_ms 9689.6
+2026-12-20T00:14:25Z gapfill v2 start; initially loaded: ['neon-brass-gemma']
+2026-12-20T00:28:59Z gapfill v2 start; initially loaded: ['neon-brass-gemma', 'qwen3.5']
+2026-12-20T00:34:01Z wide-nemotron-lightning/smoke400 no window in 300
+2026-12-20T00:34:01Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T00:34:01Z skip coldload wide-nemotron-lightning
+2026-12-20T01:25:23Z gapfill v2 start; initially loaded: ['nemotron-3.5-lightning', 'neon-brass-gemma', 'qwen3.5']
+2026-12-20T01:30:24Z wide-nemotron-lightning/smoke400 no window in 300
+2026-12-20T01:30:24Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T01:30:24Z skip coldload wide-nemotron-lightning
+2026-12-20T01:57:46Z gapfill v2 start; initially loaded: ['llama3.2', 'nemotron-3.5-lightning', 'neon-brass-gemma']
+2026-12-20T02:02:47Z wide-nemotron-lightning/smoke400 no window in 300
+2026-12-20T02:02:47Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T02:02:47Z skip coldload wide-nemotron-lightning
+2026-12-20T02:25:32Z wide-nemotron-lightning item 20 wall_ms 20593.7
+2026-12-20T06:50:07Z wide-nemotron-lightning {"items": 30, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.0, "clean_rate": 1.0, "parse_rate": 0.0, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T06:50:07Z interleave round 0 done
+2026-12-20T06:55:07Z wide-nemotron-lightning/smoke400 no window in 300
+2026-12-20T06:55:07Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T06:55:07Z skip coldload wide-nemotron-lightning
+2026-12-20T07:06:36Z wide-nemotron-lightning item 30 wall_ms 70627.6
+2026-12-20T09:24:30Z wide-nemotron-lightning {"items": 40, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.0, "clean_rate": 1.0, "parse_rate": 0.0, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T09:24:30Z interleave round 1 done
+2026-12-20T09:25:00Z skip coldload wide-nemotron-lightning
+2026-12-20T09:25:50Z wide-nemotron-lightning {"wall_s": 49.6, "exit": 0, "decisions": 2, "commands": 0, "lat_med_ms": 20000.0, "lat_p90_ms": 20000.0, "rej_rate": null, "valid_decision_rate": 0.0, "timeouts": 2, "sample_errors": [], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "     wide-nemotron-lightning   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable False
+2026-12-20T09:25:50Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T09:25:50Z skip coldload wide-nemotron-lightning
+2026-12-20T09:27:50Z wide-nemotron-lightning item 40 wall_ms 120234.5
+2026-12-20T09:45:53Z wide-nemotron-lightning {"items": 50, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.0, "clean_rate": 1.0, "parse_rate": 0.0, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T09:45:53Z interleave round 2 done
+2026-12-20T09:56:05Z wide-qwen3-coder cold_load_s 563.32 wall 565.2
+2026-12-20T09:56:54Z wide-qwen3-coder {"wall_s": 49.4, "exit": 0, "decisions": 2, "commands": 0, "lat_med_ms": 20000.0, "lat_p90_ms": 20000.0, "rej_rate": null, "valid_decision_rate": 0.0, "timeouts": 2, "sample_errors": [], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "            wide-qwen3-coder   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable False
+2026-12-20T09:56:54Z === probe wide-nemotron-lightning nemotron-3.5-lightning chunk 10
+2026-12-20T09:56:54Z skip coldload wide-nemotron-lightning
+2026-12-20T09:58:55Z wide-nemotron-lightning item 50 wall_ms 120191.1
+2026-12-20T10:17:04Z wide-nemotron-lightning {"items": 60, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.0, "clean_rate": 1.0, "parse_rate": 0.0, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T10:17:04Z interleave round 3 done
+2026-12-20T10:18:54Z wide-vl30b {"wall_s": 79.7, "exit": 0, "decisions": 4, "commands": 15, "lat_med_ms": 18022.5, "lat_p90_ms": 19690.8, "rej_rate": 0.4, "valid_decision_rate": 0.5, "timeouts": 0, "sample_errors": ["timeout"], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "                  wide-vl30b   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable True
+2026-12-20T10:18:54Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T10:18:54Z skip coldload wide-qwen3-coder
+2026-12-20T10:20:54Z wide-qwen3-coder item 0 wall_ms 120238.7
+2026-12-20T11:12:23Z wide-qwen3-coder {"items": 10, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.6, "clean_rate": 0.9, "parse_rate": 0.3, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T11:14:37Z wide-qwen3-coder unloaded (restore)
+2026-12-20T11:14:37Z interleave round 4 done
+2026-12-20T11:14:37Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T11:14:38Z skip coldload wide-qwen3-coder
+2026-12-20T11:16:38Z wide-qwen3-coder item 10 wall_ms 120305.8
+2026-12-20T11:21:32Z wide-qwen3-coder {"items": 20, "seed": 0, "agreement": 0.0167, "valid_call_rate": 0.9167, "clean_rate": 0.95, "parse_rate": 0.45, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T11:21:34Z wide-qwen3-coder unloaded (restore)
+2026-12-20T11:21:34Z interleave round 5 done
+2026-12-20T11:21:34Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T11:21:35Z skip coldload wide-qwen3-coder
+2026-12-20T11:23:01Z wide-qwen3-coder item 20 wall_ms 86715.3
+2026-12-20T12:29:24Z wide-qwen3-coder {"items": 30, "seed": 0, "agreement": 0.0611, "valid_call_rate": 0.9318, "clean_rate": 0.9333, "parse_rate": 0.5333, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T12:29:27Z wide-qwen3-coder unloaded (restore)
+2026-12-20T12:29:27Z interleave round 6 done
+2026-12-20T12:29:27Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T12:29:37Z skip coldload wide-qwen3-coder
+2026-12-20T12:31:37Z wide-qwen3-coder item 30 wall_ms 120165.5
+2026-12-20T12:43:31Z wide-qwen3-coder {"items": 40, "seed": 0, "agreement": 0.0458, "valid_call_rate": 0.9153, "clean_rate": 0.9, "parse_rate": 0.525, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T12:43:34Z wide-qwen3-coder unloaded (restore)
+2026-12-20T12:43:34Z interleave round 7 done
+2026-12-20T12:43:34Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T12:43:35Z skip coldload wide-qwen3-coder
+2026-12-20T12:44:38Z wide-qwen3-coder item 40 wall_ms 62959.2
+2026-12-20T13:26:47Z wide-qwen3-coder {"items": 50, "seed": 0, "agreement": 0.0367, "valid_call_rate": 0.9265, "clean_rate": 0.92, "parse_rate": 0.48, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T13:26:51Z wide-qwen3-coder unloaded (restore)
+2026-12-20T13:26:51Z interleave round 8 done
+2026-12-20T13:26:51Z === probe wide-qwen3-coder qwen3-coder chunk 10
+2026-12-20T13:26:52Z skip coldload wide-qwen3-coder
+2026-12-20T13:27:31Z wide-qwen3-coder item 50 wall_ms 38796.3
+2026-12-20T14:32:13Z wide-qwen3-coder {"items": 60, "seed": 0, "agreement": 0.0306, "valid_call_rate": 0.9333, "clean_rate": 0.9167, "parse_rate": 0.5333, "plan_rate": 0.0167, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T14:32:16Z wide-qwen3-coder unloaded (restore)
+2026-12-20T14:32:16Z interleave round 9 done
+2026-12-20T14:32:16Z PHASE 1-2 DONE (unproven probes + critical smokes)
+2026-12-20T14:33:22Z wide-gemma cold_load_s 0.0 wall 27.6
+2026-12-20T14:33:41Z wide-llama32 cold_load_s 2.15 wall 2.6
+2026-12-20T14:34:06Z wide-nemotron30 cold_load_s 7.77 wall 9.0
+2026-12-20T14:35:52Z wide-qwen35 cold_load_s 26.22 wall 37.0
+2026-12-20T14:35:52Z PHASE 3 DONE (proven cold-loads)
+2026-12-20T14:35:52Z === probe wide-gemma neon-brass-gemma chunk None
+2026-12-20T14:35:52Z skip coldload wide-gemma
+2026-12-20T14:36:07Z wide-gemma item 0 wall_ms 15120.0
+2026-12-20T14:40:17Z wide-gemma item 10 wall_ms 41021.5
+2026-12-20T16:13:22Z wide-gemma item 20 wall_ms 39409.7
+2026-12-20T17:47:16Z wide-gemma item 30 wall_ms 16546.5
+2026-12-20T18:56:10Z wide-gemma item 40 wall_ms 31247.7
+2026-12-20T19:00:50Z wide-gemma item 50 wall_ms 21405.4
+2026-12-20T19:02:39Z wide-gemma {"items": 60, "seed": 0, "agreement": 0.025, "valid_call_rate": 0.8667, "clean_rate": 0.9667, "parse_rate": 0.1833, "plan_rate": 0.2333, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T19:02:39Z === probe wide-llama32 llama3.2:3b chunk None
+2026-12-20T19:02:39Z skip coldload wide-llama32
+2026-12-20T19:04:02Z wide-llama32 item 0 wall_ms 83252.6
+2026-12-20T19:04:50Z wide-llama32 item 10 wall_ms 17997.2
+2026-12-20T19:05:58Z wide-llama32 item 20 wall_ms 4531.6
+2026-12-20T19:06:21Z wide-llama32 item 30 wall_ms 1691.2
+2026-12-20T19:07:30Z wide-llama32 item 40 wall_ms 2617.9
+2026-12-20T19:07:59Z wide-llama32 item 50 wall_ms 3802.2
+2026-12-20T19:08:20Z wide-llama32 {"items": 60, "seed": 0, "agreement": 0.0167, "valid_call_rate": 0.0833, "clean_rate": 0.1167, "parse_rate": 0.9667, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-20T19:08:20Z === probe wide-nemotron30 nemotron-3-nano:30b chunk None
+2026-12-20T19:08:20Z skip coldload wide-nemotron30
+2026-12-20T19:09:04Z wide-nemotron30 item 0 wall_ms 43224.8
+2026-12-21T02:06:03Z wide-nemotron30 item 10 wall_ms 58401.0
+2026-12-21T03:50:05Z wide-nemotron30 item 20 wall_ms 33060.2
+2026-12-21T03:54:34Z wide-nemotron30 item 30 wall_ms 31120.2
+2026-12-21T05:10:47Z wide-nemotron30 item 40 wall_ms 22701.8
+2026-12-21T06:08:57Z wide-nemotron30 item 50 wall_ms 15734.2
+2026-12-21T07:44:51Z wide-nemotron30 {"items": 60, "seed": 0, "agreement": 0.0, "valid_call_rate": 0.0, "clean_rate": 1.0, "parse_rate": 0.0, "plan_rate": 0.0, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-21T07:45:20Z wide-nemotron30 unloaded (restore)
+2026-12-21T07:45:20Z === probe wide-qwen35 qwen3.5:9b chunk None
+2026-12-21T07:45:21Z skip coldload wide-qwen35
+2026-12-21T07:49:46Z wide-qwen35 item 0 wall_ms 60915.1
+2026-12-21T08:02:31Z wide-qwen35 item 10 wall_ms 20183.3
+2026-12-21T08:16:31Z wide-qwen35 item 20 wall_ms 13414.8
+2026-12-21T08:18:49Z wide-qwen35 item 30 wall_ms 12602.8
+2026-12-21T08:21:06Z wide-qwen35 item 40 wall_ms 12991.2
+2026-12-21T08:23:24Z wide-qwen35 item 50 wall_ms 13339.9
+2026-12-21T08:25:28Z wide-qwen35 {"items": 60, "seed": 0, "agreement": 0.0, "valid_call_rate": 1.0, "clean_rate": 1.0, "parse_rate": 0.0167, "plan_rate": 0.0167, "guarded": true, "note": "per-item league-guarded run; item wall includes eval.py startup (~0.3-0.5 s); drill overlaps counted in probe_drill_overlaps"}
+2026-12-21T08:25:38Z wide-qwen35 unloaded (restore)
+2026-12-21T08:25:38Z PHASE 4 DONE (proven probes)
+2026-12-21T14:25:38Z wide-gemma/smoke400 no window in 21600
+2026-12-21T14:55:22Z skip coldload wide-llama32
+2026-12-21T14:56:08Z wide-llama32 {"wall_s": 45.7, "exit": 0, "decisions": 43, "commands": 40, "lat_med_ms": 730, "lat_p90_ms": 1249.6, "rej_rate": 0.475, "valid_decision_rate": 0.488, "timeouts": 0, "sample_errors": [], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "                wide-llama32   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable True
+2026-12-21T14:56:38Z skip coldload wide-nemotron30
+2026-12-21T14:57:27Z wide-nemotron30 {"wall_s": 49.0, "exit": 0, "decisions": 19, "commands": 3, "lat_med_ms": 2256, "lat_p90_ms": 2699.6, "rej_rate": 0.0, "valid_decision_rate": 0.158, "timeouts": 0, "sample_errors": [], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "             wide-nemotron30   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable True
+2026-12-21T14:57:58Z skip coldload wide-qwen35
+2026-12-21T14:58:54Z wide-qwen35 {"wall_s": 56.4, "exit": 0, "decisions": 8, "commands": 11, "lat_med_ms": 5465.5, "lat_p90_ms": 9571.9, "rej_rate": 0.455, "valid_decision_rate": 0.5, "timeouts": 0, "sample_errors": [], "overlap_match_started": false, "stderr_tail": ["", "head to head (wins left - right, both faction orders):", "                 wide-qwen35   0 - 0   scripted-easy                draws 2, avg 400.0 ticks"]} seatable True
+2026-12-21T14:58:54Z GAPFILL V2 DONE

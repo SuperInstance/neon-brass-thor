@@ -1,0 +1,471 @@
+{
+ "batch_id": "gemma-nothink-hard",
+ "created": "2026-12-23T12:30:47",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "gemma-nothink-hard",
+  "_doc": "bot profiles (harness/profiles.py): gemma-sft-balanced-nothink, scripted:hard; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "gemma-sft-balanced-nothink_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "neon-brass-gemma",
+     "plan": true,
+     "profile": "gemma-sft-balanced-nothink",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+     "think": false,
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 426.69,
+   "summary": {
+    "winner": 1,
+    "ticks": 8320,
+    "wall_ms": 425383,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1",
+    "final_hash_hex": "000000006f45a029",
+    "returns": [
+     -2.6757,
+     6.62649999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 21,
+      "timeouts": 1,
+      "errors": 20,
+      "avg_latency_ms": 20005.9523809524,
+      "avg_cost_ticks": 401.0,
+      "total_cost_ticks": 8421,
+      "commands": 0,
+      "rejected": 0,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 397,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 191,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 396.295,
+   "summary": {
+    "winner": 1,
+    "ticks": 9595,
+    "wall_ms": 395271,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2",
+    "final_hash_hex": "000000004d6b9a97",
+    "returns": [
+     1.3551,
+     8.22229999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 310,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 1242.24193548387,
+      "avg_cost_ticks": 25.3322580645161,
+      "total_cost_ticks": 7853,
+      "commands": 333,
+      "rejected": 57,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 457,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 255,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 390.444,
+   "summary": {
+    "winner": 1,
+    "ticks": 9717,
+    "wall_ms": 389466,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3",
+    "final_hash_hex": "0000000036b51ffe",
+    "returns": [
+     2.2417,
+     8.64029999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 308,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1225.22727272727,
+      "avg_cost_ticks": 25.0162337662338,
+      "total_cost_ticks": 7705,
+      "commands": 327,
+      "rejected": 81,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 463,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 277,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 291.181,
+   "summary": {
+    "winner": 1,
+    "ticks": 7624,
+    "wall_ms": 290173,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1",
+    "final_hash_hex": "0000000091408b10",
+    "returns": [
+     0.8952,
+     6.67419999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 273,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1020.25274725275,
+      "avg_cost_ticks": 20.9084249084249,
+      "total_cost_ticks": 5708,
+      "commands": 317,
+      "rejected": 120,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 364,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 294,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 236.269,
+   "summary": {
+    "winner": 1,
+    "ticks": 6625,
+    "wall_ms": 235243,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2",
+    "final_hash_hex": "00000000a274b537",
+    "returns": [
+     0.611,
+     5.44779999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 246,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 916.520325203252,
+      "avg_cost_ticks": 18.8048780487805,
+      "total_cost_ticks": 4626,
+      "commands": 230,
+      "rejected": 94,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 316,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 228,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3",
+   "pairing": "gemma-sft-balanced-nothink_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:gemma-sft-balanced-nothink",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/configs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/logs/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 267.905,
+   "summary": {
+    "winner": 1,
+    "ticks": 7124,
+    "wall_ms": 266949,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3.replay.json",
+    "match_id": "gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3",
+    "final_hash_hex": "00000000c59d5436",
+    "returns": [
+     0.725399999999999,
+     5.9274
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 268,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 958.115671641791,
+      "avg_cost_ticks": 19.6679104477612,
+      "total_cost_ticks": 5271,
+      "commands": 250,
+      "rejected": 84,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 340,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 246,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "started_at": "2026-12-23T07:41:41Z",
+ "phase": "done",
+ "current_cell": null,
+ "completed_cells": [
+  "wide3-wide3-qwen35-capuncapped",
+  "wide3-wide3-qwen35-cap2000",
+  "wide3-wide3-qwen35-cap500",
+  "wide3-wide3-qwen35-cap1000",
+  "wide3-wide3-qwen35-cap4000",
+  "wide3-wide3-gemma-cap500",
+  "wide3-wide3-gemma-capuncapped",
+  "wide3-wide3-gemma-cap2000",
+  "wide3-wide3-gemma-cap1000",
+  "wide3-wide3-gemma-cap4000",
+  "wide3-wide3-llama32-cap2000",
+  "wide3-wide3-llama32-capuncapped",
+  "wide3-wide3-llama32-cap4000",
+  "wide3-wide3-llama32-cap1000",
+  "wide3-wide3-llama32-cap500",
+  "wide3b-qwen35-best-vs-easy",
+  "wide3b-gemma-best-vs-easy",
+  "wide3b-llama32-best-vs-easy",
+  "wide3c-overall-best-vs-hard"
+ ],
+ "order_stageA": [
+  "wide3-wide3-qwen35-capuncapped",
+  "wide3-wide3-qwen35-cap2000",
+  "wide3-wide3-qwen35-cap500",
+  "wide3-wide3-qwen35-cap1000",
+  "wide3-wide3-qwen35-cap4000",
+  "wide3-wide3-gemma-cap500",
+  "wide3-wide3-gemma-capuncapped",
+  "wide3-wide3-gemma-cap2000",
+  "wide3-wide3-gemma-cap1000",
+  "wide3-wide3-gemma-cap4000",
+  "wide3-wide3-llama32-cap2000",
+  "wide3-wide3-llama32-capuncapped",
+  "wide3-wide3-llama32-cap4000",
+  "wide3-wide3-llama32-cap1000",
+  "wide3-wide3-llama32-cap500"
+ ],
+ "selection": {
+  "qwen35": {
+   "best": "wide3-wide3-qwen35-cap4000",
+   "ranking": [
+    "wide3-wide3-qwen35-cap1000",
+    "wide3-wide3-qwen35-cap2000",
+    "wide3-wide3-qwen35-cap500",
+    "wide3-wide3-qwen35-capuncapped",
+    "wide3-wide3-qwen35-cap4000"
+   ]
+  },
+  "gemma": {
+   "best": "wide3-wide3-gemma-capuncapped",
+   "ranking": [
+    "wide3-wide3-gemma-cap1000",
+    "wide3-wide3-gemma-cap2000",
+    "wide3-wide3-gemma-cap500",
+    "wide3-wide3-gemma-cap4000",
+    "wide3-wide3-gemma-capuncapped"
+   ]
+  },
+  "llama32": {
+   "best": "wide3-wide3-llama32-capuncapped",
+   "ranking": [
+    "wide3-wide3-llama32-cap1000",
+    "wide3-wide3-llama32-cap500",
+    "wide3-wide3-llama32-cap2000",
+    "wide3-wide3-llama32-cap4000",
+    "wide3-wide3-llama32-capuncapped"
+   ]
+  },
+  "overall": {
+   "best": "wide3-wide3-gemma-capuncapped"
+  }
+ },
+ "updated_at": "2026-12-23T19:08:13Z"
+}

@@ -1,0 +1,198 @@
+{
+ "batch_id": "wide-add-smoke400-wide-hammer3b",
+ "created": "2026-12-20T04:28:31",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide-add-smoke400-wide-hammer3b",
+  "_doc": "bot profiles (harness/profiles.py): wide-hammer3b, scripted:easy; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 400,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide-hammer3b_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "openai_compat",
+     "base_url": "http://127.0.0.1:18082/v1",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "hammer2.1-3b",
+     "plan": true,
+     "profile": "wide-hammer3b",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 1
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide-hammer3b_vs_scripted-easy__hs__s1",
+   "pairing": "wide-hammer3b_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-hammer3b",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:18082/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/configs/wide-hammer3b_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/logs/wide-hammer3b_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 36.252,
+   "summary": {
+    "winner": 2,
+    "ticks": 400,
+    "wall_ms": 35121,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/wide-hammer3b_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/replays/wide-hammer3b_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "wide-hammer3b_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "00000000b6fa6fe4",
+    "returns": [
+     -0.1392,
+     0.08
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 2,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 17366.5,
+      "avg_cost_ticks": 348.0,
+      "total_cost_ticks": 696,
+      "commands": 4,
+      "rejected": 1,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 10,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 8,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-hammer3b_vs_scripted-easy__sh__s1",
+   "pairing": "wide-hammer3b_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-hammer3b",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:18082/v1"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/configs/wide-hammer3b_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/logs/wide-hammer3b_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 28.553,
+   "summary": {
+    "winner": 2,
+    "ticks": 400,
+    "wall_ms": 27442,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/wide-hammer3b_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide-add-smoke400-wide-hammer3b/replays/wide-hammer3b_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "wide-hammer3b_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "0000000032c325b2",
+    "returns": [
+     -0.1086,
+     0.081
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 4,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6768.0,
+      "avg_cost_ticks": 135.75,
+      "total_cost_ticks": 543,
+      "commands": 6,
+      "rejected": 2,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 10,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 8,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

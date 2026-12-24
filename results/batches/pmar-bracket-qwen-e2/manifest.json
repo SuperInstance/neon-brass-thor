@@ -1,0 +1,2724 @@
+{
+ "batch_id": "pmar-bracket-qwen-e2",
+ "created": "2026-12-20T18:44:57",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "pmar-bracket-qwen-e2",
+  "_doc": "PM-AR league bracket: pmar-qwen-adaptive vs the neon-v2 field (scripted:hard, scripted:normal, gemma-sft-balanced, qwen35-rusher, llama32-turtle, nemotron30-balanced); star bracket, both faction orders. Field-vs-field pairings already exist in league-20261219-b.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "pmar-qwen-adaptive_vs_scripted-hard",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "hard"
+    }
+   },
+   {
+    "name": "pmar-qwen-adaptive_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   },
+   {
+    "name": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "neon-brass-gemma",
+     "plan": true,
+     "profile": "gemma-sft-balanced",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "pmar-qwen-adaptive_vs_qwen35-rusher",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "qwen35-rusher",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "pmar-qwen-adaptive_vs_llama32-turtle",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "llama3.2:3b",
+     "plan": true,
+     "profile": "llama32-turtle",
+     "prompt": "rules",
+     "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again.",
+     "type": "llm"
+    }
+   },
+   {
+    "name": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "qwen3.5:9b",
+     "plan": true,
+     "profile": "pmar-qwen-adaptive",
+     "prompt": "rules",
+     "strategy": "Rush. Keep 6 to 8 workers on brass, build a barracks as soon as you can afford one and a second one soon after. Train infantry nonstop. Attack their hq with your whole army once you have 6 infantry, then keep sending every new unit. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. When it fits, protect your workers and fight near your own base where reinforcements arrive fastest. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, trade units for their workers whenever the exchange is even or better. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. Only order a building when you have the brass and a free building spot; never repeat a build order that was just rejected \u2014 gather or train instead. Decide fast: prefer the obvious good order over the perfect one; never spend a turn re-planning what is already in motion. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+     "type": "llm",
+     "think": false,
+     "max_tokens": 384
+    },
+    "p1": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 60000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "nemotron30-balanced",
+     "prompt": "rules",
+     "strategy": "Play for the long game but do not stall. Keep 10 workers on brass, build a barracks and a factory, and mix tanks with infantry. Scout the middle, fight only when you outnumber them, and pull wounded units back. Attack their hq with your full army once it is clearly stronger.",
+     "type": "llm"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 934.294,
+   "summary": {
+    "winner": 1,
+    "ticks": 10270,
+    "wall_ms": 933256,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s1",
+    "final_hash_hex": "00000000c6aaafc1",
+    "returns": [
+     -2.1885,
+     4.4857
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 71,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7170.94366197183,
+      "avg_cost_ticks": 143.943661971831,
+      "total_cost_ticks": 10220,
+      "commands": 108,
+      "rejected": 4,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 228,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1831.06578947368,
+      "avg_cost_ticks": 37.1228070175439,
+      "total_cost_ticks": 8464,
+      "commands": 186,
+      "rejected": 78,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 1051.929,
+   "summary": {
+    "winner": 1,
+    "ticks": 11481,
+    "wall_ms": 1050889,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s2",
+    "final_hash_hex": "000000001dc0ddc8",
+    "returns": [
+     -1.5161,
+     5.2649
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 68,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 8280.80882352941,
+      "avg_cost_ticks": 166.102941176471,
+      "total_cost_ticks": 11295,
+      "commands": 128,
+      "rejected": 22,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 251,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1912.01992031873,
+      "avg_cost_ticks": 38.7490039840637,
+      "total_cost_ticks": 9726,
+      "commands": 230,
+      "rejected": 78,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 920.619,
+   "summary": {
+    "winner": 1,
+    "ticks": 10158,
+    "wall_ms": 919623,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__hs__s3",
+    "final_hash_hex": "000000003573f01f",
+    "returns": [
+     -2.16,
+     4.6218
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 55,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 9129.89090909091,
+      "avg_cost_ticks": 183.109090909091,
+      "total_cost_ticks": 10071,
+      "commands": 122,
+      "rejected": 30,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 212,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1937.62264150943,
+      "avg_cost_ticks": 39.2688679245283,
+      "total_cost_ticks": 8325,
+      "commands": 171,
+      "rejected": 47,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 653.339,
+   "summary": {
+    "winner": 1,
+    "ticks": 6978,
+    "wall_ms": 652297,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s1",
+    "final_hash_hex": "0000000054aeb0be",
+    "returns": [
+     -1.4587,
+     3.4141
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 43,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 8158.55813953488,
+      "avg_cost_ticks": 163.651162790698,
+      "total_cost_ticks": 7037,
+      "commands": 79,
+      "rejected": 19,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 154,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1923.19480519481,
+      "avg_cost_ticks": 38.9025974025974,
+      "total_cost_ticks": 5991,
+      "commands": 153,
+      "rejected": 32,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 774.064,
+   "summary": {
+    "winner": 1,
+    "ticks": 8445,
+    "wall_ms": 772998,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s2",
+    "final_hash_hex": "00000000845ff78a",
+    "returns": [
+     -1.6288,
+     4.1348
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 68,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5900.76470588235,
+      "avg_cost_ticks": 118.514705882353,
+      "total_cost_ticks": 8059,
+      "commands": 63,
+      "rejected": 10,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 190,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1916.97368421053,
+      "avg_cost_ticks": 38.8473684210526,
+      "total_cost_ticks": 7381,
+      "commands": 203,
+      "rejected": 28,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_gemma-sft-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:gemma-sft-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 957.922,
+   "summary": {
+    "winner": 1,
+    "ticks": 9991,
+    "wall_ms": 956921,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_gemma-sft-balanced__sh__s3",
+    "final_hash_hex": "00000000c09e8aa9",
+    "returns": [
+     -1.3862,
+     4.5328
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 56,
+      "timeouts": 0,
+      "errors": 8,
+      "avg_latency_ms": 8876.83928571429,
+      "avg_cost_ticks": 178.125,
+      "total_cost_ticks": 9975,
+      "commands": 94,
+      "rejected": 8,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 155,
+      "timeouts": 0,
+      "errors": 7,
+      "avg_latency_ms": 2922.77419354839,
+      "avg_cost_ticks": 58.9806451612903,
+      "total_cost_ticks": 9142,
+      "commands": 155,
+      "rejected": 30,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 893.884,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 892856,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s1",
+    "final_hash_hex": "000000005fe884ed",
+    "returns": [
+     0.1392,
+     -1.1392
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 42,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 14466.1428571429,
+      "avg_cost_ticks": 289.857142857143,
+      "total_cost_ticks": 12174,
+      "commands": 85,
+      "rejected": 1,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 101,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2795.36633663366,
+      "avg_cost_ticks": 56.3960396039604,
+      "total_cost_ticks": 5696,
+      "commands": 60,
+      "rejected": 37,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 996.243,
+   "summary": {
+    "winner": 0,
+    "ticks": 12000,
+    "wall_ms": 995141,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s2",
+    "final_hash_hex": "000000009195b44d",
+    "returns": [
+     0.126,
+     -2.5886
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 39,
+      "timeouts": 1,
+      "errors": 4,
+      "avg_latency_ms": 15339.6153846154,
+      "avg_cost_ticks": 307.410256410256,
+      "total_cost_ticks": 11989,
+      "commands": 62,
+      "rejected": 12,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 152,
+      "timeouts": 1,
+      "errors": 2,
+      "avg_latency_ms": 2583.09210526316,
+      "avg_cost_ticks": 52.1644736842105,
+      "total_cost_ticks": 7929,
+      "commands": 107,
+      "rejected": 88,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 934.554,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 933417,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__hs__s3",
+    "final_hash_hex": "0000000060d79aad",
+    "returns": [
+     -0.1918,
+     -1.3456
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 42,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 14190.380952381,
+      "avg_cost_ticks": 284.261904761905,
+      "total_cost_ticks": 11939,
+      "commands": 68,
+      "rejected": 2,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 105,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 3175.27619047619,
+      "avg_cost_ticks": 64.0761904761905,
+      "total_cost_ticks": 6728,
+      "commands": 57,
+      "rejected": 41,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 1077.647,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1076489,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s1",
+    "final_hash_hex": "00000000ea28b0ee",
+    "returns": [
+     -0.1522,
+     -1.8
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 40,
+      "timeouts": 0,
+      "errors": 5,
+      "avg_latency_ms": 15107.7,
+      "avg_cost_ticks": 302.775,
+      "total_cost_ticks": 12111,
+      "commands": 77,
+      "rejected": 23,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 313,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1492.58785942492,
+      "avg_cost_ticks": 30.3354632587859,
+      "total_cost_ticks": 9495,
+      "commands": 306,
+      "rejected": 56,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 1053.461,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1052372,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s2",
+    "final_hash_hex": "000000009c142001",
+    "returns": [
+     -0.696,
+     -1.6548
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 77,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 7819.0,
+      "avg_cost_ticks": 156.883116883117,
+      "total_cost_ticks": 12080,
+      "commands": 180,
+      "rejected": 72,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 397,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 1118.17632241814,
+      "avg_cost_ticks": 22.8816120906801,
+      "total_cost_ticks": 9084,
+      "commands": 391,
+      "rejected": 67,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_llama32-turtle",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:llama32-turtle"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_llama32-turtle__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 1044.944,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1043934,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_llama32-turtle__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_llama32-turtle__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_llama32-turtle__sh__s3",
+    "final_hash_hex": "00000000fd661a0f",
+    "returns": [
+     -0.2426,
+     -1.74620000000001
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 39,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 15311.2820512821,
+      "avg_cost_ticks": 306.74358974359,
+      "total_cost_ticks": 11963,
+      "commands": 94,
+      "rejected": 16,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 343,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1287.472303207,
+      "avg_cost_ticks": 26.2419825072886,
+      "total_cost_ticks": 9001,
+      "commands": 322,
+      "rejected": 87,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 1241.235,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1240117,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s1",
+    "final_hash_hex": "00000000c93706b2",
+    "returns": [
+     -0.666,
+     -1.5734
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 41,
+      "timeouts": 0,
+      "errors": 7,
+      "avg_latency_ms": 14790.5365853659,
+      "avg_cost_ticks": 296.341463414634,
+      "total_cost_ticks": 12150,
+      "commands": 76,
+      "rejected": 14,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 50,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 12592.74,
+      "avg_cost_ticks": 252.34,
+      "total_cost_ticks": 12617,
+      "commands": 15,
+      "rejected": 8,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 1220.299,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1219184,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s2",
+    "final_hash_hex": "00000000299fbb09",
+    "returns": [
+     -0.3786,
+     -2.43
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 41,
+      "timeouts": 1,
+      "errors": 9,
+      "avg_latency_ms": 14848.2195121951,
+      "avg_cost_ticks": 297.512195121951,
+      "total_cost_ticks": 12198,
+      "commands": 53,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 42,
+      "timeouts": 1,
+      "errors": 0,
+      "avg_latency_ms": 14440.8571428571,
+      "avg_cost_ticks": 289.285714285714,
+      "total_cost_ticks": 12150,
+      "commands": 11,
+      "rejected": 7,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 1187.118,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1186012,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__hs__s3",
+    "final_hash_hex": "00000000c40e7e2a",
+    "returns": [
+     -1.2442,
+     -2.2654
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 97,
+      "timeouts": 1,
+      "errors": 1,
+      "avg_latency_ms": 6150.10309278351,
+      "avg_cost_ticks": 123.515463917526,
+      "total_cost_ticks": 11981,
+      "commands": 172,
+      "rejected": 20,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 234,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2493.46581196581,
+      "avg_cost_ticks": 50.3290598290598,
+      "total_cost_ticks": 11777,
+      "commands": 46,
+      "rejected": 37,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 1189.794,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1188792,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s1",
+    "final_hash_hex": "00000000ca2b97ec",
+    "returns": [
+     -0.9328,
+     -2.36099999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 90,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6650.01111111111,
+      "avg_cost_ticks": 133.488888888889,
+      "total_cost_ticks": 12014,
+      "commands": 198,
+      "rejected": 33,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 201,
+      "timeouts": 1,
+      "errors": 0,
+      "avg_latency_ms": 2911.48756218905,
+      "avg_cost_ticks": 58.7313432835821,
+      "total_cost_ticks": 11805,
+      "commands": 86,
+      "rejected": 44,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 1200.835,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1199753,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s2",
+    "final_hash_hex": "00000000add7a8f1",
+    "returns": [
+     -0.8062,
+     -2.3896
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 61,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 9837.85245901639,
+      "avg_cost_ticks": 197.229508196721,
+      "total_cost_ticks": 12031,
+      "commands": 127,
+      "rejected": 53,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 75,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7940.92,
+      "avg_cost_ticks": 159.306666666667,
+      "total_cost_ticks": 11948,
+      "commands": 23,
+      "rejected": 14,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_nemotron30-balanced",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:nemotron30-balanced"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 1193.94,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1192871,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_nemotron30-balanced__sh__s3",
+    "final_hash_hex": "00000000827ad41a",
+    "returns": [
+     -1.0592,
+     2.475
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 90,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6642.78888888889,
+      "avg_cost_ticks": 133.288888888889,
+      "total_cost_ticks": 11996,
+      "commands": 191,
+      "rejected": 43,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 196,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2994.58673469388,
+      "avg_cost_ticks": 60.3826530612245,
+      "total_cost_ticks": 11835,
+      "commands": 64,
+      "rejected": 20,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 1186.628,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1185600,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s1",
+    "final_hash_hex": "00000000e41cc03b",
+    "returns": [
+     -0.6203,
+     -0.5065
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 65,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 9202.93846153846,
+      "avg_cost_ticks": 184.523076923077,
+      "total_cost_ticks": 11994,
+      "commands": 158,
+      "rejected": 34,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 76,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 7650.3947368421,
+      "avg_cost_ticks": 153.552631578947,
+      "total_cost_ticks": 11670,
+      "commands": 142,
+      "rejected": 9,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 1193.176,
+   "summary": {
+    "winner": 0,
+    "ticks": 12000,
+    "wall_ms": 1192180,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s2",
+    "final_hash_hex": "00000000038bd98e",
+    "returns": [
+     0.6336,
+     -1.639
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 84,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7048.71428571429,
+      "avg_cost_ticks": 141.440476190476,
+      "total_cost_ticks": 11881,
+      "commands": 164,
+      "rejected": 55,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 86,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6902.70930232558,
+      "avg_cost_ticks": 138.558139534884,
+      "total_cost_ticks": 11916,
+      "commands": 200,
+      "rejected": 14,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 1188.669,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1187654,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__hs__s3",
+    "final_hash_hex": "0000000065de1fa2",
+    "returns": [
+     -1.1394,
+     -1.0444
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 102,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5791.17647058824,
+      "avg_cost_ticks": 116.294117647059,
+      "total_cost_ticks": 11862,
+      "commands": 193,
+      "rejected": 26,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 95,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6224.84210526316,
+      "avg_cost_ticks": 124.968421052632,
+      "total_cost_ticks": 11872,
+      "commands": 191,
+      "rejected": 22,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 1188.688,
+   "summary": {
+    "winner": 0,
+    "ticks": 12000,
+    "wall_ms": 1187603,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s1",
+    "final_hash_hex": "000000008f0a67e6",
+    "returns": [
+     0.2751,
+     -1.9745
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 104,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 5674.59615384615,
+      "avg_cost_ticks": 113.961538461538,
+      "total_cost_ticks": 11852,
+      "commands": 167,
+      "rejected": 23,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 93,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 6357.12903225806,
+      "avg_cost_ticks": 127.634408602151,
+      "total_cost_ticks": 11870,
+      "commands": 194,
+      "rejected": 39,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 1191.46,
+   "summary": {
+    "winner": 0,
+    "ticks": 12000,
+    "wall_ms": 1190315,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s2",
+    "final_hash_hex": "0000000029277653",
+    "returns": [
+     0.5189,
+     -2.1139
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 69,
+      "timeouts": 0,
+      "errors": 5,
+      "avg_latency_ms": 8605.59420289855,
+      "avg_cost_ticks": 172.652173913043,
+      "total_cost_ticks": 11913,
+      "commands": 168,
+      "rejected": 92,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 82,
+      "timeouts": 1,
+      "errors": 4,
+      "avg_latency_ms": 7206.82926829268,
+      "avg_cost_ticks": 144.658536585366,
+      "total_cost_ticks": 11862,
+      "commands": 181,
+      "rejected": 1,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_qwen35-rusher",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "profile:qwen35-rusher"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 1125.244,
+   "summary": {
+    "winner": 2,
+    "ticks": 12000,
+    "wall_ms": 1124147,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_qwen35-rusher__sh__s3",
+    "final_hash_hex": "00000000a76495c9",
+    "returns": [
+     -0.2774,
+     -1.2864
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 120,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 4386.58333333333,
+      "avg_cost_ticks": 88.225,
+      "total_cost_ticks": 10587,
+      "commands": 124,
+      "rejected": 39,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "llm",
+      "decisions": 84,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7046.69047619048,
+      "avg_cost_ticks": 141.392857142857,
+      "total_cost_ticks": 11877,
+      "commands": 221,
+      "rejected": 52,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 452.936,
+   "summary": {
+    "winner": 1,
+    "ticks": 8673,
+    "wall_ms": 451930,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s1",
+    "final_hash_hex": "00000000141b1cf1",
+    "returns": [
+     -1.2008,
+     7.12799999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 33,
+      "timeouts": 0,
+      "errors": 2,
+      "avg_latency_ms": 13511.7575757576,
+      "avg_cost_ticks": 270.727272727273,
+      "total_cost_ticks": 8934,
+      "commands": 82,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 413,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 206,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 414.485,
+   "summary": {
+    "winner": 1,
+    "ticks": 8167,
+    "wall_ms": 413462,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s2",
+    "final_hash_hex": "000000001814a0e3",
+    "returns": [
+     -1.3443,
+     6.57149999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 42,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 9699.33333333333,
+      "avg_cost_ticks": 194.5,
+      "total_cost_ticks": 8169,
+      "commands": 92,
+      "rejected": 10,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 389,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 196,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 421.665,
+   "summary": {
+    "winner": 1,
+    "ticks": 8227,
+    "wall_ms": 420705,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__hs__s3",
+    "final_hash_hex": "00000000f37274cc",
+    "returns": [
+     -1.3032,
+     6.69639999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 40,
+      "timeouts": 0,
+      "errors": 2,
+      "avg_latency_ms": 10375.7,
+      "avg_cost_ticks": 208.1,
+      "total_cost_ticks": 8324,
+      "commands": 87,
+      "rejected": 21,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 392,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 200,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 319.796,
+   "summary": {
+    "winner": 1,
+    "ticks": 6322,
+    "wall_ms": 318727,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s1",
+    "final_hash_hex": "00000000aa627f7b",
+    "returns": [
+     -1.4062,
+     4.51899999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 38,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 8253.15789473684,
+      "avg_cost_ticks": 165.552631578947,
+      "total_cost_ticks": 6291,
+      "commands": 55,
+      "rejected": 3,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 302,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 204,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 324.484,
+   "summary": {
+    "winner": 1,
+    "ticks": 6416,
+    "wall_ms": 323494,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s2",
+    "final_hash_hex": "0000000060dc5873",
+    "returns": [
+     -1.3492,
+     5.1788
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 34,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 9364.38235294118,
+      "avg_cost_ticks": 187.705882352941,
+      "total_cost_ticks": 6382,
+      "commands": 67,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 306,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 202,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-hard",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:hard"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-hard__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-hard__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 325.006,
+   "summary": {
+    "winner": 1,
+    "ticks": 6386,
+    "wall_ms": 324038,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-hard__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-hard__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-hard__sh__s3",
+    "final_hash_hex": "00000000085b9448",
+    "returns": [
+     -1.3768,
+     4.59099999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 40,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7969.7,
+      "avg_cost_ticks": 159.85,
+      "total_cost_ticks": 6394,
+      "commands": 61,
+      "rejected": 6,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 305,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 200,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s1",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 446.137,
+   "summary": {
+    "winner": 1,
+    "ticks": 8716,
+    "wall_ms": 445162,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "000000004a91accd",
+    "returns": [
+     -1.0654,
+     5.97199999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 41,
+      "timeouts": 0,
+      "errors": 2,
+      "avg_latency_ms": 10705.2682926829,
+      "avg_cost_ticks": 214.682926829268,
+      "total_cost_ticks": 8802,
+      "commands": 75,
+      "rejected": 16,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 416,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 163,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s2",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 472.544,
+   "summary": {
+    "winner": 1,
+    "ticks": 9196,
+    "wall_ms": 471508,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "000000001560f8db",
+    "returns": [
+     -1.3444,
+     6.46799999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 52,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 8942.13461538462,
+      "avg_cost_ticks": 179.269230769231,
+      "total_cost_ticks": 9322,
+      "commands": 97,
+      "rejected": 2,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 438,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s3",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 475.032,
+   "summary": {
+    "winner": 1,
+    "ticks": 9177,
+    "wall_ms": 473980,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "00000000ef6b4382",
+    "returns": [
+     -1.5766,
+     6.47199999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 56,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 8346.76785714286,
+      "avg_cost_ticks": 167.464285714286,
+      "total_cost_ticks": 9378,
+      "commands": 80,
+      "rejected": 2,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 437,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s1",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 374.49,
+   "summary": {
+    "winner": 1,
+    "ticks": 7405,
+    "wall_ms": 373530,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "0000000061ba5f21",
+    "returns": [
+     -1.3582,
+     4.94719999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 44,
+      "timeouts": 0,
+      "errors": 1,
+      "avg_latency_ms": 8354.36363636364,
+      "avg_cost_ticks": 167.613636363636,
+      "total_cost_ticks": 7375,
+      "commands": 56,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 353,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 178,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s2",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 393.871,
+   "summary": {
+    "winner": 1,
+    "ticks": 7589,
+    "wall_ms": 392855,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "00000000ff097571",
+    "returns": [
+     -1.4932,
+     5.05159999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 43,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 8993.88372093023,
+      "avg_cost_ticks": 180.302325581395,
+      "total_cost_ticks": 7753,
+      "commands": 119,
+      "rejected": 37,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 362,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 179,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s3",
+   "pairing": "pmar-qwen-adaptive_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:pmar-qwen-adaptive",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/configs/pmar-qwen-adaptive_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/logs/pmar-qwen-adaptive_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 353.368,
+   "summary": {
+    "winner": 1,
+    "ticks": 7016,
+    "wall_ms": 352298,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/pmar-qwen-adaptive_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-qwen-e2/replays/pmar-qwen-adaptive_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "pmar-qwen-adaptive_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "00000000a407f6ed",
+    "returns": [
+     -1.4342,
+     4.62779999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 47,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 7377.51063829787,
+      "avg_cost_ticks": 148.021276595745,
+      "total_cost_ticks": 6957,
+      "commands": 86,
+      "rejected": 14,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 335,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 154,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

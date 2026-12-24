@@ -1,0 +1,205 @@
+2026-12-23T03:51:41Z wide3 runner start
+2026-12-23T03:51:41Z stage A order: ['wide3-wide3-qwen35-capuncapped', 'wide3-wide3-qwen35-cap2000', 'wide3-wide3-qwen35-cap500', 'wide3-wide3-qwen35-cap1000', 'wide3-wide3-qwen35-cap4000', 'wide3-wide3-gemma-cap500', 'wide3-wide3-gemma-capuncapped', 'wide3-wide3-gemma-cap2000', 'wide3-wide3-gemma-cap1000', 'wide3-wide3-gemma-cap4000', 'wide3-wide3-llama32-cap2000', 'wide3-wide3-llama32-capuncapped', 'wide3-wide3-llama32-cap4000', 'wide3-wide3-llama32-cap1000', 'wide3-wide3-llama32-cap500']
+2026-12-23T03:51:41Z clean-window: 1 foreign proc(s); waiting (sample: 1258936 python3 harness/scenarios.py --p0 profile:gemma-sft-balanced --scenarios mining_under_raid --seeds 1-10 --parallel 1 --verify --out )
+2026-12-23T03:51:41Z STALL flagged: foreign-match-window — foreign match processes before wide3-wide3-qwen35-capuncapped: 1258936 python3 harness/scenarios.py --p0 profile:gemma-sft-balanced --scenarios mining_under_raid --seeds 1-10 --parallel 1 --verify --out /home/caseydigennaro
+2026-12-23T04:02:15Z clean-window: 1 foreign proc(s); waiting (sample: 1271872 python3 harness/scenarios.py --p0 profile:gemma-sft-balanced --scenarios focus_fire_v2 --seeds 1-10 --parallel 1 --verify --out /hom)
+2026-12-23T04:12:19Z clean-window: 1 foreign proc(s); waiting (sample: 1278871 python3 harness/scenarios.py --p0 profile:gemma-sft-balanced --scenarios mining_under_raid_v2 --seeds 1-10 --parallel 1 --verify --o)
+2026-12-23T04:22:22Z clean-window: 1 foreign proc(s); waiting (sample: 1291457 python3 harness/scenarios.py --p0 profile:qwen35-rusher --scenarios hold_the_choke --seeds 1-10 --parallel 1 --verify --out /home/ca)
+2026-12-23T04:33:25Z clean-window: 1 foreign proc(s); waiting (sample: 1300842 python3 harness/scenarios.py --p0 profile:qwen35-rusher --scenarios focus_fire_v2 --seeds 1-10 --parallel 1 --verify --out /home/cas)
+2026-12-23T04:43:28Z clean-window: 1 foreign proc(s); waiting (sample: 1306105 python3 harness/scenarios.py --p0 profile:qwen35-rusher --scenarios mining_under_raid_v2 --seeds 1-10 --parallel 1 --verify --out /h)
+2026-12-23T04:52:00Z stall flag cleared
+2026-12-23T04:52:18Z warm qwen3.5:9b in 17.6s
+2026-12-23T04:52:18Z cell wide3-wide3-qwen35-capuncapped: profile=wide3-qwen35-capuncapped vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T04:52:18Z cell wide3-wide3-qwen35-capuncapped: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T05:33:47Z cell wide3-wide3-qwen35-capuncapped: league exit 0 in 2489s
+{"batch_id": "wide3-wide3-qwen35-capuncapped", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-capuncapped", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T05:33:54Z cell wide3-wide3-qwen35-capuncapped: foreign-match overlap 0s
+2026-12-23T05:34:15Z cell wide3-wide3-qwen35-capuncapped: replay verify 6/6
+2026-12-23T05:34:46Z cell wide3-wide3-qwen35-capuncapped: DONE (1 cells complete)
+2026-12-23T05:36:05Z warm qwen3.5:9b in 18.8s
+2026-12-23T05:36:05Z cell wide3-wide3-qwen35-cap2000: profile=wide3-qwen35-cap2000 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T05:36:05Z cell wide3-wide3-qwen35-cap2000: cap asserted 2000 ms in batch.json (profile-generated value was [2000])
+2026-12-23T06:15:39Z cell wide3-wide3-qwen35-cap2000: league exit 0 in 2373s
+{"batch_id": "wide3-wide3-qwen35-cap2000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap2000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T06:15:41Z cell wide3-wide3-qwen35-cap2000: foreign-match overlap 0s
+2026-12-23T06:15:41Z STALL flagged: invalid-server-down — wide3-wide3-qwen35-cap2000: 0 cmds / 1144 errors
+2026-12-23T06:15:41Z cell wide3-wide3-qwen35-cap2000: INVALID dead server; quarantined
+2026-12-23T06:15:41Z cell wide3-wide3-qwen35-cap2000: contended attempt 1; rerun
+2026-12-23T06:16:42Z stall flag cleared
+2026-12-23T06:17:04Z warm qwen3.5:9b in 22.5s
+2026-12-23T06:17:04Z cell wide3-wide3-qwen35-cap2000: profile=wide3-qwen35-cap2000 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T06:17:05Z cell wide3-wide3-qwen35-cap2000: cap asserted 2000 ms in batch.json (profile-generated value was [2000])
+2026-12-23T06:56:45Z cell wide3-wide3-qwen35-cap2000: league exit 0 in 2380s
+{"batch_id": "wide3-wide3-qwen35-cap2000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap2000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T06:57:01Z cell wide3-wide3-qwen35-cap2000: foreign-match overlap 0s
+2026-12-23T06:57:01Z STALL flagged: invalid-server-down — wide3-wide3-qwen35-cap2000: 0 cmds / 1144 errors
+2026-12-23T06:57:01Z cell wide3-wide3-qwen35-cap2000: INVALID dead server; quarantined
+2026-12-23T06:57:01Z cell wide3-wide3-qwen35-cap2000: contended attempt 2; rerun
+2026-12-23T06:58:02Z stall flag cleared
+2026-12-23T06:58:22Z warm qwen3.5:9b in 20.6s
+2026-12-23T06:58:22Z cell wide3-wide3-qwen35-cap2000: profile=wide3-qwen35-cap2000 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T06:58:23Z cell wide3-wide3-qwen35-cap2000: cap asserted 2000 ms in batch.json (profile-generated value was [2000])
+2026-12-23T07:38:03Z cell wide3-wide3-qwen35-cap2000: league exit 0 in 2380s
+{"batch_id": "wide3-wide3-qwen35-cap2000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap2000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T07:38:19Z cell wide3-wide3-qwen35-cap2000: foreign-match overlap 0s
+2026-12-23T07:38:19Z STALL flagged: invalid-server-down — wide3-wide3-qwen35-cap2000: 0 cmds / 1144 errors
+2026-12-23T07:38:19Z cell wide3-wide3-qwen35-cap2000: INVALID dead server; quarantined
+2026-12-23T07:38:19Z cell wide3-wide3-qwen35-cap2000: contended attempt 3; rerun
+2026-12-23T07:38:19Z STALL flagged: cell-contended-exhausted — wide3-wide3-qwen35-cap2000: 3 attempts
+2026-12-23T07:38:19Z stage A cell wide3-wide3-qwen35-cap2000 failed; stopping
+2026-12-23T07:41:41Z wide3 runner start
+2026-12-23T07:41:41Z resuming; completed: ['wide3-wide3-qwen35-capuncapped', 'wide3-wide3-qwen35-cap2000']
+2026-12-23T07:41:41Z stage A order: ['wide3-wide3-qwen35-capuncapped', 'wide3-wide3-qwen35-cap2000', 'wide3-wide3-qwen35-cap500', 'wide3-wide3-qwen35-cap1000', 'wide3-wide3-qwen35-cap4000', 'wide3-wide3-gemma-cap500', 'wide3-wide3-gemma-capuncapped', 'wide3-wide3-gemma-cap2000', 'wide3-wide3-gemma-cap1000', 'wide3-wide3-gemma-cap4000', 'wide3-wide3-llama32-cap2000', 'wide3-wide3-llama32-capuncapped', 'wide3-wide3-llama32-cap4000', 'wide3-wide3-llama32-cap1000', 'wide3-wide3-llama32-cap500']
+2026-12-23T07:41:41Z cell wide3-wide3-qwen35-capuncapped: already complete+verified; skipping
+2026-12-23T07:41:41Z cell wide3-wide3-qwen35-cap2000: already complete+verified; skipping
+2026-12-23T07:42:42Z stall flag cleared
+2026-12-23T07:43:14Z warm qwen3.5:9b in 32.2s
+2026-12-23T07:43:14Z cell wide3-wide3-qwen35-cap500: profile=wide3-qwen35-cap500 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T07:43:14Z cell wide3-wide3-qwen35-cap500: cap asserted 500 ms in batch.json (profile-generated value was [20000])
+2026-12-23T08:18:22Z cell wide3-wide3-qwen35-cap500: league exit 0 in 2108s
+{"batch_id": "wide3-wide3-qwen35-cap500", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap500", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T08:18:28Z cell wide3-wide3-qwen35-cap500: foreign-match overlap 0s
+2026-12-23T08:18:28Z cell wide3-wide3-qwen35-cap500: 0 cmds / 4014 errors; seat decisions 4020, timeouts 4020
+2026-12-23T08:18:47Z cell wide3-wide3-qwen35-cap500: replay verify 6/6
+2026-12-23T08:19:17Z cell wide3-wide3-qwen35-cap500: DONE (3 cells complete)
+2026-12-23T08:20:41Z warm qwen3.5:9b in 23.2s
+2026-12-23T08:20:41Z cell wide3-wide3-qwen35-cap1000: profile=wide3-qwen35-cap1000 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T08:20:42Z cell wide3-wide3-qwen35-cap1000: cap asserted 1000 ms in batch.json (profile-generated value was [1000])
+2026-12-23T08:58:45Z cell wide3-wide3-qwen35-cap1000: league exit 0 in 2284s
+{"batch_id": "wide3-wide3-qwen35-cap1000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap1000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T08:58:57Z cell wide3-wide3-qwen35-cap1000: foreign-match overlap 0s
+2026-12-23T08:58:57Z cell wide3-wide3-qwen35-cap1000: 0 cmds / 2190 errors; seat decisions 2196, timeouts 2196
+2026-12-23T08:59:16Z cell wide3-wide3-qwen35-cap1000: replay verify 6/6
+2026-12-23T08:59:49Z cell wide3-wide3-qwen35-cap1000: DONE (4 cells complete)
+2026-12-23T09:01:17Z warm qwen3.5:9b in 28.5s
+2026-12-23T09:01:17Z cell wide3-wide3-qwen35-cap4000: profile=wide3-qwen35-cap4000 vs scripted:normal ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b', 'qwen3.5:9b']
+2026-12-23T09:01:18Z cell wide3-wide3-qwen35-cap4000: cap asserted 4000 ms in batch.json (profile-generated value was [4000])
+2026-12-23T09:42:16Z cell wide3-wide3-qwen35-cap4000: league exit 0 in 2458s
+{"batch_id": "wide3-wide3-qwen35-cap4000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-qwen35-cap4000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T09:42:34Z cell wide3-wide3-qwen35-cap4000: foreign-match overlap 0s
+2026-12-23T09:42:54Z cell wide3-wide3-qwen35-cap4000: replay verify 6/6
+2026-12-23T09:43:26Z cell wide3-wide3-qwen35-cap4000: DONE (5 cells complete)
+2026-12-23T09:43:26Z MODEL BLOCK COMPLETE: qwen35 (5 cells, 30 matches)
+2026-12-23T09:44:37Z warm neon-brass-gemma in 10.7s
+2026-12-23T09:44:37Z cell wide3-wide3-gemma-cap500: profile=wide3-gemma-cap500 vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest', 'qwen3.5:9b']
+2026-12-23T09:44:38Z cell wide3-wide3-gemma-cap500: cap asserted 500 ms in batch.json (profile-generated value was [20000])
+2026-12-23T10:19:44Z cell wide3-wide3-gemma-cap500: league exit 0 in 2106s
+{"batch_id": "wide3-wide3-gemma-cap500", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-cap500", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T10:19:51Z cell wide3-wide3-gemma-cap500: foreign-match overlap 0s
+2026-12-23T10:19:52Z cell wide3-wide3-gemma-cap500: 0 cmds / 4014 errors; seat decisions 4020, timeouts 4020
+2026-12-23T10:20:11Z cell wide3-wide3-gemma-cap500: replay verify 6/6
+2026-12-23T10:20:44Z cell wide3-wide3-gemma-cap500: DONE (6 cells complete)
+2026-12-23T10:22:05Z warm neon-brass-gemma in 21.2s
+2026-12-23T10:22:05Z cell wide3-wide3-gemma-capuncapped: profile=wide3-gemma-capuncapped vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T10:22:06Z cell wide3-wide3-gemma-capuncapped: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T11:05:09Z cell wide3-wide3-gemma-capuncapped: league exit 0 in 2583s
+{"batch_id": "wide3-wide3-gemma-capuncapped", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-capuncapped", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T11:05:21Z cell wide3-wide3-gemma-capuncapped: foreign-match overlap 0s
+2026-12-23T11:05:45Z cell wide3-wide3-gemma-capuncapped: replay verify 6/6
+2026-12-23T11:06:18Z cell wide3-wide3-gemma-capuncapped: DONE (7 cells complete)
+2026-12-23T11:07:41Z warm neon-brass-gemma in 22.4s
+2026-12-23T11:07:41Z cell wide3-wide3-gemma-cap2000: profile=wide3-gemma-cap2000 vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T11:07:41Z cell wide3-wide3-gemma-cap2000: cap asserted 2000 ms in batch.json (profile-generated value was [2000])
+2026-12-23T11:47:18Z cell wide3-wide3-gemma-cap2000: league exit 0 in 2376s
+{"batch_id": "wide3-wide3-gemma-cap2000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-cap2000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T11:47:22Z cell wide3-wide3-gemma-cap2000: foreign-match overlap 0s
+2026-12-23T11:47:23Z cell wide3-wide3-gemma-cap2000: 0 cmds / 1144 errors; seat decisions 1150, timeouts 1150
+2026-12-23T11:47:41Z cell wide3-wide3-gemma-cap2000: replay verify 6/6
+2026-12-23T11:48:15Z cell wide3-wide3-gemma-cap2000: DONE (8 cells complete)
+2026-12-23T11:53:52Z warm neon-brass-gemma in 276.4s
+2026-12-23T11:53:52Z cell wide3-wide3-gemma-cap1000: profile=wide3-gemma-cap1000 vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T11:53:53Z cell wide3-wide3-gemma-cap1000: cap asserted 1000 ms in batch.json (profile-generated value was [1000])
+2026-12-23T12:31:49Z cell wide3-wide3-gemma-cap1000: league exit 0 in 2276s
+{"batch_id": "wide3-wide3-gemma-cap1000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-cap1000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T12:32:07Z cell wide3-wide3-gemma-cap1000: foreign-match overlap 0s
+2026-12-23T12:32:07Z cell wide3-wide3-gemma-cap1000: 0 cmds / 2190 errors; seat decisions 2196, timeouts 2196
+2026-12-23T12:32:26Z cell wide3-wide3-gemma-cap1000: replay verify 6/6
+2026-12-23T12:33:02Z cell wide3-wide3-gemma-cap1000: DONE (9 cells complete)
+2026-12-23T12:34:23Z warm neon-brass-gemma in 21.1s
+2026-12-23T12:34:23Z cell wide3-wide3-gemma-cap4000: profile=wide3-gemma-cap4000 vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T12:34:24Z cell wide3-wide3-gemma-cap4000: cap asserted 4000 ms in batch.json (profile-generated value was [4000])
+2026-12-23T13:14:28Z cell wide3-wide3-gemma-cap4000: league exit 0 in 2405s
+{"batch_id": "wide3-wide3-gemma-cap4000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-gemma-cap4000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T13:14:38Z cell wide3-wide3-gemma-cap4000: foreign-match overlap 0s
+2026-12-23T13:14:58Z cell wide3-wide3-gemma-cap4000: replay verify 6/6
+2026-12-23T13:15:34Z cell wide3-wide3-gemma-cap4000: DONE (10 cells complete)
+2026-12-23T13:15:34Z MODEL BLOCK COMPLETE: gemma (5 cells, 30 matches)
+2026-12-23T13:16:38Z warm llama3.2:3b in 3.7s
+2026-12-23T13:16:38Z cell wide3-wide3-llama32-cap2000: profile=wide3-llama32-cap2000 vs scripted:normal ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T13:16:39Z cell wide3-wide3-llama32-cap2000: cap asserted 2000 ms in batch.json (profile-generated value was [2000])
+2026-12-23T13:48:20Z cell wide3-wide3-llama32-cap2000: league exit 0 in 1901s
+{"batch_id": "wide3-wide3-llama32-cap2000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-cap2000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T13:48:30Z cell wide3-wide3-llama32-cap2000: foreign-match overlap 0s
+2026-12-23T13:48:50Z cell wide3-wide3-llama32-cap2000: replay verify 6/6
+2026-12-23T13:49:26Z cell wide3-wide3-llama32-cap2000: DONE (11 cells complete)
+2026-12-23T13:50:33Z warm llama3.2:3b in 6.9s
+2026-12-23T13:50:33Z cell wide3-wide3-llama32-capuncapped: profile=wide3-llama32-capuncapped vs scripted:normal ollama resident: ['llama3.2:3b']
+2026-12-23T13:50:34Z cell wide3-wide3-llama32-capuncapped: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T14:23:15Z cell wide3-wide3-llama32-capuncapped: league exit 0 in 1962s
+{"batch_id": "wide3-wide3-llama32-capuncapped", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-capuncapped", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T14:23:25Z cell wide3-wide3-llama32-capuncapped: foreign-match overlap 0s
+2026-12-23T14:23:45Z cell wide3-wide3-llama32-capuncapped: replay verify 6/6
+2026-12-23T14:24:21Z cell wide3-wide3-llama32-capuncapped: DONE (12 cells complete)
+2026-12-23T14:25:26Z warm llama3.2:3b in 4.1s
+2026-12-23T14:25:26Z cell wide3-wide3-llama32-cap4000: profile=wide3-llama32-cap4000 vs scripted:normal ollama resident: ['llama3.2:3b']
+2026-12-23T14:25:26Z cell wide3-wide3-llama32-cap4000: cap asserted 4000 ms in batch.json (profile-generated value was [4000])
+2026-12-23T14:56:19Z cell wide3-wide3-llama32-cap4000: league exit 0 in 1852s
+{"batch_id": "wide3-wide3-llama32-cap4000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-cap4000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T14:56:38Z cell wide3-wide3-llama32-cap4000: foreign-match overlap 0s
+2026-12-23T14:56:57Z cell wide3-wide3-llama32-cap4000: replay verify 6/6
+2026-12-23T14:57:34Z cell wide3-wide3-llama32-cap4000: DONE (13 cells complete)
+2026-12-23T14:58:39Z warm llama3.2:3b in 4.2s
+2026-12-23T14:58:39Z cell wide3-wide3-llama32-cap1000: profile=wide3-llama32-cap1000 vs scripted:normal ollama resident: ['llama3.2:3b']
+2026-12-23T14:58:39Z cell wide3-wide3-llama32-cap1000: cap asserted 1000 ms in batch.json (profile-generated value was [1000])
+2026-12-23T15:36:41Z cell wide3-wide3-llama32-cap1000: league exit 0 in 2282s
+{"batch_id": "wide3-wide3-llama32-cap1000", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-cap1000", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T15:36:54Z cell wide3-wide3-llama32-cap1000: foreign-match overlap 0s
+2026-12-23T15:36:54Z cell wide3-wide3-llama32-cap1000: 0 cmds / 2190 errors; seat decisions 2196, timeouts 2196
+2026-12-23T15:37:13Z cell wide3-wide3-llama32-cap1000: replay verify 6/6
+2026-12-23T15:37:50Z cell wide3-wide3-llama32-cap1000: DONE (14 cells complete)
+2026-12-23T15:38:57Z warm llama3.2:3b in 6.1s
+2026-12-23T15:38:57Z cell wide3-wide3-llama32-cap500: profile=wide3-llama32-cap500 vs scripted:normal ollama resident: ['llama3.2:3b']
+2026-12-23T15:38:58Z cell wide3-wide3-llama32-cap500: cap asserted 500 ms in batch.json (profile-generated value was [20000])
+2026-12-23T16:14:09Z cell wide3-wide3-llama32-cap500: league exit 0 in 2111s
+{"batch_id": "wide3-wide3-llama32-cap500", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3-wide3-llama32-cap500", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T16:14:11Z cell wide3-wide3-llama32-cap500: foreign-match overlap 0s
+2026-12-23T16:14:12Z cell wide3-wide3-llama32-cap500: 0 cmds / 4014 errors; seat decisions 4020, timeouts 4020
+2026-12-23T16:14:31Z cell wide3-wide3-llama32-cap500: replay verify 6/6
+2026-12-23T16:15:10Z cell wide3-wide3-llama32-cap500: DONE (15 cells complete)
+2026-12-23T16:15:10Z MODEL BLOCK COMPLETE: llama32 (5 cells, 30 matches)
+2026-12-23T16:15:10Z STAGE A COMPLETE (90 matches)
+2026-12-23T16:15:15Z stage A selection: {"qwen35": {"best": "wide3-wide3-qwen35-cap4000", "ranking": ["wide3-wide3-qwen35-cap1000", "wide3-wide3-qwen35-cap2000", "wide3-wide3-qwen35-cap500", "wide3-wide3-qwen35-capuncapped", "wide3-wide3-qwen35-cap4000"]}, "gemma": {"best": "wide3-wide3-gemma-capuncapped", "ranking": ["wide3-wide3-gemma-cap1000", "wide3-wide3-gemma-cap2000", "wide3-wide3-gemma-cap500", "wide3-wide3-gemma-cap4000", "wide3-wide3-gemma-capuncapped"]}, "llama32": {"best": "wide3-wide3-llama32-capuncapped", "ranking": ["wide3-wide3-llama32-cap1000", "wide3-wide3-llama32-cap500", "wide3-wide3-llama32-cap2000", "wide3-wide3-llama32-cap4000", "wide3-wide3-llama32-capuncapped"]}, "overall": {"best": "wide3-wide3-gemma-capuncapped"}}
+2026-12-23T16:22:15Z warm qwen3.5:9b in 358.8s
+2026-12-23T16:22:15Z cell wide3b-qwen35-best-vs-easy: profile=wide3-qwen35-cap4000 vs scripted:easy ollama resident: ['qwen3.5:9b']
+2026-12-23T16:22:15Z cell wide3b-qwen35-best-vs-easy: cap asserted 4000 ms in batch.json (profile-generated value was [4000])
+2026-12-23T17:03:51Z cell wide3b-qwen35-best-vs-easy: league exit 0 in 2496s
+{"batch_id": "wide3b-qwen35-best-vs-easy", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-qwen35-best-vs-easy", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T17:03:51Z cell wide3b-qwen35-best-vs-easy: foreign-match overlap 0s
+2026-12-23T17:04:10Z cell wide3b-qwen35-best-vs-easy: replay verify 6/6
+2026-12-23T17:04:50Z cell wide3b-qwen35-best-vs-easy: DONE (16 cells complete)
+2026-12-23T17:06:07Z warm neon-brass-gemma in 17.2s
+2026-12-23T17:06:07Z cell wide3b-gemma-best-vs-easy: profile=wide3-gemma-capuncapped vs scripted:easy ollama resident: ['neon-brass-gemma:latest', 'qwen3.5:9b']
+2026-12-23T17:06:08Z cell wide3b-gemma-best-vs-easy: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T17:54:03Z cell wide3b-gemma-best-vs-easy: league exit 0 in 2875s
+{"batch_id": "wide3b-gemma-best-vs-easy", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-gemma-best-vs-easy", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T17:54:04Z cell wide3b-gemma-best-vs-easy: foreign-match overlap 0s
+2026-12-23T17:54:29Z cell wide3b-gemma-best-vs-easy: replay verify 6/6
+2026-12-23T17:55:08Z cell wide3b-gemma-best-vs-easy: DONE (17 cells complete)
+2026-12-23T17:56:12Z warm llama3.2:3b in 3.7s
+2026-12-23T17:56:12Z cell wide3b-llama32-best-vs-easy: profile=wide3-llama32-capuncapped vs scripted:easy ollama resident: ['llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-23T17:56:13Z cell wide3b-llama32-best-vs-easy: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T18:26:35Z cell wide3b-llama32-best-vs-easy: league exit 0 in 1823s
+{"batch_id": "wide3b-llama32-best-vs-easy", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3b-llama32-best-vs-easy", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T18:26:44Z cell wide3b-llama32-best-vs-easy: foreign-match overlap 0s
+2026-12-23T18:27:04Z cell wide3b-llama32-best-vs-easy: replay verify 6/6
+2026-12-23T18:27:42Z cell wide3b-llama32-best-vs-easy: DONE (18 cells complete)
+2026-12-23T18:27:42Z STAGE B COMPLETE (18 matches)
+2026-12-23T18:28:59Z warm neon-brass-gemma in 16.3s
+2026-12-23T18:28:59Z cell wide3c-overall-best-vs-hard: profile=wide3-gemma-capuncapped vs scripted:hard ollama resident: ['neon-brass-gemma:latest', 'llama3.2:3b']
+2026-12-23T18:29:00Z cell wide3c-overall-best-vs-hard: cap asserted 20000 ms in batch.json (profile-generated value was [20000])
+2026-12-23T19:06:29Z cell wide3c-overall-best-vs-hard: league exit 0 in 2250s
+{"batch_id": "wide3c-overall-best-vs-hard", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide3c-overall-best-vs-hard", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23T19:06:33Z cell wide3c-overall-best-vs-hard: foreign-match overlap 0s
+2026-12-23T19:06:55Z cell wide3c-overall-best-vs-hard: replay verify 6/6
+2026-12-23T19:07:34Z cell wide3c-overall-best-vs-hard: DONE (19 cells complete)
+2026-12-23T19:08:13Z WAVE 3 COMPLETE

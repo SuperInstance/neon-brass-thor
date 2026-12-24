@@ -1,0 +1,66 @@
+{
+ "started_at": "2026-12-22T01:05:11Z",
+ "phase": "done",
+ "current_block": null,
+ "completed_blocks": [
+  "wide-llama32",
+  "wide-gemma",
+  "wide-nemotron30",
+  "wide-qwen35",
+  "wide-coder30b",
+  "wide-vl30b",
+  "wide-hammer3b",
+  "wide-gemma3-4b",
+  "wide-gemma-v2d",
+  "wide-qwen3-8b",
+  "wide-gemma-v2f"
+ ],
+ "roster": {
+  "confirmed": [
+   "wide-llama32",
+   "wide-gemma",
+   "wide-nemotron30",
+   "wide-qwen35",
+   "wide-coder30b"
+  ],
+  "conditional": [
+   "wide-vl30b"
+  ],
+  "conditional_excluded": {
+   "wide-qwen3-coder": "pending probe60 + smoke400 (guarded harvest in progress)",
+   "wide-nemotron-lightning": "pending smoke400 (no all-clear window yet); probe path produces no parseable calls"
+  },
+  "additions": [
+   {
+    "seat": "wide-hammer3b",
+    "profile": "wide-hammer3b"
+   },
+   {
+    "seat": "wide-gemma3-4b",
+    "profile": "wide-gemma3-4b"
+   },
+   {
+    "seat": "wide-gemma-v2d",
+    "profile": "wide-gemma-v2d-nothink"
+   },
+   {
+    "seat": "wide-qwen3-8b",
+    "profile": "wide-qwen3-8b"
+   },
+   {
+    "seat": "wide-gemma-v2f",
+    "profile": "wide-gemma-v2f-nothink"
+   }
+  ]
+ },
+ "gates": {
+  "round2_done_at": "2026-12-22T01:05:11Z",
+  "pmar_replays": 24,
+  "pmar_step": 12,
+  "e2_alive": false,
+  "gate_b_open_at": "2026-12-22T01:05:11Z",
+  "census_pending": [],
+  "additions_pending": []
+ },
+ "updated_at": "2026-12-22T06:29:29Z"
+}

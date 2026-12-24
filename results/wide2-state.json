@@ -1,0 +1,94 @@
+{
+ "started_at": "2026-12-22T06:46:24Z",
+ "phase": "done",
+ "current_cell": null,
+ "completed_cells": [
+  "wide2a-wide2-v2f-w10-a15",
+  "wide2a-wide2-qwen35-w10-a10",
+  "wide2a-wide2-v2f-w14-a6",
+  "wide2a-wide2-qwen35-w6-a6",
+  "wide2a-wide2-v2f-w6-a15",
+  "wide2a-wide2-qwen35-w10-a6",
+  "wide2a-wide2-v2f-w14-a15",
+  "wide2a-wide2-qwen35-w6-a15",
+  "wide2a-wide2-v2f-w6-a10",
+  "wide2a-wide2-qwen35-w14-a10",
+  "wide2a-wide2-v2f-w10-a10",
+  "wide2a-wide2-qwen35-w10-a15",
+  "wide2a-wide2-v2f-w6-a6",
+  "wide2a-wide2-qwen35-w14-a15",
+  "wide2a-wide2-v2f-w10-a6",
+  "wide2a-wide2-qwen35-w6-a10",
+  "wide2a-wide2-v2f-w14-a10",
+  "wide2a-wide2-qwen35-w14-a6",
+  "wide2b-wide2-v2f-w6-a10-tank-best",
+  "wide2b-wide2-v2f-w14-a15-tank-worst",
+  "wide2b-wide2-qwen35-w10-a6-tank-best",
+  "wide2b-wide2-qwen35-w14-a15-tank-worst",
+  "wide2b-best-vs-easy",
+  "wide2b-best-vs-hard",
+  "wide2c-wide2-bot-economy-max-vs-normal",
+  "wide2c-wide2-bot-economy-max-vs-easy",
+  "wide2c-wide2-bot-timing-attack-vs-normal",
+  "wide2c-wide2-bot-timing-attack-vs-easy",
+  "wide2c-wide2-bot-harassment-vs-normal",
+  "wide2c-wide2-bot-harassment-vs-easy"
+ ],
+ "order_stageA": [
+  "wide2a-wide2-v2f-w10-a15",
+  "wide2a-wide2-qwen35-w10-a10",
+  "wide2a-wide2-v2f-w14-a6",
+  "wide2a-wide2-qwen35-w6-a6",
+  "wide2a-wide2-v2f-w6-a15",
+  "wide2a-wide2-qwen35-w10-a6",
+  "wide2a-wide2-v2f-w14-a15",
+  "wide2a-wide2-qwen35-w6-a15",
+  "wide2a-wide2-v2f-w6-a10",
+  "wide2a-wide2-qwen35-w14-a10",
+  "wide2a-wide2-v2f-w10-a10",
+  "wide2a-wide2-qwen35-w10-a15",
+  "wide2a-wide2-v2f-w6-a6",
+  "wide2a-wide2-qwen35-w14-a15",
+  "wide2a-wide2-v2f-w10-a6",
+  "wide2a-wide2-qwen35-w6-a10",
+  "wide2a-wide2-v2f-w14-a10",
+  "wide2a-wide2-qwen35-w14-a6"
+ ],
+ "selection": {
+  "v2f": {
+   "worst": "wide2a-wide2-v2f-w14-a15",
+   "best": "wide2a-wide2-v2f-w6-a10",
+   "ranking": [
+    "wide2a-wide2-v2f-w14-a15",
+    "wide2a-wide2-v2f-w14-a10",
+    "wide2a-wide2-v2f-w6-a15",
+    "wide2a-wide2-v2f-w10-a6",
+    "wide2a-wide2-v2f-w10-a15",
+    "wide2a-wide2-v2f-w6-a6",
+    "wide2a-wide2-v2f-w14-a6",
+    "wide2a-wide2-v2f-w10-a10",
+    "wide2a-wide2-v2f-w6-a10"
+   ]
+  },
+  "qwen35": {
+   "worst": "wide2a-wide2-qwen35-w14-a15",
+   "best": "wide2a-wide2-qwen35-w10-a6",
+   "ranking": [
+    "wide2a-wide2-qwen35-w14-a15",
+    "wide2a-wide2-qwen35-w10-a15",
+    "wide2a-wide2-qwen35-w14-a10",
+    "wide2a-wide2-qwen35-w6-a6",
+    "wide2a-wide2-qwen35-w10-a10",
+    "wide2a-wide2-qwen35-w6-a10",
+    "wide2a-wide2-qwen35-w14-a6",
+    "wide2a-wide2-qwen35-w6-a15",
+    "wide2a-wide2-qwen35-w10-a6"
+   ]
+  },
+  "overall": {
+   "worst": "wide2a-wide2-qwen35-w14-a15",
+   "best": "wide2a-wide2-v2f-w6-a10"
+  }
+ },
+ "updated_at": "2026-12-23T03:35:23Z"
+}

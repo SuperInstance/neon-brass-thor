@@ -1,0 +1,16 @@
+=== probe wide-gemma (neon-brass-gemma) ===
+Traceback (most recent call last):
+  File "/home/caseydigennaro/neon-brass-thor/system/census_wide0.py", line 112, in <module>
+    r = subprocess.run(["python3", "eval.py", "--backend", "openai", "--base-url", OLLAMA,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2116, in _communicate
+    self._check_timeout(endtime, orig_timeout, stdout, stderr)
+  File "/usr/lib/python3.12/subprocess.py", line 1253, in _check_timeout
+    raise TimeoutExpired(
+subprocess.TimeoutExpired: Command '['python3', 'eval.py', '--backend', 'openai', '--base-url', 'http://127.0.0.1:11434', '--model', 'neon-brass-gemma', '--items', '/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl', '--seeds', '0', '--limit', '60', '--parallel', '1', '--out', '/home/caseydigennaro/neon-brass-thor/system/docs/wide/census-wide-gemma-eval60.jsonl']' timed out after 3600 seconds

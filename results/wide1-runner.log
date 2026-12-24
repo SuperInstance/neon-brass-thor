@@ -1,0 +1,827 @@
+2026-12-20T02:43:11Z wide1 runner start
+2026-12-20T14:33:11Z gate A open: round2.done exists
+2026-12-20T16:33:14Z STALL flagged: gate-b-blocked-by-census-waiters — PM-AR e2 waits only on census-pattern processes (guarded census waiters yield to matches internally); e2 busy-pattern fix is the PM-AR lane's call — Wave 1 will not force contention
+2026-12-20T16:34:35Z wide1 runner start
+2026-12-20T16:34:35Z resuming; completed blocks: []
+2026-12-20T16:34:35Z gate A open: round2.done exists
+2026-12-20T18:52:39Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-20T19:17:39Z gate C: census verdicts settled
+2026-12-20T19:17:39Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-20T19:17:39Z courtesy: portal answered in 0.06s; proceeding
+2026-12-20T19:18:03Z warm wide-llama32 (llama3.2:3b) in 24.0s
+2026-12-20T19:18:03Z block wide-llama32: /usr/bin/python3 harness/profiles.py league wide-llama32 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-llama32 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20T20:29:53Z block wide-llama32: league exit 0 in 4310s
+{"batch_id": "wide1-wide-llama32", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-20T20:31:15Z block wide-llama32: replay verify 18/18
+2026-12-20T20:31:25Z block wide-llama32: DONE (1 blocks complete)
+2026-12-20T20:31:25Z courtesy: portal answered in 0.01s; proceeding
+2026-12-20T20:31:41Z warm wide-gemma (neon-brass-gemma) in 16.2s
+2026-12-20T20:31:41Z block wide-gemma: /usr/bin/python3 harness/profiles.py league wide-gemma scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20T21:53:51Z block wide-gemma: league exit 0 in 4930s
+{"batch_id": "wide1-wide-gemma", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-20T21:55:42Z block wide-gemma: replay verify 18/18
+2026-12-20T21:55:55Z block wide-gemma: DONE (2 blocks complete)
+2026-12-20T21:55:55Z courtesy: portal answered in 0.01s; proceeding
+2026-12-20T21:56:25Z warm wide-nemotron30 (nemotron-3-nano:30b) in 30.9s
+2026-12-20T21:56:25Z block wide-nemotron30: /usr/bin/python3 harness/profiles.py league wide-nemotron30 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-nemotron30 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-20T22:18:37Z wide1 runner start
+2026-12-20T22:18:37Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-20T22:18:37Z gate A open: round2.done exists
+2026-12-20T22:18:37Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T00:18:37Z gate C: settle bound reached; pending=[] additions_pending=['wide-gemma-v2d', 'wide-qwen3-8b', 'wide-deepseek-r1-8b']; proceeding with verdicted seats (additions re-checked before their phase)
+2026-12-21T00:18:37Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T00:18:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:19:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:20:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:21:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:22:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:23:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:24:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:25:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:26:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:27:37Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T00:28:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:29:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:30:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:31:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:32:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:33:37Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T00:34:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:35:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:36:37Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T00:37:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:38:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:39:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:40:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:41:37Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:42:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:43:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:44:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:45:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:46:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:47:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:48:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:49:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:50:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:51:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:52:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:53:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:54:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:55:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:56:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:57:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:58:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T00:59:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:00:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:01:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:02:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:03:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:04:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:05:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:06:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:07:38Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T01:08:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:09:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:10:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:11:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:12:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:13:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:14:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:15:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:16:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:17:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:18:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:19:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:20:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:21:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:22:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:23:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:24:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:25:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:26:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:27:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:28:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:29:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:30:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:31:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:32:38Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:33:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:34:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:35:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:36:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:37:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:38:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:39:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:40:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:41:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:42:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:43:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:44:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:45:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:46:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:47:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:48:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:49:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:50:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:51:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:52:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:53:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:54:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:55:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:56:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:57:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:58:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T01:59:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:00:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:01:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:02:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:03:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:04:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:05:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:06:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:07:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:08:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:09:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:10:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:11:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:12:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:13:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:14:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:15:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:16:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:17:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:18:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:19:39Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:20:40Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T02:21:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:22:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:23:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:24:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:25:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:26:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:27:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:28:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:29:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:30:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:31:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:32:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:33:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:34:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:35:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:36:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:37:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:38:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:39:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:40:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:41:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:42:40Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T02:43:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:44:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:45:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:46:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:47:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:48:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:49:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:50:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:51:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:52:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:53:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:54:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:55:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:56:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:57:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:58:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T02:59:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:00:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:01:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:02:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:03:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:04:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:05:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:06:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:07:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:08:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:09:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:10:40Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:11:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:12:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:13:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:14:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:15:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:16:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:17:41Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T03:18:41Z STALL flagged: foreign-match-window — foreign match processes present for 10800s before block; sample: 3241235 /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- -
+2026-12-21T03:18:41Z confirmed block wide-llama32 failed; stopping wave for owner review
+2026-12-21T03:19:33Z wide1 runner start
+2026-12-21T03:19:33Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T03:19:33Z gate A open: round2.done exists
+2026-12-21T03:19:33Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T05:19:33Z gate C: settle bound reached; pending=[] additions_pending=['wide-gemma-v2d', 'wide-qwen3-8b', 'wide-deepseek-r1-8b']; proceeding with verdicted seats (additions re-checked before their phase)
+2026-12-21T05:19:33Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T05:19:33Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:20:33Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:21:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:22:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:23:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:24:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:25:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:26:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:27:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:28:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:29:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:30:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:31:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:32:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:33:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:34:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:35:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:36:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:37:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:38:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:39:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:40:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:41:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:42:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:43:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:44:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:45:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:46:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:47:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:48:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:49:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:50:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:51:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:52:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:53:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:54:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:55:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:56:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:57:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:58:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T05:59:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:00:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:01:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:02:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:03:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:04:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:05:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:06:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:07:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:08:34Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T06:09:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:10:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:11:34Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T06:12:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:13:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:14:34Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:15:35Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T06:16:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:17:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:18:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:19:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:20:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:21:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:22:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:23:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:24:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:25:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:26:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:27:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:28:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:29:35Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T06:30:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:31:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:32:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:33:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:34:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:35:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:36:35Z clean-window: 3 foreign match proc(s); waiting 60s
+2026-12-21T06:37:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:38:35Z clean-window: 2 foreign match proc(s); waiting 60s
+2026-12-21T06:39:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:40:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:41:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:42:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:43:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:44:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:45:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:46:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:47:35Z clean-window: 1 foreign match proc(s); waiting 60s
+2026-12-21T06:48:35Z courtesy: portal answered in 0.04s; proceeding
+2026-12-21T06:48:40Z warm wide-llama32 (llama3.2:3b) in 5.3s
+2026-12-21T06:48:40Z block wide-llama32: ollama resident at start: ['neon-brass-gemma:latest', 'nemotron-3-nano:30b', 'llama3.2:3b']
+2026-12-21T06:48:40Z block wide-llama32: /usr/bin/python3 harness/profiles.py league wide-llama32 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-llama32 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T07:50:03Z block wide-llama32: league exit 0 in 3682s
+{"batch_id": "wide1-wide-llama32", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-llama32", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T07:50:04Z block wide-llama32: foreign-match overlap 140s; ollama resident at end: ['qwen3.5:9b', 'neon-brass-gemma:latest', 'qwen3:8b']
+2026-12-21T07:50:04Z STALL flagged: block-contended — wide-llama32: foreign matches overlapped 140s; batch quarantined as contended-wide1-wide-llama32-075004, rerun queued
+2026-12-21T07:50:04Z block wide-llama32: CONTENDED (140s foreign overlap); quarantined, will rerun
+2026-12-21T07:50:04Z block wide-llama32: contended attempt 1/3; waiting for a clean window to rerun
+2026-12-21T07:50:04Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T07:50:17Z warm wide-llama32 (llama3.2:3b) in 12.9s
+2026-12-21T07:50:17Z block wide-llama32: ollama resident at start: ['qwen3.5:9b', 'llama3.2:3b', 'qwen3:8b']
+2026-12-21T07:50:17Z block wide-llama32: /usr/bin/python3 harness/profiles.py league wide-llama32 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-llama32 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T07:58:26Z wide1 runner start
+2026-12-21T07:58:26Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T07:58:26Z gate A open: round2.done exists
+2026-12-21T07:58:26Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:03:26Z gate C: census verdicts settled
+2026-12-21T08:03:26Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:03:26Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:03:26Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:03:50Z warm wide-gemma (neon-brass-gemma) in 24.1s
+2026-12-21T08:03:50Z block wide-gemma: ollama resident at start: ['qwen3.5:9b', 'neon-brass-gemma:latest', 'deepseek-r1:8b']
+2026-12-21T08:03:50Z block wide-gemma: /usr/bin/python3 harness/profiles.py league wide-gemma scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T08:08:43Z wide1 runner start
+2026-12-21T08:08:43Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T08:08:43Z gate A open: round2.done exists
+2026-12-21T08:08:43Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:08:43Z gate C: census verdicts settled
+2026-12-21T08:08:43Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:08:43Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:08:43Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:08:52Z warm wide-gemma (neon-brass-gemma) in 9.2s
+2026-12-21T08:08:53Z block wide-gemma: ollama resident at start: ['qwen3.5:9b', 'deepseek-r1:8b']
+2026-12-21T08:08:53Z block wide-gemma: /usr/bin/python3 harness/profiles.py league wide-gemma scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T08:09:00Z wide1 runner start
+2026-12-21T08:09:00Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T08:09:00Z gate A open: round2.done exists
+2026-12-21T08:09:00Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:09:00Z gate C: census verdicts settled
+2026-12-21T08:09:00Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:09:00Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:09:00Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:09:16Z wide1 runner start
+2026-12-21T08:09:16Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T08:09:16Z gate A open: round2.done exists
+2026-12-21T08:09:16Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:09:16Z gate C: census verdicts settled
+2026-12-21T08:09:16Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:09:16Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:09:16Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:18:31Z wide1 runner start
+2026-12-21T08:18:31Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T08:18:31Z gate A open: round2.done exists
+2026-12-21T08:18:31Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:18:31Z gate C: census verdicts settled
+2026-12-21T08:18:31Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:18:31Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:18:31Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:19:58Z wide1 runner start
+2026-12-21T08:19:58Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T08:19:58Z gate A open: round2.done exists
+2026-12-21T08:19:58Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T08:19:58Z gate C: census verdicts settled
+2026-12-21T08:19:58Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T08:19:58Z block wide-llama32: already complete+verified; skipping
+2026-12-21T08:19:58Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T08:25:56Z warm wide-gemma (neon-brass-gemma) in 357.6s
+2026-12-21T08:25:56Z block wide-gemma: ollama resident at start: ['neon-brass-gemma:latest', 'gemma3:4b', 'deepseek-r1:8b']
+2026-12-21T08:25:56Z block wide-gemma: /usr/bin/python3 harness/profiles.py league wide-gemma scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T09:49:59Z block wide-gemma: league exit 0 in 5043s
+{"batch_id": "wide1-wide-gemma", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T09:50:00Z block wide-gemma: foreign-match overlap 4840s; ollama resident at end: ['neon-brass-gemma:latest', 'llama3.2:3b']
+2026-12-21T10:16:21Z wide1 runner start
+2026-12-21T10:16:21Z resuming; completed blocks: ['wide-llama32', 'wide-gemma']
+2026-12-21T10:16:21Z gate A open: round2.done exists
+2026-12-21T10:16:21Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-21T10:16:21Z gate C: census verdicts settled
+2026-12-21T10:16:21Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-21T10:16:21Z block wide-llama32: already complete+verified; skipping
+2026-12-21T10:16:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:17:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:18:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:19:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:20:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:21:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:22:22Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:23:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:24:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:25:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:26:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:27:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:28:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:29:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:30:23Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:31:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:32:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:33:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:34:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:35:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:36:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:37:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:38:24Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:39:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:40:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:41:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:42:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:43:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:44:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:45:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:46:25Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:47:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:48:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:49:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:50:26Z clean-window: 7 foreign proc(s); waiting 60s
+2026-12-21T10:51:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:52:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:53:26Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:54:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:55:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:56:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:57:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:58:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T10:59:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:00:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:01:27Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:02:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:03:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:04:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:05:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:06:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:07:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:08:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:09:28Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:10:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:11:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:12:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:13:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:14:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:15:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:16:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:17:29Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:18:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:19:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:20:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:21:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:22:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:23:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:24:30Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:25:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:26:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:27:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:28:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:29:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:30:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:31:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:32:31Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:33:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:34:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:35:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:36:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:37:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:38:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:39:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:40:32Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:41:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:42:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:43:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:44:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:45:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:46:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:47:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:48:33Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:49:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:50:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:51:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:52:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:53:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:54:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:55:34Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:56:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:57:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:58:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T11:59:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:00:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:01:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:02:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:03:35Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:04:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:05:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:06:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:07:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:08:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:09:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:10:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:11:36Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:12:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:13:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:14:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:15:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:16:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:17:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:18:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:19:37Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:20:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:21:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:22:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:23:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:24:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:25:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:26:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:27:38Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:28:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:29:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:30:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:31:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:32:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:33:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:34:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:35:39Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:36:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:37:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:38:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:39:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:40:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:41:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:42:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:43:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:44:40Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:45:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:46:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:47:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:48:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:49:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:50:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:51:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:52:41Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:53:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:54:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:55:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:56:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:57:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:58:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T12:59:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:00:42Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:01:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:02:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:03:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:04:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:05:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:06:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:07:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:08:43Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:09:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:10:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:11:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:12:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:13:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:14:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:15:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:16:44Z STALL flagged: foreign-match-window — foreign match processes present for 10800s before block; sample: 4041621 /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- -
+2026-12-21T13:16:44Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:17:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:18:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:19:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:20:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:21:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:22:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:23:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:24:45Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:25:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:26:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:27:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:28:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:29:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:30:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:31:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:32:46Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:33:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:34:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:35:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:36:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:37:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:38:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:39:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:40:47Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:41:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:42:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:43:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:44:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:45:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:46:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:47:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:48:48Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:49:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:50:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:51:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:52:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:53:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:54:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:55:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:56:49Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:57:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:58:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T13:59:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:00:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:01:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:02:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:03:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:04:50Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:05:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:06:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:07:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:08:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:09:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:10:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:11:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:12:51Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:13:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:14:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:15:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:16:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:17:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:18:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:19:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:20:52Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:21:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:22:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:23:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:24:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:25:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:26:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:27:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:28:53Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:29:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:30:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:31:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:32:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:33:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:34:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:35:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:36:54Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:37:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:38:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:39:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:40:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:41:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:42:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:43:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:44:55Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:45:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:46:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:47:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:48:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:49:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:50:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:51:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:52:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:53:56Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:54:57Z clean-window: 4 foreign proc(s); waiting 60s
+2026-12-21T14:55:57Z clean-window: 6 foreign proc(s); waiting 60s
+2026-12-21T14:56:57Z clean-window: 4 foreign proc(s); waiting 60s
+2026-12-21T14:57:57Z clean-window: 2 foreign proc(s); waiting 60s
+2026-12-21T15:03:58Z courtesy: portal answered in 0.06s; proceeding
+2026-12-21T15:04:08Z warm wide-gemma (neon-brass-gemma) in 10.2s
+2026-12-21T15:04:08Z block wide-gemma: ollama resident at start: ['neon-brass-gemma:latest', 'qwen3.5:9b', 'llama3.2:3b']
+2026-12-21T15:04:08Z block wide-gemma: /usr/bin/python3 harness/profiles.py league wide-gemma scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T16:14:17Z block wide-gemma: league exit 0 in 4209s
+{"batch_id": "wide1-wide-gemma", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T16:14:32Z block wide-gemma: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest']
+2026-12-21T16:16:23Z block wide-gemma: replay verify 18/18
+2026-12-21T16:16:36Z block wide-gemma: DONE (2 blocks complete)
+2026-12-21T16:21:37Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T16:26:43Z warm wide-nemotron30 FAILED (HTTP Error 500: Internal Server Error); proceeding (first-match latency may include load)
+2026-12-21T16:26:43Z block wide-nemotron30: ollama resident at start: ['neon-brass-gemma:latest']
+2026-12-21T16:26:43Z block wide-nemotron30: /usr/bin/python3 harness/profiles.py league wide-nemotron30 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-nemotron30 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T17:44:57Z block wide-nemotron30: league exit 0 in 4694s
+{"batch_id": "wide1-wide-nemotron30", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-nemotron30", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T17:45:07Z block wide-nemotron30: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest', 'nemotron-3-nano:30b']
+2026-12-21T17:46:33Z block wide-nemotron30: replay verify 18/18
+2026-12-21T17:46:49Z block wide-nemotron30: DONE (3 blocks complete)
+2026-12-21T17:51:49Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T17:52:19Z warm wide-qwen35 (qwen3.5:9b) in 29.6s
+2026-12-21T17:52:19Z block wide-qwen35: ollama resident at start: ['neon-brass-gemma:latest', 'qwen3.5:9b', 'nemotron-3-nano:30b']
+2026-12-21T17:52:19Z block wide-qwen35: /usr/bin/python3 harness/profiles.py league wide-qwen35 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-qwen35 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T19:12:16Z block wide-qwen35: league exit 0 in 4797s
+{"batch_id": "wide1-wide-qwen35", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-qwen35", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T19:12:24Z block wide-qwen35: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest', 'qwen3.5:9b']
+2026-12-21T19:13:48Z block wide-qwen35: replay verify 18/18
+2026-12-21T19:14:05Z block wide-qwen35: DONE (4 blocks complete)
+2026-12-21T19:19:06Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T19:19:06Z warm wide-coder30b: http://127.0.0.1:8001/v1/models answered
+2026-12-21T19:19:06Z block wide-coder30b: ollama resident at start: ['neon-brass-gemma:latest', 'qwen3.5:9b']
+2026-12-21T19:19:06Z block wide-coder30b: /usr/bin/python3 harness/profiles.py league wide-coder30b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-coder30b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T20:37:12Z block wide-coder30b: league exit 0 in 4686s
+{"batch_id": "wide1-wide-coder30b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-coder30b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T20:37:31Z block wide-coder30b: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest']
+2026-12-21T20:38:55Z block wide-coder30b: replay verify 18/18
+2026-12-21T20:39:14Z block wide-coder30b: DONE (5 blocks complete)
+2026-12-21T20:39:14Z CONFIRMED-5 COMPLETE
+2026-12-21T20:44:14Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T20:44:14Z warm wide-vl30b: http://127.0.0.1:8002/v1/models answered
+2026-12-21T20:44:14Z block wide-vl30b: ollama resident at start: ['neon-brass-gemma:latest']
+2026-12-21T20:44:14Z block wide-vl30b: /usr/bin/python3 harness/profiles.py league wide-vl30b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-vl30b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T22:05:47Z block wide-vl30b: league exit 0 in 4893s
+{"batch_id": "wide1-wide-vl30b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-vl30b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T22:05:59Z block wide-vl30b: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest']
+2026-12-21T22:07:32Z block wide-vl30b: replay verify 18/18
+2026-12-21T22:07:53Z block wide-vl30b: DONE (6 blocks complete)
+2026-12-21T22:07:53Z additions roster (seatable): [('wide-hammer3b', 'wide-hammer3b'), ('wide-gemma3-4b', 'wide-gemma3-4b'), ('wide-gemma-v2d', 'wide-gemma-v2d-nothink'), ('wide-qwen3-8b', 'wide-qwen3-8b'), ('wide-gemma-v2f', 'wide-gemma-v2f-nothink')]
+2026-12-21T22:12:53Z courtesy: portal answered in 0.03s; proceeding
+2026-12-21T22:12:53Z warm wide-hammer3b FAILED (<urlopen error [Errno 111] Connection refused>); proceeding (first-match latency may include load)
+2026-12-21T22:12:53Z block wide-hammer3b: ollama resident at start: ['neon-brass-gemma:latest']
+2026-12-21T22:12:53Z block wide-hammer3b: /usr/bin/python3 harness/profiles.py league wide-hammer3b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-hammer3b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T22:15:26Z block wide-hammer3b: league exit 0 in 153s
+{"batch_id": "wide1-wide-hammer3b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-hammer3b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T22:15:34Z block wide-hammer3b: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest']
+2026-12-21T22:16:55Z block wide-hammer3b: replay verify 18/18
+2026-12-21T22:17:17Z block wide-hammer3b: DONE (7 blocks complete)
+2026-12-21T22:22:18Z courtesy: portal answered in 0.01s; proceeding
+2026-12-21T22:22:34Z warm wide-gemma3-4b (gemma3:4b) in 16.3s
+2026-12-21T22:22:34Z block wide-gemma3-4b: ollama resident at start: ['neon-brass-gemma:latest', 'gemma3:4b']
+2026-12-21T22:22:34Z block wide-gemma3-4b: /usr/bin/python3 harness/profiles.py league wide-gemma3-4b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma3-4b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-21T23:39:33Z block wide-gemma3-4b: league exit 0 in 4619s
+{"batch_id": "wide1-wide-gemma3-4b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma3-4b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-21T23:39:39Z block wide-gemma3-4b: foreign-match overlap 0s; ollama resident at end: ['neon-brass-gemma:latest', 'gemma3:4b']
+2026-12-21T23:41:01Z block wide-gemma3-4b: replay verify 18/18
+2026-12-21T23:41:24Z block wide-gemma3-4b: DONE (8 blocks complete)
+2026-12-21T23:41:24Z PAUSE file present; waiting 300s
+2026-12-21T23:46:24Z PAUSE file present; waiting 300s
+2026-12-21T23:51:24Z PAUSE file present; waiting 300s
+2026-12-21T23:56:24Z PAUSE file present; waiting 300s
+2026-12-22T00:01:24Z PAUSE file present; waiting 300s
+2026-12-22T00:06:24Z PAUSE file present; waiting 300s
+2026-12-22T00:11:24Z PAUSE file present; waiting 300s
+2026-12-22T00:16:24Z PAUSE file present; waiting 300s
+2026-12-22T00:21:24Z PAUSE file present; waiting 300s
+2026-12-22T00:26:24Z PAUSE file present; waiting 300s
+2026-12-22T00:31:24Z PAUSE file present; waiting 300s
+2026-12-22T00:36:24Z PAUSE file present; waiting 300s
+2026-12-22T00:41:24Z PAUSE file present; waiting 300s
+2026-12-22T00:46:24Z PAUSE file present; waiting 300s
+2026-12-22T00:51:24Z PAUSE file present; waiting 300s
+2026-12-22T00:56:24Z PAUSE file present; waiting 300s
+2026-12-22T01:01:24Z PAUSE file present; waiting 300s
+2026-12-22T01:05:11Z wide1 runner start
+2026-12-22T01:05:11Z resuming; completed blocks: ['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b', 'wide-vl30b', 'wide-hammer3b', 'wide-gemma3-4b']
+2026-12-22T01:05:11Z gate A open: round2.done exists
+2026-12-22T01:05:11Z gate B open: 24 PM-AR replays, e2_series finished (step 12)
+2026-12-22T01:05:11Z gate C: census verdicts settled
+2026-12-22T01:05:11Z roster: confirmed=['wide-llama32', 'wide-gemma', 'wide-nemotron30', 'wide-qwen35', 'wide-coder30b'] conditional=['wide-vl30b'] excluded={'wide-qwen3-coder': 'pending probe60 + smoke400 (guarded harvest in progress)', 'wide-nemotron-lightning': 'pending smoke400 (no all-clear window yet); probe path produces no parseable calls'}
+2026-12-22T01:05:11Z block wide-llama32: already complete+verified; skipping
+2026-12-22T01:05:11Z block wide-gemma: already complete+verified; skipping
+2026-12-22T01:05:11Z block wide-nemotron30: already complete+verified; skipping
+2026-12-22T01:05:11Z block wide-qwen35: already complete+verified; skipping
+2026-12-22T01:05:11Z block wide-coder30b: already complete+verified; skipping
+2026-12-22T01:05:11Z CONFIRMED-5 COMPLETE
+2026-12-22T01:05:11Z block wide-vl30b: already complete+verified; skipping
+2026-12-22T01:05:11Z additions roster (seatable): [('wide-hammer3b', 'wide-hammer3b'), ('wide-gemma3-4b', 'wide-gemma3-4b'), ('wide-gemma-v2d', 'wide-gemma-v2d-nothink'), ('wide-qwen3-8b', 'wide-qwen3-8b'), ('wide-gemma-v2f', 'wide-gemma-v2f-nothink')]
+2026-12-22T01:10:11Z courtesy: portal answered in 0.05s; proceeding
+2026-12-22T01:10:15Z hammer llama-server up pid 315846 in 4.0s
+2026-12-22T01:10:15Z block wide-hammer3b: ollama resident at start: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-22T01:10:15Z block wide-hammer3b: /usr/bin/python3 harness/profiles.py league wide-hammer3b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-hammer3b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-22T02:09:56Z block wide-hammer3b: league exit 0 in 3581s
+{"batch_id": "wide1-wide-hammer3b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-hammer3b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-22T02:09:59Z block wide-hammer3b: foreign-match overlap 0s; ollama resident at end: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma:latest']
+2026-12-22T02:11:27Z block wide-hammer3b: replay verify 18/18
+2026-12-22T02:11:53Z block wide-hammer3b: DONE (8 blocks complete)
+2026-12-22T02:11:53Z block wide-gemma3-4b: already complete+verified; skipping
+2026-12-22T02:16:54Z courtesy: portal answered in 0.01s; proceeding
+2026-12-22T02:17:17Z warm wide-gemma-v2d-nothink (neon-brass-gemma-v2d) in 23.8s
+2026-12-22T02:17:17Z block wide-gemma-v2d: ollama resident at start: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma-v2d:latest']
+2026-12-22T02:17:17Z block wide-gemma-v2d: /usr/bin/python3 harness/profiles.py league wide-gemma-v2d-nothink scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma-v2d --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-22T03:30:56Z block wide-gemma-v2d: league exit 0 in 4418s
+{"batch_id": "wide1-wide-gemma-v2d", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma-v2d", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-22T03:31:02Z block wide-gemma-v2d: foreign-match overlap 0s; ollama resident at end: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma-v2d:latest']
+2026-12-22T03:32:58Z block wide-gemma-v2d: replay verify 18/18
+2026-12-22T03:33:25Z block wide-gemma-v2d: DONE (9 blocks complete)
+2026-12-22T03:38:26Z courtesy: portal answered in 0.01s; proceeding
+2026-12-22T03:38:47Z warm wide-qwen3-8b (qwen3:8b) in 20.4s
+2026-12-22T03:38:47Z block wide-qwen3-8b: ollama resident at start: ['qwen3.5:9b', 'llama3.2:3b', 'qwen3:8b']
+2026-12-22T03:38:47Z block wide-qwen3-8b: /usr/bin/python3 harness/profiles.py league wide-qwen3-8b scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-qwen3-8b --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-22T05:02:10Z block wide-qwen3-8b: league exit 0 in 5004s
+{"batch_id": "wide1-wide-qwen3-8b", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-qwen3-8b", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-22T05:02:12Z block wide-qwen3-8b: foreign-match overlap 0s; ollama resident at end: ['qwen3.5:9b', 'llama3.2:3b', 'qwen3:8b']
+2026-12-22T05:03:40Z block wide-qwen3-8b: replay verify 18/18
+2026-12-22T05:04:11Z block wide-qwen3-8b: DONE (10 blocks complete)
+2026-12-22T05:09:12Z courtesy: portal answered in 0.01s; proceeding
+2026-12-22T05:09:34Z warm wide-gemma-v2f-nothink (neon-brass-gemma-v2f) in 21.8s
+2026-12-22T05:09:34Z block wide-gemma-v2f: ollama resident at start: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma-v2f:latest']
+2026-12-22T05:09:34Z block wide-gemma-v2f: /usr/bin/python3 harness/profiles.py league wide-gemma-v2f-nothink scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide1-wide-gemma-v2f --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-22T06:24:39Z block wide-gemma-v2f: league exit 0 in 4505s
+{"batch_id": "wide1-wide-gemma-v2f", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide1-wide-gemma-v2f", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-22T06:24:58Z block wide-gemma-v2f: foreign-match overlap 0s; ollama resident at end: ['qwen3.5:9b', 'llama3.2:3b', 'neon-brass-gemma-v2f:latest']
+2026-12-22T06:26:59Z block wide-gemma-v2f: replay verify 18/18
+2026-12-22T06:27:32Z block wide-gemma-v2f: DONE (11 blocks complete)
+2026-12-22T06:28:56Z highlights exit 0: r-frame.png: wide-gemma-v2d-nothink_vs_scripted-normal__hs__s1 @ tick 1323
+dashboard screenshot: exit 0 ok=True size=164853
+{
+ "latency_chart": "docs/wide/wide1-latency-vs-score.png",
+ "validity_chart": "docs/wide/wide1-validity-vs-score.png",
+ "frame": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide1-best-newcomer-frame.png",
+ "frame_kind": "trace-rendered (obs state; game render unavailable)",
+ "frame_match": "wide-gemma-v2d-nothink_vs_scripted-normal__hs__s1",
+ "frame_seat": "wide-gemma-v2d",
+ "frame_why": "best newcomer moment",
+ "dashboard_screenshot": "/home/caseydigennaro/neon-brass-thor/system/docs/wide/wide1-dashboard-ipad.png",
+ "correlations": {
+  "lat_vs_score": null,
+  "valid_vs_score": null,
+  "rej_vs_score": null,
+  "workers_vs_score": null,
+  "n_seats": 11
+ }
+}
+ 
+2026-12-22T06:29:29Z WAVE 1 COMPLETE

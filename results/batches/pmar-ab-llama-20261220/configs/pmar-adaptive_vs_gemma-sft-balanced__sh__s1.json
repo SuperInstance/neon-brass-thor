@@ -1,0 +1,54 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "pmar-adaptive_vs_gemma-sft-balanced__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "llama3.2:3b",
+    "plan": true,
+    "profile": "pmar-llama-adaptive",
+    "prompt": "rules",
+    "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again. When it fits, keep your army together as one group and only take fights you are favoured to win. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. In the opening, workers come first: keep every worker gathering until you have at least 8 on brass. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+    "type": "llm",
+    "think": false,
+    "max_tokens": 384
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma",
+    "plan": true,
+    "profile": "gemma-sft-balanced",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+    "type": "llm",
+    "think": false,
+    "max_tokens": 384
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-ab-llama-20261220/pmar-adaptive_vs_gemma-sft-balanced__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-ab-llama-20261220/replays/pmar-adaptive_vs_gemma-sft-balanced__sh__s1.replay.json"
+}

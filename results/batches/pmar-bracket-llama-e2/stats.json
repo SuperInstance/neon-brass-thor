@@ -1,0 +1,171 @@
+{
+ "matches": 36,
+ "ok": 36,
+ "failed": 0,
+ "avg_match_ticks": 10215.9,
+ "avg_match_minutes": 8.51,
+ "avg_wall_ms": 642661.0,
+ "draws": 16,
+ "by_controller": {
+  "profile:pmar-llama-adaptive": {
+   "matches": 36,
+   "wins": 0,
+   "losses": 20,
+   "draws": 16,
+   "decisions": 8360,
+   "timeouts": 0,
+   "avg_think_ms": 1393.77,
+   "avg_cost_ticks": 28.363,
+   "win_rate": 0.0
+  },
+  "profile:gemma-sft-balanced": {
+   "matches": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 1861,
+   "timeouts": 0,
+   "avg_think_ms": 1198.83,
+   "avg_cost_ticks": 24.463,
+   "win_rate": 1.0
+  },
+  "profile:llama32-turtle": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 0,
+   "draws": 6,
+   "decisions": 1816,
+   "timeouts": 0,
+   "avg_think_ms": 1057.18,
+   "avg_cost_ticks": 21.621,
+   "win_rate": 0.0
+  },
+  "profile:nemotron30-balanced": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 0,
+   "draws": 6,
+   "decisions": 1432,
+   "timeouts": 0,
+   "avg_think_ms": 2448.14,
+   "avg_cost_ticks": 49.461,
+   "win_rate": 0.0
+  },
+  "profile:qwen35-rusher": {
+   "matches": 6,
+   "wins": 2,
+   "losses": 0,
+   "draws": 4,
+   "decisions": 537,
+   "timeouts": 0,
+   "avg_think_ms": 6664.85,
+   "avg_cost_ticks": 133.777,
+   "win_rate": 0.3333
+  },
+  "scripted:hard": {
+   "matches": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 2067,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 1.0
+  },
+  "scripted:normal": {
+   "matches": 6,
+   "wins": 6,
+   "losses": 0,
+   "draws": 0,
+   "decisions": 2306,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 1.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 36,
+   "wins": 11,
+   "losses": 9,
+   "draws": 16,
+   "win_rate": 0.3056
+  },
+  "suits": {
+   "matches": 36,
+   "wins": 9,
+   "losses": 11,
+   "draws": 16,
+   "win_rate": 0.25
+  }
+ },
+ "by_pairing": {
+  "pmar-llama-adaptive_vs_gemma-sft-balanced": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 10006.3,
+   "p0_win_rate": 0.0
+  },
+  "pmar-llama-adaptive_vs_llama32-turtle": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 6,
+   "avg_ticks": 12000.0,
+   "p0_win_rate": 0.0
+  },
+  "pmar-llama-adaptive_vs_nemotron30-balanced": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 6,
+   "avg_ticks": 12000.0,
+   "p0_win_rate": 0.0
+  },
+  "pmar-llama-adaptive_vs_qwen35-rusher": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 2,
+   "draws": 4,
+   "avg_ticks": 12000.0,
+   "p0_win_rate": 0.0
+  },
+  "pmar-llama-adaptive_vs_scripted-hard": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 7226.5,
+   "p0_win_rate": 0.0
+  },
+  "pmar-llama-adaptive_vs_scripted-normal": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 6,
+   "draws": 0,
+   "avg_ticks": 8062.5,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "hq": 18,
+  "tick_cap": 18
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 36,
+   "avg_minutes": 8.51
+  }
+ }
+}

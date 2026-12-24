@@ -1,0 +1,46 @@
+{
+ "batch_id": "gemma-v1top-normal",
+ "_doc": "bot profiles (harness/profiles.py): gemma-sft-balanced, scripted:normal; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 15000,
+  "time_mode": "fast"
+ },
+ "pairings": [
+  {
+   "name": "gemma-sft-balanced_vs_scripted-normal",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "neon-brass-gemma",
+    "plan": true,
+    "profile": "gemma-sft-balanced",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there.",
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}

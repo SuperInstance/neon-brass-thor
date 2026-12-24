@@ -1,0 +1,41 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 3,
+ "match_id": "pmar-llama-adaptive_vs_scripted-normal__sh__s3",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "llama3.2:3b",
+    "plan": true,
+    "profile": "pmar-llama-adaptive",
+    "prompt": "rules",
+    "strategy": "Defend first. Keep 12 workers on brass and build a second barracks before you attack. Hold your army next to your hq until you have about 15 units, then attack their hq with all of it. Replace losses before pushing again. When it fits, keep your army together as one group and only take fights you are favoured to win. When it fits, keep pressure on: replace losses immediately and never let your army sit idle at home. When it fits, prioritise tanks and army value over early skirmishes; every unit lost early delays the decisive push. Your opponent plays a standard balanced game: match their economy, scout their army size before committing, and attack when you are ahead. In the opening, workers come first: keep every worker gathering until you have at least 8 on brass. When your base is threatened, pull every unit home and fight next to your hq; do not chase raiders across the map.",
+    "type": "llm",
+    "think": false,
+    "max_tokens": 384
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-llama-e2/pmar-llama-adaptive_vs_scripted-normal__sh__s3.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/pmar-bracket-llama-e2/replays/pmar-llama-adaptive_vs_scripted-normal__sh__s3.replay.json"
+}
