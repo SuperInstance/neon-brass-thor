@@ -1,0 +1,9 @@
+{
+ "batch_id": "wide5-v2f-mil-easy",
+ "subject": "v2f",
+ "profile": "wide-gemma-v2f",
+ "ollama": "neon-brass-gemma-v2f",
+ "script": "mil",
+ "opponent": "scripted:easy",
+ "phase": "v2f-easy"
+}
