@@ -811,6 +811,207 @@
     }
    ]
   },
+  "wide5-v2f-eco-normal": {
+   "cell": {
+    "batch_id": "wide5-v2f-eco-normal",
+    "subject": "v2f",
+    "profile": "wide-gemma-v2f",
+    "ollama": "neon-brass-gemma-v2f",
+    "script": "eco",
+    "opponent": "scripted:normal",
+    "phase": "v2f-normal"
+   },
+   "n": 6,
+   "W": 0,
+   "D": 0,
+   "L": 6,
+   "score": 0.0,
+   "survival_med": 9781.0,
+   "workers_4000_med": 17.0,
+   "mil_train_ok_total": 187,
+   "mil_train_matches_gt0": 6,
+   "mil_train_attempts": 316,
+   "army_max_med": 13.5,
+   "army_max_list": [
+    20,
+    26,
+    29,
+    3,
+    1,
+    7
+   ],
+   "first_attack_med": 3099.0,
+   "army_at_attack_med": 1.0,
+   "rejection_rate": 0.2837,
+   "cant_afford_share_rej": 0.6244,
+   "cant_afford_per_cmd": 0.1772,
+   "valid_rate": 0.7279,
+   "lat_med_ms": 985.0,
+   "compliance": {
+    "mil": {
+     "accepted_rate": 0.889,
+     "attempted_rate": 1.0,
+     "by_order": [
+      0.667,
+      1,
+      1
+     ]
+    },
+    "eco": {
+     "accepted_rate": 1.0,
+     "attempted_rate": 1.0,
+     "by_order": [
+      1,
+      1,
+      1
+     ]
+    },
+    "comb": {
+     "accepted_rate": 1.0,
+     "attempted_rate": 1.0,
+     "by_order": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "curves": {
+    "workers": [
+     4.0,
+     5.0,
+     7.0,
+     9.5,
+     11.5,
+     13.0,
+     14.0,
+     15.0,
+     17.0,
+     18.0,
+     19.5,
+     20.5,
+     21.5,
+     22.0,
+     20.5,
+     20.5,
+     21.5,
+     22.0,
+     19.0,
+     19.0,
+     18.5,
+     18.0,
+     15.5,
+     14.5,
+     14.5
+    ],
+    "army": [
+     0.0,
+     0.0,
+     0.0,
+     0.5,
+     0.5,
+     0.0,
+     0.0,
+     1.0,
+     2.0,
+     3.5,
+     5.5,
+     5.0,
+     6.0,
+     8.0,
+     9.5,
+     10.0,
+     13.0,
+     9.5,
+     5.5,
+     3.0,
+     2.0,
+     1.0,
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   "unverified": [],
+   "errors": {
+    "cant_afford": 414,
+    "dead": 23,
+    "bad_placement": 51,
+    "pop_cap": 10,
+    "queue_full": 149,
+    "not_applied": 6,
+    "not_visible": 5,
+    "not_owner": 5
+   },
+   "matches": [
+    {
+     "outcome": "L",
+     "ticks": 11349,
+     "workers_4000": 21,
+     "army_max": 20,
+     "mil_train_ok": 62,
+     "mil_train_attempts": 88,
+     "first_attack": 2169,
+     "army_at_attack": 2,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__hs__s1.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 11390,
+     "workers_4000": 16,
+     "army_max": 26,
+     "mil_train_ok": 50,
+     "mil_train_attempts": 110,
+     "first_attack": 3068,
+     "army_at_attack": 1,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__hs__s2.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 10356,
+     "workers_4000": 20,
+     "army_max": 29,
+     "mil_train_ok": 55,
+     "mil_train_attempts": 79,
+     "first_attack": 2597,
+     "army_at_attack": 1,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__hs__s3.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 7103,
+     "workers_4000": 15,
+     "army_max": 3,
+     "mil_train_ok": 3,
+     "mil_train_attempts": 7,
+     "first_attack": 5153,
+     "army_at_attack": 1,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__sh__s1.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 7510,
+     "workers_4000": 17,
+     "army_max": 1,
+     "mil_train_ok": 3,
+     "mil_train_attempts": 11,
+     "first_attack": 3536,
+     "army_at_attack": 1,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__sh__s2.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 9206,
+     "workers_4000": 17,
+     "army_max": 7,
+     "mil_train_ok": 14,
+     "mil_train_attempts": 21,
+     "first_attack": 3130,
+     "army_at_attack": 1,
+     "trace": "wide-gemma-v2f_vs_scripted-normal__sh__s3.jsonl"
+    }
+   ]
+  },
   "wide5-v2f-mil-normal": {
    "cell": {
     "batch_id": "wide5-v2f-mil-normal",
