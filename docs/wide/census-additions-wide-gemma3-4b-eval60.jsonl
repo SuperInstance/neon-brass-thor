@@ -1,0 +1,60 @@
+{"id": "hard_vs_normal__sh__s900222:p0:t2562", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900219:p1:t9555", "parsed": true, "n_calls": 3, "n_valid": 2, "errors": ["unknown_node"], "plan": false, "intent": ["army:move:away", "train:infantry"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900206:p1:t10416", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:away"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900219:p0:t5061", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900202:p0:t1218", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["bad_type:building"], "plan": true, "intent": ["gather"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900200:p0:t4053", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_node"], "plan": true, "intent": ["army:engage:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900213:p0:t6825", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900201:p0:t9513", "parsed": true, "n_calls": 3, "n_valid": 2, "errors": ["unknown_node"], "plan": true, "intent": ["army:engage:home", "army:stop"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900206:p0:t1260", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_node"], "plan": true, "intent": ["train:infantry"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900208:p1:t5985", "parsed": true, "n_calls": 4, "n_valid": 4, "errors": [], "plan": true, "intent": ["army:move:home", "workers:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900220:p0:t6258", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:away"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900201:p1:t5166", "parsed": true, "n_calls": 1, "n_valid": 0, "errors": ["unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900213:p0:t9891", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_node"], "plan": false, "intent": ["army:engage:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900215:p0:t2940", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900213:p1:t2751", "parsed": true, "n_calls": 3, "n_valid": 2, "errors": ["unknown_unit"], "plan": true, "intent": ["army:move:home", "train:infantry"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900211:p1:t8715", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900220:p0:t1890", "parsed": true, "n_calls": 4, "n_valid": 3, "errors": ["unknown_node"], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900214:p1:t1827", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_node"], "plan": true, "intent": ["workers:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900205:p0:t9009", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900222:p0:t1701", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900203:p1:t11172", "parsed": true, "n_calls": 3, "n_valid": 0, "errors": ["unknown_unit", "unknown_unit", "unknown_unit"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900219:p1:t11928", "parsed": true, "n_calls": 4, "n_valid": 0, "errors": ["unknown_arg:units", "unknown_node", "unknown_node", "unknown_arg:units"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900218:p1:t7644", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:away"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900210:p0:t20685", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900213:p0:t20916", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": false, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900200:p1:t3129", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900219:p0:t2751", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900207:p1:t12369", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_unit"], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900210:p0:t11949", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_unit"], "plan": true, "intent": ["army:engage:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900205:p0:t4851", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["workers:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900219:p1:t1218", "parsed": true, "n_calls": 6, "n_valid": 4, "errors": ["bad_type:building", "bad_type:unit"], "plan": true, "intent": ["gather"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900214:p1:t7455", "parsed": true, "n_calls": 1, "n_valid": 0, "errors": ["bad_type:unit"], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900209:p0:t8211", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": false, "intent": ["army:move:away"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900206:p0:t9618", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900209:p0:t2877", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900211:p1:t8484", "parsed": true, "n_calls": 5, "n_valid": 0, "errors": ["unknown_node", "unknown_node", "unknown_node", "unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900207:p1:t6510", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900218:p0:t4053", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": false, "intent": ["workers:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900209:p0:t12936", "parsed": true, "n_calls": 3, "n_valid": 2, "errors": ["unknown_node"], "plan": true, "intent": ["army:engage:away"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900213:p0:t2814", "parsed": true, "n_calls": 2, "n_valid": 2, "errors": [], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900218:p1:t2730", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900203:p0:t8400", "parsed": true, "n_calls": 3, "n_valid": 1, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900206:p1:t2436", "parsed": true, "n_calls": 2, "n_valid": 2, "errors": [], "plan": true, "intent": ["army:engage:away", "army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900220:p0:t1827", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": false, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900205:p1:t14994", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:engage:target"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900221:p0:t1323", "parsed": true, "n_calls": 7, "n_valid": 6, "errors": ["unknown_unit"], "plan": true, "intent": ["army:move:home", "gather", "train:antiarmor", "train:infantry", "workers:move:home"], "agreement": 0.2857142857142857}
+{"id": "hard_vs_normal__sh__s900215:p1:t14322", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:engage:target"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900201:p0:t13629", "parsed": true, "n_calls": 1, "n_valid": 0, "errors": ["bad_type:building"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900212:p1:t6909", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["bad_type:unit", "bad_type:unit"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900201:p1:t9051", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900213:p0:t15792", "parsed": true, "n_calls": 14, "n_valid": 7, "errors": ["unknown_node", "unknown_node", "unknown_node", "unknown_node", "unknown_node", "unknown_node", "unknown_node"], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900204:p0:t7329", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": false, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900213:p1:t1092", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["gather"], "agreement": 0.0}
+{"id": "hard_vs_normal__hs__s900218:p1:t10647", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_unit", "unknown_unit"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__hs__s900206:p0:t10815", "parsed": false, "n_calls": 0, "n_valid": 0, "errors": [], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900211:p0:t5145", "parsed": true, "n_calls": 2, "n_valid": 1, "errors": ["unknown_node"], "plan": false, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900208:p1:t1911", "parsed": true, "n_calls": 2, "n_valid": 0, "errors": ["unknown_node", "unknown_node"], "plan": true, "intent": [], "agreement": 0.0}
+{"id": "hard_vs_hard__sh__s900213:p0:t3339", "parsed": true, "n_calls": 3, "n_valid": 3, "errors": [], "plan": true, "intent": ["army:move:home", "gather", "train:infantry"], "agreement": 0.4}
+{"id": "hard_vs_hard__hs__s900223:p1:t8463", "parsed": true, "n_calls": 1, "n_valid": 1, "errors": [], "plan": true, "intent": ["army:move:home"], "agreement": 0.0}
+{"id": "hard_vs_normal__sh__s900220:p0:t9303", "parsed": true, "n_calls": 2, "n_valid": 2, "errors": [], "plan": true, "intent": ["army:engage:home", "army:move:home"], "agreement": 0.0}
