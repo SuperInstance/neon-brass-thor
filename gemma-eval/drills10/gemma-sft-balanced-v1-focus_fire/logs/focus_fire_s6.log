@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+{"winner":1,"ticks":333,"wall_ms":24795,"trace":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-focus_fire/focus_fire_s6.jsonl","replay":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-focus_fire/replays/focus_fire_s6.replay.json","match_id":"focus_fire_s6","final_hash_hex":"00000000ea58444d","returns":[-1.1257,1.0267],"time_mode":"fast","players":[{"controller":"llm","decisions":2,"timeouts":0,"errors":0,"avg_latency_ms":12352.5,"avg_cost_ticks":247.5,"total_cost_ticks":495,"commands":1,"rejected":0,"dropped":0,"orders_mode":"strategy","orders":0},{"controller":"scenario","decisions":3,"timeouts":0,"errors":0,"avg_latency_ms":0.0,"avg_cost_ticks":0.0,"total_cost_ticks":0,"commands":1,"rejected":0,"dropped":0}],"fake_sim":false,"ruleset":"v1","map":"scenario:focus_fire","end_reason":"scenario","scenario":{"name":"focus_fire","title":"Focus fire","skill":"focus fire","goal":"destroy","result":"lose","reason":"lost every unit","score":33,"tick_limit":1200,"ticks":333,"progress":83,"preserved":0}}
+
+--- stderr ---

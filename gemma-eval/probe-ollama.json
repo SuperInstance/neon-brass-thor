@@ -1,0 +1,60 @@
+{
+ "p1_usage": {
+  "prompt_tokens": 5826,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens": 360,
+  "total_tokens": 6186
+ },
+ "p1_latency_s": 117.415,
+ "p1_finish": "tool_calls",
+ "p3_content_head": "PLAN: Gather the army at the staging point (2 units, population 20 of 25). Save brass for a depot.",
+ "p3_content_len": 98,
+ "p3_tool_calls": [
+  {
+   "id": "call_8d8h9y8q",
+   "index": 0,
+   "type": "function",
+   "function": {
+    "name": "build",
+    "arguments": "{\"building\":\"sensor\",\"unit\":3,\"x\":14,\"y\":15}"
+   }
+  },
+  {
+   "id": "call_lkr73ieg",
+   "index": 1,
+   "type": "function",
+   "function": {
+    "name": "train",
+    "arguments": "{\"building\":58,\"count\":1,\"unit\":\"infantry\"}"
+   }
+  },
+  {
+   "id": "call_h3m40k0o",
+   "index": 2,
+   "type": "function",
+   "function": {
+    "name": "gather",
+    "arguments": "{\"node\":11,\"units\":[69]}"
+   }
+  }
+ ],
+ "p3_keys": [
+  "content",
+  "reasoning",
+  "role",
+  "tool_calls"
+ ],
+ "p2_latency_s": 284.136,
+ "p2_identical_content": true,
+ "p2_identical_tool_calls": false,
+ "p2_usage": {
+  "prompt_tokens": 5826,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens": 360,
+  "total_tokens": 6186
+ }
+}

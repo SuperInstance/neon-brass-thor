@@ -1,0 +1,42 @@
+2026-12-19T20:41:51Z start neon-brass-gemma s0
+2026-12-19T20:43:28Z done neon-brass-gemma s0 rc=143
+2026-12-19T20:43:28Z start neon-brass-gemma s1
+2026-12-19T20:43:40Z start neon-brass-gemma s0
+resume: 0 rows present
+2026-12-19T20:46:41Z done neon-brass-gemma s0 rc=143
+2026-12-19T20:46:41Z start neon-brass-gemma s1
+resume: 0 rows present
+2026-12-19T20:46:50Z done neon-brass-gemma s1 rc=143
+2026-12-19T20:46:50Z start neon-brass-gemma s2
+2026-12-19T20:46:55Z start neon-brass-gemma s0 (pass 1)
+resume: 0 rows present
+2026-12-19T21:08:51Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:08:51Z start neon-brass-gemma s0
+2026-12-19T21:17:56Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:17:56Z start neon-brass-gemma s0
+2026-12-19T21:19:50Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:19:50Z start neon-brass-gemma s0
+2026-12-19T21:52:15Z POST-ROUND2-CHAIN-START (waiting for round2.done)
+2026-12-20T14:32:17Z round2.done present; baseline battery begins
+2026-12-20T14:32:17Z start neon-brass-gemma-s0
+2026-12-21T16:13:09Z done neon-brass-gemma-s0 rc=0
+2026-12-21T16:13:09Z start neon-brass-gemma-s1
+2026-12-21T19:18:36Z done neon-brass-gemma-s1 rc=0
+2026-12-21T19:18:36Z start neon-brass-gemma-s2
+2026-12-21T22:36:17Z done neon-brass-gemma-s2 rc=0
+2026-12-21T22:36:17Z start ollama-native-nothink-s0
+2026-12-21T23:50:09Z done ollama-native-nothink-s0 rc=0
+2026-12-21T23:50:09Z start llama3.2_3b-s0
+2026-12-22T00:05:03Z done llama3.2_3b-s0 rc=0
+2026-12-22T00:05:03Z start llama3.2_3b-s1
+2026-12-22T00:18:34Z done llama3.2_3b-s1 rc=0
+2026-12-22T00:18:34Z start llama3.2_3b-s2
+2026-12-22T00:31:40Z done llama3.2_3b-s2 rc=0
+2026-12-22T00:31:40Z start qwen3.5_9b-s0
+2026-12-22T05:09:34Z done qwen3.5_9b-s0 rc=0
+2026-12-22T05:09:34Z start qwen3.5_9b-s1
+2026-12-22T15:40:14Z done qwen3.5_9b-s1 rc=0
+2026-12-22T15:40:14Z start qwen3.5_9b-s2
+2026-12-23T03:38:38Z done qwen3.5_9b-s2 rc=0
+2026-12-23T03:38:38Z DECISION-EVAL-BATTERY-DONE
+2026-12-23T03:38:38Z POST-ROUND2-CHAIN-DONE

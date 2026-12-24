@@ -1,0 +1,148 @@
+BLOCK ollama full rotate  reps=20
+  rep0 ptok=5824 ctok=48 wall=235224.1 ttft=232763.7 peval=2961.8 eval=2459.9 load=229699.1 contam=False
+  rep1 ptok=5463 ctok=44 wall=2887.4 ttft=542.4 peval=458.6 eval=2344.4 load=2.2 contam=False
+  rep2 ptok=5525 ctok=72 wall=3983.7 ttft=579.0 peval=514.2 eval=3403.7 load=2.3 contam=False
+  rep3 ptok=6718 ctok=96 wall=6110.6 ttft=1220.6 peval=1138.1 eval=4888.2 load=1.8 contam=False
+  rep4 ptok=5798 ctok=42 wall=2887.0 ttft=795.3 peval=740.5 eval=2090.8 load=1.5 contam=False
+  rep5 ptok=6647 ctok=78 wall=5263.9 ttft=1298.7 peval=1221.7 eval=3964.8 load=2.2 contam=False
+  rep6 ptok=6542 ctok=51 wall=3687.2 ttft=1220.6 peval=1164.7 eval=2466.1 load=1.5 contam=False
+  rep7 ptok=5952 ctok=49 wall=3443.3 ttft=836.5 peval=785.5 eval=2606.2 load=1.5 contam=False
+  rep8 ptok=5973 ctok=48 wall=3072.9 ttft=829.0 peval=774.2 eval=2243.5 load=1.6 contam=False
+  rep9 ptok=5977 ctok=50 wall=3393.6 ttft=829.6 peval=774.1 eval=2563.6 load=1.6 contam=False
+  rep10 ptok=5824 ctok=48 wall=2479.6 ttft=799.8 peval=735.4 eval=1679.2 load=3.1 contam=False
+  rep11 ptok=5463 ctok=44 wall=1994.2 ttft=453.6 peval=390.9 eval=1540.3 load=1.4 contam=False
+  rep12 ptok=5525 ctok=40 wall=2313.6 ttft=484.2 peval=426.4 eval=1828.9 load=1.5 contam=False
+  rep13 ptok=6718 ctok=96 wall=6523.9 ttft=1214.8 peval=1146.8 eval=5308.4 load=2.6 contam=False
+  rep14 ptok=5798 ctok=63 wall=137896.4 ttft=135126.0 peval=2611.7 eval=2769.8 load=132446.6 contam=False
+  rep15 ptok=6647 ctok=53 wall=3874.7 ttft=1353.5 peval=1278.1 eval=2520.3 load=2.4 contam=False
+  rep16 ptok=6542 ctok=34 wall=2179.3 ttft=1025.4 peval=951.0 eval=1153.0 load=2.5 contam=False
+  rep17 ptok=5952 ctok=49 wall=2376.9 ttft=699.9 peval=618.4 eval=1676.6 load=1.3 contam=False
+  rep18 ptok=5973 ctok=48 wall=2226.7 ttft=665.7 peval=602.5 eval=1560.4 load=1.4 contam=False
+  rep19 ptok=5977 ctok=51 wall=2388.7 ttft=701.2 peval=637.1 eval=1686.4 load=1.7 contam=False
+BLOCK DONE ollama full rotate  clean=20
+BLOCK ollama nonotes rotate  reps=20
+  rep0 ptok=5625 ctok=50 wall=2129.7 ttft=490.5 peval=440.5 eval=1639.7 load=1.7 contam=False
+  rep1 ptok=5336 ctok=44 wall=1749.9 ttft=329.9 peval=272.5 eval=1419.3 load=2.3 contam=False
+  rep2 ptok=5398 ctok=66 wall=2534.8 ttft=402.6 peval=332.8 eval=2131.4 load=1.3 contam=False
+  rep3 ptok=6511 ctok=96 wall=4080.6 ttft=898.0 peval=812.4 eval=3181.7 load=1.3 contam=False
+  rep4 ptok=5641 ctok=50 wall=2165.9 ttft=537.5 peval=460.5 eval=1627.9 load=1.4 contam=False
+  rep5 ptok=6468 ctok=96 wall=4020.1 ttft=838.7 peval=752.0 eval=3180.5 load=1.5 contam=False
+  rep6 ptok=6364 ctok=64 wall=2944.6 ttft=834.4 peval=782.3 eval=2109.8 load=2.3 contam=False
+  rep7 ptok=5757 ctok=75 wall=3096.1 ttft=625.0 peval=540.5 eval=2470.6 load=2.2 contam=False
+  rep8 ptok=5784 ctok=51 wall=2244.7 ttft=562.3 peval=478.3 eval=1681.4 load=1.5 contam=False
+  rep9 ptok=5821 ctok=34 wall=1705.3 ttft=590.0 peval=514.5 eval=1114.3 load=2.3 contam=False
+  rep10 ptok=5625 ctok=51 wall=244682.2 ttft=241991.1 peval=241910.3 eval=2692.0 load=2.2 contam=False
+  rep11 ptok=5336 ctok=44 wall=1950.4 ttft=465.2 peval=381.1 eval=1484.5 load=6.5 contam=False
+  rep12 ptok=5398 ctok=66 wall=4450.1 ttft=482.6 peval=408.8 eval=3964.5 load=2.3 contam=False
+  rep13 ptok=6511 ctok=96 wall=9071.3 ttft=1392.0 peval=1302.0 eval=7676.5 load=2.6 contam=False
+  rep14 ptok=5641 ctok=61 wall=5032.8 ttft=1014.4 peval=931.9 eval=4017.1 load=1.5 contam=False
+  rep15 ptok=6468 ctok=80 wall=7105.6 ttft=1444.8 peval=1355.4 eval=5659.8 load=2.3 contam=False
+  rep16 ptok=6364 ctok=64 wall=5029.4 ttft=1485.8 peval=1401.8 eval=3542.5 load=2.0 contam=False
+  rep17 ptok=5757 ctok=52 wall=3726.1 ttft=855.4 peval=786.4 eval=2869.7 load=1.6 contam=False
+  rep18 ptok=5784 ctok=50 wall=4427.7 ttft=829.7 peval=745.1 eval=3597.2 load=2.3 contam=False
+  rep19 ptok=5821 ctok=34 wall=3295.9 ttft=926.3 peval=841.5 eval=2368.7 load=1.7 contam=False
+BLOCK DONE ollama nonotes rotate  clean=20
+BLOCK ollama sys40 rotate  reps=20
+  rep0 ptok=3727 ctok=50 wall=4963.0 ttft=2226.7 peval=2099.5 eval=2734.5 load=2.2 contam=False
+  rep1 ptok=3438 ctok=42 wall=2795.4 ttft=526.0 peval=463.5 eval=2268.7 load=2.2 contam=False
+  rep2 ptok=3500 ctok=29 wall=2460.8 ttft=583.1 peval=522.2 eval=1877.2 load=1.9 contam=False
+  rep3 ptok=4613 ctok=96 wall=7000.0 ttft=1375.6 peval=1302.4 eval=5628.7 load=6.8 contam=False
+  rep4 ptok=3743 ctok=96 wall=6817.3 ttft=779.1 peval=721.3 eval=6034.1 load=2.2 contam=False
+  rep5 ptok=4570 ctok=96 wall=6738.5 ttft=1376.2 peval=1314.7 eval=5365.1 load=1.4 contam=False
+  rep6 ptok=4466 ctok=27 wall=2614.1 ttft=1137.6 peval=1081.0 eval=1473.7 load=1.6 contam=False
+  rep7 ptok=3859 ctok=50 wall=4479.3 ttft=851.4 peval=785.1 eval=3632.0 load=2.0 contam=False
+  rep8 ptok=3886 ctok=96 wall=7551.7 ttft=939.1 peval=891.6 eval=6611.8 load=1.4 contam=False
+  rep9 ptok=3923 ctok=96 wall=6457.6 ttft=1033.2 peval=970.1 eval=5427.7 load=2.8 contam=False
+  rep10 ptok=3727 ctok=50 wall=3411.9 ttft=707.2 peval=645.7 eval=2703.8 load=6.0 contam=False
+  rep11 ptok=3438 ctok=42 wall=3596.8 ttft=649.0 peval=593.0 eval=2947.2 load=2.1 contam=False
+  rep12 ptok=3500 ctok=29 wall=2362.4 ttft=762.8 peval=706.5 eval=1599.3 load=2.3 contam=False
+  rep13 ptok=4613 ctok=96 wall=6470.4 ttft=1199.7 peval=1154.3 eval=5269.7 load=1.7 contam=False
+  rep14 ptok=3743 ctok=96 wall=7802.5 ttft=1070.7 peval=1012.6 eval=6731.4 load=1.5 contam=False
+  rep15 ptok=4570 ctok=76 wall=5330.4 ttft=1151.2 peval=1087.6 eval=4178.6 load=2.2 contam=False
+  rep16 ptok=4466 ctok=63 wall=5097.5 ttft=1165.2 peval=1100.5 eval=3931.5 load=1.3 contam=False
+  rep17 ptok=3859 ctok=50 wall=4127.2 ttft=986.8 peval=930.1 eval=3139.9 load=1.4 contam=False
+  rep18 ptok=3886 ctok=57 wall=3882.3 ttft=781.7 peval=722.8 eval=3100.0 load=1.6 contam=False
+  rep19 ptok=3923 ctok=37 wall=2806.9 ttft=758.2 peval=699.0 eval=2048.1 load=2.1 contam=False
+BLOCK DONE ollama sys40 rotate  clean=20
+BLOCK ollama mid3k rotate  reps=20
+  rep0 ptok=3030 ctok=25 wall=3881.6 ttft=2230.3 peval=2031.8 eval=1650.6 load=2.1 contam=False
+  rep1 ptok=2844 ctok=44 wall=3408.1 ttft=615.2 peval=567.4 eval=2791.6 load=2.0 contam=False
+  rep2 ptok=2906 ctok=41 wall=2815.5 ttft=582.7 peval=529.8 eval=2231.9 load=1.7 contam=False
+  rep3 ptok=3069 ctok=25 wall=1966.5 ttft=658.9 peval=605.3 eval=1307.0 load=2.2 contam=False
+  rep4 ptok=3038 ctok=32 wall=2675.9 ttft=671.5 peval=616.6 eval=2003.8 load=2.2 contam=False
+  rep5 ptok=3068 ctok=20 wall=2119.6 ttft=769.2 peval=717.7 eval=1349.8 load=2.6 contam=False
+  rep6 ptok=3068 ctok=22 wall=2294.1 ttft=851.6 peval=805.6 eval=1441.8 load=2.1 contam=False
+  rep7 ptok=3006 ctok=63 wall=4071.0 ttft=598.0 peval=547.6 eval=3472.1 load=1.3 contam=False
+  rep8 ptok=3028 ctok=96 wall=6591.6 ttft=622.3 peval=571.4 eval=5968.5 load=1.4 contam=False
+  rep9 ptok=3014 ctok=50 wall=3635.5 ttft=682.0 peval=641.4 eval=2950.8 load=1.2 contam=False
+  rep10 ptok=3030 ctok=25 wall=1959.4 ttft=653.7 peval=600.6 eval=1305.4 load=2.1 contam=False
+  rep11 ptok=2844 ctok=44 wall=2872.9 ttft=514.9 peval=463.9 eval=2357.3 load=5.3 contam=False
+  rep12 ptok=2906 ctok=29 wall=2410.0 ttft=538.1 peval=484.5 eval=1871.2 load=2.1 contam=False
+  rep13 ptok=3069 ctok=25 wall=2432.9 ttft=767.9 peval=720.9 eval=1664.4 load=2.1 contam=False
+  rep14 ptok=3038 ctok=25 wall=1992.1 ttft=623.9 peval=573.6 eval=1367.7 load=2.5 contam=False
+  rep15 ptok=3068 ctok=57 wall=3764.3 ttft=651.4 peval=587.2 eval=3122.5 load=2.0 contam=False
+  rep16 ptok=3068 ctok=54 wall=4095.2 ttft=640.3 peval=587.6 eval=3454.2 load=2.1 contam=False
+  rep17 ptok=3006 ctok=52 wall=3738.8 ttft=727.6 peval=675.1 eval=3008.6 load=2.1 contam=False
+  rep18 ptok=3028 ctok=96 wall=5994.6 ttft=675.0 peval=610.0 eval=5326.3 load=2.0 contam=False
+  rep19 ptok=3014 ctok=96 wall=7382.7 ttft=802.5 peval=749.8 eval=6579.3 load=2.0 contam=False
+BLOCK DONE ollama mid3k rotate  clean=20
+BLOCK ollama min1k rotate  reps=20
+  rep0 ptok=717 ctok=30 wall=2308.8 ttft=673.7 peval=551.7 eval=1635.2 load=1.3 contam=False
+  rep1 ptok=698 ctok=41 wall=2822.4 ttft=599.0 peval=499.0 eval=2223.3 load=1.3 contam=False
+  rep2 ptok=710 ctok=34 wall=2394.4 ttft=582.6 peval=508.6 eval=1810.4 load=1.4 contam=False
+  rep3 ptok=718 ctok=16 wall=1941.4 ttft=813.1 peval=652.1 eval=1128.1 load=1.1 contam=False
+  rep4 ptok=731 ctok=35 wall=3259.9 ttft=825.3 peval=606.3 eval=2434.5 load=1.2 contam=False
+  rep5 ptok=739 ctok=96 wall=5943.4 ttft=631.5 peval=521.4 eval=5307.5 load=0.9 contam=False
+  rep6 ptok=749 ctok=12 wall=1305.1 ttft=698.3 peval=530.5 eval=606.6 load=1.3 contam=False
+  rep7 ptok=718 ctok=5 wall=839.8 ttft=609.1 peval=533.9 eval=230.4 load=1.2 contam=False
+  rep8 ptok=717 ctok=71 wall=5854.9 ttft=898.2 peval=745.8 eval=4955.1 load=1.4 contam=False
+  rep9 ptok=723 ctok=15 wall=1724.2 ttft=733.0 peval=610.5 eval=990.7 load=1.3 contam=False
+  rep10 ptok=717 ctok=17 wall=1631.0 ttft=605.3 peval=375.6 eval=1025.5 load=1.3 contam=False
+  rep11 ptok=698 ctok=41 wall=2835.6 ttft=615.0 peval=507.8 eval=2220.2 load=1.5 contam=False
+  rep12 ptok=710 ctok=34 wall=2516.2 ttft=658.9 peval=495.8 eval=1854.4 load=1.4 contam=False
+  rep13 ptok=718 ctok=16 wall=1478.6 ttft=657.1 peval=491.0 eval=820.9 load=1.6 contam=False
+  rep14 ptok=731 ctok=35 wall=3263.0 ttft=996.8 peval=700.4 eval=2266.1 load=1.4 contam=False
+  rep15 ptok=739 ctok=96 wall=6564.3 ttft=575.3 peval=357.6 eval=5989.2 load=1.4 contam=False
+  rep16 ptok=749 ctok=12 wall=1327.3 ttft=662.3 peval=510.1 eval=663.6 load=1.0 contam=False
+  rep17 ptok=718 ctok=5 wall=675.2 ttft=441.8 peval=277.1 eval=233.1 load=1.3 contam=False
+  rep18 ptok=717 ctok=75 wall=5195.0 ttft=456.2 peval=288.3 eval=4738.5 load=1.3 contam=False
+  rep19 ptok=723 ctok=17 wall=1770.4 ttft=594.0 peval=376.9 eval=1176.2 load=0.9 contam=False
+BLOCK DONE ollama min1k rotate  clean=20
+BLOCK ollama full nonce  reps=10
+  rep0 ptok=5857 ctok=48 wall=6140.2 ttft=3508.2 peval=3324.7 eval=2631.5 load=2.4 contam=False
+  rep1 ptok=5494 ctok=44 wall=5364.7 ttft=3250.0 peval=3085.2 eval=2114.1 load=2.4 contam=False
+  rep2 ptok=5558 ctok=27 wall=4457.8 ttft=3053.1 peval=2870.1 eval=1403.1 load=2.2 contam=False
+  rep3 ptok=6749 ctok=96 wall=7800.5 ttft=3615.1 peval=3460.5 eval=4184.6 load=2.4 contam=False
+  rep4 ptok=5833 ctok=51 wall=5264.7 ttft=3065.2 peval=2921.3 eval=2198.6 load=2.3 contam=False
+  rep5 ptok=6677 ctok=80 wall=6790.6 ttft=3161.2 peval=3053.6 eval=3626.5 load=2.1 contam=False
+  rep6 ptok=6575 ctok=51 wall=7526.1 ttft=4037.5 peval=3907.9 eval=3488.2 load=2.4 contam=False
+  rep7 ptok=5983 ctok=73 wall=7323.2 ttft=3407.4 peval=3237.1 eval=3915.0 load=2.4 contam=False
+  rep8 ptok=6009 ctok=48 wall=7068.2 ttft=3743.5 peval=3592.4 eval=3323.7 load=1.6 contam=False
+  rep9 ptok=6007 ctok=51 wall=6423.9 ttft=3640.1 peval=3442.9 eval=2783.4 load=1.5 contam=False
+BLOCK DONE ollama full nonce  clean=10
+BLOCK ollama mid3k nonce  reps=10
+  rep0 ptok=3061 ctok=50 wall=4785.0 ttft=1863.8 peval=1734.3 eval=2920.7 load=1.5 contam=False
+  rep1 ptok=2877 ctok=44 wall=5077.5 ttft=2086.7 peval=1886.7 eval=2990.2 load=1.9 contam=False
+  rep2 ptok=2937 ctok=32 wall=3660.5 ttft=3614.4 peval=1777.2 eval=1725.3 load=2.2 contam=True
+  rep2 ptok=2938 ctok=29 wall=3321.4 ttft=1727.2 peval=1613.6 eval=1593.6 load=2.2 contam=False
+  rep3 ptok=3101 ctok=25 wall=3347.6 ttft=1929.9 peval=1800.8 eval=1417.0 load=2.0 contam=False
+  rep4 ptok=3070 ctok=25 wall=3742.5 ttft=2230.6 peval=2024.4 eval=1508.7 load=2.1 contam=False
+  rep5 ptok=3099 ctok=27 wall=3400.3 ttft=1932.2 peval=1802.5 eval=1468.6 load=2.1 contam=False
+  rep6 ptok=3103 ctok=6 wall=2261.2 ttft=1968.9 peval=1823.6 eval=291.8 load=2.1 contam=False
+  rep7 ptok=3038 ctok=63 wall=6268.1 ttft=1903.8 peval=1761.5 eval=4364.2 load=1.9 contam=False
+  rep8 ptok=3062 ctok=69 wall=5896.9 ttft=2000.3 peval=1850.5 eval=3896.4 load=2.0 contam=False
+  rep9 ptok=3046 ctok=43 wall=4452.3 ttft=1905.2 peval=1772.1 eval=2546.6 load=1.5 contam=False
+BLOCK DONE ollama mid3k nonce  clean=10
+BLOCK ollama min1k nonce  reps=10
+  rep0 ptok=750 ctok=55 wall=4638.3 ttft=810.7 peval=672.9 eval=3825.0 load=1.3 contam=False
+  rep1 ptok=729 ctok=23 wall=2277.6 ttft=717.7 peval=607.6 eval=1559.8 load=1.3 contam=False
+  rep2 ptok=744 ctok=36 wall=2990.1 ttft=731.4 peval=618.9 eval=2259.0 load=1.3 contam=False
+  rep3 ptok=750 ctok=49 wall=2138.7 ttft=471.8 peval=397.8 eval=1666.9 load=1.2 contam=False
+  rep4 ptok=763 ctok=96 wall=4590.4 ttft=423.3 peval=363.6 eval=4167.2 load=1.3 contam=False
+  rep5 ptok=772 ctok=23 wall=1699.4 ttft=560.6 peval=487.2 eval=1138.7 load=1.2 contam=False
+  rep6 ptok=779 ctok=71 wall=3254.1 ttft=568.5 peval=488.1 eval=2685.5 load=1.4 contam=False
+  rep7 ptok=751 ctok=5 wall=547.9 ttft=410.1 peval=345.6 eval=137.9 load=1.1 contam=False
+  rep8 ptok=752 ctok=93 wall=4125.9 ttft=422.4 peval=366.5 eval=3703.5 load=1.1 contam=False
+  rep9 ptok=756 ctok=5 wall=752.2 ttft=546.1 peval=462.0 eval=206.1 load=1.1 contam=False
+BLOCK DONE ollama min1k nonce  clean=10
+ALL DONE ollama-main

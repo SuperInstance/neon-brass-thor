@@ -1,0 +1,183 @@
+2026-12-21T23:51:06Z NATIVE-SEEDS-WATCHER-START (waiting for DECISION-EVAL-BATTERY-DONE)
+2026-12-23T03:39:12Z battery marker present; native seed expansion begins
+2026-12-23T03:39:12Z start ollama-native-nothink-s1
+2026-12-23T03:39:17Z preload: ollama neon-brass-gemma pinned
+2026-12-23T03:39:20Z item 0/300 lat=2.63s overlapped=False waited_total=0s
+2026-12-23T03:39:43Z item 10/300 lat=3.50s overlapped=False waited_total=0s
+2026-12-23T03:40:04Z item 20/300 lat=2.08s overlapped=False waited_total=0s
+2026-12-23T03:40:19Z item 30/300 lat=0.59s overlapped=False waited_total=0s
+2026-12-23T03:40:32Z item 40/300 lat=1.44s overlapped=False waited_total=0s
+2026-12-23T03:42:40Z item 50/300 lat=12.76s overlapped=False waited_total=1s
+2026-12-23T03:44:56Z item 60/300 lat=12.32s overlapped=False waited_total=1s
+2026-12-23T03:47:03Z item 70/300 lat=12.56s overlapped=False waited_total=1s
+2026-12-23T03:49:12Z item 80/300 lat=12.80s overlapped=False waited_total=1s
+2026-12-23T03:51:21Z item 90/300 lat=12.89s overlapped=False waited_total=1s
+2026-12-23T03:53:31Z item 100/300 lat=12.92s overlapped=False waited_total=1s
+2026-12-23T03:55:42Z item 110/300 lat=13.02s overlapped=False waited_total=1s
+2026-12-23T03:57:34Z item 120/300 lat=12.85s overlapped=False waited_total=2s
+2026-12-23T03:59:52Z item 130/300 lat=13.81s overlapped=False waited_total=2s
+2026-12-23T04:02:12Z item 140/300 lat=13.72s overlapped=False waited_total=2s
+2026-12-23T04:04:30Z item 150/300 lat=14.30s overlapped=False waited_total=2s
+2026-12-23T04:06:52Z item 160/300 lat=13.71s overlapped=False waited_total=2s
+2026-12-23T04:09:12Z item 170/300 lat=15.36s overlapped=False waited_total=2s
+2026-12-23T04:11:33Z item 180/300 lat=13.59s overlapped=False waited_total=2s
+2026-12-23T04:13:44Z item 190/300 lat=3.74s overlapped=False waited_total=2s
+2026-12-23T04:16:01Z item 200/300 lat=13.12s overlapped=False waited_total=2s
+2026-12-23T04:17:31Z item 210/300 lat=5.91s overlapped=False waited_total=3s
+2026-12-23T04:18:41Z item 220/300 lat=6.09s overlapped=False waited_total=3s
+2026-12-23T04:20:00Z item 230/300 lat=6.97s overlapped=False waited_total=3s
+2026-12-23T04:21:11Z item 240/300 lat=8.20s overlapped=False waited_total=3s
+2026-12-23T04:22:23Z item 250/300 lat=4.26s overlapped=False waited_total=3s
+2026-12-23T04:23:29Z item 260/300 lat=6.07s overlapped=False waited_total=3s
+2026-12-23T04:24:36Z item 270/300 lat=7.21s overlapped=False waited_total=3s
+2026-12-23T04:25:55Z item 280/300 lat=7.72s overlapped=False waited_total=3s
+2026-12-23T04:27:03Z item 290/300 lat=5.63s overlapped=False waited_total=4s
+2026-12-23T04:28:19Z item 299/300 lat=5.90s overlapped=False waited_total=4s
+{
+ "model": "neon-brass-gemma",
+ "backend": "ollama-native",
+ "base_url": "http://127.0.0.1:11434",
+ "items": 300,
+ "seeds": [
+  1
+ ],
+ "label": "ollama native api think:false",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.2397,
+ "per_seed": {
+  "1": {
+   "items": 300,
+   "agreement": 0.2397,
+   "valid_call_rate": 0.978,
+   "clean_rate": 0.9633,
+   "parse_rate": 0.99,
+   "plan_rate": 1.0,
+   "errors": {
+    "bad_spot": 5,
+    "unknown_arg": 2,
+    "tech_done": 1
+   },
+   "seconds": 2946.5,
+   "waited_s": 3.6,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 12.486,
+     "mean_s": 9.779,
+     "p95_s": 14.397,
+     "min_s": 0.592,
+     "max_s": 20.161
+    },
+    "non_overlapped": {
+     "n": 300,
+     "median_s": 12.486,
+     "mean_s": 9.779,
+     "p95_s": 14.397,
+     "min_s": 0.592,
+     "max_s": 20.161
+    },
+    "overlapped_items": 0
+   }
+  }
+ }
+}
+2026-12-23T04:28:19Z done ollama-native-nothink-s1 rc=0
+2026-12-23T04:28:19Z start ollama-native-nothink-s2
+2026-12-23T04:28:19Z preload: ollama neon-brass-gemma pinned
+2026-12-23T04:28:25Z item 0/300 lat=5.37s overlapped=False waited_total=0s
+2026-12-23T04:29:34Z item 10/300 lat=10.66s overlapped=False waited_total=0s
+2026-12-23T04:30:44Z item 20/300 lat=6.95s overlapped=False waited_total=0s
+2026-12-23T04:31:47Z item 30/300 lat=4.93s overlapped=False waited_total=0s
+2026-12-23T04:32:52Z item 40/300 lat=8.48s overlapped=False waited_total=0s
+2026-12-23T04:33:48Z item 50/300 lat=7.44s overlapped=False waited_total=1s
+2026-12-23T04:35:06Z item 60/300 lat=8.04s overlapped=False waited_total=1s
+2026-12-23T04:36:15Z item 70/300 lat=5.58s overlapped=False waited_total=1s
+2026-12-23T04:37:26Z item 80/300 lat=6.97s overlapped=False waited_total=1s
+2026-12-23T04:38:35Z item 90/300 lat=7.26s overlapped=False waited_total=1s
+2026-12-23T04:39:50Z item 100/300 lat=8.43s overlapped=False waited_total=1s
+2026-12-23T04:40:49Z item 110/300 lat=8.60s overlapped=False waited_total=1s
+2026-12-23T04:41:58Z item 120/300 lat=6.73s overlapped=False waited_total=1s
+2026-12-23T04:43:06Z item 130/300 lat=5.94s overlapped=False waited_total=2s
+2026-12-23T04:44:14Z item 140/300 lat=6.22s overlapped=False waited_total=2s
+2026-12-23T04:45:26Z item 150/300 lat=7.01s overlapped=False waited_total=2s
+2026-12-23T04:46:49Z item 160/300 lat=10.15s overlapped=False waited_total=2s
+2026-12-23T04:47:49Z item 170/300 lat=2.64s overlapped=False waited_total=2s
+2026-12-23T04:48:58Z item 180/300 lat=8.49s overlapped=False waited_total=2s
+2026-12-23T04:50:07Z item 190/300 lat=5.85s overlapped=False waited_total=2s
+2026-12-23T04:50:49Z item 200/300 lat=2.57s overlapped=False waited_total=2s
+2026-12-23T04:51:25Z item 210/300 lat=2.42s overlapped=False waited_total=2s
+2026-12-23T04:51:56Z item 220/300 lat=2.83s overlapped=False waited_total=3s
+2026-12-23T05:08:03Z item 230/300 lat=3.61s overlapped=True waited_total=931s
+2026-12-23T05:34:08Z item 240/300 lat=3.22s overlapped=False waited_total=2470s
+2026-12-23T05:34:38Z item 250/300 lat=2.67s overlapped=False waited_total=2471s
+2026-12-23T05:35:12Z item 260/300 lat=4.30s overlapped=False waited_total=2471s
+2026-12-23T05:35:40Z item 270/300 lat=2.71s overlapped=False waited_total=2471s
+2026-12-23T05:58:42Z item 280/300 lat=1.54s overlapped=True waited_total=3815s
+2026-12-23T06:16:03Z item 290/300 lat=3.93s overlapped=False waited_total=4828s
+2026-12-23T06:16:29Z item 299/300 lat=2.85s overlapped=False waited_total=4828s
+{
+ "model": "neon-brass-gemma",
+ "backend": "ollama-native",
+ "base_url": "http://127.0.0.1:11434",
+ "items": 300,
+ "seeds": [
+  2
+ ],
+ "label": "ollama native api think:false",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.2327,
+ "per_seed": {
+  "2": {
+   "items": 300,
+   "agreement": 0.2327,
+   "valid_call_rate": 0.9724,
+   "clean_rate": 0.95,
+   "parse_rate": 0.9833,
+   "plan_rate": 1.0,
+   "errors": {
+    "bad_spot": 6,
+    "unknown_unit": 2,
+    "unknown_arg": 2
+   },
+   "seconds": 6489.7,
+   "waited_s": 4828.2,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 5.648,
+     "mean_s": 5.523,
+     "p95_s": 9.935,
+     "min_s": 0.804,
+     "max_s": 13.908
+    },
+    "non_overlapped": {
+     "n": 288,
+     "median_s": 5.736,
+     "mean_s": 5.654,
+     "p95_s": 9.935,
+     "min_s": 1.115,
+     "max_s": 13.908
+    },
+    "overlapped_items": 12
+   }
+  }
+ }
+}
+2026-12-23T06:16:29Z done ollama-native-nothink-s2 rc=0
+2026-12-23T06:16:29Z NATIVE-SEEDS-DONE

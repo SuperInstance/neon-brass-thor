@@ -1,0 +1,444 @@
+total LLM decisions: 31094  matches: 132
+
+== BATCH league-20261219-a ALL n= 1842
+ latency_ms {'n': 1842, 'med': 2216.5, 'mean': 3023.1, 'p90': 6646.5, 'p99': 12692.5, 'min': 298, 'max': 21749}
+ cost_ticks {'n': 1842, 'med': 45.0, 'mean': 60.9, 'p90': 133.0, 'p99': 254.0, 'min': 6, 'max': 435}
+ prompt_tok {'n': 1840, 'med': 3599.0, 'mean': 3413.3, 'p90': 4059.0, 'p99': 4153.4, 'min': 2830, 'max': 4182}
+ compl_tok  {'n': 1842, 'med': 65.0, 'mean': 77.1, 'p90': 134.9, 'p99': 311.8, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-7632.0ms slope=3.1162 ms/tok (3116.2 ms/1k) R2=0.342 r=0.585
+ OLS lat~prompt+compl: a=-3216.4 b_prompt=1.1595 ms/tok c_compl=29.323 ms/tok R2=0.626
+  at median ptok=3599.0 ctok=65.5: prefill~4173ms decode~1921ms intercept -3216ms shares prefill 145.0% decode 66.8% fixed -111.8%
+  implied decode 34.1 tok/s prefill 862 tok/s
+
+== league-20261219-a :: llama32-turtle n= 838
+ latency_ms {'n': 838, 'med': 764.5, 'mean': 928.8, 'p90': 1419.6, 'p99': 3650.0, 'min': 298, 'max': 5609}
+ cost_ticks {'n': 838, 'med': 16.0, 'mean': 19.1, 'p90': 29.0, 'p99': 73.6, 'min': 6, 'max': 113}
+ prompt_tok {'n': 838, 'med': 2867.0, 'mean': 2876.3, 'p90': 2911.0, 'p99': 2968.0, 'min': 2830, 'max': 3070}
+ compl_tok  {'n': 838, 'med': 37.0, 'mean': 36.0, 'p90': 46.0, 'p99': 137.0, 'min': 13, 'max': 338}
+ OLS lat~prompt: intercept=-1560.3ms slope=0.8654 ms/tok (865.4 ms/1k) R2=0.002 r=0.042
+ OLS lat~prompt+compl: a=3357.0 b_prompt=-1.0710 ms/tok c_compl=18.101 ms/tok R2=0.531
+  at median ptok=2867.0 ctok=37.0: prefill~-3071ms decode~670ms intercept 3357ms shares prefill -321.2% decode 70.1% fixed 351.1%
+
+== league-20261219-a :: nemotron30-balanced n= 609
+ latency_ms {'n': 609, 'med': 3606, 'mean': 3906.4, 'p90': 5827.6, 'p99': 12104.3, 'min': 1374, 'max': 21749}
+ cost_ticks {'n': 609, 'med': 73, 'mean': 78.6, 'p90': 117.0, 'p99': 242.8, 'min': 28, 'max': 435}
+ prompt_tok {'n': 609, 'med': 4021, 'mean': 4022.5, 'p90': 4117.0, 'p99': 4165.9, 'min': 3782, 'max': 4182}
+ compl_tok  {'n': 609, 'med': 89, 'mean': 101.9, 'p90': 146.2, 'p99': 384.0, 'min': 34, 'max': 384}
+ OLS lat~prompt: intercept=2899.4ms slope=0.2504 ms/tok (250.4 ms/1k) R2=0.000 r=0.009
+ OLS lat~prompt+compl: a=15097.3 b_prompt=-3.2948 ms/tok c_compl=20.240 ms/tok R2=0.311
+  at median ptok=4021 ctok=89: prefill~-13249ms decode~1801ms intercept 15097ms shares prefill -363.0% decode 49.4% fixed 413.6%
+
+== league-20261219-a :: qwen35-rusher n= 395
+ latency_ms {'n': 395, 'med': 4535, 'mean': 6104.3, 'p90': 10130.0, 'p99': 14174.5, 'min': 2737, 'max': 20003}
+ cost_ticks {'n': 395, 'med': 91, 'mean': 122.6, 'p90': 203.2, 'p99': 284.4, 'min': 55, 'max': 401}
+ prompt_tok {'n': 393, 'med': 3610, 'mean': 3614.5, 'p90': 3669.0, 'p99': 3703.2, 'min': 3467, 'max': 3795}
+ compl_tok  {'n': 395, 'med': 98, 'mean': 126.0, 'p90': 238.0, 'p99': 308.1, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-58821.1ms slope=17.9429 ms/tok (17942.9 ms/1k) R2=0.058 r=0.240
+ OLS lat~prompt+compl: a=1454.7 b_prompt=0.2540 ms/tok c_compl=28.915 ms/tok R2=0.390
+  at median ptok=3610 ctok=98: prefill~917ms decode~2834ms intercept 1455ms shares prefill 17.6% decode 54.4% fixed 27.9%
+  implied decode 34.6 tok/s prefill 3938 tok/s
+
+== BATCH league-20261219-b ALL n= 25471
+ latency_ms {'n': 25471, 'med': 1141, 'mean': 1885.1, 'p90': 3976, 'p99': 10377.6, 'min': 390, 'max': 20003}
+ cost_ticks {'n': 25471, 'med': 23, 'mean': 38.2, 'p90': 80, 'p99': 208.0, 'min': 8, 'max': 401}
+ prompt_tok {'n': 25468, 'med': 6535.0, 'mean': 6332.0, 'p90': 6988.0, 'p99': 7345.0, 'min': 5320, 'max': 7624}
+ compl_tok  {'n': 25470, 'med': 58.0, 'mean': 78.9, 'p90': 138.0, 'p99': 384.0, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-3935.3ms slope=0.9190 ms/tok (919.0 ms/1k) R2=0.091 r=0.302
+ OLS lat~prompt+compl: a=-2083.6 b_prompt=0.3476 ms/tok c_compl=22.400 ms/tok R2=0.721
+  at median ptok=6535.0 ctok=58.0: prefill~2271ms decode~1299ms intercept -2084ms shares prefill 152.8% decode 87.4% fixed -140.1%
+  implied decode 44.6 tok/s prefill 2877 tok/s
+
+== league-20261219-b :: gemma-sft-balanced n= 9296
+ latency_ms {'n': 9296, 'med': 978.0, 'mean': 1126.9, 'p90': 1706.0, 'p99': 3352.6, 'min': 540, 'max': 7887}
+ cost_ticks {'n': 9296, 'med': 20.0, 'mean': 23.0, 'p90': 35.0, 'p99': 67.1, 'min': 11, 'max': 158}
+ prompt_tok {'n': 9296, 'med': 6566.0, 'mean': 6572.4, 'p90': 7042.0, 'p99': 7390.0, 'min': 5849, 'max': 7624}
+ compl_tok  {'n': 9296, 'med': 49.0, 'mean': 56.8, 'p90': 98.0, 'p99': 181.0, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=-3873.8ms slope=0.7609 ms/tok (760.9 ms/1k) R2=0.181 r=0.425
+ OLS lat~prompt+compl: a=-1731.6 b_prompt=0.3365 ms/tok c_compl=11.381 ms/tok R2=0.464
+  at median ptok=6566.0 ctok=49.0: prefill~2210ms decode~558ms intercept -1732ms shares prefill 213.3% decode 53.8% fixed -167.2%
+  implied decode 87.9 tok/s prefill 2971 tok/s
+
+== league-20261219-b :: llama32-turtle n= 7772
+ latency_ms {'n': 7772, 'med': 826.0, 'mean': 1161.5, 'p90': 1198.0, 'p99': 5879.3, 'min': 390, 'max': 9518}
+ cost_ticks {'n': 7772, 'med': 17.0, 'mean': 23.7, 'p90': 24.0, 'p99': 118.0, 'min': 8, 'max': 191}
+ prompt_tok {'n': 7771, 'med': 5461, 'mean': 5469.5, 'p90': 5560, 'p99': 5607.3, 'min': 5320, 'max': 5891}
+ compl_tok  {'n': 7771, 'med': 40, 'mean': 62.5, 'p90': 63, 'p99': 384.0, 'min': 12, 'max': 384}
+ OLS lat~prompt: intercept=4832.7ms slope=-0.6712 ms/tok (-671.2 ms/1k) R2=0.001 r=-0.035
+ OLS lat~prompt+compl: a=-1366.0 b_prompt=0.2937 ms/tok c_compl=14.738 ms/tok R2=0.995
+  at median ptok=5461 ctok=40: prefill~1604ms decode~590ms intercept -1366ms shares prefill 193.9% decode 71.3% fixed -165.1%
+  implied decode 67.9 tok/s prefill 3405 tok/s
+
+== league-20261219-b :: nemotron30-balanced n= 6139
+ latency_ms {'n': 6139, 'med': 2141, 'mean': 2306.9, 'p90': 2957.2, 'p99': 6671.9, 'min': 1180, 'max': 14067}
+ cost_ticks {'n': 6139, 'med': 43, 'mean': 46.6, 'p90': 60.0, 'p99': 134.0, 'min': 24, 'max': 282}
+ prompt_tok {'n': 6139, 'med': 6905, 'mean': 6933.6, 'p90': 7107.0, 'p99': 7406.6, 'min': 6594, 'max': 7594}
+ compl_tok  {'n': 6139, 'med': 90, 'mean': 99.0, 'p90': 138.0, 'p99': 384.0, 'min': 28, 'max': 384}
+ OLS lat~prompt: intercept=-5069.0ms slope=1.0638 ms/tok (1063.8 ms/1k) R2=0.024 r=0.155
+ OLS lat~prompt+compl: a=-2871.8 b_prompt=0.5235 ms/tok c_compl=15.640 ms/tok R2=0.883
+  at median ptok=6905 ctok=90: prefill~3615ms decode~1408ms intercept -2872ms shares prefill 168.1% decode 65.5% fixed -133.5%
+  implied decode 63.9 tok/s prefill 1910 tok/s
+
+== league-20261219-b :: qwen35-rusher n= 2264
+ latency_ms {'n': 2264, 'med': 5216.0, 'mean': 6338.4, 'p90': 10563.4, 'p99': 14076.8, 'min': 1660, 'max': 20003}
+ cost_ticks {'n': 2264, 'med': 105.0, 'mean': 127.3, 'p90': 212.0, 'p99': 282.1, 'min': 34, 'max': 401}
+ prompt_tok {'n': 2262, 'med': 6677.0, 'mean': 6675.2, 'p90': 6911.9, 'p99': 7129.8, 'min': 6236, 'max': 7296}
+ compl_tok  {'n': 2264, 'med': 136.0, 'mean': 170.8, 'p90': 302.0, 'p99': 384.0, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-12970.4ms slope=2.8908 ms/tok (2890.8 ms/1k) R2=0.035 r=0.187
+ OLS lat~prompt+compl: a=2387.8 b_prompt=-0.1831 ms/tok c_compl=30.195 ms/tok R2=0.763
+  at median ptok=6677.0 ctok=136.0: prefill~-1223ms decode~4107ms intercept 2388ms shares prefill -23.2% decode 77.9% fixed 45.3%
+
+== BATCH league-20261219-b-ab2-cap-hard ALL n= 211
+ latency_ms {'n': 211, 'med': 2002, 'mean': 2002.5, 'p90': 2004, 'p99': 2006.9, 'min': 2000, 'max': 2013}
+ cost_ticks {'n': 211, 'med': 41, 'mean': 41.0, 'p90': 41, 'p99': 41.0, 'min': 40, 'max': 41}
+ prompt_tok {}
+ compl_tok  {'n': 209, 'med': 0, 'mean': 0, 'p90': 0.0, 'p99': 0.0, 'min': 0, 'max': 0}
+
+== league-20261219-b-ab2-cap-hard :: qwen35-rusher-cap2s n= 211
+ latency_ms {'n': 211, 'med': 2002, 'mean': 2002.5, 'p90': 2004, 'p99': 2006.9, 'min': 2000, 'max': 2013}
+ cost_ticks {'n': 211, 'med': 41, 'mean': 41.0, 'p90': 41, 'p99': 41.0, 'min': 40, 'max': 41}
+ prompt_tok {}
+ compl_tok  {'n': 209, 'med': 0, 'mean': 0, 'p90': 0.0, 'p99': 0.0, 'min': 0, 'max': 0}
+
+== BATCH league-20261219-b-ab2-qwen-gemma ALL n= 1660
+ latency_ms {'n': 1660, 'med': 1227.5, 'mean': 3026.7, 'p90': 3929.7, 'p99': 20003.0, 'min': 530, 'max': 20005}
+ cost_ticks {'n': 1660, 'med': 25.0, 'mean': 61.1, 'p90': 79.2, 'p99': 401.0, 'min': 11, 'max': 401}
+ prompt_tok {'n': 1519, 'med': 6636, 'mean': 6632.1, 'p90': 7067.2, 'p99': 7415.4, 'min': 5863, 'max': 7544}
+ compl_tok  {'n': 1654, 'med': 49.0, 'mean': 53.2, 'p90': 95.7, 'p99': 197.9, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=486.5ms slope=0.1454 ms/tok (145.4 ms/1k) R2=0.003 r=0.059
+ OLS lat~prompt+compl: a=2338.8 b_prompt=-0.2590 ms/tok c_compl=14.323 ms/tok R2=0.316
+  at median ptok=6636 ctok=49: prefill~-1718ms decode~702ms intercept 2339ms shares prefill -130.0% decode 53.1% fixed 176.9%
+
+== league-20261219-b-ab2-qwen-gemma :: gemma-sft-balanced n= 1519
+ latency_ms {'n': 1519, 'med': 1168, 'mean': 1451.0, 'p90': 2334.2, 'p99': 5190.9, 'min': 530, 'max': 9734}
+ cost_ticks {'n': 1519, 'med': 24, 'mean': 29.5, 'p90': 47.0, 'p99': 104.0, 'min': 11, 'max': 195}
+ prompt_tok {'n': 1519, 'med': 6636, 'mean': 6632.1, 'p90': 7067.2, 'p99': 7415.4, 'min': 5863, 'max': 7544}
+ compl_tok  {'n': 1519, 'med': 49, 'mean': 57.9, 'p90': 98.0, 'p99': 199.8, 'min': 23, 'max': 384}
+ OLS lat~prompt: intercept=486.5ms slope=0.1454 ms/tok (145.4 ms/1k) R2=0.003 r=0.059
+ OLS lat~prompt+compl: a=2338.8 b_prompt=-0.2590 ms/tok c_compl=14.323 ms/tok R2=0.316
+  at median ptok=6636 ctok=49: prefill~-1718ms decode~702ms intercept 2339ms shares prefill -130.0% decode 53.1% fixed 176.9%
+
+== league-20261219-b-ab2-qwen-gemma :: qwen35-rusher n= 141
+ latency_ms {'n': 141, 'med': 20002, 'mean': 20002.0, 'p90': 20003, 'p99': 20004.0, 'min': 20000, 'max': 20005}
+ cost_ticks {'n': 141, 'med': 401, 'mean': 401.0, 'p90': 401, 'p99': 401.0, 'min': 400, 'max': 401}
+ prompt_tok {}
+ compl_tok  {'n': 135, 'med': 0, 'mean': 0, 'p90': 0.0, 'p99': 0.0, 'min': 0, 'max': 0}
+
+== BATCH league-20261219-b-ab2-qwen-hard ALL n= 297
+ latency_ms {'n': 297, 'med': 6005, 'mean': 7213.5, 'p90': 12847.8, 'p99': 20003.0, 'min': 1949, 'max': 20003}
+ cost_ticks {'n': 297, 'med': 121, 'mean': 144.8, 'p90': 257.0, 'p99': 401.0, 'min': 39, 'max': 401}
+ prompt_tok {'n': 281, 'med': 6619, 'mean': 6596.9, 'p90': 6706, 'p99': 6874.2, 'min': 6236, 'max': 6990}
+ compl_tok  {'n': 296, 'med': 114.5, 'mean': 142.2, 'p90': 239.0, 'p99': 384.0, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-4303.5ms slope=1.6354 ms/tok (1635.4 ms/1k) R2=0.005 r=0.068
+ OLS lat~prompt+compl: a=18277.2 b_prompt=-2.5691 ms/tok c_compl=34.437 ms/tok R2=0.638
+  at median ptok=6619 ctok=119: prefill~-17005ms decode~4098ms intercept 18277ms shares prefill -316.7% decode 76.3% fixed 340.4%
+
+== league-20261219-b-ab2-qwen-hard :: qwen35-rusher n= 297
+ latency_ms {'n': 297, 'med': 6005, 'mean': 7213.5, 'p90': 12847.8, 'p99': 20003.0, 'min': 1949, 'max': 20003}
+ cost_ticks {'n': 297, 'med': 121, 'mean': 144.8, 'p90': 257.0, 'p99': 401.0, 'min': 39, 'max': 401}
+ prompt_tok {'n': 281, 'med': 6619, 'mean': 6596.9, 'p90': 6706, 'p99': 6874.2, 'min': 6236, 'max': 6990}
+ compl_tok  {'n': 296, 'med': 114.5, 'mean': 142.2, 'p90': 239.0, 'p99': 384.0, 'min': 0, 'max': 384}
+ OLS lat~prompt: intercept=-4303.5ms slope=1.6354 ms/tok (1635.4 ms/1k) R2=0.005 r=0.068
+ OLS lat~prompt+compl: a=18277.2 b_prompt=-2.5691 ms/tok c_compl=34.437 ms/tok R2=0.638
+  at median ptok=6619 ctok=119: prefill~-17005ms decode~4098ms intercept 18277ms shares prefill -316.7% decode 76.3% fixed 340.4%
+
+== BATCH playtest-20261219 ALL n= 1609
+ latency_ms {'n': 1609, 'med': 1478, 'mean': 2324.0, 'p90': 5910.8, 'p99': 12408.5, 'min': 318, 'max': 17114}
+ cost_ticks {'n': 1609, 'med': 30, 'mean': 47.0, 'p90': 119.0, 'p99': 248.6, 'min': 7, 'max': 343}
+ prompt_tok {'n': 1609, 'med': 3315, 'mean': 3230.4, 'p90': 3611.0, 'p99': 3700.8, 'min': 2830, 'max': 3810}
+ compl_tok  {'n': 1609, 'med': 42, 'mean': 55.1, 'p90': 100.0, 'p99': 210.8, 'min': 16, 'max': 384}
+ OLS lat~prompt: intercept=-15269.6ms slope=5.4463 ms/tok (5446.3 ms/1k) R2=0.409 r=0.640
+ OLS lat~prompt+compl: a=-7192.7 b_prompt=2.2668 ms/tok c_compl=39.822 ms/tok R2=0.710
+  at median ptok=3315 ctok=42: prefill~7514ms decode~1673ms intercept -7193ms shares prefill 376.8% decode 83.9% fixed -360.7%
+  implied decode 25.1 tok/s prefill 441 tok/s
+
+== playtest-20261219 :: gemma-sft-balanced n= 745
+ latency_ms {'n': 745, 'med': 1621, 'mean': 1903.4, 'p90': 2806.6, 'p99': 7334.2, 'min': 582, 'max': 12936}
+ cost_ticks {'n': 745, 'med': 33, 'mean': 38.6, 'p90': 56.6, 'p99': 147.0, 'min': 12, 'max': 259}
+ prompt_tok {'n': 745, 'med': 3366, 'mean': 3366.0, 'p90': 3478.0, 'p99': 3597.5, 'min': 3098, 'max': 3763}
+ compl_tok  {'n': 745, 'med': 47, 'mean': 50.0, 'p90': 82.0, 'p99': 140.0, 'min': 25, 'max': 220}
+ OLS lat~prompt: intercept=-10747.8ms slope=3.7585 ms/tok (3758.5 ms/1k) R2=0.091 r=0.302
+ OLS lat~prompt+compl: a=-3479.8 b_prompt=1.1137 ms/tok c_compl=32.699 ms/tok R2=0.504
+  at median ptok=3366 ctok=47: prefill~3749ms decode~1537ms intercept -3480ms shares prefill 207.6% decode 85.1% fixed -192.7%
+  implied decode 30.6 tok/s prefill 898 tok/s
+
+== playtest-20261219 :: llama32-turtle n= 598
+ latency_ms {'n': 598, 'med': 713.5, 'mean': 929.0, 'p90': 1559.3, 'p99': 3220.2, 'min': 318, 'max': 5368}
+ cost_ticks {'n': 598, 'med': 15.0, 'mean': 19.1, 'p90': 32.0, 'p99': 65.0, 'min': 7, 'max': 108}
+ prompt_tok {'n': 598, 'med': 2876.0, 'mean': 2887.9, 'p90': 2943.0, 'p99': 2986.0, 'min': 2830, 'max': 2988}
+ compl_tok  {'n': 598, 'med': 31.0, 'mean': 34.9, 'p90': 50.0, 'p99': 137.2, 'min': 16, 'max': 384}
+ OLS lat~prompt: intercept=-6372.1ms slope=2.5282 ms/tok (2528.2 ms/1k) R2=0.019 r=0.138
+ OLS lat~prompt+compl: a=-1579.3 b_prompt=0.6672 ms/tok c_compl=16.648 ms/tok R2=0.545
+  at median ptok=2876.0 ctok=31.0: prefill~1919ms decode~516ms intercept -1579ms shares prefill 224.3% decode 60.3% fixed -184.6%
+  implied decode 60.1 tok/s prefill 1499 tok/s
+
+== playtest-20261219 :: qwen35-rusher n= 266
+ latency_ms {'n': 266, 'med': 6043.5, 'mean': 6638.5, 'p90': 11325.0, 'p99': 15474.8, 'min': 3101, 'max': 17114}
+ cost_ticks {'n': 266, 'med': 121.5, 'mean': 133.3, 'p90': 227.0, 'p99': 310.2, 'min': 63, 'max': 343}
+ prompt_tok {'n': 266, 'med': 3615.5, 'mean': 3620.7, 'p90': 3682.5, 'p99': 3745.4, 'min': 3467, 'max': 3810}
+ compl_tok  {'n': 266, 'med': 97.0, 'mean': 114.8, 'p90': 178.5, 'p99': 276.8, 'min': 58, 'max': 294}
+ OLS lat~prompt: intercept=-11150.6ms slope=4.9132 ms/tok (4913.2 ms/1k) R2=0.007 r=0.083
+ OLS lat~prompt+compl: a=16338.8 b_prompt=-3.8751 ms/tok c_compl=37.727 ms/tok R2=0.362
+  at median ptok=3615.5 ctok=97.0: prefill~-14010ms decode~3660ms intercept 16339ms shares prefill -234.0% decode 61.1% fixed 272.9%
+
+== BATCH wide0-smoke-wide-coder30b ALL n= 2
+ latency_ms {'n': 2, 'med': 14050.5, 'mean': 14050.5, 'p90': 15478.9, 'p99': 15800.3, 'min': 12265, 'max': 15836}
+ cost_ticks {'n': 2, 'med': 281.5, 'mean': 281.5, 'p90': 309.9, 'p99': 316.3, 'min': 246, 'max': 317}
+ prompt_tok {'n': 2, 'med': 3898.5, 'mean': 3898.5, 'p90': 6562.1, 'p99': 7161.4, 'min': 569, 'max': 7228}
+ compl_tok  {'n': 2, 'med': 284.5, 'mean': 284.5, 'p90': 339.3, 'p99': 351.6, 'min': 216, 'max': 353}
+
+== wide0-smoke-wide-coder30b :: wide-coder30b n= 2
+ latency_ms {'n': 2, 'med': 14050.5, 'mean': 14050.5, 'p90': 15478.9, 'p99': 15800.3, 'min': 12265, 'max': 15836}
+ cost_ticks {'n': 2, 'med': 281.5, 'mean': 281.5, 'p90': 309.9, 'p99': 316.3, 'min': 246, 'max': 317}
+ prompt_tok {'n': 2, 'med': 3898.5, 'mean': 3898.5, 'p90': 6562.1, 'p99': 7161.4, 'min': 569, 'max': 7228}
+ compl_tok  {'n': 2, 'med': 284.5, 'mean': 284.5, 'p90': 339.3, 'p99': 351.6, 'min': 216, 'max': 353}
+
+== BATCH wide0-smoke-wide-vl30b ALL n= 2
+ latency_ms {'n': 2, 'med': 15467.5, 'mean': 15467.5, 'p90': 19093.5, 'p99': 19909.3, 'min': 10935, 'max': 20000}
+ cost_ticks {'n': 2, 'med': 309.5, 'mean': 309.5, 'p90': 381.9, 'p99': 398.2, 'min': 219, 'max': 400}
+ prompt_tok {'n': 1, 'med': 6771, 'mean': 6771, 'p90': 6771, 'p99': 6771, 'min': 6771, 'max': 6771}
+ compl_tok  {'n': 1, 'med': 234, 'mean': 234, 'p90': 234, 'p99': 234, 'min': 234, 'max': 234}
+
+== wide0-smoke-wide-vl30b :: wide-vl30b n= 2
+ latency_ms {'n': 2, 'med': 15467.5, 'mean': 15467.5, 'p90': 19093.5, 'p99': 19909.3, 'min': 10935, 'max': 20000}
+ cost_ticks {'n': 2, 'med': 309.5, 'mean': 309.5, 'p90': 381.9, 'p99': 398.2, 'min': 219, 'max': 400}
+ prompt_tok {'n': 1, 'med': 6771, 'mean': 6771, 'p90': 6771, 'p99': 6771, 'min': 6771, 'max': 6771}
+ compl_tok  {'n': 1, 'med': 234, 'mean': 234, 'p90': 234, 'p99': 234, 'min': 234, 'max': 234}
+
+
+### GEMMA by opponent
+
+== gemma league-20261219-b vs llama32-turtle n= 1946
+ latency_ms {'n': 1946, 'med': 964.5, 'mean': 1048.9, 'p90': 1548.0, 'p99': 2545.0, 'min': 540, 'max': 4925}
+ cost_ticks {'n': 1946, 'med': 20.0, 'mean': 21.5, 'p90': 31.0, 'p99': 51.0, 'min': 11, 'max': 99}
+ prompt_tok {'n': 1946, 'med': 6563.0, 'mean': 6537.1, 'p90': 6953.0, 'p99': 7171.3, 'min': 5849, 'max': 7390}
+ compl_tok  {'n': 1946, 'med': 48.0, 'mean': 54.9, 'p90': 93.0, 'p99': 179.5, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=-3521.5ms slope=0.6992 ms/tok (699.2 ms/1k) R2=0.313 r=0.559
+ OLS lat~prompt+compl: a=-1645.8 b_prompt=0.3180 ms/tok c_compl=11.226 ms/tok R2=0.983
+  at median ptok=6563.0 ctok=48.0: prefill~2087ms decode~539ms intercept -1646ms shares prefill 213.0% decode 55.0% fixed -168.0%
+  implied decode 89.1 tok/s prefill 3145 tok/s
+
+== gemma league-20261219-b vs nemotron30-balanced n= 1870
+ latency_ms {'n': 1870, 'med': 966.0, 'mean': 1053.9, 'p90': 1502.3, 'p99': 2694.5, 'min': 553, 'max': 4858}
+ cost_ticks {'n': 1870, 'med': 20.0, 'mean': 21.6, 'p90': 31.0, 'p99': 54.3, 'min': 12, 'max': 98}
+ prompt_tok {'n': 1870, 'med': 6578.0, 'mean': 6582.5, 'p90': 7093.0, 'p99': 7443.6, 'min': 5849, 'max': 7624}
+ compl_tok  {'n': 1870, 'med': 49.0, 'mean': 55.7, 'p90': 91.0, 'p99': 195.0, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=-2829.6ms slope=0.5900 ms/tok (590.0 ms/1k) R2=0.290 r=0.539
+ OLS lat~prompt+compl: a=-1382.2 b_prompt=0.2764 ms/tok c_compl=11.066 ms/tok R2=0.999
+  at median ptok=6578.0 ctok=49.0: prefill~1818ms decode~542ms intercept -1382ms shares prefill 185.9% decode 55.4% fixed -141.3%
+  implied decode 90.4 tok/s prefill 3618 tok/s
+
+== gemma league-20261219-b vs qwen35-rusher n= 1688
+ latency_ms {'n': 1688, 'med': 966.0, 'mean': 1356.2, 'p90': 2278.1, 'p99': 6707.9, 'min': 560, 'max': 7887}
+ cost_ticks {'n': 1688, 'med': 20.0, 'mean': 27.6, 'p90': 46.0, 'p99': 135.0, 'min': 12, 'max': 158}
+ prompt_tok {'n': 1688, 'med': 6503.0, 'mean': 6554.4, 'p90': 7092.6, 'p99': 7386.5, 'min': 5849, 'max': 7614}
+ compl_tok  {'n': 1688, 'med': 48.0, 'mean': 55.1, 'p90': 96.0, 'p99': 181.5, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=-5274.2ms slope=1.0116 ms/tok (1011.6 ms/1k) R2=0.104 r=0.323
+ OLS lat~prompt+compl: a=-2889.0 b_prompt=0.5400 ms/tok c_compl=12.816 ms/tok R2=0.214
+  at median ptok=6503.0 ctok=48.0: prefill~3512ms decode~615ms intercept -2889ms shares prefill 283.7% decode 49.7% fixed -233.4%
+  implied decode 78.0 tok/s prefill 1852 tok/s
+
+== gemma league-20261219-b vs scripted n= 3792
+ latency_ms {'n': 3792, 'med': 1006.0, 'mean': 1100.8, 'p90': 1668.0, 'p99': 2503.2, 'min': 558, 'max': 4788}
+ cost_ticks {'n': 3792, 'med': 21.0, 'mean': 22.5, 'p90': 34.0, 'p99': 51.0, 'min': 12, 'max': 96}
+ prompt_tok {'n': 3792, 'med': 6598.0, 'mean': 6593.5, 'p90': 7043.0, 'p99': 7370.0, 'min': 5849, 'max': 7606}
+ compl_tok  {'n': 3792, 'med': 49.0, 'mean': 59.1, 'p90': 104.0, 'p99': 178.0, 'min': 25, 'max': 384}
+ OLS lat~prompt: intercept=-3969.4ms slope=0.7690 ms/tok (769.0 ms/1k) R2=0.414 r=0.643
+ OLS lat~prompt+compl: a=-1447.7 b_prompt=0.2868 ms/tok c_compl=11.119 ms/tok R2=0.994
+  at median ptok=6598.0 ctok=49.0: prefill~1892ms decode~545ms intercept -1448ms shares prefill 191.2% decode 55.1% fixed -146.3%
+  implied decode 89.9 tok/s prefill 3487 tok/s
+
+== gemma league-20261219-b-ab2-qwen-gemma vs qwen35-rusher n= 1519
+ latency_ms {'n': 1519, 'med': 1168, 'mean': 1451.0, 'p90': 2334.2, 'p99': 5190.9, 'min': 530, 'max': 9734}
+ cost_ticks {'n': 1519, 'med': 24, 'mean': 29.5, 'p90': 47.0, 'p99': 104.0, 'min': 11, 'max': 195}
+ prompt_tok {'n': 1519, 'med': 6636, 'mean': 6632.1, 'p90': 7067.2, 'p99': 7415.4, 'min': 5863, 'max': 7544}
+ compl_tok  {'n': 1519, 'med': 49, 'mean': 57.9, 'p90': 98.0, 'p99': 199.8, 'min': 23, 'max': 384}
+ OLS lat~prompt: intercept=486.5ms slope=0.1454 ms/tok (145.4 ms/1k) R2=0.003 r=0.059
+ OLS lat~prompt+compl: a=2338.8 b_prompt=-0.2590 ms/tok c_compl=14.323 ms/tok R2=0.316
+  at median ptok=6636 ctok=49: prefill~-1718ms decode~702ms intercept 2339ms shares prefill -130.0% decode 53.1% fixed 176.9%
+
+== gemma playtest-20261219 vs llama32-turtle n= 252
+ latency_ms {'n': 252, 'med': 1578.0, 'mean': 1692.2, 'p90': 2706.0, 'p99': 4071.5, 'min': 582, 'max': 5207}
+ cost_ticks {'n': 252, 'med': 32.0, 'mean': 34.3, 'p90': 54.8, 'p99': 81.5, 'min': 12, 'max': 105}
+ prompt_tok {'n': 252, 'med': 3361.0, 'mean': 3361.4, 'p90': 3467.0, 'p99': 3524.4, 'min': 3098, 'max': 3538}
+ compl_tok  {'n': 252, 'med': 47.0, 'mean': 50.2, 'p90': 86.8, 'p99': 137.0, 'min': 25, 'max': 186}
+ OLS lat~prompt: intercept=-5328.2ms slope=2.0886 ms/tok (2088.6 ms/1k) R2=0.067 r=0.258
+ OLS lat~prompt+compl: a=715.0 b_prompt=-0.1124 ms/tok c_compl=26.998 ms/tok R2=0.908
+  at median ptok=3361.0 ctok=47.0: prefill~-378ms decode~1269ms intercept 715ms shares prefill -23.5% decode 79.0% fixed 44.5%
+
+== gemma playtest-20261219 vs qwen35-rusher n= 214
+ latency_ms {'n': 214, 'med': 2043.5, 'mean': 2577.5, 'p90': 4528.7, 'p99': 9803.8, 'min': 698, 'max': 12936}
+ cost_ticks {'n': 214, 'med': 41.0, 'mean': 52.1, 'p90': 91.1, 'p99': 196.2, 'min': 14, 'max': 259}
+ prompt_tok {'n': 214, 'med': 3366.5, 'mean': 3370.6, 'p90': 3478.7, 'p99': 3684.4, 'min': 3098, 'max': 3763}
+ compl_tok  {'n': 214, 'med': 43.0, 'mean': 51.3, 'p90': 89.8, 'p99': 145.2, 'min': 25, 'max': 220}
+ OLS lat~prompt: intercept=-18452.9ms slope=6.2394 ms/tok (6239.4 ms/1k) R2=0.142 r=0.377
+ OLS lat~prompt+compl: a=-6983.4 b_prompt=2.2143 ms/tok c_compl=40.926 ms/tok R2=0.503
+  at median ptok=3366.5 ctok=43.0: prefill~7454ms decode~1760ms intercept -6983ms shares prefill 334.2% decode 78.9% fixed -313.1%
+  implied decode 24.4 tok/s prefill 452 tok/s
+
+== gemma playtest-20261219 vs scripted n= 279
+ latency_ms {'n': 279, 'med': 1520, 'mean': 1577.0, 'p90': 2357.0, 'p99': 3498.5, 'min': 732, 'max': 4201}
+ cost_ticks {'n': 279, 'med': 31, 'mean': 32.0, 'p90': 47.4, 'p99': 70.2, 'min': 15, 'max': 85}
+ prompt_tok {'n': 279, 'med': 3367, 'mean': 3366.6, 'p90': 3484.2, 'p99': 3540.0, 'min': 3098, 'max': 3617}
+ compl_tok  {'n': 279, 'med': 48, 'mean': 48.8, 'p90': 76.0, 'p99': 116.9, 'min': 25, 'max': 154}
+ OLS lat~prompt: intercept=-5369.5ms slope=2.0634 ms/tok (2063.4 ms/1k) R2=0.108 r=0.328
+ OLS lat~prompt+compl: a=-1261.8 b_prompt=0.4657 ms/tok c_compl=26.040 ms/tok R2=0.916
+  at median ptok=3367 ctok=48: prefill~1568ms decode~1250ms intercept -1262ms shares prefill 100.8% decode 80.3% fixed -81.1%
+  implied decode 38.4 tok/s prefill 2147 tok/s
+
+### GEMMA by ruleset
+
+== gemma ruleset=v1 n= 745
+ latency_ms {'n': 745, 'med': 1621, 'mean': 1903.4, 'p90': 2806.6, 'p99': 7334.2, 'min': 582, 'max': 12936}
+ cost_ticks {'n': 745, 'med': 33, 'mean': 38.6, 'p90': 56.6, 'p99': 147.0, 'min': 12, 'max': 259}
+ prompt_tok {'n': 745, 'med': 3366, 'mean': 3366.0, 'p90': 3478.0, 'p99': 3597.5, 'min': 3098, 'max': 3763}
+ compl_tok  {'n': 745, 'med': 47, 'mean': 50.0, 'p90': 82.0, 'p99': 140.0, 'min': 25, 'max': 220}
+ OLS lat~prompt: intercept=-10747.8ms slope=3.7585 ms/tok (3758.5 ms/1k) R2=0.091 r=0.302
+ OLS lat~prompt+compl: a=-3479.8 b_prompt=1.1137 ms/tok c_compl=32.699 ms/tok R2=0.504
+  at median ptok=3366 ctok=47: prefill~3749ms decode~1537ms intercept -3480ms shares prefill 207.6% decode 85.1% fixed -192.7%
+  implied decode 30.6 tok/s prefill 898 tok/s
+
+== gemma ruleset=v2 n= 10815
+ latency_ms {'n': 10815, 'med': 997, 'mean': 1172.4, 'p90': 1830.0, 'p99': 3872.9, 'min': 530, 'max': 9734}
+ cost_ticks {'n': 10815, 'med': 20, 'mean': 23.9, 'p90': 37.0, 'p99': 78.0, 'min': 11, 'max': 195}
+ prompt_tok {'n': 10815, 'med': 6581, 'mean': 6580.7, 'p90': 7045.0, 'p99': 7392.7, 'min': 5849, 'max': 7624}
+ compl_tok  {'n': 10815, 'med': 49, 'mean': 57.0, 'p90': 98.0, 'p99': 183.0, 'min': 23, 'max': 384}
+ OLS lat~prompt: intercept=-3394.3ms slope=0.6940 ms/tok (694.0 ms/1k) R2=0.131 r=0.361
+ OLS lat~prompt+compl: a=-1248.8 b_prompt=0.2647 ms/tok c_compl=11.920 ms/tok R2=0.413
+  at median ptok=6581 ctok=49: prefill~1742ms decode~584ms intercept -1249ms shares prefill 161.7% decode 54.2% fixed -115.9%
+  implied decode 83.9 tok/s prefill 3778 tok/s
+
+### GEMMA by prompt bucket
+
+== gemma ptok 0-3000 n= 0
+ latency_ms {}
+ cost_ticks {}
+ prompt_tok {}
+ compl_tok  {}
+
+== gemma ptok 3000-5000 n= 745
+ latency_ms {'n': 745, 'med': 1621, 'mean': 1903.4, 'p90': 2806.6, 'p99': 7334.2, 'min': 582, 'max': 12936}
+ cost_ticks {'n': 745, 'med': 33, 'mean': 38.6, 'p90': 56.6, 'p99': 147.0, 'min': 12, 'max': 259}
+ prompt_tok {'n': 745, 'med': 3366, 'mean': 3366.0, 'p90': 3478.0, 'p99': 3597.5, 'min': 3098, 'max': 3763}
+ compl_tok  {'n': 745, 'med': 47, 'mean': 50.0, 'p90': 82.0, 'p99': 140.0, 'min': 25, 'max': 220}
+ OLS lat~prompt: intercept=-10747.8ms slope=3.7585 ms/tok (3758.5 ms/1k) R2=0.091 r=0.302
+ OLS lat~prompt+compl: a=-3479.8 b_prompt=1.1137 ms/tok c_compl=32.699 ms/tok R2=0.504
+  at median ptok=3366 ctok=47: prefill~3749ms decode~1537ms intercept -3480ms shares prefill 207.6% decode 85.1% fixed -192.7%
+  implied decode 30.6 tok/s prefill 898 tok/s
+
+== gemma ptok 5000-6000 n= 196
+ latency_ms {'n': 196, 'med': 721.5, 'mean': 1088.1, 'p90': 1534.0, 'p99': 6374.3, 'min': 530, 'max': 9734}
+ cost_ticks {'n': 196, 'med': 15.0, 'mean': 22.3, 'p90': 31.0, 'p99': 128.4, 'min': 11, 'max': 195}
+ prompt_tok {'n': 196, 'med': 5960.0, 'mean': 5942.6, 'p90': 5998.0, 'p99': 5999.0, 'min': 5849, 'max': 5999}
+ compl_tok  {'n': 196, 'med': 42.0, 'mean': 50.9, 'p90': 98.0, 'p99': 104.2, 'min': 27, 'max': 165}
+ OLS lat~prompt: intercept=48458.5ms slope=-7.9714 ms/tok (-7971.4 ms/1k) R2=0.140 r=-0.374
+ OLS lat~prompt+compl: a=15353.7 b_prompt=-2.5093 ms/tok c_compl=12.688 ms/tok R2=0.158
+  at median ptok=5960.0 ctok=42.0: prefill~-14956ms decode~533ms intercept 15354ms shares prefill -1606.7% decode 57.3% fixed 1649.4%
+
+== gemma ptok 6000-7000 n= 9222
+ latency_ms {'n': 9222, 'med': 968.0, 'mean': 1108.6, 'p90': 1673.0, 'p99': 3281.2, 'min': 540, 'max': 8137}
+ cost_ticks {'n': 9222, 'med': 20.0, 'mean': 22.7, 'p90': 34.0, 'p99': 66.0, 'min': 11, 'max': 163}
+ prompt_tok {'n': 9222, 'med': 6516.0, 'mean': 6506.6, 'p90': 6899.0, 'p99': 6989.0, 'min': 6000, 'max': 6999}
+ compl_tok  {'n': 9222, 'med': 49.0, 'mean': 54.1, 'p90': 88.9, 'p99': 160.0, 'min': 23, 'max': 384}
+ OLS lat~prompt: intercept=-3676.9ms slope=0.7355 ms/tok (735.5 ms/1k) R2=0.119 r=0.345
+ OLS lat~prompt+compl: a=-1190.2 b_prompt=0.2524 ms/tok c_compl=12.142 ms/tok R2=0.384
+  at median ptok=6516.0 ctok=49.0: prefill~1645ms decode~595ms intercept -1190ms shares prefill 156.7% decode 56.7% fixed -113.4%
+  implied decode 82.4 tok/s prefill 3961 tok/s
+
+== gemma ptok 7000-9000 n= 1397
+ latency_ms {'n': 1397, 'med': 1303, 'mean': 1605.4, 'p90': 2450.4, 'p99': 6385.7, 'min': 836, 'max': 7887}
+ cost_ticks {'n': 1397, 'med': 27, 'mean': 32.6, 'p90': 49.4, 'p99': 128.0, 'min': 17, 'max': 158}
+ prompt_tok {'n': 1397, 'med': 7118, 'mean': 7159.8, 'p90': 7370.8, 'p99': 7519.2, 'min': 7000, 'max': 7624}
+ compl_tok  {'n': 1397, 'med': 59, 'mean': 77.1, 'p90': 148.4, 'p99': 245.3, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=1029.0ms slope=0.0805 ms/tok (80.5 ms/1k) R2=0.000 r=0.012
+ OLS lat~prompt+compl: a=2770.7 b_prompt=-0.2829 ms/tok c_compl=11.158 ms/tok R2=0.429
+  at median ptok=7118 ctok=59: prefill~-2014ms decode~658ms intercept 2771ms shares prefill -142.3% decode 46.5% fixed 195.8%
+
+== gemma ptok 9000-999999 n= 0
+ latency_ms {}
+ cost_ticks {}
+ prompt_tok {}
+ compl_tok  {}
+
+### GEMMA by tick phase
+
+== gemma tick 0-1000 n= 1575
+ latency_ms {'n': 1575, 'med': 727, 'mean': 912.7, 'p90': 1359.6, 'p99': 5854.2, 'min': 530, 'max': 9997}
+ cost_ticks {'n': 1575, 'med': 15, 'mean': 18.7, 'p90': 28.0, 'p99': 117.5, 'min': 11, 'max': 200}
+ prompt_tok {'n': 1575, 'med': 6052, 'mean': 5780.7, 'p90': 6164.0, 'p99': 6229.5, 'min': 3098, 'max': 6291}
+ compl_tok  {'n': 1575, 'med': 33, 'mean': 40.5, 'p90': 65.6, 'p99': 102.3, 'min': 25, 'max': 165}
+ OLS lat~prompt: intercept=2325.2ms slope=-0.2443 ms/tok (-244.3 ms/1k) R2=0.078 r=-0.279
+ OLS lat~prompt+compl: a=1665.5 b_prompt=-0.2479 ms/tok c_compl=16.805 ms/tok R2=0.250
+  at median ptok=6052 ctok=33: prefill~-1500ms decode~555ms intercept 1666ms shares prefill -208.4% decode 77.0% fixed 231.4%
+
+== gemma tick 1000-3000 n= 2859
+ latency_ms {'n': 2859, 'med': 864, 'mean': 1034.3, 'p90': 1646.6, 'p99': 3643.4, 'min': 572, 'max': 6900}
+ cost_ticks {'n': 2859, 'med': 18, 'mean': 21.2, 'p90': 33.0, 'p99': 73.4, 'min': 12, 'max': 138}
+ prompt_tok {'n': 2859, 'med': 6255, 'mean': 5998.4, 'p90': 6464.0, 'p99': 6607.0, 'min': 3220, 'max': 6762}
+ compl_tok  {'n': 2859, 'med': 44, 'mean': 44.9, 'p90': 65.0, 'p99': 99.4, 'min': 25, 'max': 165}
+ OLS lat~prompt: intercept=2634.8ms slope=-0.2668 ms/tok (-266.8 ms/1k) R2=0.141 r=-0.375
+ OLS lat~prompt+compl: a=1803.3 b_prompt=-0.2520 ms/tok c_compl=16.549 ms/tok R2=0.313
+  at median ptok=6255 ctok=44: prefill~-1576ms decode~728ms intercept 1803ms shares prefill -165.0% decode 76.2% fixed 188.8%
+
+== gemma tick 3000-6000 n= 3562
+ latency_ms {'n': 3562, 'med': 1063.0, 'mean': 1297.1, 'p90': 1968.6, 'p99': 5696.9, 'min': 582, 'max': 12936}
+ cost_ticks {'n': 3562, 'med': 22.0, 'mean': 26.4, 'p90': 40.0, 'p99': 114.4, 'min': 12, 'max': 259}
+ prompt_tok {'n': 3562, 'med': 6584.5, 'mean': 6344.0, 'p90': 6823.9, 'p99': 6942.0, 'min': 3266, 'max': 7142}
+ compl_tok  {'n': 3562, 'med': 49.0, 'mean': 58.6, 'p90': 92.0, 'p99': 157.0, 'min': 25, 'max': 384}
+ OLS lat~prompt: intercept=3022.7ms slope=-0.2720 ms/tok (-272.0 ms/1k) R2=0.093 r=-0.305
+ OLS lat~prompt+compl: a=2343.0 b_prompt=-0.3056 ms/tok c_compl=15.245 ms/tok R2=0.375
+  at median ptok=6584.5 ctok=49.0: prefill~-2012ms decode~747ms intercept 2343ms shares prefill -186.7% decode 69.3% fixed 217.4%
+
+== gemma tick 6000-9000 n= 2735
+ latency_ms {'n': 2735, 'med': 1162, 'mean': 1389.7, 'p90': 2080.4, 'p99': 4083.0, 'min': 738, 'max': 7887}
+ cost_ticks {'n': 2735, 'med': 24, 'mean': 28.3, 'p90': 42.0, 'p99': 82.3, 'min': 15, 'max': 158}
+ prompt_tok {'n': 2735, 'med': 6913, 'mean': 6910.5, 'p90': 7098.0, 'p99': 7338.3, 'min': 6515, 'max': 7606}
+ compl_tok  {'n': 2735, 'med': 53, 'mean': 69.1, 'p90': 128.0, 'p99': 207.3, 'min': 23, 'max': 384}
+ OLS lat~prompt: intercept=-4136.9ms slope=0.7997 ms/tok (799.7 ms/1k) R2=0.032 r=0.179
+ OLS lat~prompt+compl: a=-2790.8 b_prompt=0.4840 ms/tok c_compl=12.101 ms/tok R2=0.514
+  at median ptok=6913 ctok=53: prefill~3346ms decode~641ms intercept -2791ms shares prefill 279.7% decode 53.6% fixed -233.3%
+  implied decode 82.6 tok/s prefill 2066 tok/s
+
+== gemma tick 9000-999999 n= 829
+ latency_ms {'n': 829, 'med': 1302, 'mean': 1546.6, 'p90': 2384.2, 'p99': 4073.0, 'min': 764, 'max': 6529}
+ cost_ticks {'n': 829, 'med': 27, 'mean': 31.4, 'p90': 48.0, 'p99': 81.6, 'min': 16, 'max': 131}
+ prompt_tok {'n': 829, 'med': 7137, 'mean': 7149.5, 'p90': 7399.0, 'p99': 7522.6, 'min': 6574, 'max': 7624}
+ compl_tok  {'n': 829, 'med': 61, 'mean': 77.0, 'p90': 145.0, 'p99': 240.2, 'min': 24, 'max': 384}
+ OLS lat~prompt: intercept=-3196.1ms slope=0.6634 ms/tok (663.4 ms/1k) R2=0.032 r=0.178
+ OLS lat~prompt+compl: a=-1071.6 b_prompt=0.2548 ms/tok c_compl=10.349 ms/tok R2=0.576
+  at median ptok=7137 ctok=61: prefill~1818ms decode~631ms intercept -1072ms shares prefill 132.0% decode 45.8% fixed -77.8%
+  implied decode 96.6 tok/s prefill 3925 tok/s
+
+### cost_ticks share
+league-20261219-a llama32-turtle: matches=8 cost_share% med=30.9 mean=34.1 range=8.5-69.0 decisions/match med=87.5 ticks med=6000.0
+league-20261219-a nemotron30-balanced: matches=8 cost_share% med=99.7 mean=99.7 range=98.6-101.0 decisions/match med=71.0 ticks med=6000.0
+league-20261219-a qwen35-rusher: matches=8 cost_share% med=101.2 mean=100.9 range=98.4-102.8 decisions/match med=45.5 ticks med=6000.0
+league-20261219-a scripted: matches=16 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=302.0 ticks med=6000.0
+league-20261219-b gemma-sft-balanced: matches=30 cost_share% med=73.5 mean=75.1 range=68.2-95.6 decisions/match med=320.0 ticks med=9395.0
+league-20261219-b llama32-turtle: matches=30 cost_share% med=68.2 mean=63.0 range=22.1-95.9 decisions/match med=265.5 ticks med=9150.5
+league-20261219-b nemotron30-balanced: matches=30 cost_share% med=98.1 mean=98.2 range=97.8-99.9 decisions/match med=207.5 ticks med=9424.5
+league-20261219-b qwen35-rusher: matches=30 cost_share% med=99.8 mean=99.9 range=97.9-102.0 decisions/match med=81.5 ticks med=9360.0
+league-20261219-b scripted: matches=60 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=409.5 ticks med=8584.0
+league-20261219-b-ab2-cap-hard qwen35-rusher-cap2s: matches=1 cost_share% med=98.1 mean=98.1 range=98.1-98.1 decisions/match med=199 ticks med=8320
+league-20261219-b-ab2-cap-hard scripted: matches=1 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=397 ticks med=8320
+league-20261219-b-ab2-qwen-gemma gemma-sft-balanced: matches=6 cost_share% med=80.7 mean=80.5 range=69.5-88.1 decisions/match med=218.0 ticks med=9105.0
+league-20261219-b-ab2-qwen-gemma qwen35-rusher: matches=6 cost_share% med=101.1 mean=101.1 range=100.2-101.9 decisions/match med=23.0 ticks med=9105.0
+league-20261219-b-ab2-qwen-hard qwen35-rusher: matches=6 cost_share% med=100.0 mean=99.9 range=99.0-100.9 decisions/match med=48.5 ticks med=7227.5
+league-20261219-b-ab2-qwen-hard scripted: matches=6 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=344.5 ticks med=7227.5
+playtest-20261219 gemma-sft-balanced: matches=6 cost_share% med=85.4 mean=86.2 range=77.5-93.5 decisions/match med=121.5 ticks med=5788.0
+playtest-20261219 llama32-turtle: matches=6 cost_share% med=32.6 mean=33.5 range=13.5-55.1 decisions/match med=84.5 ticks med=5887.0
+playtest-20261219 qwen35-rusher: matches=6 cost_share% med=100.3 mean=100.3 range=99.1-102.3 decisions/match med=42.0 ticks med=6000.0
+playtest-20261219 scripted: matches=6 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=507.5 ticks med=5576.5
+wide0-smoke-wide-coder30b scripted: matches=2 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=5.0 ticks med=200.0
+wide0-smoke-wide-coder30b wide-coder30b: matches=2 cost_share% med=140.8 mean=140.8 range=123.0-158.5 decisions/match med=1.0 ticks med=200.0
+wide0-smoke-wide-vl30b scripted: matches=2 cost_share% med=0.0 mean=0.0 range=0.0-0.0 decisions/match med=5.0 ticks med=200.0
+wide0-smoke-wide-vl30b wide-vl30b: matches=2 cost_share% med=154.8 mean=154.8 range=109.5-200.0 decisions/match med=1.0 ticks med=200.0
+
+### timeouts
+gemma-sft-balanced timeouts 0 / 11560
+llama32-turtle timeouts 0 / 9208
+nemotron30-balanced timeouts 0 / 6748
+qwen35-rusher timeouts 7 / 3363
+qwen35-rusher-cap2s timeouts 2 / 211
+wide-coder30b timeouts 0 / 2
+wide-vl30b timeouts 1 / 2
+wrote trace-rows.json

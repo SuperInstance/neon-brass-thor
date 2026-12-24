@@ -1,0 +1,4 @@
+               total        used        free      shared  buff/cache   available
+Mem:             122          74          23           2           4          48
+Swap:             47          19          28
+{"models":[]}

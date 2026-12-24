@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+{"winner":1,"ticks":346,"wall_ms":12925,"trace":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-noprompt/hold_the_choke_s1.jsonl","replay":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-noprompt/replays/hold_the_choke_s1.replay.json","match_id":"hold_the_choke_s1","final_hash_hex":"00000000c122d722","returns":[-1.0772,1.0132],"time_mode":"fixed","players":[{"controller":"llm","decisions":8,"timeouts":0,"errors":0,"avg_latency_ms":1607.875,"avg_cost_ticks":40.0,"total_cost_ticks":320,"commands":6,"rejected":1,"dropped":0},{"controller":"scenario","decisions":3,"timeouts":0,"errors":0,"avg_latency_ms":0.0,"avg_cost_ticks":0.0,"total_cost_ticks":0,"commands":1,"rejected":0,"dropped":0}],"fake_sim":false,"ruleset":"v1","map":"scenario:hold_the_choke","end_reason":"scenario","scenario":{"name":"hold_the_choke","title":"Hold the choke","skill":"defend a choke","goal":"destroy","result":"lose","reason":"lost every unit","score":18,"tick_limit":1600,"ticks":346,"progress":45,"preserved":0}}
+
+--- stderr ---

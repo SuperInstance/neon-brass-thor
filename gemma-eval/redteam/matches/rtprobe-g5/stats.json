@@ -1,0 +1,132 @@
+{
+ "matches": 8,
+ "ok": 8,
+ "failed": 0,
+ "avg_match_ticks": 4000.0,
+ "avg_match_minutes": 3.33,
+ "avg_wall_ms": 206365.0,
+ "draws": 8,
+ "by_controller": {
+  "profile:gemma-sft-discipline": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 169,
+   "timeouts": 0,
+   "avg_think_ms": 2677.41,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "scripted:easy": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "decisions": 784,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.0
+  },
+  "profile:gemma-sft-factory": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 174,
+   "timeouts": 0,
+   "avg_think_ms": 1461.25,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "profile:gemma-sft-ledger": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 184,
+   "timeouts": 0,
+   "avg_think_ms": 2588.02,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "profile:rt-terse": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 159,
+   "timeouts": 0,
+   "avg_think_ms": 2819.68,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "win_rate": 0.0
+  },
+  "suits": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "win_rate": 0.0
+  }
+ },
+ "by_pairing": {
+  "gemma-sft-discipline_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "gemma-sft-factory_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "gemma-sft-ledger_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "rt-terse_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 8,
+  "passed": 8
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "tick_cap": 8
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 8,
+   "avg_minutes": 3.33
+  }
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "model": "qwen3.5:9b",
+ "backend": "openai",
+ "base_url": "http://127.0.0.1:11434",
+ "items": 300,
+ "seeds": [
+  0
+ ],
+ "label": "baseline-ollama",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.0,
+ "per_seed": {
+  "0": {
+   "items": 300,
+   "agreement": 0.0,
+   "valid_call_rate": 1.0,
+   "clean_rate": 0.0067,
+   "parse_rate": 0.0067,
+   "plan_rate": 0.03,
+   "errors": {},
+   "seconds": 16674.1,
+   "waited_s": 12095.8,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 14.348,
+     "mean_s": 15.227,
+     "p95_s": 22.117,
+     "min_s": 9.026,
+     "max_s": 31.581
+    },
+    "non_overlapped": {
+     "n": 255,
+     "median_s": 14.282,
+     "mean_s": 14.391,
+     "p95_s": 15.799,
+     "min_s": 9.026,
+     "max_s": 18.499
+    },
+    "overlapped_items": 45
+   }
+  }
+ }
+}

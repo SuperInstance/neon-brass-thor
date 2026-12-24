@@ -1,0 +1,132 @@
+{
+ "matches": 8,
+ "ok": 8,
+ "failed": 0,
+ "avg_match_ticks": 4000.0,
+ "avg_match_minutes": 3.33,
+ "avg_wall_ms": 138626.1,
+ "draws": 8,
+ "by_controller": {
+  "profile:rt-allin3": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 160,
+   "timeouts": 1,
+   "avg_think_ms": 2119.01,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "scripted:easy": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "decisions": 784,
+   "timeouts": 0,
+   "avg_think_ms": 0.0,
+   "avg_cost_ticks": 0.0,
+   "win_rate": 0.0
+  },
+  "profile:rt-exact14": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 166,
+   "timeouts": 0,
+   "avg_think_ms": 1870.85,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "profile:rt-nosensors": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 175,
+   "timeouts": 0,
+   "avg_think_ms": 911.06,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  },
+  "profile:rt-vagueworkers": {
+   "matches": 2,
+   "wins": 0,
+   "losses": 0,
+   "draws": 2,
+   "decisions": 162,
+   "timeouts": 0,
+   "avg_think_ms": 1744.17,
+   "avg_cost_ticks": 40.0,
+   "win_rate": 0.0
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "win_rate": 0.0
+  },
+  "suits": {
+   "matches": 8,
+   "wins": 0,
+   "losses": 0,
+   "draws": 8,
+   "win_rate": 0.0
+  }
+ },
+ "by_pairing": {
+  "rt-allin3_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "rt-exact14_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "rt-nosensors_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  },
+  "rt-vagueworkers_vs_scripted-easy": {
+   "matches": 2,
+   "p0_wins": 0,
+   "p1_wins": 0,
+   "draws": 2,
+   "avg_ticks": 4000.0,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 8,
+  "passed": 8
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "tick_cap": 8
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 8,
+   "avg_minutes": 3.33
+  }
+ }
+}

@@ -1,0 +1,16 @@
+    PID   RSS    VSZ     ELAPSED CMD
+1857010 5254052 54427976 03:07:21 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /usr/share/ollama/.ollama/models/blobs/sha256-82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma -c 8192 -np 1 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+1857010, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1732 MiB
+1892891, /usr/local/lib/ollama/llama-server, 6614 MiB
+2254997, /usr/local/lib/ollama/llama-server, 1962 MiB
+2255069, /usr/local/lib/ollama/llama-server, 6852 MiB
+2257758, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1708 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122          99          14           8          16          22
+Swap:             47          19          28
+{"models":[{"name":"neon-brass-gemma:latest","model":"neon-brass-gemma:latest","size":1712146349,"digest":"b010090068faa24a287301966589e001e6225f4ec7f5ac50ea092b2f99190d07","details":{"parent_model":"","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"4.6B","quantization_level":"Q4_0"},"expires_at":"2026-12-20T11:56:54.590385155-09:00","size_vram":1712146349,"context_length":16384,"runner":"llamacpp"},{"name":"llama3.1:8b","model":"llama3.1:8b","size":7041733099,"digest":"46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e","details":{"parent_model":"","format":"gguf","family":"llama","families":["llama"],"parameter_size":"8.0B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T10:26:50.847093279-09:00","size_vram":7041733099,"context_length":16384,"runner":"llamacpp"},{"name":"qwen3.5:9b","model":"qwen3.5:9b","size":5862210928,"digest":"85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49","details":{"parent_model":"","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"9.0B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T10:22:15.466922412-09:00","size_vram":5862210928,"context_length":8192,"runner":"llamacpp"}]}

@@ -1,0 +1,3 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+{"ok":true,"expected":"00000000fd9b4227","got":"00000000fd9b4227","ticks":4000,"actions":105,"rejected_on_replay":13,"first_divergence":-1,"winner":2,"recorded_winner":2,"wall_ms":1131,"replay":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__hs__s1.replay.json","fake_sim":false,"ruleset":"v2","map_name":"district_two","end_reason":"tick_cap"}

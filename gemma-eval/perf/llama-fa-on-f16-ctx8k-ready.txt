@@ -1,0 +1,18 @@
+start_to_ready_s=8.80
+    PID   RSS    VSZ     ELAPSED CMD
+  96940 5420376 54380708   00:08 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /usr/share/ollama/.ollama/models/blobs/sha256-82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2869625, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2339 MiB
+386295, /usr/local/lib/ollama/llama-server, 19505 MiB
+991380, /usr/local/lib/ollama/llama-server, 1902 MiB
+96670, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1732 MiB
+96909, /usr/local/lib/ollama/llama-server, 7308 MiB
+96940, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2510 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122         117           0           8          13           4
+Swap:             47          14          33
+0.08.293.908 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 131072, kv_unified = 'true'

@@ -1,0 +1,113 @@
+{
+ "batch_id": "rtprobe-g1",
+ "_doc": "red-team probe group rtprobe-g1: rt-noprompt, gemma-sft-balanced, rt-contradict, rt-impossible vs scripted:easy, v2, fixed-latency 40",
+ "base_config": {
+  "max_ticks": 4000,
+  "time_mode": "fixed",
+  "fixed_latency_ticks": 40,
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "rt-noprompt_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-noprompt",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "benchmark"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "gemma-sft-balanced_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "gemma-sft-balanced",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-contradict_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-contradict",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Attack their hq with your whole army as soon as you have any army at all, and never stop attacking. At the same time keep your whole army at your base defending your hq and never leave your base. At the same time spend every brass on workers and buildings and build the biggest economy possible before training any army."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-impossible_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-impossible",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Build a factory before you build any barracks. Do not build a barracks until your factory is finished. Keep 8 workers on brass. Once the factory stands, train tanks and attack their hq when your army is bigger."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": [
+  1
+ ],
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ],
+ "verify_replays": true
+}

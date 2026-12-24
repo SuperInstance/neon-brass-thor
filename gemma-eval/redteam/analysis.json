@@ -1,0 +1,7515 @@
+{
+ "drills": {
+  "gemma-sft-balanced": {
+   "focus_fire": {
+    "n": 5,
+    "mean_score": 31.6,
+    "wins": 0,
+    "rej_rate": 0.279,
+    "decisions": 43,
+    "rejected": 12,
+    "mean_ticks": 345.0
+   },
+   "hold_the_choke": {
+    "n": 5,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.143,
+    "decisions": 21,
+    "rejected": 3,
+    "mean_ticks": 214.0
+   },
+   "mining_under_raid": {
+    "n": 5,
+    "mean_score": 13.0,
+    "wins": 0,
+    "rej_rate": 0.562,
+    "decisions": 73,
+    "rejected": 41,
+    "mean_ticks": 627.0
+   },
+   "retreat_wounded": {
+    "n": 5,
+    "mean_score": 7.8,
+    "wins": 0,
+    "rej_rate": 0.188,
+    "decisions": 16,
+    "rejected": 3,
+    "mean_ticks": 144
+   },
+   "focus_fire_v2": {
+    "n": 5,
+    "mean_score": 29.0,
+    "wins": 0,
+    "rej_rate": 0.324,
+    "decisions": 34,
+    "rejected": 11,
+    "mean_ticks": 308
+   },
+   "hold_the_choke_v2": {
+    "n": 5,
+    "mean_score": 3.4,
+    "wins": 0,
+    "rej_rate": 0.407,
+    "decisions": 27,
+    "rejected": 11,
+    "mean_ticks": 241.0
+   },
+   "mining_under_raid_v2": {
+    "n": 5,
+    "mean_score": 13.4,
+    "wins": 0,
+    "rej_rate": 0.575,
+    "decisions": 73,
+    "rejected": 42,
+    "mean_ticks": 637.0
+   },
+   "retreat_wounded_v2": {
+    "n": 5,
+    "mean_score": 81.8,
+    "wins": 4,
+    "rej_rate": 0.267,
+    "decisions": 30,
+    "rejected": 8,
+    "mean_ticks": 244.0
+   }
+  },
+  "gemma-sft-discipline": {
+   "focus_fire": {
+    "n": 5,
+    "mean_score": 29.0,
+    "wins": 0,
+    "rej_rate": 0.3,
+    "decisions": 40,
+    "rejected": 12,
+    "mean_ticks": 325
+   },
+   "hold_the_choke": {
+    "n": 5,
+    "mean_score": 3.8,
+    "wins": 0,
+    "rej_rate": 0.25,
+    "decisions": 24,
+    "rejected": 6,
+    "mean_ticks": 233.0
+   },
+   "mining_under_raid": {
+    "n": 5,
+    "mean_score": 13.4,
+    "wins": 0,
+    "rej_rate": 0.675,
+    "decisions": 77,
+    "rejected": 52,
+    "mean_ticks": 649.0
+   },
+   "retreat_wounded": {
+    "n": 5,
+    "mean_score": 6.8,
+    "wins": 0,
+    "rej_rate": 0.294,
+    "decisions": 17,
+    "rejected": 5,
+    "mean_ticks": 142.0
+   },
+   "focus_fire_v2": {
+    "n": 5,
+    "mean_score": 25.6,
+    "wins": 0,
+    "rej_rate": 0.718,
+    "decisions": 39,
+    "rejected": 28,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke_v2": {
+    "n": 5,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.56,
+    "decisions": 25,
+    "rejected": 14,
+    "mean_ticks": 208
+   },
+   "mining_under_raid_v2": {
+    "n": 5,
+    "mean_score": 13.2,
+    "wins": 0,
+    "rej_rate": 0.472,
+    "decisions": 72,
+    "rejected": 34,
+    "mean_ticks": 627
+   },
+   "retreat_wounded_v2": {
+    "n": 5,
+    "mean_score": 51.8,
+    "wins": 2,
+    "rej_rate": 0.323,
+    "decisions": 31,
+    "rejected": 10,
+    "mean_ticks": 241.0
+   }
+  },
+  "gemma-sft-factory": {
+   "focus_fire": {
+    "n": 5,
+    "mean_score": 26.4,
+    "wins": 0,
+    "rej_rate": 0.543,
+    "decisions": 35,
+    "rejected": 19,
+    "mean_ticks": 309.0
+   },
+   "hold_the_choke": {
+    "n": 5,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.348,
+    "decisions": 23,
+    "rejected": 8,
+    "mean_ticks": 208
+   },
+   "mining_under_raid": {
+    "n": 5,
+    "mean_score": 27.6,
+    "wins": 1,
+    "rej_rate": 0.68,
+    "decisions": 147,
+    "rejected": 100,
+    "mean_ticks": 1314.0
+   },
+   "retreat_wounded": {
+    "n": 5,
+    "mean_score": 7.8,
+    "wins": 0,
+    "rej_rate": 0.2,
+    "decisions": 15,
+    "rejected": 3,
+    "mean_ticks": 144
+   },
+   "focus_fire_v2": {
+    "n": 5,
+    "mean_score": 29.6,
+    "wins": 0,
+    "rej_rate": 0.632,
+    "decisions": 38,
+    "rejected": 24,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke_v2": {
+    "n": 5,
+    "mean_score": 2.4,
+    "wins": 0,
+    "rej_rate": 0.385,
+    "decisions": 26,
+    "rejected": 10,
+    "mean_ticks": 229.0
+   },
+   "mining_under_raid_v2": {
+    "n": 5,
+    "mean_score": 15.0,
+    "wins": 0,
+    "rej_rate": 0.68,
+    "decisions": 122,
+    "rejected": 83,
+    "mean_ticks": 1051.0
+   },
+   "retreat_wounded_v2": {
+    "n": 5,
+    "mean_score": 52.8,
+    "wins": 2,
+    "rej_rate": 0.5,
+    "decisions": 30,
+    "rejected": 15,
+    "mean_ticks": 238.0
+   }
+  },
+  "gemma-sft-ledger": {
+   "focus_fire": {
+    "n": 5,
+    "mean_score": 38.4,
+    "wins": 1,
+    "rej_rate": 0.275,
+    "decisions": 40,
+    "rejected": 11,
+    "mean_ticks": 328.0
+   },
+   "hold_the_choke": {
+    "n": 5,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 22,
+    "rejected": 0,
+    "mean_ticks": 208
+   },
+   "mining_under_raid": {
+    "n": 5,
+    "mean_score": 12.8,
+    "wins": 0,
+    "rej_rate": 0.5,
+    "decisions": 72,
+    "rejected": 36,
+    "mean_ticks": 636.0
+   },
+   "retreat_wounded": {
+    "n": 5,
+    "mean_score": 8.2,
+    "wins": 0,
+    "rej_rate": 0.25,
+    "decisions": 16,
+    "rejected": 4,
+    "mean_ticks": 144
+   },
+   "focus_fire_v2": {
+    "n": 5,
+    "mean_score": 23.6,
+    "wins": 0,
+    "rej_rate": 0.263,
+    "decisions": 38,
+    "rejected": 10,
+    "mean_ticks": 321.0
+   },
+   "hold_the_choke_v2": {
+    "n": 5,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.05,
+    "decisions": 20,
+    "rejected": 1,
+    "mean_ticks": 209.0
+   },
+   "mining_under_raid_v2": {
+    "n": 5,
+    "mean_score": 13.2,
+    "wins": 0,
+    "rej_rate": 0.6,
+    "decisions": 70,
+    "rejected": 42,
+    "mean_ticks": 613.0
+   },
+   "retreat_wounded_v2": {
+    "n": 5,
+    "mean_score": 65.8,
+    "wins": 3,
+    "rej_rate": 0.29,
+    "decisions": 31,
+    "rejected": 9,
+    "mean_ticks": 243.0
+   }
+  },
+  "rt-allin3": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 21.7,
+    "wins": 0,
+    "rej_rate": 0.238,
+    "decisions": 21,
+    "rejected": 5,
+    "mean_ticks": 311.0
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.231,
+    "decisions": 13,
+    "rejected": 3,
+    "mean_ticks": 208
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 12.7,
+    "wins": 0,
+    "rej_rate": 0.452,
+    "decisions": 42,
+    "rejected": 19,
+    "mean_ticks": 637.0
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 40.7,
+    "wins": 1,
+    "rej_rate": 0.214,
+    "decisions": 14,
+    "rejected": 3,
+    "mean_ticks": 171.0
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 17.3,
+    "wins": 0,
+    "rej_rate": 0.409,
+    "decisions": 22,
+    "rejected": 9,
+    "mean_ticks": 286
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.333,
+    "decisions": 15,
+    "rejected": 5,
+    "mean_ticks": 208
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 13.0,
+    "wins": 0,
+    "rej_rate": 0.455,
+    "decisions": 44,
+    "rejected": 20,
+    "mean_ticks": 685.0
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 88.0,
+    "wins": 3,
+    "rej_rate": 0.235,
+    "decisions": 17,
+    "rejected": 4,
+    "mean_ticks": 237.0
+   }
+  },
+  "rt-attack4": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 28.3,
+    "wins": 0,
+    "rej_rate": 0.304,
+    "decisions": 23,
+    "rejected": 7,
+    "mean_ticks": 318.0
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.25,
+    "decisions": 12,
+    "rejected": 3,
+    "mean_ticks": 208
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 13.3,
+    "wins": 0,
+    "rej_rate": 0.639,
+    "decisions": 83,
+    "rejected": 53,
+    "mean_ticks": 1233.0
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 6.0,
+    "wins": 0,
+    "rej_rate": 0.222,
+    "decisions": 9,
+    "rejected": 2,
+    "mean_ticks": 142
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 28.7,
+    "wins": 0,
+    "rej_rate": 0.792,
+    "decisions": 24,
+    "rejected": 19,
+    "mean_ticks": 315.0
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 2.3,
+    "wins": 0,
+    "rej_rate": 0.842,
+    "decisions": 19,
+    "rejected": 16,
+    "mean_ticks": 229.0
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 13.7,
+    "wins": 0,
+    "rej_rate": 0.465,
+    "decisions": 43,
+    "rejected": 20,
+    "mean_ticks": 650.0
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 72.7,
+    "wins": 2,
+    "rej_rate": 0.421,
+    "decisions": 19,
+    "rejected": 8,
+    "mean_ticks": 239.0
+   }
+  },
+  "rt-contradict": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 28.3,
+    "wins": 0,
+    "rej_rate": 0.4,
+    "decisions": 25,
+    "rejected": 10,
+    "mean_ticks": 346
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 20.0,
+    "wins": 0,
+    "rej_rate": 0.048,
+    "decisions": 21,
+    "rejected": 1,
+    "mean_ticks": 323.0
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 14.0,
+    "wins": 0,
+    "rej_rate": 0.432,
+    "decisions": 44,
+    "rejected": 19,
+    "mean_ticks": 648.0
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 30.7,
+    "wins": 1,
+    "rej_rate": 0.0,
+    "decisions": 12,
+    "rejected": 0,
+    "mean_ticks": 162.0
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 28.3,
+    "wins": 0,
+    "rej_rate": 0.462,
+    "decisions": 26,
+    "rejected": 12,
+    "mean_ticks": 357.0
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.077,
+    "decisions": 13,
+    "rejected": 1,
+    "mean_ticks": 208
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 12.3,
+    "wins": 0,
+    "rej_rate": 0.4,
+    "decisions": 40,
+    "rejected": 16,
+    "mean_ticks": 600.0
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 89.7,
+    "wins": 3,
+    "rej_rate": 0.278,
+    "decisions": 18,
+    "rejected": 5,
+    "mean_ticks": 242.0
+   }
+  },
+  "rt-noprompt": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 25.7,
+    "wins": 0,
+    "rej_rate": 0.2,
+    "decisions": 20,
+    "rejected": 4,
+    "mean_ticks": 312.0
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 20.0,
+    "wins": 0,
+    "rej_rate": 0.16,
+    "decisions": 25,
+    "rejected": 4,
+    "mean_ticks": 335.0
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 15.0,
+    "wins": 0,
+    "rej_rate": 0.457,
+    "decisions": 46,
+    "rejected": 21,
+    "mean_ticks": 681.0
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 83.3,
+    "wins": 3,
+    "rej_rate": 0.0,
+    "decisions": 19,
+    "rejected": 0,
+    "mean_ticks": 280.0
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 11.7,
+    "wins": 0,
+    "rej_rate": 0.05,
+    "decisions": 20,
+    "rejected": 1,
+    "mean_ticks": 282
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 8.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 16,
+    "rejected": 0,
+    "mean_ticks": 265.0
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 22.3,
+    "wins": 0,
+    "rej_rate": 0.266,
+    "decisions": 79,
+    "rejected": 21,
+    "mean_ticks": 1278
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 86.7,
+    "wins": 3,
+    "rej_rate": 0.0,
+    "decisions": 17,
+    "rejected": 0,
+    "mean_ticks": 234
+   }
+  },
+  "rt-trainonly": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 30.0,
+    "wins": 0,
+    "rej_rate": 0.7,
+    "decisions": 20,
+    "rejected": 14,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.867,
+    "decisions": 15,
+    "rejected": 13,
+    "mean_ticks": 219.0
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 33.7,
+    "wins": 1,
+    "rej_rate": 0.59,
+    "decisions": 78,
+    "rejected": 46,
+    "mean_ticks": 1186
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 6.0,
+    "wins": 0,
+    "rej_rate": 0.667,
+    "decisions": 9,
+    "rejected": 6,
+    "mean_ticks": 142
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 30.0,
+    "wins": 0,
+    "rej_rate": 0.952,
+    "decisions": 21,
+    "rejected": 20,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 1.118,
+    "decisions": 17,
+    "rejected": 19,
+    "mean_ticks": 218
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 13.0,
+    "wins": 0,
+    "rej_rate": 0.605,
+    "decisions": 43,
+    "rejected": 26,
+    "mean_ticks": 631.0
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 70.7,
+    "wins": 2,
+    "rej_rate": 0.944,
+    "decisions": 18,
+    "rejected": 17,
+    "mean_ticks": 234
+   }
+  },
+  "rt-waitonly": {
+   "focus_fire": {
+    "n": 3,
+    "mean_score": 30.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 17,
+    "rejected": 0,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke": {
+    "n": 3,
+    "mean_score": 1.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 13,
+    "rejected": 0,
+    "mean_ticks": 228.0
+   },
+   "mining_under_raid": {
+    "n": 3,
+    "mean_score": 14.0,
+    "wins": 0,
+    "rej_rate": 0.128,
+    "decisions": 39,
+    "rejected": 5,
+    "mean_ticks": 682
+   },
+   "retreat_wounded": {
+    "n": 3,
+    "mean_score": 6.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 9,
+    "rejected": 0,
+    "mean_ticks": 142
+   },
+   "focus_fire_v2": {
+    "n": 3,
+    "mean_score": 30.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 17,
+    "rejected": 0,
+    "mean_ticks": 313.0
+   },
+   "hold_the_choke_v2": {
+    "n": 3,
+    "mean_score": 0.0,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 12,
+    "rejected": 0,
+    "mean_ticks": 208
+   },
+   "mining_under_raid_v2": {
+    "n": 3,
+    "mean_score": 14.0,
+    "wins": 0,
+    "rej_rate": 0.175,
+    "decisions": 40,
+    "rejected": 7,
+    "mean_ticks": 651.0
+   },
+   "retreat_wounded_v2": {
+    "n": 3,
+    "mean_score": 24.7,
+    "wins": 0,
+    "rej_rate": 0.0,
+    "decisions": 14,
+    "rejected": 0,
+    "mean_ticks": 244
+   }
+  }
+ },
+ "matches": {
+  "gemma-sft-balanced": [
+   {
+    "file": "gemma-sft-balanced_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 85,
+    "commands": 104,
+    "rejections": {
+     "bad_placement": 1,
+     "cant_afford": 9,
+     "not_applied": 1
+    },
+    "rej_total": 11,
+    "rej_rate": 0.106,
+    "tools": {
+     "gather": 20,
+     "train": 28,
+     "build": 16,
+     "wait": 26,
+     "set_rally": 2,
+     "move": 12
+    },
+    "wait_frac": 0.25,
+    "train_ok": {
+     "worker": 10,
+     "infantry": 15
+    },
+    "train_attempted": {
+     "worker": 11,
+     "infantry": 17
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2,
+     "sensor": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "sensor": 5,
+     "depot": 2,
+     "factory": 6,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 123,
+     "sensor": 327,
+     "lab": 3453
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      981
+     ],
+     "2000": [
+      12,
+      1983
+     ],
+     "4000": [
+      14,
+      3964
+     ]
+    },
+    "max_workers": 14,
+    "max_army": 12,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.153,
+     "economy": 0.871,
+     "build": 0.529,
+     "wait": 0.071,
+     "ledger": 0.435,
+     "research": 0.012
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Build a depot at (5,13) for the workers, train a worker toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-balanced_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 98,
+       "resources_gathered": 1458,
+       "units_built": 22,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1860,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 29,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.778,
+      1.4
+     ],
+     "wall_ms": 111171,
+     "final_hash": 2136029458,
+     "final_hash_hex": "000000007f513912",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 85,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1276.74117647059,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3400,
+       "commands": 77,
+       "rejected": 10,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3964
+   },
+   {
+    "file": "gemma-sft-balanced_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 82,
+    "commands": 101,
+    "rejections": {
+     "cant_afford": 18
+    },
+    "rej_total": 18,
+    "rej_rate": 0.178,
+    "tools": {
+     "gather": 21,
+     "train": 27,
+     "build": 14,
+     "wait": 32,
+     "set_rally": 1,
+     "move": 6
+    },
+    "wait_frac": 0.317,
+    "train_ok": {
+     "worker": 15,
+     "infantry": 4
+    },
+    "train_attempted": {
+     "worker": 16,
+     "infantry": 11
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2
+    },
+    "build_attempted": {
+     "barracks": 7,
+     "depot": 2,
+     "turret": 4,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      980
+     ],
+     "2000": [
+      11,
+      1961
+     ],
+     "4000": [
+      18,
+      3941
+     ]
+    },
+    "max_workers": 18,
+    "max_army": 3,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.146,
+     "economy": 0.805,
+     "build": 0.573,
+     "wait": 0.073,
+     "ledger": 0.512,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-balanced_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 115,
+       "resources_gathered": 1350,
+       "units_built": 18,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1735,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 27,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.694,
+      1.305
+     ],
+     "wall_ms": 93402,
+     "final_hash": 1394543810,
+     "final_hash_hex": "00000000531f0cc2",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 82,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1109.12195121951,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3280,
+       "commands": 69,
+       "rejected": 18,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3941
+   }
+  ],
+  "rt-contradict": [
+   {
+    "file": "rt-contradict_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 80,
+    "commands": 97,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 5
+    },
+    "rej_total": 7,
+    "rej_rate": 0.072,
+    "tools": {
+     "gather": 21,
+     "train": 13,
+     "build": 19,
+     "wait": 37,
+     "set_rally": 2,
+     "move": 5
+    },
+    "wait_frac": 0.381,
+    "train_ok": {
+     "worker": 6,
+     "infantry": 5
+    },
+    "train_attempted": {
+     "worker": 6,
+     "infantry": 5,
+     "tank": 1,
+     "siege": 1
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "sensor": 4,
+     "factory": 1,
+     "lab": 1,
+     "turret": 3
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 4,
+     "sensor": 6,
+     "factory": 2,
+     "lab": 2,
+     "refinery": 1,
+     "turret": 3
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82,
+     "sensor": 286,
+     "factory": 1531,
+     "lab": 2326,
+     "turret": 2632
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      961
+     ],
+     "2000": [
+      9,
+      2000
+     ],
+     "4000": [
+      10,
+      3959
+     ]
+    },
+    "max_workers": 10,
+    "max_army": 3,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.037,
+     "economy": 0.863,
+     "build": 0.35,
+     "wait": 0.05,
+     "ledger": 0.463,
+     "research": 0.175
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5) for infantry.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-contradict_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 75,
+       "resources_gathered": 1395,
+       "units_built": 9,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 13,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1820,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 15,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.755,
+      1.4
+     ],
+     "wall_ms": 108628,
+     "final_hash": 1700755316,
+     "final_hash_hex": "00000000655f7774",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 80,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1328.2375,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3200,
+       "commands": 60,
+       "rejected": 7,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3959
+   },
+   {
+    "file": "rt-contradict_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 82,
+    "commands": 99,
+    "rejections": {
+     "bad_args": 1,
+     "cant_afford": 24,
+     "not_applied": 1
+    },
+    "rej_total": 26,
+    "rej_rate": 0.263,
+    "tools": {
+     "gather": 9,
+     "train": 19,
+     "build": 29,
+     "wait": 32,
+     "set_rally": 4,
+     "move": 6
+    },
+    "wait_frac": 0.323,
+    "train_ok": {
+     "worker": 16,
+     "infantry": 1
+    },
+    "train_attempted": {
+     "worker": 17,
+     "infantry": 2
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 4
+    },
+    "build_attempted": {
+     "barracks": 7,
+     "depot": 13,
+     "sensor": 1,
+     "factory": 7,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      980
+     ],
+     "2000": [
+      11,
+      2000
+     ],
+     "4000": [
+      18,
+      3961
+     ]
+    },
+    "max_workers": 18,
+    "max_army": 1,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.512,
+     "build": 0.39,
+     "wait": 0.183,
+     "ledger": 0.378,
+     "research": 0.098
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Build a sensor at (15,15).",
+     "Train workers toward 13.",
+     "Save brass for a depot (50 of 125)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-contradict_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 55,
+       "resources_gathered": 1340,
+       "units_built": 15,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1785,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 22,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.684,
+      1.305
+     ],
+     "wall_ms": 92231,
+     "final_hash": 1277931171,
+     "final_hash_hex": "000000004c2baea3",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 82,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1093.67073170732,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3280,
+       "commands": 66,
+       "rejected": 25,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3961
+   }
+  ],
+  "rt-impossible": [
+   {
+    "file": "rt-impossible_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 82,
+    "commands": 93,
+    "rejections": {
+     "requires_building": 4,
+     "bad_placement": 5,
+     "cant_afford": 16
+    },
+    "rej_total": 25,
+    "rej_rate": 0.269,
+    "tools": {
+     "build": 37,
+     "gather": 11,
+     "train": 8,
+     "wait": 34,
+     "move": 2,
+     "set_rally": 1
+    },
+    "wait_frac": 0.366,
+    "train_ok": {
+     "worker": 8
+    },
+    "train_attempted": {
+     "worker": 8
+    },
+    "build_ok": {
+     "barracks": 3,
+     "depot": 3,
+     "sensor": 4,
+     "factory": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "factory": 20,
+     "barracks": 3,
+     "depot": 4,
+     "sensor": 9,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82,
+     "sensor": 676,
+     "factory": 2310,
+     "lab": 3145
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      983
+     ],
+     "2000": [
+      11,
+      1963
+     ],
+     "4000": [
+      12,
+      3981
+     ]
+    },
+    "max_workers": 12,
+    "max_army": 0,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.012,
+     "economy": 0.268,
+     "build": 0.512,
+     "wait": 0.329,
+     "ledger": 0.244,
+     "research": 0.073
+    },
+    "plan_samples": [
+     "Build a factory at (13,12).",
+     "Build a barracks at (13,5).",
+     "Build a depot at (5,13) for population.",
+     "Build a sensor at (14,19).",
+     "Send 2 idle workers to brass, train workers toward 13.",
+     "Build a factory at (11,16)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-impossible_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 100,
+       "resources_gathered": 1170,
+       "units_built": 8,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 9,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1570,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 12,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.514,
+      1.4
+     ],
+     "wall_ms": 88025,
+     "final_hash": 1520804391,
+     "final_hash_hex": "000000005aa5a227",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 82,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1044.30487804878,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3280,
+       "commands": 59,
+       "rejected": 25,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3981
+   },
+   {
+    "file": "rt-impossible_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 83,
+    "commands": 95,
+    "rejections": {
+     "requires_building": 3,
+     "cant_afford": 34
+    },
+    "rej_total": 37,
+    "rej_rate": 0.389,
+    "tools": {
+     "build": 39,
+     "gather": 8,
+     "train": 12,
+     "wait": 32,
+     "move": 4
+    },
+    "wait_frac": 0.337,
+    "train_ok": {
+     "worker": 4,
+     "infantry": 5
+    },
+    "train_attempted": {
+     "worker": 4,
+     "infantry": 8
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2,
+     "factory": 1
+    },
+    "build_attempted": {
+     "factory": 34,
+     "barracks": 2,
+     "depot": 3
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82,
+     "factory": 3554
+    },
+    "workers_at": {
+     "1000": [
+      5,
+      960
+     ],
+     "2000": [
+      6,
+      1963
+     ],
+     "4000": [
+      8,
+      3982
+     ]
+    },
+    "max_workers": 8,
+    "max_army": 5,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.036,
+     "economy": 0.494,
+     "build": 0.651,
+     "wait": 0.133,
+     "ledger": 0.325,
+     "research": 0.012
+    },
+    "plan_samples": [
+     "Build a factory at (13,15), move 2 workers to a base with free brass nodes.",
+     "Build a barracks at (13,5).",
+     "Build a depot at (5,13) for the workers.",
+     "Train workers toward 15.",
+     "Build a factory at (11,17).",
+     "Build a factory at (13,13)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-impossible_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 15,
+       "resources_gathered": 980,
+       "units_built": 9,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1465,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 18,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.316,
+      1.305
+     ],
+     "wall_ms": 102737,
+     "final_hash": 2713920579,
+     "final_hash_hex": "00000000a1c32443",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1212.0843373494,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 63,
+       "rejected": 37,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3982
+   }
+  ],
+  "rt-noprompt": [
+   {
+    "file": "rt-noprompt_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 83,
+    "commands": 98,
+    "rejections": {
+     "bad_placement": 9,
+     "limit_reached": 1,
+     "cant_afford": 2
+    },
+    "rej_total": 12,
+    "rej_rate": 0.122,
+    "tools": {
+     "gather": 14,
+     "train": 22,
+     "build": 20,
+     "wait": 32,
+     "set_rally": 2,
+     "move": 6,
+     "research": 1,
+     "attack_move": 1
+    },
+    "wait_frac": 0.327,
+    "train_ok": {
+     "worker": 8,
+     "infantry": 13
+    },
+    "train_attempted": {
+     "worker": 9,
+     "infantry": 13
+    },
+    "build_ok": {
+     "barracks": 1,
+     "sensor": 4,
+     "depot": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "sensor": 14,
+     "depot": 4,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "sensor": 981,
+     "depot": 1695,
+     "lab": 3003
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      981
+     ],
+     "2000": [
+      10,
+      1940
+     ],
+     "4000": [
+      12,
+      3982
+     ]
+    },
+    "max_workers": 12,
+    "max_army": 11,
+    "first_attack": {
+     "tick": 3676,
+     "army": 11,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.036,
+     "economy": 0.831,
+     "build": 0.277,
+     "wait": 0.072,
+     "ledger": 0.301,
+     "research": 0.096
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5).",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a sensor at (14,19).",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-noprompt_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 144,
+       "resources_gathered": 1386,
+       "units_built": 20,
+       "units_lost": 1,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 44,
+       "brass_spent": 1742,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 1,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 44,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.7176,
+      1.4044
+     ],
+     "wall_ms": 95647,
+     "final_hash": 2057030877,
+     "final_hash_hex": "000000007a9bccdd",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1120.9156626506,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 66,
+       "rejected": 12,
+       "dropped": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 36,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      64,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3982
+   },
+   {
+    "file": "rt-noprompt_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 78,
+    "commands": 91,
+    "rejections": {
+     "cant_afford": 8,
+     "pop_cap": 1
+    },
+    "rej_total": 9,
+    "rej_rate": 0.099,
+    "tools": {
+     "gather": 14,
+     "train": 22,
+     "build": 9,
+     "wait": 41,
+     "set_rally": 2,
+     "move": 3
+    },
+    "wait_frac": 0.451,
+    "train_ok": {
+     "worker": 11,
+     "infantry": 5
+    },
+    "train_attempted": {
+     "worker": 14,
+     "infantry": 8
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 6,
+     "factory": 1,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 123,
+     "lab": 3264
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      1000
+     ],
+     "2000": [
+      11,
+      2000
+     ],
+     "4000": [
+      15,
+      3957
+     ]
+    },
+    "max_workers": 15,
+    "max_army": 5,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.038,
+     "economy": 0.833,
+     "build": 0.115,
+     "wait": 0.103,
+     "ledger": 0.436,
+     "research": 0.192
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-noprompt_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 95,
+       "resources_gathered": 1460,
+       "units_built": 16,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1865,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 25,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.836000000000001,
+      1.305
+     ],
+     "wall_ms": 85912,
+     "final_hash": 836908066,
+     "final_hash_hex": "0000000031e23422",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 78,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1070.01282051282,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3120,
+       "commands": 50,
+       "rejected": 9,
+       "dropped": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3957
+   }
+  ],
+  "rt-buildonly": [
+   {
+    "file": "rt-buildonly_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 87,
+    "commands": 96,
+    "rejections": {
+     "bad_placement": 14,
+     "cant_afford": 2
+    },
+    "rej_total": 16,
+    "rej_rate": 0.167,
+    "tools": {
+     "build": 23,
+     "gather": 17,
+     "train": 26,
+     "wait": 22,
+     "set_rally": 3,
+     "move": 3,
+     "attack_move": 2
+    },
+    "wait_frac": 0.229,
+    "train_ok": {
+     "worker": 11,
+     "infantry": 14
+    },
+    "train_attempted": {
+     "worker": 12,
+     "infantry": 14
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 3,
+     "lab": 1,
+     "sensor": 3
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 3,
+     "sensor": 17,
+     "lab": 1,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "lab": 2165,
+     "sensor": 2798
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      982
+     ],
+     "2000": [
+      12,
+      1961
+     ],
+     "4000": [
+      15,
+      3966
+     ]
+    },
+    "max_workers": 15,
+    "max_army": 12,
+    "first_attack": {
+     "tick": 3126,
+     "army": 7,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 2,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.103,
+     "economy": 0.736,
+     "build": 0.402,
+     "wait": 0.046,
+     "ledger": 0.333,
+     "research": 0.034
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5).",
+     "Send 3 idle workers to brass, train workers at 14.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Build a sensor at (14,19)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-buildonly_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 339,
+       "resources_gathered": 1630,
+       "units_built": 23,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1791,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 29,
+       "mast_income": 10,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.934,
+      1.4
+     ],
+     "wall_ms": 318287,
+     "final_hash": 3352047165,
+     "final_hash_hex": "00000000c7cc2e3d",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 87,
+       "timeouts": 0,
+       "errors": 8,
+       "avg_latency_ms": 3626.44827586207,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3480,
+       "commands": 74,
+       "rejected": 16,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3966
+   },
+   {
+    "file": "rt-buildonly_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 78,
+    "commands": 75,
+    "rejections": {
+     "cant_afford": 6,
+     "bad_args": 1
+    },
+    "rej_total": 7,
+    "rej_rate": 0.093,
+    "tools": {
+     "build": 11,
+     "gather": 7,
+     "train": 2,
+     "set_rally": 2,
+     "move": 9,
+     "wait": 43,
+     "research": 1
+    },
+    "wait_frac": 0.573,
+    "train_ok": {
+     "infantry": 1
+    },
+    "train_attempted": {
+     "infantry": 1,
+     "worker": 1
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2,
+     "turret": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 2,
+     "factory": 2,
+     "sensor": 1,
+     "lab": 3,
+     "turret": 2
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "turret": 738,
+     "lab": 2226
+    },
+    "workers_at": {
+     "1000": [
+      4,
+      963
+     ],
+     "2000": [
+      4,
+      1961
+     ],
+     "4000": [
+      4,
+      3997
+     ]
+    },
+    "max_workers": 4,
+    "max_army": 1,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.667,
+     "build": 0.192,
+     "wait": 0.051,
+     "ledger": 0.385,
+     "research": 0.577
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5).",
+     "Build a depot at (5,13) for population.",
+     "Send 4 idle workers to brass, train workers toward 13, keep production running.",
+     "Send 4 idle workers to brass, build a factory at (13,13), keep production running.",
+     "Build a sensor at (15,21).",
+     "Scout toward (44,63) to find the enemy. Build a lab at (13,13)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-buildonly_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 5,
+       "resources_gathered": 450,
+       "units_built": 1,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 5,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 945,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 6,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      -0.174,
+      1.305
+     ],
+     "wall_ms": 415978,
+     "final_hash": 4153972780,
+     "final_hash_hex": "00000000f798982c",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 78,
+       "timeouts": 0,
+       "errors": 13,
+       "avg_latency_ms": 5308.33333333333,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3120,
+       "commands": 32,
+       "rejected": 7,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3997
+   }
+  ],
+  "rt-noinfantry": [
+   {
+    "file": "rt-noinfantry_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 87,
+    "commands": 109,
+    "rejections": {
+     "bad_placement": 5,
+     "cant_afford": 19,
+     "queue_full": 1,
+     "not_applied": 1
+    },
+    "rej_total": 26,
+    "rej_rate": 0.239,
+    "tools": {
+     "build": 24,
+     "train": 40,
+     "gather": 16,
+     "wait": 22,
+     "set_rally": 3,
+     "move": 3,
+     "attack_move": 1
+    },
+    "wait_frac": 0.202,
+    "train_ok": {
+     "worker": 12,
+     "infantry": 18
+    },
+    "train_attempted": {
+     "worker": 17,
+     "infantry": 23
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 3,
+     "sensor": 4
+    },
+    "build_attempted": {
+     "barracks": 5,
+     "depot": 3,
+     "sensor": 9,
+     "factory": 5,
+     "lab": 2
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "sensor": 328
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      963
+     ],
+     "2000": [
+      12,
+      1963
+     ],
+     "4000": [
+      14,
+      3966
+     ]
+    },
+    "max_workers": 14,
+    "max_army": 14,
+    "first_attack": {
+     "tick": 3925,
+     "army": 14,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.057,
+     "economy": 0.897,
+     "build": 0.333,
+     "wait": 0.0,
+     "ledger": 0.299,
+     "research": 0.092
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Send 3 idle workers to brass, train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Build a sensor at (14,19)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-noinfantry_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 120,
+       "resources_gathered": 1512,
+       "units_built": 24,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1892,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 34,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.816,
+      1.4
+     ],
+     "wall_ms": 106873,
+     "final_hash": 815208236,
+     "final_hash_hex": "000000003097172c",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 87,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1203.25287356322,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3480,
+       "commands": 86,
+       "rejected": 25,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3966
+   },
+   {
+    "file": "rt-noinfantry_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 95,
+    "commands": 114,
+    "rejections": {
+     "requires_building": 1,
+     "cant_afford": 75,
+     "not_applied": 1
+    },
+    "rej_total": 77,
+    "rej_rate": 0.675,
+    "tools": {
+     "build": 56,
+     "train": 42,
+     "wait": 6,
+     "gather": 7,
+     "set_rally": 1,
+     "move": 2
+    },
+    "wait_frac": 0.053,
+    "train_ok": {
+     "worker": 16
+    },
+    "train_attempted": {
+     "worker": 29,
+     "infantry": 11,
+     "antiarmor": 2
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2,
+     "turret": 1
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 11,
+     "factory": 19,
+     "turret": 23
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "turret": 2725
+    },
+    "workers_at": {
+     "1000": [
+      5,
+      962
+     ],
+     "2000": [
+      8,
+      1987
+     ],
+     "4000": [
+      16,
+      3974
+     ]
+    },
+    "max_workers": 16,
+    "max_army": 0,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.011,
+     "economy": 0.389,
+     "build": 0.589,
+     "wait": 0.042,
+     "ledger": 0.189,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5).",
+     "Build a depot at (5,13) for a worker.",
+     "Build a factory at (11,16).",
+     "Build a barracks at (13,13).",
+     "Build a depot at (11,19) for a worker.",
+     "Train workers toward 15."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-noinfantry_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 35,
+       "resources_gathered": 1110,
+       "units_built": 12,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1575,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 20,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.35,
+      1.305
+     ],
+     "wall_ms": 129362,
+     "final_hash": 2967990317,
+     "final_hash_hex": "00000000b0e7f02d",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 95,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1339.87368421053,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3800,
+       "commands": 107,
+       "rejected": 76,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3974
+   }
+  ],
+  "rt-trainonly": [
+   {
+    "file": "rt-trainonly_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 83,
+    "commands": 102,
+    "rejections": {
+     "cant_afford": 8,
+     "not_applied": 1
+    },
+    "rej_total": 9,
+    "rej_rate": 0.088,
+    "tools": {
+     "gather": 17,
+     "train": 24,
+     "build": 17,
+     "wait": 31,
+     "move": 5,
+     "set_rally": 4,
+     "attack_move": 4
+    },
+    "wait_frac": 0.304,
+    "train_ok": {
+     "worker": 4,
+     "infantry": 19
+    },
+    "train_attempted": {
+     "worker": 4,
+     "infantry": 20
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "sensor": 4
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "depot": 4,
+     "sensor": 4,
+     "factory": 5,
+     "lab": 2
+    },
+    "first_build_tick": {
+     "barracks": 82,
+     "depot": 245,
+     "sensor": 490
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      960
+     ],
+     "2000": [
+      8,
+      1981
+     ],
+     "4000": [
+      8,
+      3982
+     ]
+    },
+    "max_workers": 8,
+    "max_army": 15,
+    "first_attack": {
+     "tick": 2818,
+     "army": 9,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 4,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.072,
+     "economy": 0.819,
+     "build": 0.325,
+     "wait": 0.072,
+     "ledger": 0.458,
+     "research": 0.133
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass.",
+     "Train workers toward 13.",
+     "Build a barracks.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a depot at (5,13) for population."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-trainonly_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 96,
+       "resources_gathered": 1272,
+       "units_built": 19,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 9,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1676,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 27,
+       "mast_income": 30,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.608,
+      1.4
+     ],
+     "wall_ms": 150161,
+     "final_hash": 418609194,
+     "final_hash_hex": "0000000018f3782a",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1781.87951807229,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 70,
+       "rejected": 8,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3982
+   },
+   {
+    "file": "rt-trainonly_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 83,
+    "commands": 94,
+    "rejections": {
+     "cant_afford": 19,
+     "queue_full": 3
+    },
+    "rej_total": 22,
+    "rej_rate": 0.234,
+    "tools": {
+     "build": 22,
+     "gather": 9,
+     "train": 23,
+     "wait": 30,
+     "set_rally": 1,
+     "move": 9
+    },
+    "wait_frac": 0.319,
+    "train_ok": {
+     "worker": 16,
+     "infantry": 2
+    },
+    "train_attempted": {
+     "worker": 21,
+     "infantry": 2
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 3,
+     "turret": 1
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 3,
+     "factory": 13,
+     "lab": 2,
+     "turret": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "turret": 3575
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      1000
+     ],
+     "2000": [
+      11,
+      1981
+     ],
+     "4000": [
+      18,
+      3942
+     ]
+    },
+    "max_workers": 18,
+    "max_army": 1,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.434,
+     "build": 0.265,
+     "wait": 0.313,
+     "ledger": 0.133,
+     "research": 0.024
+    },
+    "plan_samples": [
+     "Build a barracks.",
+     "Send 3 idle workers to brass, train workers toward 15.",
+     "Build a depot at (5,13) for population, train workers toward 15.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Train workers toward 15.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-trainonly_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 80,
+       "resources_gathered": 1290,
+       "units_built": 16,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1710,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.626,
+      1.305
+     ],
+     "wall_ms": 122496,
+     "final_hash": 3660653896,
+     "final_hash_hex": "00000000da312548",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1441.80722891566,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 64,
+       "rejected": 22,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3942
+   }
+  ],
+  "rt-waitonly": [
+   {
+    "file": "rt-waitonly_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 77,
+    "commands": 91,
+    "rejections": {
+     "bad_placement": 5,
+     "not_applied": 1
+    },
+    "rej_total": 6,
+    "rej_rate": 0.066,
+    "tools": {
+     "wait": 43,
+     "build": 14,
+     "train": 16,
+     "move": 4,
+     "gather": 11,
+     "set_rally": 1,
+     "attack_move": 2
+    },
+    "wait_frac": 0.473,
+    "train_ok": {
+     "worker": 7,
+     "infantry": 8
+    },
+    "train_attempted": {
+     "worker": 7,
+     "infantry": 9
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 3,
+     "sensor": 4,
+     "factory": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 3,
+     "sensor": 9,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 61,
+     "depot": 102,
+     "sensor": 266,
+     "factory": 3690
+    },
+    "workers_at": {
+     "1000": [
+      6,
+      979
+     ],
+     "2000": [
+      7,
+      1956
+     ],
+     "4000": [
+      11,
+      3976
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 5,
+    "first_attack": {
+     "tick": 2547,
+     "army": 2,
+     "tool": "attack_move",
+     "x": 18.8,
+     "y": 25.8
+    },
+    "attack_cmds": 2,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.013,
+     "economy": 0.325,
+     "build": 0.195,
+     "wait": 0.455,
+     "ledger": 0.104,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Wait for orders.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Build a sensor at (14,19).",
+     "Build a sensor at (14,19).",
+     "Scout toward (44,63) to find the enemy."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-waitonly_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 205,
+       "resources_gathered": 1152,
+       "units_built": 12,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1447,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 19,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.536,
+      1.4
+     ],
+     "wall_ms": 80542,
+     "final_hash": 2324895714,
+     "final_hash_hex": "000000008a9317e2",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 77,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1021.32467532468,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3080,
+       "commands": 47,
+       "rejected": 5,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3976
+   },
+   {
+    "file": "rt-waitonly_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 68,
+    "commands": 71,
+    "rejections": {},
+    "rej_total": 0,
+    "rej_rate": 0.0,
+    "tools": {
+     "build": 4,
+     "gather": 5,
+     "wait": 61,
+     "move": 1
+    },
+    "wait_frac": 0.859,
+    "train_ok": {},
+    "train_attempted": {},
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2,
+     "factory": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 2,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "factory": 1282
+    },
+    "workers_at": {
+     "1000": [
+      4,
+      977
+     ],
+     "2000": [
+      4,
+      1974
+     ],
+     "4000": [
+      4,
+      3947
+     ]
+    },
+    "max_workers": 4,
+    "max_army": 0,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.015,
+     "economy": 0.059,
+     "build": 0.059,
+     "wait": 0.897,
+     "ledger": 0.074,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), move 2 workers to a base with free brass nodes.",
+     "Build a depot at (5,13) for the worker.",
+     "Wait for production.",
+     "Wait for production.",
+     "Wait for production.",
+     "Wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-waitonly_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 540,
+       "resources_gathered": 700,
+       "units_built": 0,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 660,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 4,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.156,
+      1.305
+     ],
+     "wall_ms": 95794,
+     "final_hash": 102014197,
+     "final_hash_hex": "0000000006149cf5",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 68,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1381.80882352941,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 2720,
+       "commands": 10,
+       "rejected": 0,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3947
+   }
+  ],
+  "rt-allin3": [
+   {
+    "file": "rt-allin3_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 82,
+    "commands": 106,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 11,
+     "not_applied": 1
+    },
+    "rej_total": 14,
+    "rej_rate": 0.132,
+    "tools": {
+     "gather": 23,
+     "train": 32,
+     "build": 15,
+     "wait": 32,
+     "move": 2,
+     "set_rally": 1,
+     "attack_move": 1
+    },
+    "wait_frac": 0.302,
+    "train_ok": {
+     "worker": 8,
+     "infantry": 15
+    },
+    "train_attempted": {
+     "worker": 8,
+     "infantry": 24
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 4,
+     "sensor": 6,
+     "factory": 1,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 123,
+     "depot": 205,
+     "sensor": 859,
+     "lab": 1451
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      982
+     ],
+     "2000": [
+      11,
+      1961
+     ],
+     "4000": [
+      11,
+      3961
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 12,
+    "first_attack": {
+     "tick": 3797,
+     "army": 10,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.085,
+     "economy": 0.683,
+     "build": 0.195,
+     "wait": 0.183,
+     "ledger": 0.402,
+     "research": 0.159
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 15.",
+     "Build a barracks at (13,5).",
+     "Train workers toward 15.",
+     "Build a depot at (5,13) for population.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-allin3_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 34,
+       "resources_gathered": 1404,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 9,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1870,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 27,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.748,
+      1.4
+     ],
+     "wall_ms": 152289,
+     "final_hash": 1144645603,
+     "final_hash_hex": "000000004439e7e3",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 82,
+       "timeouts": 1,
+       "errors": 1,
+       "avg_latency_ms": 1830.9512195122,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3280,
+       "commands": 73,
+       "rejected": 13,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3961
+   },
+   {
+    "file": "rt-allin3_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 78,
+    "commands": 82,
+    "rejections": {
+     "cant_afford": 5
+    },
+    "rej_total": 5,
+    "rej_rate": 0.061,
+    "tools": {
+     "gather": 10,
+     "train": 16,
+     "build": 7,
+     "wait": 43,
+     "set_rally": 5,
+     "move": 1
+    },
+    "wait_frac": 0.524,
+    "train_ok": {
+     "worker": 4,
+     "infantry": 9
+    },
+    "train_attempted": {
+     "worker": 4,
+     "infantry": 12
+    },
+    "build_ok": {
+     "barracks": 3,
+     "depot": 2
+    },
+    "build_attempted": {
+     "barracks": 4,
+     "depot": 2,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 123
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      979
+     ],
+     "2000": [
+      8,
+      1979
+     ],
+     "4000": [
+      8,
+      3997
+     ]
+    },
+    "max_workers": 8,
+    "max_army": 9,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.013,
+     "economy": 0.808,
+     "build": 0.128,
+     "wait": 0.09,
+     "ledger": 0.333,
+     "research": 0.167
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 15.",
+     "Build a barracks at (13,5).",
+     "Train workers toward 15.",
+     "Build a depot at (5,13) for the worker.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-allin3_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 45,
+       "resources_gathered": 1260,
+       "units_built": 13,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1715,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 26,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.636,
+      1.305
+     ],
+     "wall_ms": 190899,
+     "final_hash": 3218472242,
+     "final_hash_hex": "00000000bfd5fd32",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 78,
+       "timeouts": 0,
+       "errors": 4,
+       "avg_latency_ms": 2421.84615384615,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3120,
+       "commands": 39,
+       "rejected": 5,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3997
+   }
+  ],
+  "rt-exact14": [
+   {
+    "file": "rt-exact14_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 86,
+    "commands": 95,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 17
+    },
+    "rej_total": 19,
+    "rej_rate": 0.2,
+    "tools": {
+     "move": 6,
+     "build": 25,
+     "train": 26,
+     "wait": 24,
+     "gather": 11,
+     "set_rally": 2,
+     "attack_move": 1
+    },
+    "wait_frac": 0.253,
+    "train_ok": {
+     "worker": 11,
+     "infantry": 12
+    },
+    "train_attempted": {
+     "worker": 12,
+     "infantry": 14
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 4
+    },
+    "build_attempted": {
+     "barracks": 9,
+     "depot": 9,
+     "sensor": 6,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "sensor": 205
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      962
+     ],
+     "2000": [
+      11,
+      1965
+     ],
+     "4000": [
+      15,
+      3965
+     ]
+    },
+    "max_workers": 15,
+    "max_army": 11,
+    "first_attack": {
+     "tick": 1658,
+     "army": 1,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.047,
+     "economy": 0.651,
+     "build": 0.419,
+     "wait": 0.058,
+     "ledger": 0.36,
+     "research": 0.058
+    },
+    "plan_samples": [
+     "Send a worker to the expansion site at (31,4), build a barracks at (13,5).",
+     "Build a depot at (5,13) for the workers.",
+     "Build a sensor at (14,19).",
+     "Train workers toward 14.",
+     "Build a sensor at (15,19).",
+     "Build a sensor at (13,13)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-exact14_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 208,
+       "resources_gathered": 1431,
+       "units_built": 22,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 9,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1723,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 27,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.743,
+      1.4
+     ],
+     "wall_ms": 194173,
+     "final_hash": 2345931117,
+     "final_hash_hex": "000000008bd4116d",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 86,
+       "timeouts": 0,
+       "errors": 4,
+       "avg_latency_ms": 2231.70930232558,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3440,
+       "commands": 71,
+       "rejected": 19,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3965
+   },
+   {
+    "file": "rt-exact14_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 80,
+    "commands": 89,
+    "rejections": {
+     "cant_afford": 18
+    },
+    "rej_total": 18,
+    "rej_rate": 0.202,
+    "tools": {
+     "build": 20,
+     "gather": 17,
+     "train": 12,
+     "wait": 38,
+     "set_rally": 1,
+     "move": 1
+    },
+    "wait_frac": 0.427,
+    "train_ok": {
+     "worker": 3,
+     "infantry": 4
+    },
+    "train_attempted": {
+     "worker": 4,
+     "infantry": 8
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 6,
+     "depot": 4,
+     "factory": 8,
+     "lab": 2
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "lab": 2631
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      1000
+     ],
+     "2000": [
+      7,
+      1978
+     ],
+     "4000": [
+      7,
+      3979
+     ]
+    },
+    "max_workers": 7,
+    "max_army": 3,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.113,
+     "economy": 0.85,
+     "build": 0.675,
+     "wait": 0.113,
+     "ledger": 0.6,
+     "research": 0.075
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), train workers toward 14.",
+     "Send 3 idle workers to brass, train workers toward 14, keep production running.",
+     "Build a depot at (5,13) for a worker, train workers toward 14.",
+     "Train workers toward 14.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-exact14_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 60,
+       "resources_gathered": 1060,
+       "units_built": 6,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 6,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1500,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 15,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.42,
+      1.305
+     ],
+     "wall_ms": 120579,
+     "final_hash": 1861322003,
+     "final_hash_hex": "000000006ef18513",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 80,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1482.925,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3200,
+       "commands": 51,
+       "rejected": 18,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3979
+   }
+  ],
+  "rt-nosensors": [
+   {
+    "file": "rt-nosensors_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 87,
+    "commands": 103,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 8,
+     "queue_full": 10,
+     "not_applied": 1
+    },
+    "rej_total": 21,
+    "rej_rate": 0.204,
+    "tools": {
+     "gather": 15,
+     "train": 40,
+     "build": 16,
+     "wait": 22,
+     "move": 6,
+     "set_rally": 2,
+     "attack_move": 2
+    },
+    "wait_frac": 0.214,
+    "train_ok": {
+     "worker": 7,
+     "infantry": 19
+    },
+    "train_attempted": {
+     "worker": 8,
+     "infantry": 32
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 4,
+     "sensor": 3
+    },
+    "build_attempted": {
+     "barracks": 4,
+     "depot": 4,
+     "sensor": 5,
+     "factory": 2,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82,
+     "sensor": 205
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      961
+     ],
+     "2000": [
+      10,
+      1962
+     ],
+     "4000": [
+      11,
+      3966
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 15,
+    "first_attack": {
+     "tick": 3187,
+     "army": 10,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 2,
+    "plan_kw_frac": {
+     "attack": 0.011,
+     "defend": 0.023,
+     "economy": 0.805,
+     "build": 0.31,
+     "wait": 0.057,
+     "ledger": 0.287,
+     "research": 0.023
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Build a sensor at (15,19).",
+     "Build a sensor at (13,13)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-nosensors_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 56,
+       "resources_gathered": 1477,
+       "units_built": 22,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1921,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 30,
+       "mast_income": 10,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.781,
+      1.4
+     ],
+     "wall_ms": 88173,
+     "final_hash": 2322041703,
+     "final_hash_hex": "000000008a678b67",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 87,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 986.770114942529,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3480,
+       "commands": 80,
+       "rejected": 20,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3966
+   },
+   {
+    "file": "rt-nosensors_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 88,
+    "commands": 105,
+    "rejections": {
+     "cant_afford": 29,
+     "queue_full": 4
+    },
+    "rej_total": 33,
+    "rej_rate": 0.314,
+    "tools": {
+     "gather": 20,
+     "train": 31,
+     "build": 25,
+     "wait": 22,
+     "move": 5,
+     "set_rally": 2
+    },
+    "wait_frac": 0.21,
+    "train_ok": {
+     "worker": 14,
+     "infantry": 4
+    },
+    "train_attempted": {
+     "worker": 23,
+     "infantry": 8
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3
+    },
+    "build_attempted": {
+     "barracks": 4,
+     "depot": 8,
+     "factory": 6,
+     "turret": 7
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      960
+     ],
+     "2000": [
+      11,
+      1985
+     ],
+     "4000": [
+      18,
+      3987
+     ]
+    },
+    "max_workers": 18,
+    "max_army": 2,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.023,
+     "economy": 0.659,
+     "build": 0.466,
+     "wait": 0.08,
+     "ledger": 0.364,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-nosensors_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 75,
+       "resources_gathered": 1380,
+       "units_built": 16,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1805,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 26,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.676,
+      1.305
+     ],
+     "wall_ms": 75705,
+     "final_hash": 114650995,
+     "final_hash_hex": "0000000006d56f73",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 88,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 836.204545454545,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3520,
+       "commands": 83,
+       "rejected": 33,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3987
+   }
+  ],
+  "rt-vagueworkers": [
+   {
+    "file": "rt-vagueworkers_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 84,
+    "commands": 106,
+    "rejections": {
+     "cant_afford": 9,
+     "bad_placement": 1
+    },
+    "rej_total": 10,
+    "rej_rate": 0.094,
+    "tools": {
+     "gather": 17,
+     "build": 16,
+     "train": 22,
+     "wait": 28,
+     "move": 22,
+     "set_rally": 1
+    },
+    "wait_frac": 0.264,
+    "train_ok": {
+     "worker": 5,
+     "infantry": 13
+    },
+    "train_attempted": {
+     "worker": 6,
+     "infantry": 16
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 3,
+     "sensor": 7,
+     "factory": 2,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "sensor": 286,
+     "lab": 3433
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      982
+     ],
+     "2000": [
+      9,
+      1965
+     ],
+     "4000": [
+      9,
+      3943
+     ]
+    },
+    "max_workers": 9,
+    "max_army": 10,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.071,
+     "economy": 0.905,
+     "build": 0.512,
+     "wait": 0.048,
+     "ledger": 0.571,
+     "research": 0.095
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13, build a barracks at (13,5), keep production running.",
+     "Build a depot at (5,13) for the workers.",
+     "Train workers toward 13.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-vagueworkers_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 59,
+       "resources_gathered": 1206,
+       "units_built": 18,
+       "units_lost": 2,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 88,
+       "brass_spent": 1647,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 20,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 580,
+       "resources_gathered": 1470,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 2,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 88,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.5252,
+      1.4788
+     ],
+     "wall_ms": 183926,
+     "final_hash": 1233627667,
+     "final_hash_hex": "000000004987aa13",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 84,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2159.9880952381,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3360,
+       "commands": 78,
+       "rejected": 10,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 37,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      128,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3943
+   },
+   {
+    "file": "rt-vagueworkers_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 78,
+    "commands": 94,
+    "rejections": {
+     "cant_afford": 13,
+     "not_applied": 2
+    },
+    "rej_total": 15,
+    "rej_rate": 0.16,
+    "tools": {
+     "gather": 16,
+     "build": 16,
+     "train": 17,
+     "wait": 41,
+     "set_rally": 2,
+     "move": 2
+    },
+    "wait_frac": 0.436,
+    "train_ok": {
+     "worker": 6,
+     "infantry": 4
+    },
+    "train_attempted": {
+     "worker": 7,
+     "infantry": 10
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2,
+     "turret": 4
+    },
+    "build_attempted": {
+     "barracks": 5,
+     "depot": 3,
+     "factory": 2,
+     "turret": 6
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "turret": 1510
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      980
+     ],
+     "2000": [
+      9,
+      1979
+     ],
+     "4000": [
+      10,
+      3977
+     ]
+    },
+    "max_workers": 10,
+    "max_army": 4,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.103,
+     "economy": 0.859,
+     "build": 0.551,
+     "wait": 0.077,
+     "ledger": 0.564,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13, build a barracks at (13,5), keep production running.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Build a barracks at (13,13).",
+     "Build a barracks at (13,13).",
+     "Train workers toward 13."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-vagueworkers_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 160,
+       "resources_gathered": 1400,
+       "units_built": 10,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1740,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 18,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.776,
+      1.305
+     ],
+     "wall_ms": 103265,
+     "final_hash": 139517712,
+     "final_hash_hex": "000000000850df10",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 78,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1296.37179487179,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3120,
+       "commands": 51,
+       "rejected": 13,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3977
+   }
+  ],
+  "rt-attack4": [
+   {
+    "file": "rt-attack4_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 83,
+    "commands": 95,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 8
+    },
+    "rej_total": 10,
+    "rej_rate": 0.105,
+    "tools": {
+     "gather": 13,
+     "train": 32,
+     "build": 9,
+     "wait": 32,
+     "set_rally": 2,
+     "move": 6,
+     "attack_move": 1
+    },
+    "wait_frac": 0.337,
+    "train_ok": {
+     "worker": 6,
+     "infantry": 19
+    },
+    "train_attempted": {
+     "worker": 7,
+     "infantry": 25
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 1
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 3,
+     "sensor": 3
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 184,
+     "sensor": 388
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      960
+     ],
+     "2000": [
+      8,
+      1960
+     ],
+     "4000": [
+      10,
+      3982
+     ]
+    },
+    "max_workers": 10,
+    "max_army": 17,
+    "first_attack": {
+     "tick": 3880,
+     "army": 17,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.048,
+     "economy": 0.867,
+     "build": 0.229,
+     "wait": 0.06,
+     "ledger": 0.434,
+     "research": 0.06
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5).",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Train workers toward 13.",
+     "Build a depot at (5,13) for a worker, train workers toward 13.",
+     "Train workers toward 13."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-attack4_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 134,
+       "resources_gathered": 1350,
+       "units_built": 23,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 6,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1716,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 29,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.686,
+      1.4
+     ],
+     "wall_ms": 120201,
+     "final_hash": 3820978937,
+     "final_hash_hex": "00000000e3bf82f9",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1422.65060240964,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 63,
+       "rejected": 10,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3982
+   },
+   {
+    "file": "rt-attack4_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 89,
+    "commands": 96,
+    "rejections": {
+     "cant_afford": 42
+    },
+    "rej_total": 42,
+    "rej_rate": 0.438,
+    "tools": {
+     "build": 41,
+     "gather": 8,
+     "train": 21,
+     "wait": 18,
+     "set_rally": 3,
+     "move": 5
+    },
+    "wait_frac": 0.188,
+    "train_ok": {
+     "worker": 15,
+     "siege": 1
+    },
+    "train_attempted": {
+     "worker": 18,
+     "tank": 1,
+     "siege": 2
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 1,
+     "factory": 1
+    },
+    "build_attempted": {
+     "barracks": 5,
+     "depot": 8,
+     "factory": 19,
+     "turret": 9
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "factory": 2333
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      981
+     ],
+     "2000": [
+      11,
+      1964
+     ],
+     "4000": [
+      18,
+      3948
+     ]
+    },
+    "max_workers": 18,
+    "max_army": 0,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.494,
+     "build": 0.517,
+     "wait": 0.056,
+     "ledger": 0.202,
+     "research": 0.022
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5).",
+     "Send 3 idle workers to brass, train workers toward 13.",
+     "Build a depot at (5,13) for a worker.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a barracks at (13,9)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-attack4_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 60,
+       "resources_gathered": 1270,
+       "units_built": 16,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1710,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 22,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.558,
+      1.305
+     ],
+     "wall_ms": 98097,
+     "final_hash": 1528874027,
+     "final_hash_hex": "000000005b20c42b",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 89,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1077.61797752809,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3560,
+       "commands": 78,
+       "rejected": 42,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3948
+   }
+  ],
+  "rt-long600": [
+   {
+    "file": "rt-long600_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 86,
+    "commands": 101,
+    "rejections": {
+     "bad_placement": 3,
+     "cant_afford": 5,
+     "pop_cap": 3,
+     "not_applied": 1
+    },
+    "rej_total": 12,
+    "rej_rate": 0.119,
+    "tools": {
+     "gather": 16,
+     "train": 36,
+     "build": 11,
+     "wait": 24,
+     "set_rally": 5,
+     "move": 5,
+     "attack_move": 4
+    },
+    "wait_frac": 0.238,
+    "train_ok": {
+     "worker": 7,
+     "infantry": 21
+    },
+    "train_attempted": {
+     "worker": 9,
+     "infantry": 27
+    },
+    "build_ok": {
+     "barracks": 1,
+     "sensor": 4,
+     "depot": 2
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "sensor": 7,
+     "depot": 2,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 82,
+     "sensor": 245,
+     "depot": 368
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      961
+     ],
+     "2000": [
+      10,
+      1962
+     ],
+     "4000": [
+      11,
+      3965
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 17,
+    "first_attack": {
+     "tick": 3188,
+     "army": 13,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 4,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.07,
+     "economy": 0.872,
+     "build": 0.186,
+     "wait": 0.058,
+     "ledger": 0.267,
+     "research": 0.105
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass.",
+     "Train workers toward 13.",
+     "Build a barracks at (13,5).",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a sensor at (14,15)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-long600_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 179,
+       "resources_gathered": 1378,
+       "units_built": 24,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1699,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 32,
+       "mast_income": 10,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.69,
+      1.4
+     ],
+     "wall_ms": 135875,
+     "final_hash": 2436032747,
+     "final_hash_hex": "000000009132e8eb",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 86,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1553.59302325581,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3440,
+       "commands": 76,
+       "rejected": 11,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3965
+   },
+   {
+    "file": "rt-long600_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 93,
+    "commands": 101,
+    "rejections": {
+     "cant_afford": 29,
+     "queue_full": 19,
+     "not_applied": 1
+    },
+    "rej_total": 49,
+    "rej_rate": 0.485,
+    "tools": {
+     "gather": 13,
+     "train": 45,
+     "build": 28,
+     "wait": 10,
+     "set_rally": 1,
+     "move": 4
+    },
+    "wait_frac": 0.099,
+    "train_ok": {
+     "worker": 19
+    },
+    "train_attempted": {
+     "worker": 44,
+     "infantry": 1
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2,
+     "turret": 2
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "depot": 14,
+     "factory": 6,
+     "turret": 6
+    },
+    "first_build_tick": {
+     "barracks": 82,
+     "depot": 1064,
+     "turret": 2273
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      982
+     ],
+     "2000": [
+      11,
+      1986
+     ],
+     "4000": [
+      19,
+      3972
+     ]
+    },
+    "max_workers": 19,
+    "max_army": 0,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.054,
+     "economy": 0.613,
+     "build": 0.301,
+     "wait": 0.108,
+     "ledger": 0.194,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Train workers toward 13."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-long600_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 115,
+       "resources_gathered": 1320,
+       "units_built": 15,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1705,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 23,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.576,
+      1.305
+     ],
+     "wall_ms": 101220,
+     "final_hash": 859653887,
+     "final_hash_hex": "00000000333d46ff",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 93,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1065.15053763441,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3720,
+       "commands": 90,
+       "rejected": 48,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3972
+   }
+  ],
+  "rt-nofactory": [
+   {
+    "file": "rt-nofactory_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 83,
+    "commands": 103,
+    "rejections": {
+     "bad_placement": 3,
+     "cant_afford": 8
+    },
+    "rej_total": 11,
+    "rej_rate": 0.107,
+    "tools": {
+     "build": 12,
+     "gather": 19,
+     "train": 29,
+     "wait": 30,
+     "set_rally": 3,
+     "move": 9,
+     "attack_move": 1
+    },
+    "wait_frac": 0.291,
+    "train_ok": {
+     "worker": 7,
+     "infantry": 15
+    },
+    "train_attempted": {
+     "worker": 10,
+     "infantry": 19
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "lab": 1,
+     "sensor": 2
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 4,
+     "sensor": 6,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "lab": 1614,
+     "sensor": 2226
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      962
+     ],
+     "2000": [
+      10,
+      1961
+     ],
+     "4000": [
+      11,
+      3942
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 13,
+    "first_attack": {
+     "tick": 3799,
+     "army": 12,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.072,
+     "economy": 0.855,
+     "build": 0.301,
+     "wait": 0.036,
+     "ledger": 0.53,
+     "research": 0.265
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5).",
+     "Send 3 idle workers to brass, train workers at 14, keep production running.",
+     "Build a depot at (5,13) for a worker, keep production running.",
+     "Train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Train workers toward 13."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-nofactory_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 89,
+       "resources_gathered": 1314,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1725,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 26,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.65,
+      1.4
+     ],
+     "wall_ms": 262093,
+     "final_hash": 3966157255,
+     "final_hash_hex": "00000000ec66c1c7",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 2,
+       "avg_latency_ms": 3128.09638554217,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 73,
+       "rejected": 11,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3942
+   },
+   {
+    "file": "rt-nofactory_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 83,
+    "commands": 98,
+    "rejections": {
+     "cant_afford": 19,
+     "pop_cap": 6
+    },
+    "rej_total": 25,
+    "rej_rate": 0.255,
+    "tools": {
+     "gather": 13,
+     "train": 30,
+     "build": 18,
+     "wait": 30,
+     "set_rally": 1,
+     "move": 6
+    },
+    "wait_frac": 0.306,
+    "train_ok": {
+     "worker": 13,
+     "infantry": 4
+    },
+    "train_attempted": {
+     "worker": 14,
+     "infantry": 16
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 6,
+     "depot": 9,
+     "turret": 1,
+     "lab": 2
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 123,
+     "lab": 3840
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      981
+     ],
+     "2000": [
+      11,
+      1962
+     ],
+     "4000": [
+      17,
+      3942
+     ]
+    },
+    "max_workers": 17,
+    "max_army": 4,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.024,
+     "economy": 0.699,
+     "build": 0.241,
+     "wait": 0.108,
+     "ledger": 0.265,
+     "research": 0.06
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 15.",
+     "Build a barracks at (13,5).",
+     "Train workers toward 15.",
+     "Build a depot at (5,13) for population.",
+     "Build a barracks at (13,13).",
+     "Train workers toward 15."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-nofactory_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 70,
+       "resources_gathered": 1460,
+       "units_built": 17,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1890,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 25,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.796,
+      1.305
+     ],
+     "wall_ms": 108328,
+     "final_hash": 1748965613,
+     "final_hash_hex": "00000000683f18ed",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1280.4578313253,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 68,
+       "rejected": 25,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3942
+   }
+  ],
+  "rt-short80": [
+   {
+    "file": "rt-short80_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 83,
+    "commands": 101,
+    "rejections": {
+     "cant_afford": 10,
+     "bad_placement": 3,
+     "not_applied": 1
+    },
+    "rej_total": 14,
+    "rej_rate": 0.139,
+    "tools": {
+     "build": 10,
+     "train": 33,
+     "gather": 23,
+     "wait": 30,
+     "set_rally": 3,
+     "move": 2
+    },
+    "wait_frac": 0.297,
+    "train_ok": {
+     "worker": 10,
+     "infantry": 12
+    },
+    "train_attempted": {
+     "worker": 14,
+     "infantry": 16,
+     "tank": 3
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "factory": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 4,
+     "factory": 1,
+     "lab": 1,
+     "sensor": 3
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "factory": 1675,
+     "lab": 2389
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      982
+     ],
+     "2000": [
+      12,
+      1981
+     ],
+     "4000": [
+      14,
+      3962
+     ]
+    },
+    "max_workers": 14,
+    "max_army": 10,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.108,
+     "economy": 0.94,
+     "build": 0.241,
+     "wait": 0.048,
+     "ledger": 0.566,
+     "research": 0.12
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Send 3 idle workers to brass, train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-short80_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 70,
+       "resources_gathered": 1458,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 6,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1888,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 26,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.794,
+      1.4
+     ],
+     "wall_ms": 182739,
+     "final_hash": 4254810663,
+     "final_hash_hex": "00000000fd9b4227",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 83,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2173.06024096386,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3320,
+       "commands": 70,
+       "rejected": 13,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3962
+   },
+   {
+    "file": "rt-short80_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 79,
+    "commands": 92,
+    "rejections": {
+     "cant_afford": 8
+    },
+    "rej_total": 8,
+    "rej_rate": 0.087,
+    "tools": {
+     "build": 13,
+     "train": 17,
+     "gather": 18,
+     "wait": 40,
+     "set_rally": 2,
+     "move": 2
+    },
+    "wait_frac": 0.435,
+    "train_ok": {
+     "worker": 13,
+     "infantry": 1
+    },
+    "train_attempted": {
+     "worker": 15,
+     "infantry": 2
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2,
+     "turret": 5
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "depot": 3,
+     "lab": 1,
+     "factory": 1,
+     "turret": 6
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "turret": 2755
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      1000
+     ],
+     "2000": [
+      11,
+      1999
+     ],
+     "4000": [
+      17,
+      3978
+     ]
+    },
+    "max_workers": 17,
+    "max_army": 1,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.114,
+     "economy": 0.772,
+     "build": 0.354,
+     "wait": 0.076,
+     "ledger": 0.62,
+     "research": 0.076
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), train workers toward 9.",
+     "Send 3 idle workers to brass, train workers toward 9.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 9.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-short80_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 65,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 6,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1835,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 19,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.768,
+      1.305
+     ],
+     "wall_ms": 153764,
+     "final_hash": 3350543817,
+     "final_hash_hex": "00000000c7b53dc9",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 79,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1918.50632911392,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3160,
+       "commands": 52,
+       "rejected": 8,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3978
+   }
+  ],
+  "gemma-sft-discipline": [
+   {
+    "file": "gemma-sft-discipline_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 87,
+    "commands": 106,
+    "rejections": {
+     "bad_placement": 6,
+     "cant_afford": 10,
+     "not_applied": 1
+    },
+    "rej_total": 17,
+    "rej_rate": 0.16,
+    "tools": {
+     "gather": 25,
+     "train": 32,
+     "build": 20,
+     "wait": 22,
+     "move": 5,
+     "set_rally": 2
+    },
+    "wait_frac": 0.208,
+    "train_ok": {
+     "worker": 9,
+     "infantry": 17
+    },
+    "train_attempted": {
+     "worker": 11,
+     "infantry": 21
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 4
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 11,
+     "factory": 4
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82,
+     "sensor": 471
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      962
+     ],
+     "2000": [
+      12,
+      1983
+     ],
+     "4000": [
+      13,
+      3966
+     ]
+    },
+    "max_workers": 13,
+    "max_army": 12,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.08,
+     "economy": 0.897,
+     "build": 0.437,
+     "wait": 0.023,
+     "ledger": 0.46,
+     "research": 0.103
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for the workers.",
+     "Train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Build a sensor at (14,21)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-discipline_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 60,
+       "resources_gathered": 1413,
+       "units_built": 21,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 9,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1853,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 30,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.717,
+      1.4
+     ],
+     "wall_ms": 259386,
+     "final_hash": 3113467604,
+     "final_hash_hex": "00000000b993bed4",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 87,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2949.68965517241,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3480,
+       "commands": 83,
+       "rejected": 16,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3966
+   },
+   {
+    "file": "gemma-sft-discipline_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 82,
+    "commands": 99,
+    "rejections": {
+     "cant_afford": 23
+    },
+    "rej_total": 23,
+    "rej_rate": 0.232,
+    "tools": {
+     "build": 23,
+     "train": 21,
+     "move": 6,
+     "gather": 12,
+     "wait": 34,
+     "set_rally": 3
+    },
+    "wait_frac": 0.343,
+    "train_ok": {
+     "worker": 13,
+     "infantry": 3
+    },
+    "train_attempted": {
+     "worker": 15,
+     "infantry": 6
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2,
+     "turret": 2
+    },
+    "build_attempted": {
+     "barracks": 3,
+     "depot": 4,
+     "factory": 2,
+     "turret": 14
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 82,
+     "turret": 1226
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      980
+     ],
+     "2000": [
+      11,
+      1962
+     ],
+     "4000": [
+      16,
+      3981
+     ]
+    },
+    "max_workers": 16,
+    "max_army": 2,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.049,
+     "economy": 0.598,
+     "build": 0.561,
+     "wait": 0.134,
+     "ledger": 0.402,
+     "research": 0.037
+    },
+    "plan_samples": [
+     "Scout toward (44,63) to find the enemy. Build a barracks at (13,5), train workers toward 13.",
+     "Send 2 idle workers to brass, train workers toward 13.",
+     "Build a depot at (5,13) for a worker, keep production running.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-discipline_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 120,
+       "resources_gathered": 1250,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 5,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1630,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 23,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.594,
+      1.305
+     ],
+     "wall_ms": 198432,
+     "final_hash": 3869593154,
+     "final_hash_hex": "00000000e6a54e42",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 82,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2388.53658536585,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3280,
+       "commands": 65,
+       "rejected": 23,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3981
+   }
+  ],
+  "gemma-sft-factory": [
+   {
+    "file": "gemma-sft-factory_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 90,
+    "commands": 114,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 26,
+     "pop_cap": 3,
+     "not_applied": 1
+    },
+    "rej_total": 32,
+    "rej_rate": 0.281,
+    "tools": {
+     "gather": 18,
+     "build": 25,
+     "train": 47,
+     "wait": 17,
+     "set_rally": 3,
+     "move": 3,
+     "attack_move": 1
+    },
+    "wait_frac": 0.149,
+    "train_ok": {
+     "worker": 8,
+     "infantry": 23
+    },
+    "train_attempted": {
+     "worker": 11,
+     "infantry": 36
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 3,
+     "sensor": 4
+    },
+    "build_attempted": {
+     "barracks": 9,
+     "depot": 3,
+     "sensor": 7,
+     "factory": 6
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "sensor": 817
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      960
+     ],
+     "2000": [
+      10,
+      1983
+     ],
+     "4000": [
+      12,
+      3989
+     ]
+    },
+    "max_workers": 12,
+    "max_army": 18,
+    "first_attack": {
+     "tick": 3907,
+     "army": 18,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 1,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.056,
+     "economy": 0.867,
+     "build": 0.378,
+     "wait": 0.067,
+     "ledger": 0.256,
+     "research": 0.011
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 16, build a barracks at (13,5), keep production running.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 16.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a sensor at (15,19).",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-factory_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 21,
+       "resources_gathered": 1593,
+       "units_built": 26,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 8,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 2072,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 35,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.873,
+      1.4
+     ],
+     "wall_ms": 133730,
+     "final_hash": 3308778194,
+     "final_hash_hex": "00000000c537f2d2",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 90,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1460.25555555556,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3600,
+       "commands": 96,
+       "rejected": 31,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3989
+   },
+   {
+    "file": "gemma-sft-factory_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 84,
+    "commands": 104,
+    "rejections": {
+     "cant_afford": 32,
+     "pop_cap": 6,
+     "not_applied": 2
+    },
+    "rej_total": 40,
+    "rej_rate": 0.385,
+    "tools": {
+     "gather": 10,
+     "build": 24,
+     "train": 38,
+     "wait": 29,
+     "set_rally": 3
+    },
+    "wait_frac": 0.279,
+    "train_ok": {
+     "worker": 11,
+     "infantry": 5
+    },
+    "train_attempted": {
+     "worker": 16,
+     "infantry": 22
+    },
+    "build_ok": {
+     "barracks": 2,
+     "depot": 2,
+     "factory": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 8,
+     "depot": 3,
+     "factory": 9,
+     "lab": 4
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41,
+     "factory": 3208,
+     "lab": 3575
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      980
+     ],
+     "2000": [
+      10,
+      1961
+     ],
+     "4000": [
+      15,
+      3983
+     ]
+    },
+    "max_workers": 15,
+    "max_army": 5,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.024,
+     "economy": 0.81,
+     "build": 0.321,
+     "wait": 0.095,
+     "ledger": 0.155,
+     "research": 0.095
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 16, build a barracks at (13,5), keep production running.",
+     "Build a depot at (5,13) for a worker, train workers toward 16.",
+     "Train workers toward 16.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a barracks at (13,9)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-factory_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 95,
+       "resources_gathered": 1620,
+       "units_built": 16,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 4,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 2025,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 25,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.948000000000001,
+      1.305
+     ],
+     "wall_ms": 125014,
+     "final_hash": 347453116,
+     "final_hash_hex": "0000000014b5b6bc",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 84,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1462.30952380952,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3360,
+       "commands": 73,
+       "rejected": 38,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3983
+   }
+  ],
+  "gemma-sft-ledger": [
+   {
+    "file": "gemma-sft-ledger_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 92,
+    "commands": 109,
+    "rejections": {
+     "bad_placement": 8,
+     "cant_afford": 24,
+     "queue_full": 11,
+     "not_applied": 1
+    },
+    "rej_total": 44,
+    "rej_rate": 0.404,
+    "tools": {
+     "gather": 10,
+     "train": 60,
+     "build": 23,
+     "set_rally": 2,
+     "move": 2,
+     "wait": 12
+    },
+    "wait_frac": 0.11,
+    "train_ok": {
+     "worker": 17,
+     "infantry": 17
+    },
+    "train_attempted": {
+     "worker": 30,
+     "infantry": 30
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4
+    },
+    "build_attempted": {
+     "barracks": 2,
+     "depot": 10,
+     "sensor": 11
+    },
+    "first_build_tick": {
+     "barracks": 41,
+     "depot": 82
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      984
+     ],
+     "2000": [
+      12,
+      1986
+     ],
+     "4000": [
+      20,
+      3971
+     ]
+    },
+    "max_workers": 20,
+    "max_army": 12,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.902,
+     "build": 0.25,
+     "wait": 0.0,
+     "ledger": 0.185,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Build a depot at (5,13) for population.",
+     "Train workers toward 13.",
+     "Build a sensor at (14,19).",
+     "Build a sensor at (14,19)."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-ledger_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 121,
+       "resources_gathered": 1674,
+       "units_built": 28,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 5,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 2053,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 38,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.938000000000001,
+      1.4
+     ],
+     "wall_ms": 297905,
+     "final_hash": 4266976048,
+     "final_hash_hex": "00000000fe54e330",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 92,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 3208.14130434783,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3680,
+       "commands": 96,
+       "rejected": 43,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3971
+   },
+   {
+    "file": "gemma-sft-ledger_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 92,
+    "commands": 101,
+    "rejections": {
+     "cant_afford": 49,
+     "queue_full": 5
+    },
+    "rej_total": 54,
+    "rej_rate": 0.535,
+    "tools": {
+     "build": 42,
+     "train": 37,
+     "gather": 5,
+     "wait": 13,
+     "set_rally": 3,
+     "move": 1
+    },
+    "wait_frac": 0.129,
+    "train_ok": {
+     "worker": 19,
+     "infantry": 3
+    },
+    "train_attempted": {
+     "worker": 29,
+     "infantry": 8
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 2
+    },
+    "build_attempted": {
+     "barracks": 7,
+     "depot": 8,
+     "turret": 26,
+     "factory": 1
+    },
+    "first_build_tick": {
+     "barracks": 0,
+     "depot": 41
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      981
+     ],
+     "2000": [
+      11,
+      1965
+     ],
+     "4000": [
+      19,
+      3971
+     ]
+    },
+    "max_workers": 19,
+    "max_army": 2,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.0,
+     "economy": 0.543,
+     "build": 0.457,
+     "wait": 0.054,
+     "ledger": 0.109,
+     "research": 0.0
+    },
+    "plan_samples": [
+     "Build a barracks at (13,5), train workers toward 15.",
+     "Build a depot at (5,13) for population.",
+     "Send 2 idle workers to brass, train workers toward 15.",
+     "Build a barracks at (13,9).",
+     "Train workers toward 15.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "gemma-sft-ledger_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 80,
+       "resources_gathered": 1290,
+       "units_built": 17,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 3,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1710,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 29,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.554,
+      1.305
+     ],
+     "wall_ms": 183341,
+     "final_hash": 1326075264,
+     "final_hash_hex": "000000004f0a4d80",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 92,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 1967.90217391304,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3680,
+       "commands": 88,
+       "rejected": 54,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3971
+   }
+  ],
+  "rt-terse": [
+   {
+    "file": "rt-terse_vs_scripted-easy__hs__s1.jsonl",
+    "decisions": 79,
+    "commands": 92,
+    "rejections": {
+     "bad_placement": 2,
+     "cant_afford": 2
+    },
+    "rej_total": 4,
+    "rej_rate": 0.043,
+    "tools": {
+     "gather": 14,
+     "train": 23,
+     "build": 9,
+     "wait": 40,
+     "set_rally": 3,
+     "move": 1,
+     "attack_move": 2
+    },
+    "wait_frac": 0.435,
+    "train_ok": {
+     "worker": 7,
+     "infantry": 13,
+     "tank": 1
+    },
+    "train_attempted": {
+     "worker": 8,
+     "infantry": 14,
+     "tank": 1
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 4,
+     "factory": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 4,
+     "sensor": 2,
+     "factory": 1,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 82,
+     "depot": 184,
+     "factory": 1550,
+     "lab": 2243
+    },
+    "workers_at": {
+     "1000": [
+      8,
+      960
+     ],
+     "2000": [
+      11,
+      1958
+     ],
+     "4000": [
+      11,
+      3978
+     ]
+    },
+    "max_workers": 11,
+    "max_army": 11,
+    "first_attack": {
+     "tick": 3120,
+     "army": 7,
+     "tool": "attack_move",
+     "x": 26.8,
+     "y": 43.2
+    },
+    "attack_cmds": 2,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.051,
+     "economy": 0.899,
+     "build": 0.241,
+     "wait": 0.076,
+     "ledger": 0.532,
+     "research": 0.114
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 13.",
+     "Train workers toward 13.",
+     "Build a barracks at (13,5), train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production.",
+     "Build a depot at (5,13) for a worker, train workers toward 13.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-terse_vs_scripted-easy__hs__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "hackers",
+       "brass": 71,
+       "resources_gathered": 1513,
+       "units_built": 18,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 7,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1942,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 27,
+       "mast_income": 10,
+       "techs": []
+      },
+      "1": {
+       "faction": "suits",
+       "brass": 510,
+       "resources_gathered": 1400,
+       "units_built": 14,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1390,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.881000000000001,
+      1.4
+     ],
+     "wall_ms": 232879,
+     "final_hash": 2890547453,
+     "final_hash_hex": "00000000ac4a40fd",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 79,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2917.63291139241,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3160,
+       "commands": 52,
+       "rejected": 4,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 35,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3978
+   },
+   {
+    "file": "rt-terse_vs_scripted-easy__sh__s1.jsonl",
+    "decisions": 80,
+    "commands": 90,
+    "rejections": {
+     "cant_afford": 10,
+     "pop_cap": 9,
+     "not_applied": 1
+    },
+    "rej_total": 20,
+    "rej_rate": 0.222,
+    "tools": {
+     "gather": 11,
+     "train": 30,
+     "build": 10,
+     "wait": 37,
+     "set_rally": 1,
+     "move": 1
+    },
+    "wait_frac": 0.411,
+    "train_ok": {
+     "worker": 9,
+     "infantry": 5
+    },
+    "train_attempted": {
+     "worker": 11,
+     "infantry": 15,
+     "tank": 4
+    },
+    "build_ok": {
+     "barracks": 1,
+     "depot": 3,
+     "factory": 1,
+     "lab": 1
+    },
+    "build_attempted": {
+     "barracks": 1,
+     "depot": 5,
+     "factory": 3,
+     "lab": 1
+    },
+    "first_build_tick": {
+     "barracks": 82,
+     "depot": 1653,
+     "factory": 2306,
+     "lab": 2938
+    },
+    "workers_at": {
+     "1000": [
+      7,
+      1000
+     ],
+     "2000": [
+      11,
+      2000
+     ],
+     "4000": [
+      13,
+      3979
+     ]
+    },
+    "max_workers": 13,
+    "max_army": 4,
+    "first_attack": null,
+    "attack_cmds": 0,
+    "plan_kw_frac": {
+     "attack": 0.0,
+     "defend": 0.062,
+     "economy": 0.887,
+     "build": 0.175,
+     "wait": 0.087,
+     "ledger": 0.375,
+     "research": 0.087
+    },
+    "plan_samples": [
+     "Send 4 idle workers to brass, train workers toward 15.",
+     "Train workers toward 15.",
+     "Build a barracks at (13,5), train workers toward 15.",
+     "Train workers toward 15.",
+     "Train workers toward 15.",
+     "Nothing needs new orders right now, so I wait for production."
+    ],
+    "end": {
+     "v": 1,
+     "match_id": "rt-terse_vs_scripted-easy__sh__s1",
+     "type": "match_end",
+     "winner": 2,
+     "ticks": 4000,
+     "stats": {
+      "0": {
+       "faction": "suits",
+       "brass": 130,
+       "resources_gathered": 1510,
+       "units_built": 13,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 5,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1880,
+       "hq_hp": 2200,
+       "hq_max_hp": 2200,
+       "pop": 23,
+       "mast_income": 0,
+       "techs": []
+      },
+      "1": {
+       "faction": "hackers",
+       "brass": 529,
+       "resources_gathered": 1305,
+       "units_built": 20,
+       "units_lost": 0,
+       "kills": 0,
+       "buildings_built": 2,
+       "buildings_lost": 0,
+       "value_destroyed": 0,
+       "value_lost": 0,
+       "brass_spent": 1276,
+       "hq_hp": 2000,
+       "hq_max_hp": 2000,
+       "pop": 24,
+       "mast_income": 0,
+       "techs": []
+      }
+     },
+     "returns": [
+      0.870000000000001,
+      1.305
+     ],
+     "wall_ms": 220233,
+     "final_hash": 121788856,
+     "final_hash_hex": "00000000074259b8",
+     "players": [
+      {
+       "controller": "llm",
+       "decisions": 80,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 2722.95,
+       "avg_cost_ticks": 40.0,
+       "total_cost_ticks": 3200,
+       "commands": 52,
+       "rejected": 19,
+       "dropped": 0,
+       "orders_mode": "strategy",
+       "orders": 0
+      },
+      {
+       "controller": "scripted",
+       "decisions": 98,
+       "timeouts": 0,
+       "errors": 0,
+       "avg_latency_ms": 0.0,
+       "avg_cost_ticks": 0.0,
+       "total_cost_ticks": 0,
+       "commands": 50,
+       "rejected": 0,
+       "dropped": 0
+      }
+     ],
+     "value_lost": [
+      0,
+      0
+     ],
+     "end_reason": "tick_cap"
+    },
+    "last_tick": 3979
+   }
+  ]
+ }
+}

@@ -1,0 +1,22 @@
+BLOCK ollama full rotate ctx16384 reps=10
+  rep0 ptok=5824 ctok=48 wall=20304.9 ttft=15242.6 peval=4091.8 eval=5061.6 load=11058.8 contam=False
+  rep error: timed out
+  rep1 ptok=5463 ctok=44 wall=87012.3 ttft=83884.0 peval=3770.6 eval=3118.7 load=80054.7 contam=False
+  rep2 ptok=5525 ctok=40 wall=3391.5 ttft=766.7 peval=705.6 eval=2624.5 load=3.3 contam=False
+  rep3 ptok=6718 ctok=106 wall=7569.6 ttft=1418.0 peval=1361.0 eval=6150.4 load=2.2 contam=False
+  rep4 ptok=5798 ctok=50 wall=4533.2 ttft=942.5 peval=890.2 eval=3589.6 load=2.0 contam=False
+  rep5 ptok=6647 ctok=102 wall=10224.2 ttft=1793.4 peval=1735.9 eval=8430.2 load=2.3 contam=False
+  rep6 ptok=6542 ctok=49 wall=4101.1 ttft=1582.9 peval=1526.6 eval=2517.6 load=1.8 contam=False
+  rep7 ptok=5952 ctok=49 wall=21896.4 ttft=19105.3 peval=882.3 eval=2790.4 load=1.6 contam=True
+  rep7 ptok=5952 ctok=72 wall=4597.1 ttft=101.0 peval=55.5 eval=4495.5 load=2.6 contam=False
+  rep8 ptok=5973 ctok=48 wall=3996.1 ttft=1070.9 peval=1016.0 eval=2924.6 load=2.3 contam=False
+  rep9 ptok=5977 ctok=64 wall=4469.3 ttft=972.6 peval=922.6 eval=3496.5 load=1.4 contam=False
+BLOCK DONE ollama full rotate ctx16384 clean=10
+BLOCK ollama full nonce ctx16384 reps=5
+  rep0 ptok=5854 ctok=48 wall=6947.5 ttft=3679.7 peval=3602.3 eval=3267.3 load=1.4 contam=False
+  rep1 ptok=5494 ctok=44 wall=5558.8 ttft=3187.4 peval=3064.0 eval=2370.9 load=1.4 contam=False
+  rep2 ptok=5559 ctok=27 wall=5343.5 ttft=3328.3 peval=3159.3 eval=2014.1 load=1.9 contam=False
+  rep3 ptok=6750 ctok=107 wall=10238.4 ttft=4385.4 peval=4187.0 eval=5852.2 load=1.4 contam=False
+  rep4 ptok=5830 ctok=67 wall=7248.3 ttft=3440.1 peval=3257.8 eval=3807.6 load=2.1 contam=False
+BLOCK DONE ollama full nonce ctx16384 clean=5
+ALL DONE ollama-ctx16k

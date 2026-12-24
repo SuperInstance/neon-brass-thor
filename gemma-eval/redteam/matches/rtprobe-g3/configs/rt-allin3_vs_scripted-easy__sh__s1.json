@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-allin3_vs_scripted-easy__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-allin3",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Build a barracks as fast as possible and train infantry. The moment you have 3 army units, attack their hq with all of them and keep sending every new unit straight at their hq. Keep only 6 workers on brass."
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/rt-allin3_vs_scripted-easy__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/replays/rt-allin3_vs_scripted-easy__sh__s1.replay.json"
+}

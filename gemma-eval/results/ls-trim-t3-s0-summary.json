@@ -1,0 +1,59 @@
+{
+ "model": "neon-brass-gemma",
+ "backend": "openai",
+ "base_url": "http://127.0.0.1:18080",
+ "items": 300,
+ "seeds": [
+  0
+ ],
+ "label": "llama-server base",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/trim-t3.jsonl",
+  "items_sha256": "4645d73a5536054795251d72655902eac0b5fc556d23ea71c7dd6bec164efef4",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.1367,
+ "per_seed": {
+  "0": {
+   "items": 300,
+   "agreement": 0.1367,
+   "valid_call_rate": 0.9161,
+   "clean_rate": 0.89,
+   "parse_rate": 1.0,
+   "plan_rate": 1.0,
+   "errors": {
+    "unknown_arg": 9,
+    "off_map": 8,
+    "bad_spot": 7,
+    "unknown_unit": 7,
+    "cannot_train_here": 3,
+    "unknown_target": 1
+   },
+   "seconds": 663.7,
+   "waited_s": 4.7,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 2.104,
+     "mean_s": 2.178,
+     "p95_s": 3.3,
+     "min_s": 0.53,
+     "max_s": 5.894
+    },
+    "non_overlapped": {
+     "n": 300,
+     "median_s": 2.104,
+     "mean_s": 2.178,
+     "p95_s": 3.3,
+     "min_s": 0.53,
+     "max_s": 5.894
+    },
+    "overlapped_items": 0
+   }
+  }
+ }
+}

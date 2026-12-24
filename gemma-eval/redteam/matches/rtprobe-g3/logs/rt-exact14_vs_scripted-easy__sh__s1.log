@@ -1,0 +1,15 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+SCRIPT ERROR: Invalid call. Nonexistent 'String' constructor.
+          at: _snap_build_spot (res://ai/repair.gd:207)
+          GDScript backtrace (most recent call first):
+              [0] _snap_build_spot (res://ai/repair.gd:207)
+              [1] repair (res://ai/repair.gd:101)
+              [2] commands_from_reply (res://ai/llm_controller.gd:343)
+              [3] decide (res://ai/llm_controller.gd:265)
+              [4] chat (res://ai/llm/ollama_client.gd:111)
+              [5] post_json (res://ai/net/ai_http.gd:245)
+              [6] request (res://ai/net/ai_http.gd:107)
+              [7] _request_once (res://ai/net/ai_http.gd:219)
+              [8] _wait_frame (res://ai/net/ai_http.gd:61)
+{"winner":2,"ticks":4000,"wall_ms":120579,"trace":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/rt-exact14_vs_scripted-easy__sh__s1.jsonl","replay":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/replays/rt-exact14_vs_scripted-easy__sh__s1.replay.json","match_id":"rt-exact14_vs_scripted-easy__sh__s1","final_hash_hex":"000000006ef18513","returns":[0.42,1.305],"time_mode":"fixed","players":[{"controller":"llm","decisions":80,"timeouts":0,"errors":0,"avg_latency_ms":1482.925,"avg_cost_ticks":40.0,"total_cost_ticks":3200,"commands":51,"rejected":18,"dropped":0,"orders_mode":"strategy","orders":0},{"controller":"scripted","decisions":98,"timeouts":0,"errors":0,"avg_latency_ms":0.0,"avg_cost_ticks":0.0,"total_cost_ticks":0,"commands":50,"rejected":0,"dropped":0}],"fake_sim":false,"ruleset":"v2","map":"district_two","end_reason":"tick_cap"}

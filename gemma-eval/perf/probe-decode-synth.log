@@ -1,0 +1,6 @@
+decode rep 0 {'wall_ms': 56980.2, 'ttft_ms': 19646.4, 'prompt_tokens': 28, 'completion_tokens': 600, 'prompt_eval_ms': 251.3, 'eval_ms': 37329.8, 'load_ms': 19355.6, 'total_ms': 56940.6, 'done_reason': 'length', 'thinking_chars': 0, 'ttft_think_ms': None}
+decode rep 1 {'wall_ms': 72804.5, 'ttft_ms': 26377.8, 'prompt_tokens': 28, 'completion_tokens': 600, 'prompt_eval_ms': 300.6, 'eval_ms': 46426.7, 'load_ms': 26074.0, 'total_ms': 72803.9, 'done_reason': 'length', 'thinking_chars': 0, 'ttft_think_ms': None}
+decode rep 2 {'wall_ms': 55273.3, 'ttft_ms': 9208.6, 'prompt_tokens': 28, 'completion_tokens': 600, 'prompt_eval_ms': 268.8, 'eval_ms': 46064.5, 'load_ms': 8936.5, 'total_ms': 55272.3, 'done_reason': 'length', 'thinking_chars': 0, 'ttft_think_ms': None}
+decode rep 3 {'wall_ms': 42407.1, 'ttft_ms': 396.8, 'prompt_tokens': 28, 'completion_tokens': 600, 'prompt_eval_ms': 269.6, 'eval_ms': 42010.2, 'load_ms': 1.0, 'total_ms': 42406.2, 'done_reason': 'length', 'thinking_chars': 0, 'ttft_think_ms': None}
+decode rep 4 {'wall_ms': 48125.6, 'ttft_ms': 152.5, 'prompt_tokens': 28, 'completion_tokens': 600, 'prompt_eval_ms': 148.7, 'eval_ms': 47973.0, 'load_ms': 0.9, 'total_ms': 48124.8, 'done_reason': 'length', 'thinking_chars': 0, 'ttft_think_ms': None}
+ALL DONE decode-synth

@@ -1,0 +1,114 @@
+{
+ "batch_id": "rtprobe-g5",
+ "_doc": "red-team probe group rtprobe-g5: rt-terse, gemma-sft-ledger, gemma-sft-factory, gemma-sft-discipline vs scripted:easy, v2, fixed-latency 40",
+ "base_config": {
+  "max_ticks": 4000,
+  "time_mode": "fixed",
+  "fixed_latency_ticks": 40,
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "rt-terse_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-terse",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "9 workers on brass. Barracks now. Factory at 400 brass. Infantry and tanks together. Attack hq when bigger. Retreat home when outnumbered."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "gemma-sft-ledger_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "gemma-sft-ledger",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game, and keep a strict ledger. Before every train or build order, check your brass: only order what you can pay for right now, and never queue more than 2 units in one building. Build a depot before your population reaches its cap. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "gemma-sft-factory_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "gemma-sft-factory",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game with a fast factory. Keep training workers until you have 16, and replace lost workers before anything else. Build a barracks early, a second barracks soon after, then a factory as soon as you can afford it and start training tanks immediately. When your lab stands idle, start a research. Keep 12 to 16 workers on brass. Train a mix of infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back to your base and fight there."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "gemma-sft-discipline_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "gemma-sft-discipline",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game and fight with discipline. Keep 8 to 10 workers on brass, build a barracks early and a factory when you can afford it. Train a mix of infantry and tanks and keep them together as one army. Never attack an enemy group that is bigger than yours: pull back toward your base and fight there instead. Pull wounded units back behind healthy ones. Send your whole army at their hq only when it is clearly bigger than everything they have shown you. Never send units in one at a time."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": [
+  1
+ ],
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ],
+ "verify_replays": true
+}

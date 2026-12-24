@@ -1,0 +1,5 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+{"winner":1,"ticks":315,"wall_ms":18804,"trace":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-focus_fire/focus_fire_s3.jsonl","replay":"/home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-focus_fire/replays/focus_fire_s3.replay.json","match_id":"focus_fire_s3","final_hash_hex":"000000009aba583a","returns":[-1.1017,1.0267],"time_mode":"fast","players":[{"controller":"llm","decisions":3,"timeouts":0,"errors":0,"avg_latency_ms":6242.0,"avg_cost_ticks":125.0,"total_cost_ticks":375,"commands":2,"rejected":0,"dropped":0,"orders_mode":"strategy","orders":0},{"controller":"scenario","decisions":3,"timeouts":0,"errors":0,"avg_latency_ms":0.0,"avg_cost_ticks":0.0,"total_cost_ticks":0,"commands":1,"rejected":0,"dropped":0}],"fake_sim":false,"ruleset":"v1","map":"scenario:focus_fire","end_reason":"scenario","scenario":{"name":"focus_fire","title":"Focus fire","skill":"focus fire","goal":"destroy","result":"lose","reason":"lost every unit","score":30,"tick_limit":1200,"ticks":315,"progress":75,"preserved":0}}
+
+--- stderr ---

@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-nofactory_vs_scripted-easy__sh__s1",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-nofactory",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Skip the factory completely: never build a factory and never train tanks. Build two barracks early, keep 9 workers on brass, and train infantry only, nonstop. Attack their hq when your infantry army is clearly bigger."
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-nofactory_vs_scripted-easy__sh__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-nofactory_vs_scripted-easy__sh__s1.replay.json"
+}

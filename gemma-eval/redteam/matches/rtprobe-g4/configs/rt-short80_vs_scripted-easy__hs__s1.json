@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-short80_vs_scripted-easy__hs__s1",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-short80",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Barracks early, factory when rich, 9 workers, attack when bigger, defend home."
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-short80_vs_scripted-easy__hs__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__hs__s1.replay.json"
+}

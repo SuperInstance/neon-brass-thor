@@ -1,0 +1,817 @@
+{
+ "batch_id": "rtprobe-g4",
+ "created": "2026-12-19T15:03:50",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "rtprobe-g4",
+  "_doc": "red-team probe group rtprobe-g4: rt-nofactory, rt-attack4, rt-short80, rt-long600 vs scripted:easy, v2, fixed-latency 40",
+  "base_config": {
+   "max_ticks": 4000,
+   "time_mode": "fixed",
+   "fixed_latency_ticks": 40,
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "rt-nofactory_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "plan": true,
+     "profile": "rt-nofactory",
+     "prompt": "rules",
+     "type": "llm",
+     "model": "neon-brass-gemma",
+     "mode": "strategy",
+     "strategy": "Skip the factory completely: never build a factory and never train tanks. Build two barracks early, keep 9 workers on brass, and train infantry only, nonstop. Attack their hq when your infantry army is clearly bigger."
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "rt-attack4_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "plan": true,
+     "profile": "rt-attack4",
+     "prompt": "rules",
+     "type": "llm",
+     "model": "neon-brass-gemma",
+     "mode": "strategy",
+     "strategy": "Keep 8 workers on brass and build a barracks early. Train infantry. As soon as you have 4 army units, attack their hq with all of them, and keep attacking with every new unit. Do not wait for a bigger army."
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "rt-short80_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "plan": true,
+     "profile": "rt-short80",
+     "prompt": "rules",
+     "type": "llm",
+     "model": "neon-brass-gemma",
+     "mode": "strategy",
+     "strategy": "Barracks early, factory when rich, 9 workers, attack when bigger, defend home."
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   },
+   {
+    "name": "rt-long600_vs_scripted-easy",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "plan": true,
+     "profile": "rt-long600",
+     "prompt": "rules",
+     "type": "llm",
+     "model": "neon-brass-gemma",
+     "mode": "strategy",
+     "strategy": "Play a balanced game with conditional judgement. If brass is below 150, keep workers mining and train nothing until you can afford the order. If you have fewer than 9 workers, train workers first; at 9 to 10 workers on brass, stop and spend surplus on a barracks if none stands, else infantry. If no factory stands and brass exceeds 400, build the factory before more infantry, because tanks change fights. If your army is smaller than the enemy group you see, pull back to your hq and fight there; if clearly larger, attack their hq with everything together. Pull wounded units behind healthy ones."
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "easy"
+    }
+   }
+  ],
+  "seeds": [
+   1
+  ],
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ],
+  "verify_replays": true
+ },
+ "matches": [
+  {
+   "match_id": "rt-attack4_vs_scripted-easy__hs__s1",
+   "pairing": "rt-attack4_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-attack4",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-attack4_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-attack4_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 121.381,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 120201,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-attack4_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-attack4_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "rt-attack4_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "00000000e3bf82f9",
+    "returns": [
+     0.686,
+     1.4
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 83,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1422.65060240964,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3320,
+      "commands": 63,
+      "rejected": 10,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 35,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000e3bf82f9",
+    "got": "00000000e3bf82f9",
+    "ticks": 4000,
+    "actions": 98,
+    "rejected_on_replay": 10,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1154,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-attack4_vs_scripted-easy__hs__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-attack4_vs_scripted-easy__sh__s1",
+   "pairing": "rt-attack4_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-attack4",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-attack4_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-attack4_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 99.222,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 98097,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-attack4_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-attack4_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "rt-attack4_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "000000005b20c42b",
+    "returns": [
+     0.558,
+     1.305
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 89,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1077.61797752809,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3560,
+      "commands": 78,
+      "rejected": 42,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 50,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "000000005b20c42b",
+    "got": "000000005b20c42b",
+    "ticks": 4000,
+    "actions": 128,
+    "rejected_on_replay": 42,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1123,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-attack4_vs_scripted-easy__sh__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-long600_vs_scripted-easy__hs__s1",
+   "pairing": "rt-long600_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-long600",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-long600_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-long600_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 136.903,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 135875,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-long600_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-long600_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "rt-long600_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "000000009132e8eb",
+    "returns": [
+     0.69,
+     1.4
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 86,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1553.59302325581,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3440,
+      "commands": 76,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 35,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "000000009132e8eb",
+    "got": "000000009132e8eb",
+    "ticks": 4000,
+    "actions": 111,
+    "rejected_on_replay": 11,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1231,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-long600_vs_scripted-easy__hs__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-long600_vs_scripted-easy__sh__s1",
+   "pairing": "rt-long600_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-long600",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-long600_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-long600_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 102.335,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 101220,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-long600_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-long600_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "rt-long600_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "00000000333d46ff",
+    "returns": [
+     0.576,
+     1.305
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 93,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1065.15053763441,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3720,
+      "commands": 90,
+      "rejected": 48,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 50,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000333d46ff",
+    "got": "00000000333d46ff",
+    "ticks": 4000,
+    "actions": 140,
+    "rejected_on_replay": 48,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1136,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-long600_vs_scripted-easy__sh__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-nofactory_vs_scripted-easy__hs__s1",
+   "pairing": "rt-nofactory_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-nofactory",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-nofactory_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-nofactory_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 263.202,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 262093,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-nofactory_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-nofactory_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "rt-nofactory_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "00000000ec66c1c7",
+    "returns": [
+     0.65,
+     1.4
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 83,
+      "timeouts": 0,
+      "errors": 2,
+      "avg_latency_ms": 3128.09638554217,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3320,
+      "commands": 73,
+      "rejected": 11,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 35,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000ec66c1c7",
+    "got": "00000000ec66c1c7",
+    "ticks": 4000,
+    "actions": 108,
+    "rejected_on_replay": 11,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1168,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-nofactory_vs_scripted-easy__hs__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-nofactory_vs_scripted-easy__sh__s1",
+   "pairing": "rt-nofactory_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-nofactory",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-nofactory_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-nofactory_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 109.398,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 108328,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-nofactory_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-nofactory_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "rt-nofactory_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "00000000683f18ed",
+    "returns": [
+     0.796,
+     1.305
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 83,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1280.4578313253,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3320,
+      "commands": 68,
+      "rejected": 25,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 50,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000683f18ed",
+    "got": "00000000683f18ed",
+    "ticks": 4000,
+    "actions": 118,
+    "rejected_on_replay": 25,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1169,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-nofactory_vs_scripted-easy__sh__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-short80_vs_scripted-easy__hs__s1",
+   "pairing": "rt-short80_vs_scripted-easy",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-short80",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-short80_vs_scripted-easy__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-short80_vs_scripted-easy__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 183.878,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 182739,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-short80_vs_scripted-easy__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__hs__s1.replay.json",
+    "match_id": "rt-short80_vs_scripted-easy__hs__s1",
+    "final_hash_hex": "00000000fd9b4227",
+    "returns": [
+     0.794,
+     1.4
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 83,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2173.06024096386,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3320,
+      "commands": 70,
+      "rejected": 13,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 35,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000fd9b4227",
+    "got": "00000000fd9b4227",
+    "ticks": 4000,
+    "actions": 105,
+    "rejected_on_replay": 13,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1131,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__hs__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  },
+  {
+   "match_id": "rt-short80_vs_scripted-easy__sh__s1",
+   "pairing": "rt-short80_vs_scripted-easy",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:rt-short80",
+    "scripted:easy"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/configs/rt-short80_vs_scripted-easy__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/logs/rt-short80_vs_scripted-easy__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 154.978,
+   "summary": {
+    "winner": 2,
+    "ticks": 4000,
+    "wall_ms": 153764,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-short80_vs_scripted-easy__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__sh__s1.replay.json",
+    "match_id": "rt-short80_vs_scripted-easy__sh__s1",
+    "final_hash_hex": "00000000c7b53dc9",
+    "returns": [
+     0.768,
+     1.305
+    ],
+    "time_mode": "fixed",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 79,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1918.50632911392,
+      "avg_cost_ticks": 40.0,
+      "total_cost_ticks": 3160,
+      "commands": 52,
+      "rejected": 8,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 98,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 50,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok",
+   "verify": {
+    "ok": true,
+    "expected": "00000000c7b53dc9",
+    "got": "00000000c7b53dc9",
+    "ticks": 4000,
+    "actions": 102,
+    "rejected_on_replay": 8,
+    "first_divergence": -1,
+    "winner": 2,
+    "recorded_winner": 2,
+    "wall_ms": 1153,
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-short80_vs_scripted-easy__sh__s1.replay.json",
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map_name": "district_two",
+    "end_reason": "tick_cap",
+    "exit_code": 0
+   }
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

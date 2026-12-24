@@ -1,0 +1,290 @@
+2026-12-23T03:39:30Z decision eval done; drills battery starting
+2026-12-23T03:40:30Z drills gemma-sft-balanced focus_fire start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-focus_fire
+  focus_fire           seed 1     lose     score  30  ticks   330  lost every unit
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  focus_fire           seed 4     lose     score  34  ticks   358  lost every unit
+  focus_fire           seed 5     lose     score  29  ticks   312  lost every unit
+  focus_fire           seed 6     lose     score  33  ticks   333  lost every unit
+  focus_fire           seed 7     lose     score  29  ticks   297  lost every unit
+  focus_fire           seed 8     lose     score  33  ticks   340  lost every unit
+  focus_fire           seed 9     lose     score  35  ticks   376  lost every unit
+  focus_fire           seed 10    lose     score  38  ticks   394  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                  10    0    10    0   32.2    337
+mean over scenarios                                                   32.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-focus_fire/results.json
+2026-12-23T03:44:52Z drills gemma-sft-balanced focus_fire done rc=0 contended=0
+2026-12-23T03:44:52Z drills gemma-sft-balanced hold_the_choke start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-hold_the_choke
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 6     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 7     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 8     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 9     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 10    lose     score   0  ticks   208  an enemy unit reached west
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+hold_the_choke       defend a choke              10    0    10    0    0.0    208
+mean over scenarios                                                    0.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-hold_the_choke/results.json
+2026-12-23T03:47:13Z drills gemma-sft-balanced hold_the_choke done rc=0 contended=0
+2026-12-23T03:47:14Z drills gemma-sft-balanced mining_under_raid start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-mining_under_raid
+  mining_under_raid    seed 1     lose     score  16  ticks   696  lost every worker
+  mining_under_raid    seed 2     lose     score  11  ticks   611  lost every worker
+  mining_under_raid    seed 3     lose     score  16  ticks   680  lost every worker
+  mining_under_raid    seed 4     lose     score  16  ticks   696  lost every worker
+  mining_under_raid    seed 5     lose     score  12  ticks   595  lost every worker
+  mining_under_raid    seed 6     lose     score  13  ticks   781  lost every worker
+  mining_under_raid    seed 7     lose     score  17  ticks   710  lost every worker
+  mining_under_raid    seed 8     lose     score  12  ticks   606  lost every worker
+  mining_under_raid    seed 9     timeout  score  35  ticks  2400  tick limit reached
+  mining_under_raid    seed 10    lose     score  12  ticks   590  lost every worker
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+mining_under_raid    mining vs raid trade-off    10    0     9    1   16.0    836
+mean over scenarios                                                   16.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-mining_under_raid/results.json
+2026-12-23T03:55:46Z drills gemma-sft-balanced mining_under_raid done rc=0 contended=0
+2026-12-23T03:55:46Z drills gemma-sft-balanced retreat_wounded start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-retreat_wounded
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 4     lose     score  15  ticks   152  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 6     lose     score   6  ticks   138  wounded (1) was lost
+  retreat_wounded      seed 7     lose     score  13  ticks   150  wounded (1) was lost
+  retreat_wounded      seed 8     lose     score   8  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 9     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 10    lose     score   7  ticks   142  wounded (1) was lost
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+retreat_wounded      retreat a damaged unit      10    0    10    0    8.0    143
+mean over scenarios                                                    8.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v1-retreat_wounded/results.json
+2026-12-23T03:57:57Z drills gemma-sft-balanced retreat_wounded done rc=0 contended=0
+2026-12-23T03:57:57Z drills gemma-sft-balanced focus_fire_v2 start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-focus_fire_v2
+  focus_fire_v2        seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   312  lost every unit
+  focus_fire_v2        seed 4     lose     score  34  ticks   358  lost every unit
+  focus_fire_v2        seed 5     lose     score  29  ticks   312  lost every unit
+  focus_fire_v2        seed 6     lose     score  35  ticks   358  lost every unit
+  focus_fire_v2        seed 7     lose     score  31  ticks   317  lost every unit
+  focus_fire_v2        seed 8     lose     score  33  ticks   340  lost every unit
+  focus_fire_v2        seed 9     lose     score  35  ticks   376  lost every unit
+  focus_fire_v2        seed 10    lose     score  38  ticks   394  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire_v2        focus fire                  10    0    10    0   32.5    339
+mean over scenarios                                                   32.5
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-focus_fire_v2/results.json
+2026-12-23T04:02:39Z drills gemma-sft-balanced focus_fire_v2 done rc=0 contended=0
+2026-12-23T04:02:39Z drills gemma-sft-balanced hold_the_choke_v2 start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-hold_the_choke_v2
+  hold_the_choke_v2    seed 1     lose     score   2  ticks   249  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 6     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 7     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 8     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 9     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 10    lose     score   0  ticks   208  an enemy unit reached west
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+hold_the_choke_v2    defend a choke              10    0    10    0    0.2    212
+mean over scenarios                                                    0.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-hold_the_choke_v2/results.json
+2026-12-23T04:05:10Z drills gemma-sft-balanced hold_the_choke_v2 done rc=0 contended=0
+2026-12-23T04:05:10Z drills gemma-sft-balanced mining_under_raid_v2 start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-mining_under_raid_v2
+  mining_under_raid_v2 seed 1     lose     score  13  ticks   631  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   646  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   634  lost every worker
+  mining_under_raid_v2 seed 4     lose     score  13  ticks   646  lost every worker
+  mining_under_raid_v2 seed 5     lose     score  13  ticks   676  lost every worker
+  mining_under_raid_v2 seed 6     lose     score  12  ticks   630  lost every worker
+  mining_under_raid_v2 seed 7     timeout  score  10  ticks  2400  tick limit reached
+  mining_under_raid_v2 seed 8     lose     score  13  ticks   593  lost every worker
+  mining_under_raid_v2 seed 9     lose     score   8  ticks   690  lost every worker
+  mining_under_raid_v2 seed 10    lose     score  12  ticks   562  lost every worker
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+mining_under_raid_v2 mining vs raid trade-off    10    0     9    1   12.0    811
+mean over scenarios                                                   12.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-mining_under_raid_v2/results.json
+2026-12-23T04:13:43Z drills gemma-sft-balanced mining_under_raid_v2 done rc=0 contended=0
+2026-12-23T04:13:43Z drills gemma-sft-balanced retreat_wounded_v2 start
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-retreat_wounded_v2
+  retreat_wounded_v2   seed 1     lose     score  24  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 2     lose     score  26  ticks   247  wounded (1) was lost
+  retreat_wounded_v2   seed 3     lose     score  24  ticks   242  wounded (1) was lost
+  retreat_wounded_v2   seed 4     lose     score  24  ticks   257  wounded (1) was lost
+  retreat_wounded_v2   seed 5     lose     score  19  ticks   228  wounded (1) was lost
+  retreat_wounded_v2   seed 6     lose     score  26  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 7     lose     score  25  ticks   258  wounded (1) was lost
+  retreat_wounded_v2   seed 8     lose     score  23  ticks   242  wounded (1) was lost
+  retreat_wounded_v2   seed 9     lose     score  24  ticks   232  wounded (1) was lost
+  retreat_wounded_v2   seed 10    lose     score  25  ticks   232  wounded (1) was lost
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+retreat_wounded_v2   retreat a damaged unit      10    0    10    0   24.0    242
+mean over scenarios                                                   24.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/gemma-sft-balanced-v2-retreat_wounded_v2/results.json
+2026-12-23T04:16:24Z drills gemma-sft-balanced retreat_wounded_v2 done rc=0 contended=0
+2026-12-23T04:16:24Z drills qwen35-rusher focus_fire start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-focus_fire
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  32  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   315  lost every unit
+  focus_fire           seed 4     lose     score  34  ticks   358  lost every unit
+  focus_fire           seed 5     lose     score  30  ticks   322  lost every unit
+  focus_fire           seed 6     lose     score  32  ticks   330  lost every unit
+  focus_fire           seed 7     lose     score  31  ticks   317  lost every unit
+  focus_fire           seed 8     lose     score  30  ticks   333  lost every unit
+  focus_fire           seed 9     lose     score  16  ticks   324  lost every unit
+  focus_fire           seed 10    lose     score  38  ticks   394  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                  10    0    10    0   30.2    332
+mean over scenarios                                                   30.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-focus_fire/results.json
+2026-12-23T04:19:45Z drills qwen35-rusher focus_fire done rc=0 contended=0
+2026-12-23T04:19:45Z drills qwen35-rusher hold_the_choke start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-hold_the_choke
+  hold_the_choke       seed 1     win      score  73  ticks   481  every target destroyed
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score  22  ticks   337  lost every unit
+  hold_the_choke       seed 4     win      score  75  ticks   395  every target destroyed
+  hold_the_choke       seed 5     lose     score  22  ticks   336  lost every unit
+  hold_the_choke       seed 6     win      score  74  ticks   445  every target destroyed
+  hold_the_choke       seed 7     lose     score  34  ticks   418  lost every unit
+  hold_the_choke       seed 8     lose     score  31  ticks   366  lost every unit
+  hold_the_choke       seed 9     lose     score  35  ticks   417  lost every unit
+  hold_the_choke       seed 10    lose     score  30  ticks   374  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+hold_the_choke       defend a choke              10    3     7    0   39.6    378
+mean over scenarios                                                   39.6
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-hold_the_choke/results.json
+2026-12-23T04:23:25Z drills qwen35-rusher hold_the_choke done rc=0 contended=0
+2026-12-23T04:23:25Z drills qwen35-rusher mining_under_raid start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-mining_under_raid
+  mining_under_raid    seed 1     lose     score   8  ticks   663  lost every worker
+  mining_under_raid    seed 2     lose     score   9  ticks   755  lost every worker
+  mining_under_raid    seed 3     lose     score   7  ticks   684  lost every worker
+  mining_under_raid    seed 4     lose     score   5  ticks   641  lost every worker
+  mining_under_raid    seed 5     lose     score   4  ticks   613  lost every worker
+  mining_under_raid    seed 6     lose     score   6  ticks   718  lost every worker
+  mining_under_raid    seed 7     timeout  score   7  ticks  2400  tick limit reached
+  mining_under_raid    seed 8     lose     score  10  ticks   716  lost every worker
+  mining_under_raid    seed 9     lose     score   2  ticks   492  lost every worker
+  mining_under_raid    seed 10    lose     score   2  ticks   491  lost every worker
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+mining_under_raid    mining vs raid trade-off    10    0     9    1    6.0    817
+mean over scenarios                                                    6.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-mining_under_raid/results.json
+2026-12-23T04:30:56Z drills qwen35-rusher mining_under_raid done rc=0 contended=0
+2026-12-23T04:30:56Z drills qwen35-rusher retreat_wounded start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-retreat_wounded
+  retreat_wounded      seed 1     lose     score  22  ticks   167  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     win      score  90  ticks   223  every target destroyed
+  retreat_wounded      seed 4     lose     score   6  ticks   156  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   145  wounded (1) was lost
+  retreat_wounded      seed 6     win      score  91  ticks   212  every target destroyed
+  retreat_wounded      seed 7     lose     score  21  ticks   165  wounded (1) was lost
+  retreat_wounded      seed 8     lose     score  14  ticks   157  wounded (1) was lost
+  retreat_wounded      seed 9     lose     score  13  ticks   160  wounded (1) was lost
+  retreat_wounded      seed 10    lose     score   7  ticks   142  wounded (1) was lost
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+retreat_wounded      retreat a damaged unit      10    2     8    0   27.7    167
+mean over scenarios                                                   27.7
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v1-retreat_wounded/results.json
+2026-12-23T04:33:16Z drills qwen35-rusher retreat_wounded done rc=0 contended=0
+2026-12-23T04:33:16Z drills qwen35-rusher focus_fire_v2 start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-focus_fire_v2
+  focus_fire_v2        seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   322  lost every unit
+  focus_fire_v2        seed 4     lose     score  34  ticks   358  lost every unit
+  focus_fire_v2        seed 5     lose     score  16  ticks   315  lost every unit
+  focus_fire_v2        seed 6     lose     score  35  ticks   366  lost every unit
+  focus_fire_v2        seed 7     lose     score  33  ticks   340  lost every unit
+  focus_fire_v2        seed 8     lose     score  33  ticks   340  lost every unit
+  focus_fire_v2        seed 9     lose     score  20  ticks   317  lost every unit
+  focus_fire_v2        seed 10    lose     score  20  ticks   325  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire_v2        focus fire                  10    0    10    0   28.1    331
+mean over scenarios                                                   28.1
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-focus_fire_v2/results.json
+2026-12-23T04:36:37Z drills qwen35-rusher focus_fire_v2 done rc=0 contended=0
+2026-12-23T04:36:37Z drills qwen35-rusher hold_the_choke_v2 start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-hold_the_choke_v2
+  hold_the_choke_v2    seed 1     lose     score  30  ticks   385  lost every unit
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score  39  ticks   405  lost every unit
+  hold_the_choke_v2    seed 4     lose     score  36  ticks   415  lost every unit
+  hold_the_choke_v2    seed 5     lose     score  24  ticks   321  lost every unit
+  hold_the_choke_v2    seed 6     lose     score  34  ticks   399  lost every unit
+  hold_the_choke_v2    seed 7     lose     score  35  ticks   413  lost every unit
+  hold_the_choke_v2    seed 8     win      score  80  ticks   352  every target destroyed
+  hold_the_choke_v2    seed 9     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 10    lose     score  26  ticks   334  lost every unit
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+hold_the_choke_v2    defend a choke              10    1     9    0   30.4    344
+mean over scenarios                                                   30.4
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-hold_the_choke_v2/results.json
+2026-12-23T04:40:17Z drills qwen35-rusher hold_the_choke_v2 done rc=0 contended=0
+2026-12-23T04:40:17Z drills qwen35-rusher mining_under_raid_v2 start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-mining_under_raid_v2
+  mining_under_raid_v2 seed 1     lose     score  10  ticks   611  lost every worker
+  mining_under_raid_v2 seed 2     lose     score   7  ticks   501  lost every worker
+  mining_under_raid_v2 seed 3     timeout  score  14  ticks  2400  tick limit reached
+  mining_under_raid_v2 seed 4     lose     score   8  ticks   494  lost every worker
+  mining_under_raid_v2 seed 5     lose     score   7  ticks   590  lost every worker
+  mining_under_raid_v2 seed 6     lose     score  13  ticks   646  lost every worker
+  mining_under_raid_v2 seed 7     lose     score   9  ticks   775  lost every worker
+  mining_under_raid_v2 seed 8     lose     score  14  ticks   679  lost every worker
+  mining_under_raid_v2 seed 9     lose     score  12  ticks   587  lost every worker
+  mining_under_raid_v2 seed 10    lose     score  10  ticks   607  lost every worker
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+mining_under_raid_v2 mining vs raid trade-off    10    0     9    1   10.4    789
+mean over scenarios                                                   10.4
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-mining_under_raid_v2/results.json
+2026-12-23T04:47:48Z drills qwen35-rusher mining_under_raid_v2 done rc=0 contended=0
+2026-12-23T04:47:48Z drills qwen35-rusher retreat_wounded_v2 start
+scenarios: profile-qwen35-rusher on 1 scenario(s) x 10 seed(s) = 10 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-retreat_wounded_v2
+  retreat_wounded_v2   seed 1     lose     score  35  ticks   252  wounded (1) was lost
+  retreat_wounded_v2   seed 2     win      score  93  ticks   215  every target destroyed
+  retreat_wounded_v2   seed 3     win      score  93  ticks   224  every target destroyed
+  retreat_wounded_v2   seed 4     win      score  93  ticks   215  every target destroyed
+  retreat_wounded_v2   seed 5     win      score  94  ticks   216  every target destroyed
+  retreat_wounded_v2   seed 6     win      score  91  ticks   212  every target destroyed
+  retreat_wounded_v2   seed 7     win      score  93  ticks   235  every target destroyed
+  retreat_wounded_v2   seed 8     win      score  94  ticks   228  every target destroyed
+  retreat_wounded_v2   seed 9     lose     score  31  ticks   226  wounded (1) was lost
+  retreat_wounded_v2   seed 10    lose     score  20  ticks   236  wounded (1) was lost
+replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+retreat_wounded_v2   retreat a damaged unit      10    7     3    0   73.7    226
+mean over scenarios                                                   73.7
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/drills10/qwen35-rusher-v2-retreat_wounded_v2/results.json
+2026-12-23T04:50:39Z drills qwen35-rusher retreat_wounded_v2 done rc=0 contended=0
+2026-12-23T04:50:39Z DRILLS10-DONE

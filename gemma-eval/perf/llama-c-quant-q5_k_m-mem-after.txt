@@ -1,0 +1,16 @@
+    PID   RSS    VSZ     ELAPSED CMD
+3301317 5775516 55314480 01:06:33 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m ../quants/neon-brass-e2b-sft-v2g-c610_q5_k_m.gguf --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma -c 8192 -np 1 --flash-attn on --cache-type-k f16 --cache-type-v f16
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2257758, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1816 MiB
+3299324, /usr/local/lib/ollama/llama-server, 23555 MiB
+3301317, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2022 MiB
+3412239, /usr/local/lib/ollama/llama-server, 3104 MiB
+3429278, /usr/local/lib/ollama/llama-server, 1962 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122         113           3           8           9           8
+Swap:             47          19          28
+{"models":[{"name":"nemotron-3-nano:30b","model":"nemotron-3-nano:30b","size":24438804315,"digest":"a238b49556c31afac631ff4e1b016a498886791e1bf4367d32f996c166472313","details":{"parent_model":"","format":"gguf","family":"nemotron_h_moe","families":["nemotron_h_moe"],"parameter_size":"31.6B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T21:45:36.123302421-09:00","size_vram":24438804315,"context_length":16384,"runner":"llamacpp"},{"name":"llama3.2:3b","model":"llama3.2:3b","size":3118863482,"digest":"a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72","details":{"parent_model":"","format":"gguf","family":"llama","families":["llama"],"parameter_size":"3.2B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T20:23:16.683657603-09:00","size_vram":3118863482,"context_length":8192,"runner":"llamacpp"},{"name":"neon-brass-gemma:latest","model":"neon-brass-gemma:latest","size":1712146349,"digest":"b010090068faa24a287301966589e001e6225f4ec7f5ac50ea092b2f99190d07","details":{"parent_model":"","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"4.6B","quantization_level":"Q4_0"},"expires_at":"2026-12-20T19:53:26.91895144-09:00","size_vram":1712146349,"context_length":16384,"runner":"llamacpp"}]}

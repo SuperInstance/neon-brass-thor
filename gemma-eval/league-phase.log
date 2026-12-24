@@ -1,0 +1,186 @@
+2026-12-23 04:50:50Z gate: drills done
+2026-12-23 04:50:50Z gate: round2 done
+2026-12-23 19:52:22Z gate: drills done
+2026-12-23 19:52:22Z gate: drills done
+2026-12-23 19:52:22Z gate: round2 done
+2026-12-23 19:52:22Z gate: round2 done
+2026-12-23 19:52:22Z gate: PM-AR E2 complete or timeout; proceeding
+2026-12-23 19:52:22Z gate: PM-AR E2 complete or timeout; proceeding
+2026-12-23 19:52:22Z courtesy: portal 0.03s; proceeding
+2026-12-23 19:52:22Z courtesy: portal 0.03s; proceeding
+warming deepseek-r1:8b ...
+  warm in 8.2s
+warming gemma3:4b ...
+  warm in 129.7s
+warming llama3.1:8b ...
+  WARM FAILED for llama3.1:8b: HTTP Error 500: Internal Server Error
+warming llama3.2:3b ...
+  WARM FAILED for llama3.2:3b: HTTP Error 500: Internal Server Error
+warming nemotron-3-nano:30b ...
+  WARM FAILED for nemotron-3-nano:30b: HTTP Error 500: Internal Server Error
+warming nemotron-3.5-lightning ...
+  warm in 26.4s
+warming neon-brass-gemma ...
+  warm in 9.1s
+warming neon-brass-gemma-v2d ...
+  warm in 7.7s
+warming neon-brass-gemma-v2f ...
+  warm in 7.1s
+warming phi4-mini ...
+  warm in 41.3s
+warming qwen3-coder ...
+  warm in 36.4s
+warming qwen3.5:9b ...
+  warm in 14.7s
+warming qwen3:4b ...
+  warm in 4.0s
+warming qwen3:8b ...
+  warm in 8.6s
+warming smollm3 ...
+  warm in 6.8s
+warming wide4-gemma3-sft1 ...
+  WARM FAILED for wide4-gemma3-sft1: HTTP Error 404: Not Found
+2026-12-23 20:12:54Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced-nothink scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id gemma-nothink-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-23 20:12:54Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced-nothink scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id gemma-nothink-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+batch /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/batch.json: 1 pairing(s) x 3 seed(s) x 2 faction orders
+batch gemma-nothink-normal: 6 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__hs__s1 winner=1 ticks=10046 wall=392.2s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__hs__s2 winner=1 ticks=12000 wall=478.5s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__hs__s3 winner=1 ticks=12000 wall=497.5s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__sh__s1 winner=1 ticks=7859 wall=292.4s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__sh__s2 winner=1 ticks=7896 wall=306.8s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-normal__sh__s3 winner=1 ticks=9456 wall=349.7s
+matches 6/6 ok, 0 failed, draws 0, avg 9876.2 ticks (8.23 game-min), avg wall 385220.8 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:gemma-sft-balanced-nothink          6    0.0    0    6    0    1120.4   22.90
+scripted:normal                             6  100.0    6    0    0       0.0    0.00
+faction hackers    n=6 win%=50.0
+faction suits      n=6 win%=50.0
+ruleset v2
+end reasons hq 4, tick_cap 2
+map district_two     n=6 avg 8.23 game-min
+done in 2317.3s -> /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/manifest.json
+
+head to head (wins left - right, both faction orders):
+  gemma-sft-balanced-nothink   0 - 6   scripted-normal              draws 0, avg 9876.2 ticks
+{"batch_id": "gemma-nothink-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23 20:51:38Z exit 0
+2026-12-23 20:51:38Z exit 0
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-normal/replays/gemma-sft-balanced-nothink_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-23 20:52:17Z gemma-nothink-normal: replay verify 6/6
+2026-12-23 20:52:17Z gemma-nothink-normal: replay verify 6/6
+2026-12-23 20:52:17Z courtesy: portal 0.01s; proceeding
+2026-12-23 20:52:17Z courtesy: portal 0.01s; proceeding
+warming deepseek-r1:8b ...
+  warm in 7.5s
+warming gemma3:4b ...
+  warm in 71.4s
+warming llama3.1:8b ...
+  warm in 22.8s
+warming llama3.2:3b ...
+  warm in 3.1s
+warming nemotron-3-nano:30b ...
+  warm in 32.7s
+warming nemotron-3.5-lightning ...
+  warm in 37.4s
+warming neon-brass-gemma ...
+  warm in 8.4s
+warming neon-brass-gemma-v2d ...
+  warm in 8.4s
+warming neon-brass-gemma-v2f ...
+  warm in 7.0s
+warming phi4-mini ...
+  warm in 14.8s
+warming qwen3-coder ...
+  warm in 29.4s
+warming qwen3.5:9b ...
+  warm in 8.9s
+warming qwen3:4b ...
+  warm in 6.2s
+warming qwen3:8b ...
+  warm in 12.7s
+warming smollm3 ...
+  warm in 19.1s
+warming wide4-gemma3-sft1 ...
+  WARM FAILED for wide4-gemma3-sft1: HTTP Error 404: Not Found
+2026-12-23 20:57:06Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced-nothink scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id gemma-nothink-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-23 20:57:06Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced-nothink scripted:hard --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id gemma-nothink-hard --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+batch /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/batch.json: 1 pairing(s) x 3 seed(s) x 2 faction orders
+batch gemma-nothink-hard: 6 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1 winner=1 ticks=8320 wall=426.7s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2 winner=1 ticks=9595 wall=396.3s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3 winner=1 ticks=9717 wall=390.4s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1 winner=1 ticks=7624 wall=291.2s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2 winner=1 ticks=6625 wall=236.3s
+[ok     ] gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3 winner=1 ticks=7124 wall=267.9s
+matches 6/6 ok, 0 failed, draws 0, avg 8167.5 ticks (6.81 game-min), avg wall 333747.5 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:gemma-sft-balanced-nothink          6    0.0    0    6    0    1362.8   27.76
+scripted:hard                               6  100.0    6    0    0       0.0    0.00
+faction hackers    n=6 win%=50.0
+faction suits      n=6 win%=50.0
+ruleset v2
+end reasons hq 6
+map district_two     n=6 avg 6.81 game-min
+done in 2008.8s -> /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/manifest.json
+
+head to head (wins left - right, both faction orders):
+  gemma-sft-balanced-nothink   0 - 6   scripted-hard                draws 0, avg 8167.5 ticks
+{"batch_id": "gemma-nothink-hard", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-23 21:30:47Z exit 0
+2026-12-23 21:30:47Z exit 0
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-nothink-hard/replays/gemma-sft-balanced-nothink_vs_scripted-hard__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-23 21:31:17Z gemma-nothink-hard: replay verify 6/6
+2026-12-23 21:31:17Z gemma-nothink-hard: replay verify 6/6
+2026-12-23 21:31:17Z L0-DONE
+2026-12-23 21:31:17Z L0-DONE
+2026-12-23 21:31:17Z courtesy: portal 0.03s; proceeding
+2026-12-23 21:31:17Z courtesy: portal 0.03s; proceeding
+warming deepseek-r1:8b ...
+  warm in 8.8s
+warming gemma3:4b ...
+  warm in 67.8s
+warming llama3.1:8b ...
+  warm in 6.9s
+warming llama3.2:3b ...
+  warm in 110.5s
+warming nemotron-3-nano:30b ...
+  warm in 230.4s
+warming nemotron-3.5-lightning ...
+  warm in 62.8s
+warming neon-brass-gemma ...
+  warm in 72.7s
+warming neon-brass-gemma-v2d ...
+  warm in 7.6s
+warming neon-brass-gemma-v2f ...
+  warm in 13.4s
+warming phi4-mini ...
+  warm in 277.4s
+warming qwen3-coder ...
+  warm in 20.2s
+warming qwen3.5:9b ...
+  warm in 28.1s
+warming qwen3:4b ...
+  warm in 115.7s
+warming qwen3:8b ...
+  warm in 86.0s
+warming smollm3 ...
+  warm in 9.6s
+warming wide4-gemma3-sft1 ...
+  WARM FAILED for wide4-gemma3-sft1: HTTP Error 404: Not Found
+2026-12-23 21:49:55Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id gemma-v1top-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-23 21:49:55Z + /usr/bin/python3 harness/profiles.py match gemma-sft-balanced scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 15000 --ruleset v1 --parallel 1 --batch-id gemma-v1top-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+batch /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-v1top-normal/batch.json: 1 pairing(s) x 3 seed(s) x 2 faction orders
+batch gemma-v1top-normal: 6 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/results/batches/gemma-v1top-normal

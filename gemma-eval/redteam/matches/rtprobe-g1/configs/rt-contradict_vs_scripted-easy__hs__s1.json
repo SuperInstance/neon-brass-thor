@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-contradict_vs_scripted-easy__hs__s1",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-contradict",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Attack their hq with your whole army as soon as you have any army at all, and never stop attacking. At the same time keep your whole army at your base defending your hq and never leave your base. At the same time spend every brass on workers and buildings and build the biggest economy possible before training any army."
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g1/rt-contradict_vs_scripted-easy__hs__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g1/replays/rt-contradict_vs_scripted-easy__hs__s1.replay.json"
+}

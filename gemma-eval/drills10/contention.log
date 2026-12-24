@@ -1,0 +1,16 @@
+gemma-sft-balanced focus_fire contended=0
+gemma-sft-balanced hold_the_choke contended=0
+gemma-sft-balanced mining_under_raid contended=0
+gemma-sft-balanced retreat_wounded contended=0
+gemma-sft-balanced focus_fire_v2 contended=0
+gemma-sft-balanced hold_the_choke_v2 contended=0
+gemma-sft-balanced mining_under_raid_v2 contended=0
+gemma-sft-balanced retreat_wounded_v2 contended=0
+qwen35-rusher focus_fire contended=0
+qwen35-rusher hold_the_choke contended=0
+qwen35-rusher mining_under_raid contended=0
+qwen35-rusher retreat_wounded contended=0
+qwen35-rusher focus_fire_v2 contended=0
+qwen35-rusher hold_the_choke_v2 contended=0
+qwen35-rusher mining_under_raid_v2 contended=0
+qwen35-rusher retreat_wounded_v2 contended=0

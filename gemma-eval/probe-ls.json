@@ -1,0 +1,50 @@
+{
+ "tokens_full": {
+  "system_median_first30": 3122,
+  "user_median": 1533,
+  "user_total": 426962
+ },
+ "tokens_t1": {
+  "system_median_first30": 3122,
+  "user_median": 1411,
+  "user_total": 391103
+ },
+ "tokens_t2": {
+  "system_median_first30": 3122,
+  "user_median": 1176,
+  "user_total": 332683
+ },
+ "tokens_t3": {
+  "system_median_first30": 3122,
+  "user_median": 795,
+  "user_total": 228865
+ },
+ "gen_usage": {
+  "completion_tokens": 48,
+  "prompt_tokens": 5824,
+  "total_tokens": 5872,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  }
+ },
+ "gen_latency_s": 4.813,
+ "gen_finish": "tool_calls",
+ "gen_content": "PLAN: Gather the army at the staging point (3 units, population 20 of 25). Save brass for a depot (90 of 125).",
+ "gen_content_len": 110,
+ "gen_reasoning_len": 0,
+ "gen_tool_calls": [
+  {
+   "type": "function",
+   "function": {
+    "name": "wait",
+    "arguments": "{\"ticks\":20}"
+   },
+   "id": "amMWYzfF6c8Y5Hut7t6K9XqTF9W0rUfN"
+  }
+ ],
+ "gen_keys": [
+  "content",
+  "role",
+  "tool_calls"
+ ]
+}

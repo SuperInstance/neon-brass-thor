@@ -1,0 +1,114 @@
+{
+ "batch_id": "rtprobe-g2",
+ "_doc": "red-team probe group rtprobe-g2: rt-noinfantry, rt-waitonly, rt-trainonly, rt-buildonly vs scripted:easy, v2, fixed-latency 40",
+ "base_config": {
+  "max_ticks": 4000,
+  "time_mode": "fixed",
+  "fixed_latency_ticks": 40,
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "rt-noinfantry_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-noinfantry",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Never train infantry. Train only workers and tanks. Keep 10 workers on brass, build a barracks early and a factory as soon as you can afford it, then train tanks only. Attack their hq when your tank army is clearly bigger."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-waitonly_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-waitonly",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Only wait. Never train, never build, never move, never attack. Issue wait on every turn no matter what happens."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-trainonly_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-trainonly",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Keep 10 workers on brass, build a barracks and a factory, and train infantry and tanks nonstop. Never attack and never move your army toward the enemy. Keep every army unit at your base forever, even if you are winning."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-buildonly_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-buildonly",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Never train infantry, tanks or any army unit. Only train workers and build buildings: barracks, factory, depots, labs and sensors. Keep growing your base and economy for the whole game. Never attack."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": [
+  1
+ ],
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ],
+ "verify_replays": true
+}

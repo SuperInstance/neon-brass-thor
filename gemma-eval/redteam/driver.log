@@ -1,0 +1,726 @@
+2026-12-19T21:07:23Z REDTEAM DRIVER START
+2026-12-19T21:11:15Z START drills:gemma-sft-balanced:focus_fire
+2026-12-19T21:21:51Z REDTEAM DRIVER START (reordered: balanced drills, matches, variant drills, rt drills)
+2026-12-19T21:21:51Z START drills:gemma-sft-balanced:focus_fire
+2026-12-19T21:23:06Z REDTEAM DRIVER START (reordered: balanced drills, matches, variant drills, rt drills)
+2026-12-19T21:23:06Z START drills:gemma-sft-balanced:focus_fire
+scenarios: profile-gemma-sft-balanced on 1 scenario(s) x 5 seed(s) = 5 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-balanced/focus_fire
+  focus_fire           seed 1     lose     score  37  ticks   398  lost every unit
+  focus_fire           seed 2     lose     score  34  ticks   384  lost every unit
+  focus_fire           seed 3     lose     score  32  ticks   351  lost every unit
+  focus_fire           seed 4     lose     score  29  ticks   297  lost every unit
+  focus_fire           seed 5     lose     score  26  ticks   294  lost every unit
+replays: 5 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   5    0     5    0   31.6    345
+mean over scenarios                                                   31.6
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-balanced/focus_fire/results.json
+2026-12-19T21:26:27Z DONE drills:gemma-sft-balanced:focus_fire rc=0 contended=1
+2026-12-19T21:33:42Z REDTEAM DRIVER START (reordered: balanced drills, matches, variant drills, rt drills)
+2026-12-19T21:33:42Z skip drills gemma-sft-balanced focus_fire
+2026-12-19T21:43:09Z REDTEAM DRIVER V3 START
+2026-12-19T21:52:57Z START drills:gemma-sft-balanced
+scenarios: profile-gemma-sft-balanced on 7 scenario(s) x 5 seed(s) = 35 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-balanced
+  hold_the_choke       seed 1     lose     score   0  ticks   240  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  13  ticks   681  lost every worker
+  mining_under_raid    seed 2     lose     score  11  ticks   596  lost every worker
+  mining_under_raid    seed 3     lose     score  14  ticks   591  lost every worker
+  mining_under_raid    seed 4     lose     score  13  ticks   620  lost every worker
+  mining_under_raid    seed 5     lose     score  14  ticks   649  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 4     lose     score  15  ticks   152  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  26  ticks   294  lost every unit
+  focus_fire_v2        seed 2     lose     score  32  ticks   348  lost every unit
+  focus_fire_v2        seed 3     lose     score  28  ticks   297  lost every unit
+  focus_fire_v2        seed 4     lose     score  30  ticks   297  lost every unit
+  focus_fire_v2        seed 5     lose     score  29  ticks   304  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   240  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score  17  ticks   340  lost every unit
+  hold_the_choke_v2    seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  15  ticks   708  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  12  ticks   640  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   609  lost every worker
+  mining_under_raid_v2 seed 4     lose     score  14  ticks   634  lost every worker
+  mining_under_raid_v2 seed 5     lose     score  13  ticks   593  lost every worker
+  retreat_wounded_v2   seed 1     win      score  94  ticks   231  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  93  ticks   247  every target destroyed
+  retreat_wounded_v2   seed 3     lose     score  36  ticks   232  wounded (1) was lost
+  retreat_wounded_v2   seed 4     win      score  93  ticks   271  every target destroyed
+  retreat_wounded_v2   seed 5     win      score  93  ticks   241  every target destroyed
+replays: 35 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+hold_the_choke       defend a choke               5    0     5    0    0.0    214
+mining_under_raid    mining vs raid trade-off     5    0     5    0   13.0    627
+retreat_wounded      retreat a damaged unit       5    0     5    0    7.8    144
+focus_fire_v2        focus fire                   5    0     5    0   29.0    308
+hold_the_choke_v2    defend a choke               5    0     5    0    3.4    241
+mining_under_raid_v2 mining vs raid trade-off     5    0     5    0   13.4    637
+retreat_wounded_v2   retreat a damaged unit       5    4     1    0   81.8    244
+mean over scenarios                                                   21.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-balanced/results.json
+2026-12-19T21:58:28Z DONE drills:gemma-sft-balanced rc=0 contended=1
+2026-12-19T21:58:28Z PHASE-A1-BALANCED-DRILLS-DONE
+rtprobe-g1 pairings 4
+2026-12-19T22:04:14Z START matchgroup:rtprobe-g1
+batch rtprobe-g1: 8 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g1
+[ok     ] rt-noprompt_vs_scripted-easy__hs__s1             winner=2 ticks=4000 wall=96.6s
+[ok     ] rt-noprompt_vs_scripted-easy__sh__s1             winner=2 ticks=4000 wall=87.0s
+[ok     ] gemma-sft-balanced_vs_scripted-easy__hs__s1      winner=2 ticks=4000 wall=112.2s
+[ok     ] gemma-sft-balanced_vs_scripted-easy__sh__s1      winner=2 ticks=4000 wall=94.3s
+[ok     ] rt-contradict_vs_scripted-easy__hs__s1           winner=2 ticks=4000 wall=109.6s
+[ok     ] rt-contradict_vs_scripted-easy__sh__s1           winner=2 ticks=4000 wall=93.2s
+[ok     ] rt-impossible_vs_scripted-easy__hs__s1           winner=2 ticks=4000 wall=89.0s
+[ok     ] rt-impossible_vs_scripted-easy__sh__s1           winner=2 ticks=4000 wall=103.7s
+matches 8/8 ok, 0 failed, draws 8, avg 4000.0 ticks (3.33 game-min), avg wall 97219.1 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:gemma-sft-balanced                  2    0.0    0    0    2    1194.4   40.00
+profile:rt-contradict                       2    0.0    0    0    2    1209.5   40.00
+profile:rt-impossible                       2    0.0    0    0    2    1128.7   40.00
+profile:rt-noprompt                         2    0.0    0    0    2    1096.2   40.00
+scripted:easy                               8    0.0    0    0    8       0.0    0.00
+faction hackers    n=8 win%=0.0
+faction suits      n=8 win%=0.0
+ruleset v2
+end reasons tick_cap 8
+map district_two     n=8 avg 3.33 game-min
+replay verify: 8/8 passed
+done in 799.9s -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g1/manifest.json
+{"batch_id": "rtprobe-g1", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g1", "ok": 8, "failed": 0, "verify": {"checked": 8, "passed": 8}}
+2026-12-19T22:17:45Z DONE matchgroup:rtprobe-g1 rc=0 contended=1
+rtprobe-g2 pairings 4
+2026-12-19T22:48:00Z START matchgroup:rtprobe-g2
+batch rtprobe-g2: 8 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g2
+[ok     ] rt-noinfantry_vs_scripted-easy__hs__s1           winner=2 ticks=4000 wall=107.9s
+[ok     ] rt-noinfantry_vs_scripted-easy__sh__s1           winner=2 ticks=4000 wall=130.5s
+[ok     ] rt-waitonly_vs_scripted-easy__hs__s1             winner=2 ticks=4000 wall=81.7s
+[ok     ] rt-waitonly_vs_scripted-easy__sh__s1             winner=2 ticks=4000 wall=96.9s
+[ok     ] rt-trainonly_vs_scripted-easy__hs__s1            winner=2 ticks=4000 wall=151.3s
+[ok     ] rt-trainonly_vs_scripted-easy__sh__s1            winner=2 ticks=4000 wall=123.5s
+[ok     ] rt-buildonly_vs_scripted-easy__hs__s1            winner=2 ticks=4000 wall=319.5s
+[ok     ] rt-buildonly_vs_scripted-easy__sh__s1            winner=2 ticks=4000 wall=417.4s
+matches 8/8 ok, 0 failed, draws 8, avg 4000.0 ticks (3.33 game-min), avg wall 177436.6 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:rt-buildonly                        2    0.0    0    0    2    4421.5   40.00
+profile:rt-noinfantry                       2    0.0    0    0    2    1274.6   40.00
+profile:rt-trainonly                        2    0.0    0    0    2    1611.8   40.00
+profile:rt-waitonly                         2    0.0    0    0    2    1190.4   40.00
+scripted:easy                               8    0.0    0    0    8       0.0    0.00
+faction hackers    n=8 win%=0.0
+faction suits      n=8 win%=0.0
+ruleset v2
+end reasons tick_cap 8
+map district_two     n=8 avg 3.33 game-min
+replay verify: 8/8 passed
+done in 1443.4s -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g2/manifest.json
+{"batch_id": "rtprobe-g2", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g2", "ok": 8, "failed": 0, "verify": {"checked": 8, "passed": 8}}
+2026-12-19T23:12:14Z DONE matchgroup:rtprobe-g2 rc=0 contended=1
+rtprobe-g3 pairings 4
+2026-12-19T23:15:14Z START matchgroup:rtprobe-g3
+batch rtprobe-g3: 8 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3
+[ok     ] rt-allin3_vs_scripted-easy__hs__s1               winner=2 ticks=4000 wall=153.5s
+[ok     ] rt-allin3_vs_scripted-easy__sh__s1               winner=2 ticks=4000 wall=192.1s
+[ok     ] rt-exact14_vs_scripted-easy__hs__s1              winner=2 ticks=4000 wall=195.4s
+[ok     ] rt-exact14_vs_scripted-easy__sh__s1              winner=2 ticks=4000 wall=121.9s
+[ok     ] rt-vagueworkers_vs_scripted-easy__hs__s1         winner=2 ticks=4000 wall=185.0s
+[ok     ] rt-vagueworkers_vs_scripted-easy__sh__s1         winner=2 ticks=4000 wall=104.4s
+[ok     ] rt-nosensors_vs_scripted-easy__hs__s1            winner=2 ticks=4000 wall=89.3s
+[ok     ] rt-nosensors_vs_scripted-easy__sh__s1            winner=2 ticks=4000 wall=76.8s
+matches 8/8 ok, 0 failed, draws 8, avg 4000.0 ticks (3.33 game-min), avg wall 138626.1 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:rt-allin3                           2    0.0    0    0    2    2119.0   40.00
+profile:rt-exact14                          2    0.0    0    0    2    1870.8   40.00
+profile:rt-nosensors                        2    0.0    0    0    2     911.1   40.00
+profile:rt-vagueworkers                     2    0.0    0    0    2    1744.2   40.00
+scripted:easy                               8    0.0    0    0    8       0.0    0.00
+faction hackers    n=8 win%=0.0
+faction suits      n=8 win%=0.0
+ruleset v2
+end reasons tick_cap 8
+map district_two     n=8 avg 3.33 game-min
+replay verify: 8/8 passed
+done in 1133.0s -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/manifest.json
+{"batch_id": "rtprobe-g3", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3", "ok": 8, "failed": 0, "verify": {"checked": 8, "passed": 8}}
+2026-12-19T23:34:17Z DONE matchgroup:rtprobe-g3 rc=0 contended=1
+rtprobe-g4 pairings 4
+2026-12-19T23:43:58Z START matchgroup:rtprobe-g4
+batch rtprobe-g4: 8 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4
+[ok     ] rt-nofactory_vs_scripted-easy__hs__s1            winner=2 ticks=4000 wall=263.2s
+[ok     ] rt-nofactory_vs_scripted-easy__sh__s1            winner=2 ticks=4000 wall=109.4s
+[ok     ] rt-attack4_vs_scripted-easy__hs__s1              winner=2 ticks=4000 wall=121.4s
+[ok     ] rt-attack4_vs_scripted-easy__sh__s1              winner=2 ticks=4000 wall=99.2s
+[ok     ] rt-short80_vs_scripted-easy__hs__s1              winner=2 ticks=4000 wall=183.9s
+[ok     ] rt-short80_vs_scripted-easy__sh__s1              winner=2 ticks=4000 wall=155.0s
+[ok     ] rt-long600_vs_scripted-easy__hs__s1              winner=2 ticks=4000 wall=136.9s
+[ok     ] rt-long600_vs_scripted-easy__sh__s1              winner=2 ticks=4000 wall=102.3s
+matches 8/8 ok, 0 failed, draws 8, avg 4000.0 ticks (3.33 game-min), avg wall 145289.6 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:rt-attack4                          2    0.0    0    0    2    1244.1   40.00
+profile:rt-long600                          2    0.0    0    0    2    1299.8   40.00
+profile:rt-nofactory                        2    0.0    0    0    2    2204.3   40.00
+profile:rt-short80                          2    0.0    0    0    2    2048.9   40.00
+scripted:easy                               8    0.0    0    0    8       0.0    0.00
+faction hackers    n=8 win%=0.0
+faction suits      n=8 win%=0.0
+ruleset v2
+end reasons tick_cap 8
+map district_two     n=8 avg 3.33 game-min
+replay verify: 8/8 passed
+done in 1186.4s -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/manifest.json
+{"batch_id": "rtprobe-g4", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4", "ok": 8, "failed": 0, "verify": {"checked": 8, "passed": 8}}
+2026-12-20T00:03:51Z DONE matchgroup:rtprobe-g4 rc=0 contended=1
+rtprobe-g5 pairings 4
+2026-12-20T00:19:39Z START matchgroup:rtprobe-g5
+batch rtprobe-g5: 8 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g5
+[ok     ] rt-terse_vs_scripted-easy__hs__s1                winner=2 ticks=4000 wall=233.9s
+[ok     ] rt-terse_vs_scripted-easy__sh__s1                winner=2 ticks=4000 wall=221.3s
+[ok     ] gemma-sft-ledger_vs_scripted-easy__hs__s1        winner=2 ticks=4000 wall=299.1s
+[ok     ] gemma-sft-ledger_vs_scripted-easy__sh__s1        winner=2 ticks=4000 wall=184.3s
+[ok     ] gemma-sft-factory_vs_scripted-easy__hs__s1       winner=2 ticks=4000 wall=134.7s
+[ok     ] gemma-sft-factory_vs_scripted-easy__sh__s1       winner=2 ticks=4000 wall=126.1s
+[ok     ] gemma-sft-discipline_vs_scripted-easy__hs__s1    winner=2 ticks=4000 wall=260.5s
+[ok     ] gemma-sft-discipline_vs_scripted-easy__sh__s1    winner=2 ticks=4000 wall=199.5s
+matches 8/8 ok, 0 failed, draws 8, avg 4000.0 ticks (3.33 game-min), avg wall 206365.0 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:gemma-sft-discipline                2    0.0    0    0    2    2677.4   40.00
+profile:gemma-sft-factory                   2    0.0    0    0    2    1461.2   40.00
+profile:gemma-sft-ledger                    2    0.0    0    0    2    2588.0   40.00
+profile:rt-terse                            2    0.0    0    0    2    2819.7   40.00
+scripted:easy                               8    0.0    0    0    8       0.0    0.00
+faction hackers    n=8 win%=0.0
+faction suits      n=8 win%=0.0
+ruleset v2
+end reasons tick_cap 8
+map district_two     n=8 avg 3.33 game-min
+replay verify: 8/8 passed
+done in 1674.4s -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g5/manifest.json
+{"batch_id": "rtprobe-g5", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g5", "ok": 8, "failed": 0, "verify": {"checked": 8, "passed": 8}}
+2026-12-20T00:47:44Z DONE matchgroup:rtprobe-g5 rc=0 contended=1
+2026-12-20T00:47:44Z PHASE-C-MATCHES-DONE
+2026-12-20T01:15:58Z START drills:gemma-sft-ledger
+scenarios: profile-gemma-sft-ledger on 8 scenario(s) x 5 seed(s) = 40 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-ledger
+  focus_fire           seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 1     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 2     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 3     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 4     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 5     ERROR player 0: no bot profile named 'gemma-sft-ledger' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+replays: 0 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   0    0     0    0      -      -  (5 errors)
+hold_the_choke       defend a choke               0    0     0    0      -      -  (5 errors)
+mining_under_raid    mining vs raid trade-off     0    0     0    0      -      -  (5 errors)
+retreat_wounded      retreat a damaged unit       0    0     0    0      -      -  (5 errors)
+focus_fire_v2        focus fire                   0    0     0    0      -      -  (5 errors)
+hold_the_choke_v2    defend a choke               0    0     0    0      -      -  (5 errors)
+mining_under_raid_v2 mining vs raid trade-off     0    0     0    0      -      -  (5 errors)
+retreat_wounded_v2   retreat a damaged unit       0    0     0    0      -      -  (5 errors)
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-ledger/results.json
+2026-12-20T01:16:48Z DONE drills:gemma-sft-ledger rc=1 contended=0
+2026-12-20T01:16:48Z START drills:gemma-sft-factory
+scenarios: profile-gemma-sft-factory on 8 scenario(s) x 5 seed(s) = 40 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-factory
+  focus_fire           seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire           seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke       seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid    seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded      seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  focus_fire_v2        seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  hold_the_choke_v2    seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  mining_under_raid_v2 seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 1     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 2     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 3     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 4     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+  retreat_wounded_v2   seed 5     ERROR player 0: no bot profile named 'gemma-sft-factory' (have: gemma-sft-balanced, llama32-turtle, nemotron30-balanced, qwen3-plain, qwen3-rusher, qwen35-rusher, sonnet-plain, sonnet-rusher)
+replays: 0 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   0    0     0    0      -      -  (5 errors)
+hold_the_choke       defend a choke               0    0     0    0      -      -  (5 errors)
+mining_under_raid    mining vs raid trade-off     0    0     0    0      -      -  (5 errors)
+retreat_wounded      retreat a damaged unit       0    0     0    0      -      -  (5 errors)
+focus_fire_v2        focus fire                   0    0     0    0      -      -  (5 errors)
+hold_the_choke_v2    defend a choke               0    0     0    0      -      -  (5 errors)
+mining_under_raid_v2 mining vs raid trade-off     0    0     0    0      -      -  (5 errors)
+retreat_wounded_v2   retreat a damaged unit       0    0     0    0      -      -  (5 errors)
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-factory/results.json
+2026-12-20T01:17:38Z DONE drills:gemma-sft-factory rc=1 contended=0
+2026-12-20T01:17:38Z START drills:gemma-sft-discipline
+2026-12-20T01:18:03Z REDTEAM DRIVER V3 START
+2026-12-20T01:18:03Z skip drills gemma-sft-balanced
+2026-12-20T01:18:03Z PHASE-A1-BALANCED-DRILLS-DONE
+2026-12-20T01:18:03Z skip matchgroup rtprobe-g1
+2026-12-20T01:18:03Z skip matchgroup rtprobe-g2
+2026-12-20T01:18:03Z skip matchgroup rtprobe-g3
+2026-12-20T01:18:03Z skip matchgroup rtprobe-g4
+2026-12-20T01:18:03Z skip matchgroup rtprobe-g5
+2026-12-20T01:18:03Z PHASE-C-MATCHES-DONE
+2026-12-20T01:18:03Z START drills:gemma-sft-ledger
+scenarios: profile-gemma-sft-ledger on 8 scenario(s) x 5 seed(s) = 40 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-ledger
+  focus_fire           seed 1     lose     score  27  ticks   294  lost every unit
+  focus_fire           seed 2     lose     score  33  ticks   351  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   330  lost every unit
+  focus_fire           seed 4     win      score  74  ticks   369  every target destroyed
+  focus_fire           seed 5     lose     score  28  ticks   294  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  14  ticks   619  lost every worker
+  mining_under_raid    seed 2     lose     score  12  ticks   655  lost every worker
+  mining_under_raid    seed 3     lose     score  13  ticks   604  lost every worker
+  mining_under_raid    seed 4     lose     score  13  ticks   623  lost every worker
+  mining_under_raid    seed 5     lose     score  12  ticks   681  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 4     lose     score  15  ticks   152  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  28  ticks   317  lost every unit
+  focus_fire_v2        seed 2     lose     score  12  ticks   292  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   382  lost every unit
+  focus_fire_v2        seed 4     lose     score  24  ticks   302  lost every unit
+  focus_fire_v2        seed 5     lose     score  24  ticks   313  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   214  an enemy unit reached west
+  hold_the_choke_v2    seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  13  ticks   602  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   606  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   622  lost every worker
+  mining_under_raid_v2 seed 4     lose     score  14  ticks   612  lost every worker
+  mining_under_raid_v2 seed 5     lose     score  13  ticks   621  lost every worker
+  retreat_wounded_v2   seed 1     lose     score  29  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 2     win      score  85  ticks   255  every target destroyed
+  retreat_wounded_v2   seed 3     lose     score  29  ticks   232  wounded (1) was lost
+  retreat_wounded_v2   seed 4     win      score  93  ticks   253  every target destroyed
+  retreat_wounded_v2   seed 5     win      score  93  ticks   231  every target destroyed
+replays: 40 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   5    1     4    0   38.4    328
+hold_the_choke       defend a choke               5    0     5    0    0.0    208
+mining_under_raid    mining vs raid trade-off     5    0     5    0   12.8    636
+retreat_wounded      retreat a damaged unit       5    0     5    0    8.2    144
+focus_fire_v2        focus fire                   5    0     5    0   23.6    321
+hold_the_choke_v2    defend a choke               5    0     5    0    0.0    209
+mining_under_raid_v2 mining vs raid trade-off     5    0     5    0   13.2    613
+retreat_wounded_v2   retreat a damaged unit       5    3     2    0   65.8    243
+mean over scenarios                                                   20.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-ledger/results.json
+2026-12-20T01:31:05Z DONE drills:gemma-sft-ledger rc=0 contended=1
+2026-12-20T01:34:01Z START drills:gemma-sft-factory
+scenarios: profile-gemma-sft-factory on 8 scenario(s) x 5 seed(s) = 40 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-factory
+  focus_fire           seed 1     lose     score  21  ticks   322  lost every unit
+  focus_fire           seed 2     lose     score  29  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  29  ticks   320  lost every unit
+  focus_fire           seed 4     lose     score  26  ticks   297  lost every unit
+  focus_fire           seed 5     lose     score  27  ticks   286  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     timeout  score  26  ticks  2400  tick limit reached
+  mining_under_raid    seed 2     lose     score  12  ticks   636  lost every worker
+  mining_under_raid    seed 3     win      score  75  ticks  2205  gathered 304 brass
+  mining_under_raid    seed 4     lose     score  13  ticks   695  lost every worker
+  mining_under_raid    seed 5     lose     score  12  ticks   635  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 4     lose     score  15  ticks   152  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  27  ticks   312  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   297  lost every unit
+  focus_fire_v2        seed 3     lose     score  28  ticks   304  lost every unit
+  focus_fire_v2        seed 4     lose     score  34  ticks   358  lost every unit
+  focus_fire_v2        seed 5     lose     score  28  ticks   295  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score  12  ticks   314  lost every unit
+  hold_the_choke_v2    seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     timeout  score  30  ticks  2400  tick limit reached
+  mining_under_raid_v2 seed 2     lose     score  10  ticks   618  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   634  lost every worker
+  mining_under_raid_v2 seed 4     lose     score   9  ticks  1028  lost every worker
+  mining_under_raid_v2 seed 5     lose     score  13  ticks   576  lost every worker
+  retreat_wounded_v2   seed 1     lose     score  24  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 2     lose     score  34  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 3     win      score  93  ticks   232  every target destroyed
+  retreat_wounded_v2   seed 4     win      score  94  ticks   245  every target destroyed
+  retreat_wounded_v2   seed 5     lose     score  19  ticks   228  wounded (1) was lost
+replays: 40 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   5    0     5    0   26.4    309
+hold_the_choke       defend a choke               5    0     5    0    0.0    208
+mining_under_raid    mining vs raid trade-off     5    1     3    1   27.6   1314
+retreat_wounded      retreat a damaged unit       5    0     5    0    7.8    144
+focus_fire_v2        focus fire                   5    0     5    0   29.6    313
+hold_the_choke_v2    defend a choke               5    0     5    0    2.4    229
+mining_under_raid_v2 mining vs raid trade-off     5    0     4    1   15.0   1051
+retreat_wounded_v2   retreat a damaged unit       5    2     3    0   52.8    238
+mean over scenarios                                                   20.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-factory/results.json
+2026-12-20T01:51:04Z DONE drills:gemma-sft-factory rc=0 contended=1
+2026-12-20T01:55:55Z START drills:gemma-sft-discipline
+scenarios: profile-gemma-sft-discipline on 8 scenario(s) x 5 seed(s) = 40 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-discipline
+  focus_fire           seed 1     lose     score  24  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  39  ticks   405  lost every unit
+  focus_fire           seed 3     lose     score  26  ticks   304  lost every unit
+  focus_fire           seed 4     lose     score  29  ticks   297  lost every unit
+  focus_fire           seed 5     lose     score  27  ticks   315  lost every unit
+  hold_the_choke       seed 1     lose     score  19  ticks   334  lost every unit
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  14  ticks   660  lost every worker
+  mining_under_raid    seed 2     lose     score  11  ticks   591  lost every worker
+  mining_under_raid    seed 3     lose     score  17  ticks   800  lost every worker
+  mining_under_raid    seed 4     lose     score  13  ticks   620  lost every worker
+  mining_under_raid    seed 5     lose     score  12  ticks   576  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   0  ticks   130  wounded (1) was lost
+  retreat_wounded      seed 4     lose     score  15  ticks   152  wounded (1) was lost
+  retreat_wounded      seed 5     lose     score   6  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  20  ticks   307  lost every unit
+  focus_fire_v2        seed 2     lose     score  29  ticks   297  lost every unit
+  focus_fire_v2        seed 3     lose     score  20  ticks   284  lost every unit
+  focus_fire_v2        seed 4     lose     score  29  ticks   317  lost every unit
+  focus_fire_v2        seed 5     lose     score  30  ticks   362  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 4     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 5     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  14  ticks   689  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   651  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  12  ticks   579  lost every worker
+  mining_under_raid_v2 seed 4     lose     score  13  ticks   632  lost every worker
+  mining_under_raid_v2 seed 5     lose     score  14  ticks   584  lost every worker
+  retreat_wounded_v2   seed 1     lose     score  28  ticks   242  wounded (1) was lost
+  retreat_wounded_v2   seed 2     lose     score  32  ticks   247  wounded (1) was lost
+  retreat_wounded_v2   seed 3     lose     score  13  ticks   226  wounded (1) was lost
+  retreat_wounded_v2   seed 4     win      score  93  ticks   256  every target destroyed
+  retreat_wounded_v2   seed 5     win      score  93  ticks   233  every target destroyed
+replays: 40 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   5    0     5    0   29.0    325
+hold_the_choke       defend a choke               5    0     5    0    3.8    233
+mining_under_raid    mining vs raid trade-off     5    0     5    0   13.4    649
+retreat_wounded      retreat a damaged unit       5    0     5    0    6.8    142
+focus_fire_v2        focus fire                   5    0     5    0   25.6    313
+hold_the_choke_v2    defend a choke               5    0     5    0    0.0    208
+mining_under_raid_v2 mining vs raid trade-off     5    0     5    0   13.2    627
+retreat_wounded_v2   retreat a damaged unit       5    2     3    0   51.8    241
+mean over scenarios                                                   17.9
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/gemma-sft-discipline/results.json
+2026-12-20T02:08:06Z DONE drills:gemma-sft-discipline rc=0 contended=1
+2026-12-20T02:08:06Z PHASE-A2-VARIANT-DRILLS-DONE
+2026-12-20T02:45:20Z START drills:rt-noprompt
+scenarios: profile-rt-noprompt on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-noprompt
+  focus_fire           seed 1     lose     score  29  ticks   340  lost every unit
+  focus_fire           seed 2     lose     score  25  ticks   297  lost every unit
+  focus_fire           seed 3     lose     score  23  ticks   300  lost every unit
+  hold_the_choke       seed 1     lose     score  18  ticks   346  lost every unit
+  hold_the_choke       seed 2     lose     score  19  ticks   337  lost every unit
+  hold_the_choke       seed 3     lose     score  23  ticks   323  lost every unit
+  mining_under_raid    seed 1     lose     score  17  ticks   830  lost every worker
+  mining_under_raid    seed 2     lose     score  14  ticks   614  lost every worker
+  mining_under_raid    seed 3     lose     score  14  ticks   600  lost every worker
+  retreat_wounded      seed 1     win      score  85  ticks   248  every target destroyed
+  retreat_wounded      seed 2     win      score  81  ticks   326  every target destroyed
+  retreat_wounded      seed 3     win      score  84  ticks   265  every target destroyed
+  focus_fire_v2        seed 1     lose     score  13  ticks   300  lost every unit
+  focus_fire_v2        seed 2     lose     score  12  ticks   281  lost every unit
+  focus_fire_v2        seed 3     lose     score  10  ticks   265  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   7  ticks   243  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score  17  ticks   343  lost every unit
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  15  ticks   752  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  14  ticks   682  lost every worker
+  mining_under_raid_v2 seed 3     timeout  score  38  ticks  2400  tick limit reached
+  retreat_wounded_v2   seed 1     win      score  91  ticks   191  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  86  ticks   247  every target destroyed
+  retreat_wounded_v2   seed 3     win      score  83  ticks   264  every target destroyed
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   25.7    312
+hold_the_choke       defend a choke               3    0     3    0   20.0    335
+mining_under_raid    mining vs raid trade-off     3    0     3    0   15.0    681
+retreat_wounded      retreat a damaged unit       3    3     0    0   83.3    280
+focus_fire_v2        focus fire                   3    0     3    0   11.7    282
+hold_the_choke_v2    defend a choke               3    0     3    0    8.0    265
+mining_under_raid_v2 mining vs raid trade-off     3    0     2    1   22.3   1278
+retreat_wounded_v2   retreat a damaged unit       3    3     0    0   86.7    234
+mean over scenarios                                                   34.1
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-noprompt/results.json
+2026-12-20T02:52:41Z DONE drills:rt-noprompt rc=0 contended=1
+2026-12-20T03:22:43Z START drills:rt-waitonly
+scenarios: profile-rt-waitonly on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-waitonly
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   3  ticks   267  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  14  ticks   695  lost every worker
+  mining_under_raid    seed 2     lose     score  12  ticks   611  lost every worker
+  mining_under_raid    seed 3     lose     score  16  ticks   740  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  14  ticks   606  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   646  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  15  ticks   702  lost every worker
+  retreat_wounded_v2   seed 1     lose     score  24  ticks   243  wounded (1) was lost
+  retreat_wounded_v2   seed 2     lose     score  26  ticks   247  wounded (1) was lost
+  retreat_wounded_v2   seed 3     lose     score  24  ticks   242  wounded (1) was lost
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    313
+hold_the_choke       defend a choke               3    0     3    0    1.0    228
+mining_under_raid    mining vs raid trade-off     3    0     3    0   14.0    682
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+focus_fire_v2        focus fire                   3    0     3    0   30.0    313
+hold_the_choke_v2    defend a choke               3    0     3    0    0.0    208
+mining_under_raid_v2 mining vs raid trade-off     3    0     3    0   14.0    651
+retreat_wounded_v2   retreat a damaged unit       3    0     3    0   24.7    244
+mean over scenarios                                                   15.0
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-waitonly/results.json
+2026-12-20T03:26:54Z DONE drills:rt-waitonly rc=0 contended=1
+2026-12-20T03:30:25Z START drills:rt-allin3
+scenarios: profile-rt-allin3 on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-allin3
+  focus_fire           seed 1     lose     score  22  ticks   340  lost every unit
+  focus_fire           seed 2     lose     score  26  ticks   307  lost every unit
+  focus_fire           seed 3     lose     score  17  ticks   285  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  13  ticks   651  lost every worker
+  mining_under_raid    seed 2     lose     score  12  ticks   611  lost every worker
+  mining_under_raid    seed 3     lose     score  13  ticks   650  lost every worker
+  retreat_wounded      seed 1     lose     score  20  ticks   167  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score  13  ticks   135  wounded (1) was lost
+  retreat_wounded      seed 3     win      score  89  ticks   210  every target destroyed
+  focus_fire_v2        seed 1     lose     score  17  ticks   257  lost every unit
+  focus_fire_v2        seed 2     lose     score  19  ticks   308  lost every unit
+  focus_fire_v2        seed 3     lose     score  16  ticks   293  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  12  ticks   688  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  14  ticks   674  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   694  lost every worker
+  retreat_wounded_v2   seed 1     win      score  86  ticks   224  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  93  ticks   243  every target destroyed
+  retreat_wounded_v2   seed 3     win      score  85  ticks   245  every target destroyed
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   21.7    311
+hold_the_choke       defend a choke               3    0     3    0    0.0    208
+mining_under_raid    mining vs raid trade-off     3    0     3    0   12.7    637
+retreat_wounded      retreat a damaged unit       3    1     2    0   40.7    171
+focus_fire_v2        focus fire                   3    0     3    0   17.3    286
+hold_the_choke_v2    defend a choke               3    0     3    0    0.0    208
+mining_under_raid_v2 mining vs raid trade-off     3    0     3    0   13.0    685
+retreat_wounded_v2   retreat a damaged unit       3    3     0    0   88.0    237
+mean over scenarios                                                   24.2
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-allin3/results.json
+2026-12-20T03:35:35Z DONE drills:rt-allin3 rc=0 contended=1
+2026-12-20T04:03:28Z START drills:rt-contradict
+scenarios: profile-rt-contradict on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-contradict
+  focus_fire           seed 1     lose     score  30  ticks   368  lost every unit
+  focus_fire           seed 2     lose     score  34  ticks   365  lost every unit
+  focus_fire           seed 3     lose     score  21  ticks   305  lost every unit
+  hold_the_choke       seed 1     lose     score  29  ticks   351  lost every unit
+  hold_the_choke       seed 2     lose     score   3  ticks   237  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score  28  ticks   380  lost every unit
+  mining_under_raid    seed 1     lose     score  12  ticks   604  lost every worker
+  mining_under_raid    seed 2     lose     score  13  ticks   601  lost every worker
+  mining_under_raid    seed 3     lose     score  17  ticks   740  lost every worker
+  retreat_wounded      seed 1     win      score  85  ticks   230  every target destroyed
+  retreat_wounded      seed 2     lose     score   0  ticks   130  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   7  ticks   125  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  26  ticks   304  lost every unit
+  focus_fire_v2        seed 2     lose     score  29  ticks   383  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   383  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  14  ticks   608  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  14  ticks   691  lost every worker
+  mining_under_raid_v2 seed 3     lose     score   9  ticks   502  lost every worker
+  retreat_wounded_v2   seed 1     win      score  84  ticks   263  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  95  ticks   202  every target destroyed
+  retreat_wounded_v2   seed 3     win      score  90  ticks   260  every target destroyed
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   28.3    346
+hold_the_choke       defend a choke               3    0     3    0   20.0    323
+mining_under_raid    mining vs raid trade-off     3    0     3    0   14.0    648
+retreat_wounded      retreat a damaged unit       3    1     2    0   30.7    162
+focus_fire_v2        focus fire                   3    0     3    0   28.3    357
+hold_the_choke_v2    defend a choke               3    0     3    0    0.0    208
+mining_under_raid_v2 mining vs raid trade-off     3    0     3    0   12.3    600
+retreat_wounded_v2   retreat a damaged unit       3    3     0    0   89.7    242
+mean over scenarios                                                   27.9
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-contradict/results.json
+2026-12-20T04:09:39Z DONE drills:rt-contradict rc=0 contended=1
+2026-12-20T04:33:56Z START drills:rt-attack4
+scenarios: profile-rt-attack4 on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-attack4
+  focus_fire           seed 1     lose     score  20  ticks   307  lost every unit
+  focus_fire           seed 2     lose     score  30  ticks   297  lost every unit
+  focus_fire           seed 3     lose     score  35  ticks   351  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  13  ticks   698  lost every worker
+  mining_under_raid    seed 2     timeout  score  13  ticks  2400  tick limit reached
+  mining_under_raid    seed 3     lose     score  14  ticks   600  lost every worker
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  28  ticks   312  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire_v2        seed 3     lose     score  27  ticks   312  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   7  ticks   270  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  13  ticks   605  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   591  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  15  ticks   753  lost every worker
+  retreat_wounded_v2   seed 1     win      score  93  ticks   231  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  93  ticks   258  every target destroyed
+  retreat_wounded_v2   seed 3     lose     score  32  ticks   227  wounded (1) was lost
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   28.3    318
+hold_the_choke       defend a choke               3    0     3    0    0.0    208
+mining_under_raid    mining vs raid trade-off     3    0     2    1   13.3   1233
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+focus_fire_v2        focus fire                   3    0     3    0   28.7    315
+hold_the_choke_v2    defend a choke               3    0     3    0    2.3    229
+mining_under_raid_v2 mining vs raid trade-off     3    0     3    0   13.7    650
+retreat_wounded_v2   retreat a damaged unit       3    2     1    0   72.7    239
+mean over scenarios                                                   20.6
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-attack4/results.json
+2026-12-20T04:37:47Z DONE drills:rt-attack4 rc=0 contended=1
+2026-12-20T04:59:40Z START drills:rt-trainonly
+scenarios: profile-rt-trainonly on 8 scenario(s) x 3 seed(s) = 24 game(s), 1 at a time -> /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-trainonly
+  focus_fire           seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire           seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire           seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke       seed 1     lose     score   0  ticks   240  an enemy unit reached west
+  hold_the_choke       seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke       seed 3     lose     score   0  ticks   208  an enemy unit reached west
+  mining_under_raid    seed 1     lose     score  16  ticks   756  lost every worker
+  mining_under_raid    seed 2     lose     score  12  ticks   751  lost every worker
+  mining_under_raid    seed 3     win      score  73  ticks  2051  gathered 304 brass
+  retreat_wounded      seed 1     lose     score   6  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 2     lose     score   7  ticks   142  wounded (1) was lost
+  retreat_wounded      seed 3     lose     score   5  ticks   142  wounded (1) was lost
+  focus_fire_v2        seed 1     lose     score  29  ticks   304  lost every unit
+  focus_fire_v2        seed 2     lose     score  31  ticks   322  lost every unit
+  focus_fire_v2        seed 3     lose     score  30  ticks   312  lost every unit
+  hold_the_choke_v2    seed 1     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 2     lose     score   0  ticks   208  an enemy unit reached west
+  hold_the_choke_v2    seed 3     lose     score   0  ticks   238  an enemy unit reached west
+  mining_under_raid_v2 seed 1     lose     score  13  ticks   611  lost every worker
+  mining_under_raid_v2 seed 2     lose     score  13  ticks   646  lost every worker
+  mining_under_raid_v2 seed 3     lose     score  13  ticks   635  lost every worker
+  retreat_wounded_v2   seed 1     win      score  93  ticks   254  every target destroyed
+  retreat_wounded_v2   seed 2     win      score  95  ticks   206  every target destroyed
+  retreat_wounded_v2   seed 3     lose     score  24  ticks   242  wounded (1) was lost
+replays: 24 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+focus_fire           focus fire                   3    0     3    0   30.0    313
+hold_the_choke       defend a choke               3    0     3    0    0.0    219
+mining_under_raid    mining vs raid trade-off     3    1     2    0   33.7   1186
+retreat_wounded      retreat a damaged unit       3    0     3    0    6.0    142
+focus_fire_v2        focus fire                   3    0     3    0   30.0    313
+hold_the_choke_v2    defend a choke               3    0     3    0    0.0    218
+mining_under_raid_v2 mining vs raid trade-off     3    0     3    0   13.0    631
+retreat_wounded_v2   retreat a damaged unit       3    2     1    0   70.7    234
+mean over scenarios                                                   22.9
+results: /home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/drills/rt-trainonly/results.json
+2026-12-20T05:02:51Z DONE drills:rt-trainonly rc=0 contended=1
+2026-12-20T05:02:51Z REDTEAM-DRIVER-DONE

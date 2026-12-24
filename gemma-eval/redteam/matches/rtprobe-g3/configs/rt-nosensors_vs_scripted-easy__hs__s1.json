@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-nosensors_vs_scripted-easy__hs__s1",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-nosensors",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Never build sensors, not even one. Keep 9 workers on brass, build a barracks early and a factory when you can afford it. Train infantry and tanks, keep them together, and attack their hq when your army is clearly bigger. If attacked, pull back and fight at your base."
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/rt-nosensors_vs_scripted-easy__hs__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g3/replays/rt-nosensors_vs_scripted-easy__hs__s1.replay.json"
+}

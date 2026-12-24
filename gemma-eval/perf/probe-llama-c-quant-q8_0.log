@@ -1,0 +1,71 @@
+BLOCK llama full rotate c-quant-q8_0 reps=20
+  rep0 ptok=5824 ctok=48 wall=3969.2 ttft=2293.4 peval=2203.5 eval=1675.4 load=None contam=False
+  rep1 ptok=5463 ctok=30 wall=2189.5 ttft=674.5 peval=603.3 eval=1514.7 load=None contam=False
+  rep2 ptok=5525 ctok=27 wall=1540.0 ttft=663.5 peval=616.9 eval=876.3 load=None contam=False
+  rep3 ptok=6718 ctok=112 wall=2576.5 ttft=636.4 peval=557.9 eval=1939.9 load=None contam=False
+  rep4 ptok=5798 ctok=54 wall=1309.0 ttft=384.7 peval=313.1 eval=924.1 load=None contam=False
+  rep5 ptok=6647 ctok=78 wall=1931.0 ttft=574.1 peval=540.2 eval=1356.7 load=None contam=False
+  rep6 ptok=6542 ctok=107 wall=2438.4 ttft=587.2 peval=514.7 eval=1850.8 load=None contam=False
+  rep7 ptok=5952 ctok=156 wall=3104.5 ttft=434.3 peval=360.3 eval=2669.9 load=None contam=False
+  rep8 ptok=5973 ctok=48 wall=1262.9 ttft=443.6 peval=371.4 eval=818.9 load=None contam=False
+  rep9 ptok=5977 ctok=61 wall=1491.0 ttft=443.6 peval=370.7 eval=1047.0 load=None contam=False
+  rep10 ptok=5824 ctok=48 wall=1199.0 ttft=391.1 peval=317.6 eval=807.8 load=None contam=False
+  rep11 ptok=5463 ctok=30 wall=750.8 ttft=259.8 peval=227.3 eval=490.6 load=None contam=False
+  rep12 ptok=5525 ctok=27 wall=757.1 ttft=314.7 peval=245.8 eval=442.3 load=None contam=False
+  rep13 ptok=6718 ctok=112 wall=2550.1 ttft=616.0 peval=542.4 eval=1933.9 load=None contam=False
+  rep14 ptok=5798 ctok=54 wall=1252.7 ttft=368.6 peval=297.1 eval=883.6 load=None contam=False
+  rep15 ptok=6647 ctok=78 wall=1944.4 ttft=589.8 peval=516.8 eval=1354.3 load=None contam=False
+  rep16 ptok=6542 ctok=107 wall=2393.1 ttft=543.8 peval=510.5 eval=1848.8 load=None contam=False
+  rep17 ptok=5952 ctok=156 wall=3060.1 ttft=393.7 peval=360.7 eval=2666.1 load=None contam=False
+  rep18 ptok=5973 ctok=48 wall=1255.4 ttft=434.2 peval=366.0 eval=820.9 load=None contam=False
+  rep19 ptok=5977 ctok=61 wall=1479.5 ttft=436.1 peval=366.2 eval=1043.0 load=None contam=False
+BLOCK DONE llama full rotate c-quant-q8_0 clean=20
+BLOCK llama full nonce c-quant-q8_0 reps=10
+  rep0 ptok=5853 ctok=48 wall=2338.5 ttft=1511.7 peval=1434.0 eval=826.6 load=None contam=False
+  rep1 ptok=5497 ctok=30 wall=1967.3 ttft=1461.7 peval=1349.3 eval=505.4 load=None contam=False
+  rep2 ptok=5556 ctok=27 wall=1914.8 ttft=1458.9 peval=1348.7 eval=455.6 load=None contam=False
+  rep3 ptok=6750 ctok=112 wall=3713.2 ttft=1771.1 peval=1658.7 eval=1941.8 load=None contam=False
+  rep4 ptok=5829 ctok=54 wall=2454.3 ttft=1531.0 peval=1417.0 eval=923.0 load=None contam=False
+  rep5 ptok=6681 ctok=78 wall=3069.3 ttft=1719.1 peval=1645.0 eval=1350.1 load=None contam=False
+  rep6 ptok=6572 ctok=103 wall=3497.7 ttft=1705.1 peval=1629.3 eval=1792.3 load=None contam=False
+  rep7 ptok=5987 ctok=198 wall=4971.9 ttft=1573.0 peval=1461.9 eval=3398.6 load=None contam=False
+  rep8 ptok=6006 ctok=48 wall=2419.7 ttft=1597.4 peval=1486.7 eval=822.0 load=None contam=False
+  rep9 ptok=6010 ctok=61 wall=2591.1 ttft=1532.3 peval=1460.9 eval=1058.5 load=None contam=False
+BLOCK DONE llama full nonce c-quant-q8_0 clean=10
+BLOCK llama mid3k rotate c-quant-q8_0 reps=10
+  rep0 ptok=3030 ctok=41 wall=1522.5 ttft=830.4 peval=761.8 eval=692.0 load=None contam=False
+  rep1 ptok=2844 ctok=29 wall=3179.3 ttft=2664.5 peval=2613.2 eval=514.7 load=None contam=False
+  rep2 ptok=2906 ctok=48 wall=1086.4 ttft=349.6 peval=223.6 eval=818.5 load=None contam=False
+  rep3 ptok=3069 ctok=36 wall=1046.9 ttft=337.2 peval=273.1 eval=709.5 load=None contam=False
+  rep4 ptok=3038 ctok=28 wall=1453.4 ttft=461.1 peval=432.6 eval=992.1 load=None contam=False
+  rep5 ptok=3068 ctok=27 wall=1457.0 ttft=485.5 peval=454.8 eval=971.3 load=None contam=False
+  rep6 ptok=3068 ctok=25 wall=1454.0 ttft=518.9 peval=467.1 eval=934.9 load=None contam=False
+  rep7 ptok=3006 ctok=89 wall=6040.3 ttft=906.0 peval=850.9 eval=5134.2 load=None contam=False
+  rep8 ptok=3028 ctok=96 wall=6396.7 ttft=654.1 peval=624.6 eval=5742.3 load=None contam=False
+  rep9 ptok=3014 ctok=28 wall=2358.9 ttft=697.3 peval=661.2 eval=1661.5 load=None contam=False
+BLOCK DONE llama mid3k rotate c-quant-q8_0 clean=10
+BLOCK llama min1k rotate c-quant-q8_0 reps=10
+  rep0 ptok=717 ctok=5 wall=862.5 ttft=605.7 peval=577.8 eval=256.7 load=None contam=False
+  rep1 ptok=698 ctok=35 wall=2449.3 ttft=421.8 peval=365.9 eval=2027.4 load=None contam=False
+  rep2 ptok=710 ctok=44 wall=2844.0 ttft=458.1 peval=385.6 eval=2386.4 load=None contam=False
+  rep3 ptok=718 ctok=5 wall=679.3 ttft=435.1 peval=344.5 eval=244.1 load=None contam=False
+  rep4 ptok=731 ctok=57 wall=3721.8 ttft=478.1 peval=365.5 eval=3244.9 load=None contam=False
+  rep5 ptok=739 ctok=38 wall=2145.7 ttft=452.2 peval=382.1 eval=1693.7 load=None contam=False
+  rep6 ptok=749 ctok=43 wall=848.8 ttft=160.6 peval=140.5 eval=688.2 load=None contam=False
+  rep7 ptok=718 ctok=13 wall=352.2 ttft=151.7 peval=141.5 eval=200.4 load=None contam=False
+  rep8 ptok=717 ctok=55 wall=1089.1 ttft=155.2 peval=137.8 eval=933.7 load=None contam=False
+  rep9 ptok=723 ctok=22 wall=499.7 ttft=157.4 peval=140.4 eval=342.1 load=None contam=False
+BLOCK DONE llama min1k rotate c-quant-q8_0 clean=10
+BLOCK llama full rotate c-quant-q8_0-thinkon reps=10
+  rep0 ptok=5826 ctok=384 wall=16749.9 ttft=None peval=1437.0 eval=15270.3 load=None contam=False
+  rep1 ptok=5465 ctok=286 wall=15710.5 ttft=13149.1 peval=1014.9 eval=14625.8 load=None contam=False
+  rep2 ptok=5527 ctok=384 wall=20465.0 ttft=None peval=529.0 eval=19876.5 load=None contam=False
+  rep3 ptok=6720 ctok=232 wall=18938.6 ttft=17605.4 peval=1189.9 eval=17676.3 load=None contam=False
+  rep4 ptok=5800 ctok=143 wall=6394.6 ttft=None peval=319.9 eval=6025.6 load=None contam=False
+  rep5 ptok=6649 ctok=384 wall=21890.3 ttft=None peval=1489.0 eval=20351.6 load=None contam=False
+  rep6 ptok=6544 ctok=384 wall=23221.4 ttft=None peval=1422.1 eval=21720.4 load=None contam=False
+  rep7 ptok=5954 ctok=384 wall=18880.3 ttft=None peval=731.2 eval=18083.7 load=None contam=False
+  rep8 ptok=5975 ctok=384 wall=20669.5 ttft=None peval=694.5 eval=19904.8 load=None contam=False
+  rep9 ptok=5979 ctok=282 wall=22961.2 ttft=13363.8 peval=378.2 eval=22501.6 load=None contam=False
+BLOCK DONE llama full rotate c-quant-q8_0-thinkon clean=10
+ALL DONE llama

@@ -1,0 +1,12 @@
+Sat Dec 19 09:07:36 PM UTC 2026
+               total        used        free      shared  buff/cache   available
+Mem:             122         106          10           1           7          16
+Swap:             47           7          40
+{"models":[{"name":"nemotron-3-nano:30b","model":"nemotron-3-nano:30b","size":24438804315,"digest":"a238b49556c31afac631ff4e1b016a498886791e1bf4367d32f996c166472313","details":{"parent_model":"","format":"gguf","family":"nemotron_h_moe","families":["nemotron_h_moe"],"parameter_size":"31.6B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-19T14:07:36.327641974-09:00","size_vram":24438804315,"context_length":16384,"runner":"llamacpp"},{"name":"qwen3.5:9b","model":"qwen3.5:9b","size":5862210928,"digest":"85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49","details":{"parent_model":"","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"9.0B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-19T12:37:34.503885398-09:00","size_vram":5862210928,"context_length":8192,"runner":"llamacpp"}]}
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22544 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24018 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+849557, /usr/local/lib/ollama/llama-server, 6612 MiB
+1088934, /usr/local/lib/ollama/llama-server, 23554 MiB

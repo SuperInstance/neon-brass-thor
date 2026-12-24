@@ -1,0 +1,14 @@
+start_to_ready_s=30.33
+    PID   RSS    VSZ     ELAPSED CMD
+2278326 6044640 55226284   00:30 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m ../quants/neon-brass-e2b-sft-v2g-c610_q8_0.gguf --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma -c 8192 -np 1 --flash-attn on --cache-type-k f16 --cache-type-v f16
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2257758, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1816 MiB
+2278326, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2634 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122          79          20           5          11          43
+Swap:             47          19          28
+0.29.989.800 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 8192, kv_unified = 'false'

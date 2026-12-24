@@ -1,0 +1,186 @@
+2026-12-22T06:37:41Z FAOFF-SEEDS-WATCHER-START (recreated; waiting for BASE-SEEDS-DONE)
+2026-12-23T03:40:46Z base seeds done; faoff seed completion begins
+2026-12-23T03:40:54Z start ls-q4_0-faoff-s1
+2026-12-23T03:40:54Z preload: http://127.0.0.1:18080 healthy
+2026-12-23T03:41:01Z item 0/300 lat=6.93s overlapped=False waited_total=0s
+2026-12-23T03:43:09Z item 10/300 lat=14.14s overlapped=False waited_total=0s
+2026-12-23T03:45:24Z item 20/300 lat=12.37s overlapped=False waited_total=1s
+2026-12-23T03:47:30Z item 30/300 lat=12.92s overlapped=False waited_total=1s
+2026-12-23T03:49:40Z item 40/300 lat=13.17s overlapped=False waited_total=1s
+2026-12-23T03:51:49Z item 50/300 lat=13.10s overlapped=False waited_total=2s
+2026-12-23T03:53:58Z item 60/300 lat=12.45s overlapped=False waited_total=2s
+2026-12-23T03:55:51Z item 70/300 lat=3.85s overlapped=False waited_total=2s
+2026-12-23T03:58:01Z item 80/300 lat=12.41s overlapped=False waited_total=2s
+2026-12-23T04:00:23Z item 90/300 lat=14.38s overlapped=False waited_total=2s
+2026-12-23T04:02:42Z item 100/300 lat=12.90s overlapped=False waited_total=3s
+2026-12-23T04:05:00Z item 110/300 lat=14.23s overlapped=False waited_total=3s
+2026-12-23T04:07:21Z item 120/300 lat=13.58s overlapped=False waited_total=3s
+2026-12-23T04:09:42Z item 130/300 lat=13.72s overlapped=False waited_total=3s
+2026-12-23T04:12:02Z item 140/300 lat=13.75s overlapped=False waited_total=3s
+2026-12-23T04:14:15Z item 150/300 lat=15.30s overlapped=False waited_total=3s
+2026-12-23T04:16:31Z item 160/300 lat=14.09s overlapped=False waited_total=3s
+2026-12-23T04:17:46Z item 170/300 lat=4.83s overlapped=False waited_total=4s
+2026-12-23T04:19:02Z item 180/300 lat=5.99s overlapped=False waited_total=4s
+2026-12-23T04:20:16Z item 190/300 lat=3.83s overlapped=False waited_total=4s
+2026-12-23T04:21:27Z item 200/300 lat=5.17s overlapped=False waited_total=4s
+2026-12-23T04:22:39Z item 210/300 lat=6.06s overlapped=False waited_total=4s
+2026-12-23T04:23:47Z item 220/300 lat=7.42s overlapped=False waited_total=4s
+2026-12-23T04:24:59Z item 230/300 lat=11.27s overlapped=False waited_total=5s
+2026-12-23T04:26:16Z item 240/300 lat=6.23s overlapped=False waited_total=5s
+2026-12-23T04:27:22Z item 250/300 lat=9.48s overlapped=False waited_total=5s
+2026-12-23T04:28:44Z item 260/300 lat=5.49s overlapped=False waited_total=5s
+2026-12-23T04:29:57Z item 270/300 lat=8.01s overlapped=False waited_total=5s
+2026-12-23T04:30:56Z item 280/300 lat=3.55s overlapped=False waited_total=5s
+2026-12-23T04:32:01Z item 290/300 lat=7.01s overlapped=False waited_total=6s
+2026-12-23T04:33:01Z item 299/300 lat=4.69s overlapped=False waited_total=6s
+{
+ "model": "neon-brass-gemma",
+ "backend": "openai",
+ "base_url": "http://127.0.0.1:18080",
+ "items": 300,
+ "seeds": [
+  1
+ ],
+ "label": "llama-server faoff",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.242,
+ "per_seed": {
+  "1": {
+   "items": 300,
+   "agreement": 0.242,
+   "valid_call_rate": 0.9471,
+   "clean_rate": 0.9433,
+   "parse_rate": 1.0,
+   "plan_rate": 1.0,
+   "errors": {
+    "bad_spot": 12,
+    "unknown_arg": 3,
+    "unknown_unit": 2,
+    "bad_type": 1,
+    "tech_done": 1
+   },
+   "seconds": 3126.5,
+   "waited_s": 5.6,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 11.616,
+     "mean_s": 10.334,
+     "p95_s": 14.718,
+     "min_s": 2.764,
+     "max_s": 20.861
+    },
+    "non_overlapped": {
+     "n": 300,
+     "median_s": 11.616,
+     "mean_s": 10.334,
+     "p95_s": 14.718,
+     "min_s": 2.764,
+     "max_s": 20.861
+    },
+    "overlapped_items": 0
+   }
+  }
+ }
+}
+2026-12-23T04:33:01Z done ls-q4_0-faoff-s1 rc=0
+2026-12-23T04:33:09Z start ls-q4_0-faoff-s2
+2026-12-23T04:33:09Z preload: http://127.0.0.1:18080 healthy
+2026-12-23T04:33:13Z item 0/300 lat=3.88s overlapped=False waited_total=0s
+2026-12-23T04:34:34Z item 10/300 lat=13.38s overlapped=False waited_total=0s
+2026-12-23T04:35:47Z item 20/300 lat=7.56s overlapped=False waited_total=0s
+2026-12-23T04:36:54Z item 30/300 lat=9.37s overlapped=False waited_total=0s
+2026-12-23T04:38:06Z item 40/300 lat=7.99s overlapped=False waited_total=1s
+2026-12-23T04:39:10Z item 50/300 lat=6.70s overlapped=False waited_total=1s
+2026-12-23T04:40:17Z item 60/300 lat=2.52s overlapped=False waited_total=1s
+2026-12-23T04:41:25Z item 70/300 lat=6.70s overlapped=False waited_total=1s
+2026-12-23T04:42:37Z item 80/300 lat=6.14s overlapped=False waited_total=1s
+2026-12-23T04:43:48Z item 90/300 lat=7.20s overlapped=False waited_total=1s
+2026-12-23T04:44:56Z item 100/300 lat=6.67s overlapped=False waited_total=2s
+2026-12-23T04:46:09Z item 110/300 lat=6.15s overlapped=False waited_total=2s
+2026-12-23T04:47:30Z item 120/300 lat=7.33s overlapped=False waited_total=2s
+2026-12-23T04:48:26Z item 130/300 lat=4.78s overlapped=False waited_total=2s
+2026-12-23T04:49:38Z item 140/300 lat=8.13s overlapped=False waited_total=2s
+2026-12-23T04:50:34Z item 150/300 lat=2.86s overlapped=False waited_total=2s
+2026-12-23T04:51:12Z item 160/300 lat=3.43s overlapped=False waited_total=2s
+2026-12-23T04:51:42Z item 170/300 lat=2.15s overlapped=False waited_total=3s
+2026-12-23T04:52:19Z item 180/300 lat=4.45s overlapped=False waited_total=3s
+2026-12-23T05:33:57Z item 190/300 lat=2.85s overlapped=False waited_total=2455s
+2026-12-23T05:34:26Z item 200/300 lat=1.76s overlapped=False waited_total=2455s
+2026-12-23T05:35:01Z item 210/300 lat=3.35s overlapped=False waited_total=2456s
+2026-12-23T05:35:31Z item 220/300 lat=2.51s overlapped=False waited_total=2456s
+2026-12-23T05:36:11Z item 230/300 lat=4.70s overlapped=True waited_total=2456s
+2026-12-23T06:15:56Z item 240/300 lat=3.05s overlapped=False waited_total=4800s
+2026-12-23T06:16:24Z item 250/300 lat=2.55s overlapped=False waited_total=4800s
+2026-12-23T06:16:55Z item 260/300 lat=3.47s overlapped=False waited_total=4800s
+2026-12-23T06:51:07Z item 270/300 lat=3.07s overlapped=True waited_total=6821s
+2026-12-23T06:57:05Z item 280/300 lat=1.55s overlapped=False waited_total=7159s
+2026-12-23T06:57:27Z item 290/300 lat=1.93s overlapped=False waited_total=7159s
+2026-12-23T06:57:45Z item 299/300 lat=1.39s overlapped=False waited_total=7160s
+{
+ "model": "neon-brass-gemma",
+ "backend": "openai",
+ "base_url": "http://127.0.0.1:18080",
+ "items": 300,
+ "seeds": [
+  2
+ ],
+ "label": "llama-server faoff",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.2294,
+ "per_seed": {
+  "2": {
+   "items": 300,
+   "agreement": 0.2294,
+   "valid_call_rate": 0.9536,
+   "clean_rate": 0.95,
+   "parse_rate": 1.0,
+   "plan_rate": 1.0,
+   "errors": {
+    "bad_spot": 11,
+    "unknown_arg": 4,
+    "unknown_unit": 1,
+    "bad_type": 1
+   },
+   "seconds": 8676.1,
+   "waited_s": 7159.6,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 4.624,
+     "mean_s": 5.032,
+     "p95_s": 9.348,
+     "min_s": 1.272,
+     "max_s": 13.387
+    },
+    "non_overlapped": {
+     "n": 282,
+     "median_s": 4.803,
+     "mean_s": 5.085,
+     "p95_s": 9.343,
+     "min_s": 1.272,
+     "max_s": 13.387
+    },
+    "overlapped_items": 18
+   }
+  }
+ }
+}
+2026-12-23T06:57:46Z done ls-q4_0-faoff-s2 rc=0
+2026-12-23T06:57:46Z FAOFF-SEEDS-DONE

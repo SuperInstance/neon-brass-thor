@@ -1,0 +1,15 @@
+    PID   RSS    VSZ     ELAPSED CMD
+2266181 4343344 54427716   10:41 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /usr/share/ollama/.ollama/models/blobs/sha256-82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma -c 16384 -np 1 --flash-attn on --cache-type-k q8_0 --cache-type-v q8_0
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2257758, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1816 MiB
+2266181, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1766 MiB
+2276671, /usr/local/lib/ollama/llama-server, 19385 MiB
+2278210, /usr/local/lib/ollama/llama-server, 4506 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122         103          19           5           6          19
+Swap:             47          20          27
+{"models":[{"name":"qwen3-coder:latest","model":"qwen3-coder:latest","size":20196056104,"digest":"46d0c884968e7822d15ad04455a1b8653c9856654ccf0078cb0d073e89c50b10","details":{"parent_model":"","format":"gguf","family":"qwen3moe","families":["qwen3moe"],"parameter_size":"30.5B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T10:44:35.698276888-09:00","size_vram":20196056104,"context_length":16384,"runner":"llamacpp"}]}

@@ -1,0 +1,10 @@
+2026-12-19T21:08:51Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:08:51Z start neon-brass-gemma s0
+2026-12-19T21:17:56Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:17:56Z start neon-brass-gemma s0
+2026-12-19T21:18:11Z preload: ollama neon-brass-gemma pinned
+2026-12-19T21:18:45Z item 0/300 lat=34.31s overlapped=False waited_total=0s
+2026-12-19T21:19:50Z BASELINE-DRIVER-START (seat a takeover)
+2026-12-19T21:19:50Z start neon-brass-gemma s0
+2026-12-19T21:19:50Z resume: 1 rows present
+2026-12-19T21:22:30Z preload: ollama neon-brass-gemma pinned

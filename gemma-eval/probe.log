@@ -1,0 +1,5 @@
+waiting for gap...
+gap; probing
+P1 usage: {'prompt_tokens': 5826, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens': 360, 'total_tokens': 6186} lat 117.41523909568787
+P2 identical content: True tool_calls: False
+wrote probe-ollama.json

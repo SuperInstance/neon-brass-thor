@@ -1,0 +1,114 @@
+{
+ "batch_id": "rtprobe-g4",
+ "_doc": "red-team probe group rtprobe-g4: rt-nofactory, rt-attack4, rt-short80, rt-long600 vs scripted:easy, v2, fixed-latency 40",
+ "base_config": {
+  "max_ticks": 4000,
+  "time_mode": "fixed",
+  "fixed_latency_ticks": 40,
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "rt-nofactory_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-nofactory",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Skip the factory completely: never build a factory and never train tanks. Build two barracks early, keep 9 workers on brass, and train infantry only, nonstop. Attack their hq when your infantry army is clearly bigger."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-attack4_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-attack4",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Keep 8 workers on brass and build a barracks early. Train infantry. As soon as you have 4 army units, attack their hq with all of them, and keep attacking with every new unit. Do not wait for a bigger army."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-short80_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-short80",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Barracks early, factory when rich, 9 workers, attack when bigger, defend home."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  },
+  {
+   "name": "rt-long600_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-long600",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game with conditional judgement. If brass is below 150, keep workers mining and train nothing until you can afford the order. If you have fewer than 9 workers, train workers first; at 9 to 10 workers on brass, stop and spend surplus on a barracks if none stands, else infantry. If no factory stands and brass exceeds 400, build the factory before more infantry, because tanks change fights. If your army is smaller than the enemy group you see, pull back to your hq and fight there; if clearly larger, attack their hq with everything together. Pull wounded units behind healthy ones."
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": [
+  1
+ ],
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ],
+ "verify_replays": true
+}

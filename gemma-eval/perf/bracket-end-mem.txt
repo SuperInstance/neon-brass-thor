@@ -1,0 +1,16 @@
+bracket-end snapshot
+Mon Dec 21 08:03:40 AM UTC 2026
+Sun Dec 20 11:03:40 PM AKST 2026
+               total        used        free      shared  buff/cache   available
+Mem:             122          93          23           6          10          29
+Swap:             47          19          28
+{"models":[{"name":"qwen3.5:9b","model":"qwen3.5:9b","size":6147423600,"digest":"85879493124988ce76ff36a6ac583504cc8d893727db6a0c4f9992a079e6ca49","details":{"parent_model":"","format":"gguf","family":"qwen35","families":["qwen35"],"parameter_size":"9.0B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-21T01:03:29.890481807-09:00","size_vram":6147423600,"context_length":16384,"runner":"llamacpp"},{"name":"neon-brass-gemma:latest","model":"neon-brass-gemma:latest","size":1712146349,"digest":"b010090068faa24a287301966589e001e6225f4ec7f5ac50ea092b2f99190d07","details":{"parent_model":"","format":"gguf","family":"gemma4","families":["gemma4"],"parameter_size":"4.6B","quantization_level":"Q4_0"},"expires_at":"2026-12-21T01:03:17.056655027-09:00","size_vram":1712146349,"context_length":16384,"runner":"llamacpp"},{"name":"deepseek-r1:8b","model":"deepseek-r1:8b","size":6312228290,"digest":"6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763","details":{"parent_model":"","format":"gguf","family":"qwen3","families":["qwen3"],"parameter_size":"8.2B","quantization_level":"Q4_K_M"},"expires_at":"2026-12-20T23:31:03.656792472-09:00","size_vram":6312228290,"context_length":8192,"runner":"llamacpp"}]}
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2257758, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1816 MiB
+3810198, /usr/local/lib/ollama/llama-server, 1964 MiB
+3821769, /usr/local/lib/ollama/llama-server, 6883 MiB
+3824337, /usr/local/lib/ollama/llama-server, 6252 MiB

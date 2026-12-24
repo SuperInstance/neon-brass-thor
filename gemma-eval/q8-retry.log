@@ -1,0 +1,97 @@
+2026-12-23T17:50:45Z Q8-RETRY-WATCHER-START (waiting for QUANT-SEEDS-DONE)
+stopped
+started q8_0 pid 2330518 ctx=8192 flash=on kv=f16 gguf=/home/caseydigennaro/neon-brass-thor/system/gemma-eval/quants/neon-brass-e2b-sft-v2g-c610_q8_0.gguf
+healthy after 4x2s
+2026-12-23T19:28:54Z server start ok attempt 1
+2026-12-23T19:28:54Z start ls-q8_0-s2
+2026-12-23T19:28:54Z preload: http://127.0.0.1:18080 healthy
+2026-12-23T19:28:57Z item 0/300 lat=2.41s overlapped=False waited_total=0s
+2026-12-23T19:29:13Z item 10/300 lat=3.05s overlapped=False waited_total=0s
+2026-12-23T19:29:27Z item 20/300 lat=1.75s overlapped=False waited_total=0s
+2026-12-23T19:29:45Z item 30/300 lat=0.71s overlapped=False waited_total=0s
+2026-12-23T19:30:01Z item 40/300 lat=1.65s overlapped=False waited_total=1s
+2026-12-23T19:30:17Z item 50/300 lat=2.57s overlapped=False waited_total=1s
+2026-12-23T19:30:37Z item 60/300 lat=0.76s overlapped=False waited_total=1s
+2026-12-23T19:30:52Z item 70/300 lat=1.12s overlapped=False waited_total=1s
+2026-12-23T19:31:08Z item 80/300 lat=1.48s overlapped=False waited_total=1s
+2026-12-23T19:31:23Z item 90/300 lat=2.37s overlapped=False waited_total=1s
+2026-12-23T19:31:39Z item 100/300 lat=1.19s overlapped=False waited_total=2s
+2026-12-23T19:31:52Z item 110/300 lat=1.69s overlapped=False waited_total=2s
+2026-12-23T19:32:08Z item 120/300 lat=1.16s overlapped=False waited_total=2s
+2026-12-23T19:32:27Z item 130/300 lat=3.12s overlapped=False waited_total=2s
+2026-12-23T19:32:40Z item 140/300 lat=1.83s overlapped=False waited_total=2s
+2026-12-23T19:32:57Z item 150/300 lat=2.28s overlapped=False waited_total=2s
+2026-12-23T19:33:14Z item 160/300 lat=1.10s overlapped=False waited_total=2s
+2026-12-23T19:33:31Z item 170/300 lat=1.56s overlapped=False waited_total=3s
+2026-12-23T19:33:46Z item 180/300 lat=1.35s overlapped=False waited_total=3s
+2026-12-23T19:34:03Z item 190/300 lat=1.41s overlapped=False waited_total=3s
+2026-12-23T19:34:17Z item 200/300 lat=0.77s overlapped=False waited_total=3s
+2026-12-23T19:34:36Z item 210/300 lat=2.19s overlapped=False waited_total=3s
+2026-12-23T19:34:53Z item 220/300 lat=1.62s overlapped=False waited_total=3s
+2026-12-23T19:35:08Z item 230/300 lat=3.27s overlapped=False waited_total=4s
+2026-12-23T19:35:25Z item 240/300 lat=2.85s overlapped=False waited_total=4s
+2026-12-23T19:35:41Z item 250/300 lat=1.14s overlapped=False waited_total=4s
+2026-12-23T19:35:59Z item 260/300 lat=1.10s overlapped=False waited_total=4s
+2026-12-23T19:36:17Z item 270/300 lat=1.61s overlapped=False waited_total=4s
+2026-12-23T19:36:33Z item 280/300 lat=1.01s overlapped=False waited_total=4s
+2026-12-23T19:36:47Z item 290/300 lat=1.35s overlapped=False waited_total=5s
+2026-12-23T19:36:59Z item 299/300 lat=1.41s overlapped=False waited_total=5s
+{
+ "model": "neon-brass-gemma",
+ "backend": "openai",
+ "base_url": "http://127.0.0.1:18080",
+ "items": 300,
+ "seeds": [
+  2
+ ],
+ "label": "llama-server q8_0",
+ "conditions": {
+  "items_file": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/eval_v2.jsonl",
+  "items_sha256": "ff26cdee7f55e8636a32e61af865b2be0c4cbd87a46311abb2ef8981cb4dfc69",
+  "temperature": 0.7,
+  "max_tokens": 384,
+  "per_item_seed": "seed*100003+idx",
+  "ruleset": "v2",
+  "runner": "run_eval_guarded2.py (seat a)"
+ },
+ "agreement": 0.3418,
+ "per_seed": {
+  "2": {
+   "items": 300,
+   "agreement": 0.3418,
+   "valid_call_rate": 0.9788,
+   "clean_rate": 0.97,
+   "parse_rate": 1.0,
+   "plan_rate": 1.0,
+   "errors": {
+    "bad_spot": 4,
+    "unknown_unit": 3,
+    "not_ready": 1,
+    "cannot_train_here": 1
+   },
+   "seconds": 485.2,
+   "waited_s": 4.7,
+   "latency": {
+    "all": {
+     "n": 300,
+     "median_s": 1.411,
+     "mean_s": 1.583,
+     "p95_s": 3.075,
+     "min_s": 0.701,
+     "max_s": 4.267
+    },
+    "non_overlapped": {
+     "n": 300,
+     "median_s": 1.411,
+     "mean_s": 1.583,
+     "p95_s": 3.075,
+     "min_s": 0.701,
+     "max_s": 4.267
+    },
+    "overlapped_items": 0
+   }
+  }
+ }
+}
+2026-12-23T19:36:59Z done ls-q8_0-s2 rc=0
+2026-12-23T19:36:59Z Q8-RETRY-DONE

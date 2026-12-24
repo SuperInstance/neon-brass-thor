@@ -1,0 +1,15 @@
+    PID   RSS    VSZ     ELAPSED CMD
+  96940 6647492 55898860   07:10 /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /usr/share/ollama/.ollama/models/blobs/sha256-82c8dd64be015c1fa2a48a899bc16c13d3e89fb3bc072b0cc65f422a6149640a --host 127.0.0.1 --port 18090 -ngl 999 --jinja --alias neon-brass-gemma
+pid, process_name, used_gpu_memory [MiB]
+2168, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 22550 MiB
+2502, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 24022 MiB
+2162, /home/caseydigennaro/ml/.venv/bin/python, 6933 MiB
+2186, /home/caseydigennaro/ml/.venv/bin/python, 2738 MiB
+2869625, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2339 MiB
+96670, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 1734 MiB
+96940, /home/caseydigennaro/llama.cpp/build/bin/llama-server, 2616 MiB
+102860, /usr/local/lib/ollama/llama-server, 23013 MiB
+               total        used        free      shared  buff/cache   available
+Mem:             122         108           1           5           6          14
+Swap:             47          14          33
+{"models":[]}

@@ -1,0 +1,39 @@
+{
+ "max_ticks": 4000,
+ "time_mode": "fixed",
+ "speed": 1.0,
+ "fixed_latency_ticks": 40,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 1,
+ "match_id": "rt-long600_vs_scripted-easy__hs__s1",
+ "players": [
+  {
+   "faction": "hackers",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "plan": true,
+    "profile": "rt-long600",
+    "prompt": "rules",
+    "type": "llm",
+    "model": "neon-brass-gemma",
+    "mode": "strategy",
+    "strategy": "Play a balanced game with conditional judgement. If brass is below 150, keep workers mining and train nothing until you can afford the order. If you have fewer than 9 workers, train workers first; at 9 to 10 workers on brass, stop and spend surplus on a barracks if none stands, else infantry. If no factory stands and brass exceeds 400, build the factory before more infantry, because tanks change fights. If your army is smaller than the enemy group you see, pull back to your hq and fight there; if clearly larger, attack their hq with everything together. Pull wounded units behind healthy ones."
+   }
+  },
+  {
+   "faction": "suits",
+   "controller": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/rt-long600_vs_scripted-easy__hs__s1.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/gemma-eval/redteam/matches/rtprobe-g4/replays/rt-long600_vs_scripted-easy__hs__s1.replay.json"
+}
