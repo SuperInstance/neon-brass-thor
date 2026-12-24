@@ -1,0 +1,16 @@
+{
+ "rows": [
+  "wide4/sft-rows-iter2.jsonl"
+ ],
+ "epochs": 1,
+ "lr": 5e-05,
+ "r": 16,
+ "alpha": 32,
+ "accum": 8,
+ "steps": 375,
+ "wall_s": 2203,
+ "paused_s": 0,
+ "final_loss": 0.0819,
+ "init_adapter": "wide4/lora-iter1/final",
+ "method": "prefix-cache detached-prompt LoRA (system KV cached)"
+}

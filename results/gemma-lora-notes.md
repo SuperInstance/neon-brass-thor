@@ -36,3 +36,18 @@ Measured on the published adapters (v2f-c360, v2g-c610 safetensors, sha256-verif
 - PM-AR needs PARALLEL strategy bases on a common base (rusher/turtle/balanced/harasser/sieger), trained on strategy-filtered trace data. This lane's correction LoRA (class-1 resource-blindness) is a natural extra basis ("discipline") if it passes its gates — mixture can then trade strategy vs discipline weight per opponent.
 - Cross-validation note: failure class 1 above is exactly what PM-AR's prompt-level build_rejections trait + weakness clause targets; E2 H2 (rejection-rate decline across the series) tests the prompt route on qwen while this lane tests the weight route on Gemma. Same metric (league rejection rate, cant_afford share), comparable verdicts.
 - Serving coordination: PM-AR A/B adopts system/results/serving-config.md when published (from the next series boundary if it lands mid-series; recorded in each batch config).
+
+## Wave 4 transfer seat evidence (neon-brass-wide, 2026-12-24)
+
+Rejection-filtered SFT distilled into base gemma3:4b (text protocol),
+LoRA r16/alpha32, prefix-cache detached-prompt training
+(system/wide4_train2.py; full-seq training memory-thrashes the Thor).
+Iter1 (3150 donor rows v2d/v2f/v2g+league, 2 epochs lr1e-4, 4850s):
+valid 0.0349->0.7965, workers@4000 3.5->10.5, rejection 0.1335,
+0-0-12, 18/18 replay-verified (batch wide4-iter1). cant_afford only
+4.8% of rejections - class-1 resource-blind ordering did NOT transfer.
+Army conversion failed: zero military units trained in 24 matches
+(infantry pop_cap; iter2 self+replay-military regressed workers@4000
+to 7.0, survival up 7822->8122). Iter1 adapter (wide4/lora-iter1/final,
+served wide4-gemma3-sft1 q4_0) passes gates: PM-AR "conversion" basis
+candidate on gemma3:4b base. Detail: docs/wide/wide4-verdict.md.

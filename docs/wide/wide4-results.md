@@ -112,3 +112,11 @@ prefix-cache route; serve `wide4-gemma3-sft2`; same evaluation block.
 ## Results
 
 (iteration 2 pending; verdict in `wide4-verdict.md`)
+
+## Iteration 2 results (batch `wide4-iter2`, 18/18 replay-verified)
+
+Valid 0.7888, workers@4000 7.0 (down from 10.5), rejection 0.1541
+(up from 0.1335), 0-0-12, survival median 8,122 (up from 7,822),
+latency 1329/2140 ms. Army still 0; infantry attempts zero;
+not_owner 406 dominant rejection. Delta flattened/regressed on the
+primary gate — loop stops at 2 iterations. Verdict: `wide4-verdict.md`.

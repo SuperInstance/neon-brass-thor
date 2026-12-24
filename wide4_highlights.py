@@ -30,7 +30,7 @@ def seat_series(batch_glob):
                 units = list(units.values())
             types = collections.Counter(u.get("type") for u in units if isinstance(u, dict))
             buckets[r["tick"] // 500 * 500].append(types.get("worker", 0))
-            army = sum(v for k, v in types.items() if k != "worker")
+            army = sum(types.values())  # peak own units (army stayed 0; economy peak)
             if best is None or army > best[0]:
                 best = (army, r["tick"], obs, r.get("match_id"))
     xs = sorted(buckets)
@@ -76,7 +76,7 @@ if best_overall:
         if key in obs:
             plot_units(key, "x", "#c0392b", "enemy (visible)")
             break
-    ax.set_title(f"Wave 4 best frame (trace-rendered): {label}\n{match} tick {tick}, army {army}")
+    ax.set_title(f"Wave 4 best frame (trace-rendered): {label}\n{match} tick {tick}, own units {army} (army 0)")
     ax.set_xlabel("x"); ax.set_ylabel("y"); ax.legend(); ax.grid(alpha=0.3)
     fig.tight_layout()
     fig.savefig(OUT / "wide4-best-frame.png", dpi=130)
