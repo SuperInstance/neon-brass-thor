@@ -57,7 +57,58 @@ Gates: valid-decision ≥0.5 (from 0.035), workers@4000 ≥10 (from 3.5);
 rejection, W-D-L, survival secondary. Stop rule: if valid <0.2 and
 workers@4000 <6, stop after iteration 1 with diagnosis.
 
+## Iteration 1 training (actual, 2026-12-23)
+
+Full-sequence training at seq 5–6.8k failed on the Thor stack
+(RSS 59–63 GB, GPU util 0, memory-thrash; box rebooted ~21:14Z during a
+probe coinciding with ollama warm_models loading every model; residents
+recovered healthy). Inference prefill of the same sequence is 1.58 s /
+10 GB. Route changed to **prefix-cache detached-prompt LoRA**
+(`wide4_train2.py`): system-prefix KV (4,299 tok, identical all rows)
+cached once, per row clone + state-suffix prefill under no_grad, fwd/bwd
+only the ~80 target tokens. LoRA gradients flow through every layer at
+target positions; prompt encoding detached (truncated gradient,
+recorded deviation). Token boundary at second `<start_of_turn>user`
+verified exact. 788 steps (micro 1 × accum 8), 2 epochs, lr 1e-4
+cosine, loss 1.48 (step 10) → ~0.10, wall 4,850 s, no pauses,
+portal 0.002 s throughout. Merge → f16 GGUF → q4_0 → Ollama
+`wide4-gemma3-sft1` (59 s). Smoke: exact PLAN + `<tool_call>` format,
+warm latency 1.75–2.3 s.
+
+## Iteration 1 results (batch `wide4-iter1`, 18/18 replay-verified)
+
+Wave 1 conditions exactly (wide-balanced, v2@12000, scripted:hard +
+normal, seeds 1–3, both faction orders, think-off).
+
+| seat | valid | workers@4000 | rejection | W-D-L | survival med | lat med/p90 ms |
+|---|---|---|---|---|---|---|
+| base gemma3:4b | 0.0349 | 3.5 | 0.1523 | 0-0-12 | — | 1447/2070 |
+| **iter1 wide4-gemma3-sft1** | **0.7965** | **10.5** | **0.1335** | 0-0-12 | 7,822 | 1335/2819 |
+| SFT ref v2f | 0.7607 | 18.0 | 0.2627 | 0-0-12 | — | 969/1733 |
+
+Both primary gates pass (valid ≥0.5, workers@4000 ≥10); valid rate
+exceeds the SFT reference, rejection is half the SFT rate.
+cant_afford is only 29/601 rejections (4.8%) — the SFT family's
+resource-blind ordering class (64%) did **not** transfer. New failure
+classes: bad_args 171 + not_owner 163 (unit-id grounding), gather spam
+3,448 calls. Military production did not transfer: barracks built
+(18 ok), factory 1 attempt (rejected), infantry 12 attempts all
+pop_cap, **zero military units trained** (army max 0); attack calls
+issued with workers. Economy+format transferred; army conversion did
+not. First attack tick median 3,102 (≈ SFT 3,120).
+
+## Iteration 2 (running)
+
+Signal present → iteration 2 per loop design. Data
+(`wide4_build_data2.py`): rejection-filtered self traces from
+`wide4-iter1` (713 rows, cap 60/match, gather-only downweighted 1/3 —
+1,085 dropped) + donor replay oversampled for failed classes
+(1,682 rows containing train non-worker / build factory·barracks·lab /
+attack_move·research·use_ability + 600 other donor rows) = 2,995 rows
+(clean 2,553 / corrected 442; train calls: infantry 861, worker 298,
+tank 40). Continue LoRA from iter1 adapter, 1 epoch, lr 5e-5, same
+prefix-cache route; serve `wide4-gemma3-sft2`; same evaluation block.
+
 ## Results
 
-(pending training + evaluation; updated per iteration, replay-verified
-matches only)
+(iteration 2 pending; verdict in `wide4-verdict.md`)

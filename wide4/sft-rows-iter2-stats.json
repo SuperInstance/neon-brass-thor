@@ -1,0 +1,34 @@
+{
+ "self_gather_only_dropped": 1085,
+ "rows_self": 713,
+ "self_reject_pop_cap": 3,
+ "self_reject_bad_args": 4,
+ "self_reject_dead": 1,
+ "self_reject_not_owner": 3,
+ "self_reject_cant_afford": 2,
+ "self_reject_queue_full": 1,
+ "self_reject_no_such_entity": 2,
+ "rows_replay_military": 1682,
+ "rows_replay_other": 600,
+ "rows_total": 2995,
+ "rows_clean": 2553,
+ "rows_corrected": 442,
+ "tools": {
+  "gather": 1340,
+  "set_rally": 200,
+  "move": 160,
+  "attack_move": 1054,
+  "build": 356,
+  "train": 1215,
+  "attack": 341,
+  "use_ability": 3,
+  "research": 8
+ },
+ "train_units": {
+  "worker": 298,
+  "infantry": 861,
+  "tank": 40,
+  "siege": 15,
+  "antiarmor": 1
+ }
+}
