@@ -45,7 +45,7 @@ def main():
               f"--code-file=/home/proart/neon-brass-wide6/out/{a.tag}.code "
               f"--out=/home/proart/neon-brass-wide6/out --timeout={a.timeout} "
               f"> out/{a.tag}-proart.log 2>&1 < /dev/null & echo started")
-    sh(["ssh", "-f", "-n", "proart-lan", remote])
+    subprocess.Popen(["ssh", "-f", "-n", "proart-lan", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, stdin=subprocess.DEVNULL)
     code = ""
     for _ in range(60):
         r = sh(["ssh", "proart-lan", f"cat ~/neon-brass-wide6/out/{a.tag}.code 2>/dev/null"])

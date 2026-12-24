@@ -420,6 +420,11 @@ def _rounds():
     if _w5:
         defs.append({"name": "Wide programme Wave 5 — coaching uplift (coached-mode tick orders vs uncoached twin, v2, 12,000 ticks)",
                      "batches": _w5})
+    _w6 = sorted(p.name for p in (RESULTS / "batches").glob("wide6*")
+                 if p.is_dir())
+    if _w6:
+        defs.append({"name": "Wide programme Wave 6 — cross-box (ProArt seat vs Thor, LAN lockstep, v2)",
+                     "batches": _w6})
     for rd in defs:
         rows_list, medians, matches, draws = [], {}, 0, 0
         present = []
