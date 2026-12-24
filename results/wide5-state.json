@@ -1,0 +1,28 @@
+{
+ "started_at": "2026-12-24T03:33:00Z",
+ "phase": "done",
+ "current": null,
+ "completed": [
+  "wide5-sft1-twin-normal",
+  "wide5-sft1-mil-normal",
+  "wide5-sft1-eco-normal",
+  "wide5-sft1-comb-normal",
+  "wide5-v2f-twin-normal",
+  "wide5-v2f-mil-normal",
+  "wide5-v2f-eco-normal",
+  "wide5-v2f-comb-normal",
+  "wide5-sft1-mil-easy",
+  "wide5-v2f-mil-easy",
+  "drills-v2f",
+  "drills-v2g",
+  "drills-qwen35",
+  "drills-llama32",
+  "drills-nemotron30",
+  "drills-gemma3-base",
+  "drills-sft1",
+  "drills-scripted-easy",
+  "drills-scripted-normal",
+  "drills-scripted-hard"
+ ],
+ "updated_at": "2026-12-24T11:40:37Z"
+}

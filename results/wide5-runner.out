@@ -1,0 +1,210 @@
+2026-12-24T03:34:06Z warm wide4-gemma3-sft1 5.4s
+2026-12-24T03:34:07Z cell wide5-sft1-twin-normal profile=wide4-gemma3-sft1 script=twin vs scripted:normal injected=0
+2026-12-24T04:16:00Z cell wide5-sft1-twin-normal exit 0 2513s tail={"batch_id": "wide5-sft1-twin-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T04:16:09Z cell wide5-sft1-twin-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T04:16:33Z cell wide5-sft1-twin-normal verify 6/6
+2026-12-24T04:17:10Z cell wide5-sft1-twin-normal DONE total 1
+2026-12-24T04:18:16Z warm wide4-gemma3-sft1 6.0s
+2026-12-24T04:18:17Z cell wide5-sft1-mil-normal profile=wide4-gemma3-sft1 script=mil vs scripted:normal injected=1
+2026-12-24T04:59:39Z cell wide5-sft1-mil-normal exit 0 2482s tail={"batch_id": "wide5-sft1-mil-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T04:59:39Z cell wide5-sft1-mil-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T05:00:04Z cell wide5-sft1-mil-normal verify 6/6
+2026-12-24T05:00:41Z cell wide5-sft1-mil-normal DONE total 2
+2026-12-24T05:01:52Z warm wide4-gemma3-sft1 11.0s
+2026-12-24T05:01:53Z cell wide5-sft1-eco-normal profile=wide4-gemma3-sft1 script=eco vs scripted:normal injected=1
+2026-12-24T05:42:11Z cell wide5-sft1-eco-normal exit 0 2418s tail={"batch_id": "wide5-sft1-eco-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T05:42:15Z cell wide5-sft1-eco-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-eco-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T05:42:39Z cell wide5-sft1-eco-normal verify 6/6
+2026-12-24T05:43:17Z cell wide5-sft1-eco-normal DONE total 3
+2026-12-24T05:44:22Z warm wide4-gemma3-sft1 5.2s
+2026-12-24T05:44:23Z cell wide5-sft1-comb-normal profile=wide4-gemma3-sft1 script=comb vs scripted:normal injected=1
+2026-12-24T06:24:57Z cell wide5-sft1-comb-normal exit 0 2434s tail={"batch_id": "wide5-sft1-comb-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T06:25:05Z cell wide5-sft1-comb-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-comb-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T06:25:30Z cell wide5-sft1-comb-normal verify 6/6
+2026-12-24T06:26:08Z cell wide5-sft1-comb-normal DONE total 4
+2026-12-24T06:27:16Z warm neon-brass-gemma-v2f 7.7s
+2026-12-24T06:27:17Z cell wide5-v2f-twin-normal profile=wide-gemma-v2f script=twin vs scripted:normal injected=0
+2026-12-24T07:01:34Z cell wide5-v2f-twin-normal exit 0 2057s tail={"batch_id": "wide5-v2f-twin-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T07:01:39Z cell wide5-v2f-twin-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-twin-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T07:02:12Z cell wide5-v2f-twin-normal verify 6/6
+2026-12-24T07:02:52Z cell wide5-v2f-twin-normal DONE total 5
+2026-12-24T07:04:03Z warm neon-brass-gemma-v2f 11.1s
+2026-12-24T07:04:04Z cell wide5-v2f-mil-normal profile=wide-gemma-v2f script=mil vs scripted:normal injected=1
+2026-12-24T07:45:43Z cell wide5-v2f-mil-normal exit 0 2499s tail={"batch_id": "wide5-v2f-mil-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T07:45:46Z cell wide5-v2f-mil-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T07:46:30Z cell wide5-v2f-mil-normal verify 6/6
+2026-12-24T07:47:11Z cell wide5-v2f-mil-normal DONE total 6
+2026-12-24T07:48:23Z warm neon-brass-gemma-v2f 11.2s
+2026-12-24T07:48:23Z cell wide5-v2f-eco-normal profile=wide-gemma-v2f script=eco vs scripted:normal injected=1
+2026-12-24T08:24:46Z cell wide5-v2f-eco-normal exit 0 2182s tail={"batch_id": "wide5-v2f-eco-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T08:25:05Z cell wide5-v2f-eco-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-eco-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T08:25:42Z cell wide5-v2f-eco-normal verify 6/6
+2026-12-24T08:26:24Z cell wide5-v2f-eco-normal DONE total 7
+2026-12-24T08:27:36Z warm neon-brass-gemma-v2f 11.1s
+2026-12-24T08:27:36Z cell wide5-v2f-comb-normal profile=wide-gemma-v2f script=comb vs scripted:normal injected=1
+2026-12-24T09:05:23Z cell wide5-v2f-comb-normal exit 0 2267s tail={"batch_id": "wide5-v2f-comb-normal", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T09:05:38Z cell wide5-v2f-comb-normal foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T09:06:18Z cell wide5-v2f-comb-normal verify 6/6
+2026-12-24T09:07:01Z cell wide5-v2f-comb-normal DONE total 8
+2026-12-24T09:07:01Z best script sft1: [(0, 8222.5, 0, 10.0, 'mil'), (0, 8179.5, 0, 10.5, 'comb'), (0, 8029.5, 0, 12.5, 'eco')]
+2026-12-24T09:08:06Z warm wide4-gemma3-sft1 5.2s
+2026-12-24T09:08:07Z cell wide5-sft1-mil-easy profile=wide4-gemma3-sft1 script=mil vs scripted:easy injected=1
+2026-12-24T09:50:01Z cell wide5-sft1-mil-easy exit 0 2514s tail={"batch_id": "wide5-sft1-mil-easy", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T09:50:10Z cell wide5-sft1-mil-easy foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-mil-easy/replays/wide4-gemma3-sft1_vs_scripted-easy__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T09:50:33Z cell wide5-sft1-mil-easy verify 6/6
+2026-12-24T09:51:17Z cell wide5-sft1-mil-easy DONE total 9
+2026-12-24T09:51:17Z best script v2f: [(0, 10648.5, 14.0, 18.0, 'mil'), (0, 10338.5, 15.0, 16.0, 'comb'), (0, 9781.0, 13.5, 17.0, 'eco')]
+2026-12-24T09:52:25Z warm neon-brass-gemma-v2f 8.4s
+2026-12-24T09:52:26Z cell wide5-v2f-mil-easy profile=wide-gemma-v2f script=mil vs scripted:easy injected=1
+2026-12-24T10:37:43Z cell wide5-v2f-mil-easy exit 0 2717s tail={"batch_id": "wide5-v2f-mil-easy", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy", "ok": 6, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T10:37:49Z cell wide5-v2f-mil-easy foreign overlap 0s matches 6
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-easy/replays/wide-gemma-v2f_vs_scripted-easy__sh__s3.replay.json
+replay verify: 6/6 passed
+2026-12-24T10:38:32Z cell wide5-v2f-mil-easy verify 6/6
+2026-12-24T10:39:17Z cell wide5-v2f-mil-easy DONE total 10
+2026-12-24T10:40:27Z warm neon-brass-gemma-v2f 10.0s
+2026-12-24T10:40:27Z drills v2f p0=profile:wide-gemma-v2f
+2026-12-24T10:47:52Z drills v2f exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    0     5    0    0.0    187
+counter_harassment   split defence against two    5    5     0    0   77.6   2408
+mean over scenarios                                                   38.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/v2f/results.json
+2026-12-24T10:49:07Z warm neon-brass-gemma 8.5s
+2026-12-24T10:49:07Z drills v2g p0=profile:wide-gemma
+2026-12-24T10:57:55Z drills v2g exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    2     3    0   33.2    317
+counter_harassment   split defence against two    5    3     0    2   60.4   2609
+mean over scenarios                                                   46.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/v2g/results.json
+2026-12-24T10:59:18Z warm qwen3.5:9b 17.1s
+2026-12-24T10:59:18Z drills qwen35 p0=profile:wide-qwen35
+2026-12-24T11:02:16Z drills qwen35 exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    0     5    0    0.0    195
+counter_harassment   split defence against two    5    0     5    0    3.6    386
+mean over scenarios                                                    1.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/qwen35/results.json
+2026-12-24T11:03:25Z warm llama3.2:3b 2.7s
+2026-12-24T11:03:25Z drills llama32 p0=profile:wide-llama32
+2026-12-24T11:12:44Z drills llama32 exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    0     5    0    0.0    196
+counter_harassment   split defence against two    5    0     2    3    1.8   2208
+mean over scenarios                                                    0.9
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/llama32/results.json
+2026-12-24T11:18:56Z warm nemotron-3-nano:30b failed HTTP Error 500: Internal Server Error
+2026-12-24T11:18:56Z drills nemotron30 p0=profile:wide-nemotron30
+2026-12-24T11:21:47Z drills nemotron30 exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    0     5    0    0.0    196
+counter_harassment   split defence against two    5    0     5    0    2.4    385
+mean over scenarios                                                    1.2
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/nemotron30/results.json
+2026-12-24T11:23:03Z warm gemma3:4b 9.5s
+2026-12-24T11:23:03Z drills gemma3-base p0=profile:wide-gemma3-4b
+2026-12-24T11:27:47Z drills gemma3-base exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    1     4    0   21.6    246
+counter_harassment   split defence against two    5    1     4    0   18.0    841
+mean over scenarios                                                   19.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/gemma3-base/results.json
+2026-12-24T11:28:59Z warm wide4-gemma3-sft1 5.6s
+2026-12-24T11:28:59Z drills sft1 p0=profile:wide4-gemma3-sft1
+2026-12-24T11:35:29Z drills sft1 exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    1     4    0   17.6    259
+counter_harassment   split defence against two    5    0     4    1   10.4   1283
+mean over scenarios                                                   14.0
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/sft1/results.json
+2026-12-24T11:36:35Z drills scripted-easy p0=scripted:easy
+2026-12-24T11:36:53Z drills scripted-easy exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    5     0    0   84.6    452
+counter_harassment   split defence against two    5    0     5    0    4.0    392
+mean over scenarios                                                   44.3
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/scripted-easy/results.json
+2026-12-24T11:37:59Z drills scripted-normal p0=scripted:normal
+2026-12-24T11:38:19Z drills scripted-normal exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    2     1    2   47.0   1118
+counter_harassment   split defence against two    5    0     4    1    7.0    915
+mean over scenarios                                                   27.0
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/scripted-normal/results.json
+2026-12-24T11:39:25Z drills scripted-hard p0=scripted:hard
+2026-12-24T11:39:45Z drills scripted-hard exit 0 tail=replays: 10 verified, 0 failed
+scenario             skill                        n  win  lose  t/o  score  ticks
+defend_the_expansion rotate army to a threatene   5    2     2    1   40.6    767
+counter_harassment   split defence against two    5    0     4    1    7.0    915
+mean over scenarios                                                   23.8
+results: /home/caseydigennaro/neon-brass-thor/system/results/wide5-drills/scripted-hard/results.json
+2026-12-24T11:40:37Z WIDE5 DONE

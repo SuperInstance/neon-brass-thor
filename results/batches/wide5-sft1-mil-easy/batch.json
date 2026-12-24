@@ -1,0 +1,61 @@
+{
+ "batch_id": "wide5-sft1-mil-easy",
+ "_doc": "bot profiles (harness/profiles.py): wide4-gemma3-sft1, scripted:easy; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 12000,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide4-gemma3-sft1_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "coached",
+    "model": "wide4-gemma3-sft1",
+    "plan": true,
+    "profile": "wide4-gemma3-sft1",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "type": "llm",
+    "orders": [
+     {
+      "tick": 2500,
+      "text": "Build a depot now for population, then train infantry at your barracks nonstop. Stop training workers. Army first: every spare brass goes to infantry."
+     },
+     {
+      "tick": 3500,
+      "text": "Train infantry nonstop and build another depot if population is full. Do not attack yet. Keep all infantry together near your hq."
+     },
+     {
+      "tick": 4500,
+      "text": "If you have at least 6 infantry, attack-move them together to the enemy hq now. Otherwise keep training infantry and build a depot if population is full."
+     }
+    ]
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}

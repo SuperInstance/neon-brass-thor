@@ -1,0 +1,61 @@
+{
+ "batch_id": "wide5-v2f-eco-normal",
+ "_doc": "bot profiles (harness/profiles.py): wide-gemma-v2f, scripted:normal; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 12000,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide-gemma-v2f_vs_scripted-normal",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "coached",
+    "model": "neon-brass-gemma-v2f",
+    "plan": true,
+    "profile": "wide-gemma-v2f",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "type": "llm",
+    "orders": [
+     {
+      "tick": 2500,
+      "text": "Keep at least 12 workers gathering brass. Train workers until you have 12, send every idle worker to gather, and only order what you can afford right now."
+     },
+     {
+      "tick": 3500,
+      "text": "Check your brass before every order: never queue a unit or building you cannot afford. Keep 12 or more workers gathering; replace lost workers first."
+     },
+     {
+      "tick": 4500,
+      "text": "Keep workers gathering and do not waste orders you cannot afford. If brass is above 300, train infantry; otherwise save for workers and a depot."
+     }
+    ]
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 3
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}

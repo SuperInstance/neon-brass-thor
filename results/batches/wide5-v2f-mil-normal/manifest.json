@@ -1,0 +1,484 @@
+{
+ "batch_id": "wide5-v2f-mil-normal",
+ "created": "2026-12-23T22:45:43",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide5-v2f-mil-normal",
+  "_doc": "bot profiles (harness/profiles.py): wide-gemma-v2f, scripted:normal; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide-gemma-v2f_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "coached",
+     "model": "neon-brass-gemma-v2f",
+     "plan": true,
+     "profile": "wide-gemma-v2f",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "type": "llm",
+     "orders": [
+      {
+       "tick": 2500,
+       "text": "Build a depot now for population, then train infantry at your barracks nonstop. Stop training workers. Army first: every spare brass goes to infantry."
+      },
+      {
+       "tick": 3500,
+       "text": "Train infantry nonstop and build another depot if population is full. Do not attack yet. Keep all infantry together near your hq."
+      },
+      {
+       "tick": 4500,
+       "text": "If you have at least 6 infantry, attack-move them together to the enemy hq now. Otherwise keep training infantry and build a depot if population is full."
+      }
+     ]
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s1",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 434.975,
+   "summary": {
+    "winner": 1,
+    "ticks": 10512,
+    "wall_ms": 433963,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "000000000769e867",
+    "returns": [
+     3.9413,
+     8.01989999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 368,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1129.80706521739,
+      "avg_cost_ticks": 23.0951086956522,
+      "total_cost_ticks": 8499,
+      "commands": 408,
+      "rejected": 142,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 501,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 240,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s2",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 473.905,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 472895,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "00000000e9b28d2b",
+    "returns": [
+     4.6505,
+     9.12309999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 420,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1074.1,
+      "avg_cost_ticks": 21.9690476190476,
+      "total_cost_ticks": 9227,
+      "commands": 356,
+      "rejected": 104,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 246,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s3",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 500.06,
+   "summary": {
+    "winner": 1,
+    "ticks": 12000,
+    "wall_ms": 499074,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "0000000093ac5ebc",
+    "returns": [
+     4.854,
+     9.31419999999997
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 435,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1095.14942528736,
+      "avg_cost_ticks": 22.3770114942529,
+      "total_cost_ticks": 9734,
+      "commands": 442,
+      "rejected": 158,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 572,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 290,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "tick_cap"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s1",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 400.499,
+   "summary": {
+    "winner": 1,
+    "ticks": 10785,
+    "wall_ms": 399458,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "0000000089cde425",
+    "returns": [
+     2.6681,
+     8.93849999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 366,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1040.62568306011,
+      "avg_cost_ticks": 21.3032786885246,
+      "total_cost_ticks": 7797,
+      "commands": 281,
+      "rejected": 88,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 514,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 314,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s2",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 335.233,
+   "summary": {
+    "winner": 1,
+    "ticks": 9241,
+    "wall_ms": 334213,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "000000008b885260",
+    "returns": [
+     1.8148,
+     7.22079999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 349,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 911.180515759312,
+      "avg_cost_ticks": 18.7163323782235,
+      "total_cost_ticks": 6532,
+      "commands": 278,
+      "rejected": 126,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 441,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 280,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s3",
+   "pairing": "wide-gemma-v2f_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide-gemma-v2f",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/configs/wide-gemma-v2f_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/logs/wide-gemma-v2f_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 349.799,
+   "summary": {
+    "winner": 1,
+    "ticks": 9452,
+    "wall_ms": 348755,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/wide-gemma-v2f_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-mil-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "00000000e3989173",
+    "returns": [
+     2.3444,
+     7.05179999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 346,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 962.658959537572,
+      "avg_cost_ticks": 19.7369942196532,
+      "total_cost_ticks": 6829,
+      "commands": 279,
+      "rejected": 91,
+      "dropped": 0,
+      "orders_mode": "coached",
+      "orders": 3
+     },
+     {
+      "controller": "scripted",
+      "decisions": 451,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 282,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

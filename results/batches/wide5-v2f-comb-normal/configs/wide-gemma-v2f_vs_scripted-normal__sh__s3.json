@@ -1,0 +1,53 @@
+{
+ "max_ticks": 12000,
+ "time_mode": "fast",
+ "speed": 1.0,
+ "fixed_latency_ticks": 0,
+ "headless": true,
+ "ruleset": "v2",
+ "seed": 3,
+ "match_id": "wide-gemma-v2f_vs_scripted-normal__sh__s3",
+ "players": [
+  {
+   "faction": "suits",
+   "controller": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "coached",
+    "model": "neon-brass-gemma-v2f",
+    "plan": true,
+    "profile": "wide-gemma-v2f",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "type": "llm",
+    "orders": [
+     {
+      "tick": 2500,
+      "text": "Build a depot for population, keep 12 workers gathering, then train infantry nonstop. Only order what you can afford right now."
+     },
+     {
+      "tick": 3500,
+      "text": "Keep 12 or more workers gathering, train infantry nonstop, build another depot if population is full. Never queue what you cannot afford."
+     },
+     {
+      "tick": 4500,
+      "text": "If you have at least 6 infantry, attack-move them together to the enemy hq now. Keep workers gathering and keep training infantry."
+     }
+    ]
+   }
+  },
+  {
+   "faction": "hackers",
+   "controller": {
+    "type": "scripted",
+    "level": "normal"
+   }
+  }
+ ],
+ "trace_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/wide-gemma-v2f_vs_scripted-normal__sh__s3.jsonl",
+ "replay_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__sh__s3.replay.json"
+}
