@@ -181,7 +181,7 @@ def main():
     for name,c in cells.items():
         script=c["cell"].get("script","?")
         comp=c["compliance"].get(script,{}).get("accepted_rate") if script in c["compliance"] else None
-        lines.append(f"| {name} | {c[n]} | {c[W]}-{c[D]}-{c[L]} | {c[score]} | {c[survival_med]} | {c[workers_4000_med]} | {c[mil_train_ok_total]} ({c[mil_train_matches_gt0]}/{c[n]}) | {c[army_max_med]} | {c[first_attack_med]}@{c[army_at_attack_med]} | {c[rejection_rate]} | {c[cant_afford_share_rej]} | {c[valid_rate]} | {comp} |")
+        lines.append("| %s | %s | %s-%s-%s | %s | %s | %s | %s (%s/%s) | %s | %s@%s | %s | %s | %s | %s |" % (name,c[chr(110)],c[chr(87)],c[chr(68)],c[chr(76)],c["score"],c["survival_med"],c["workers_4000_med"],c["mil_train_ok_total"],c["mil_train_matches_gt0"],c[chr(110)],c["army_max_med"],c["first_attack_med"],c["army_at_attack_med"],c["rejection_rate"],c["cant_afford_share_rej"],c["valid_rate"],comp))
     if dr:
         lines+=["","## New drills scorecard (mean score, wins/n)","","| seat | defend_the_expansion | counter_harassment | mean |","|---|---|---|---|"]
         for seat,sc in dr.items():
@@ -189,7 +189,7 @@ def main():
             cells_md=[]
             for name in ("defend_the_expansion","counter_harassment"):
                 s=sc.get(name)
-                if s: vals.append(s["mean_score"]); cells_md.append(f"{s[mean_score]} ({s[win]}/{s[n]})")
+                if s: vals.append(s["mean_score"]); cells_md.append("%s (%s/%s)" % (s["mean_score"],s["win"],s["n"]))
                 else: cells_md.append("-")
             lines.append(f"| {seat} | {cells_md[0]} | {cells_md[1]} | {round(statistics.mean(vals),1) if vals else None} |")
     (SYS/"docs/wide/wide5-results.md").write_text("\n".join(lines)+"\n")
