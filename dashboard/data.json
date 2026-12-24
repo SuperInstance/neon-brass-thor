@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 12:36 UTC",
+ "generated_at": "2026-12-24 21:46 UTC",
  "roster": [
   {
    "name": "gemma-cap1000",
@@ -752,9 +752,51 @@
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   },
   {
+   "name": "wide6-coder30b",
+   "model": "openai_compat:Qwen3-Coder-30B-A3B-Instruct",
+   "description": "Wave 6 local visiting seat: Qwen3-Coder-30B-A3B llama-server :8001, think off, wide-balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-functiongemma",
+   "model": "openai_compat:functiongemma-270m-it",
+   "description": "Wave 6 local visiting seat: FunctionGemma 270M GGUF via llama-server :18091, think off.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-glm47flash",
+   "model": "openai_compat:glm-4.7-flash",
+   "description": "Wave 6 local visiting seat: GLM-4.7-Flash UD-Q4_K_XL GGUF via llama-server :18091, think off.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-gptoss20",
+   "model": "openai_compat:gpt-oss-20b",
+   "description": "Wave 6 local visiting seat: gpt-oss-20b MXFP4 GGUF via llama-server :18091, think low/off.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-hermes14",
+   "model": "openai_compat:hermes-4-14b",
+   "description": "Wave 6 local visiting seat: Hermes-4-14B Q4_K_M GGUF via llama-server :18091, think off.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-nemotron30",
+   "model": "ollama:nemotron-3-nano:30b",
+   "description": "Wave 6 local visiting seat: Nemotron-3-Nano 30B Ollama, think off, wide-balanced strategy.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
    "name": "wide6-proart-qwen25coder7b",
    "model": "ollama:qwen2.5-coder:7b",
    "description": "Wave 6 ProArt-local seat: qwen2.5-coder:7b already on the ProArt (Ollama, RTX 4050), wide-balanced strategy text unchanged.",
+   "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
+  },
+  {
+   "name": "wide6-proart-thorcoder",
+   "model": "openai_compat:Qwen3-Coder-30B-A3B-Instruct",
+   "description": "Wave 6 local cross-box split: ProArt WSL client plays/renders, Thor thinks (Qwen3-Coder-30B llama-server on Thor LAN).",
    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training."
   }
  ],
@@ -790,17 +832,17 @@
   },
   {
    "seat": "scripted:normal",
-   "played": 552,
-   "wins": 480,
+   "played": 558,
+   "wins": 486,
    "losses": 72,
    "draws": 0,
    "timeouts": 0,
    "errors": 0,
-   "commands": 111142,
-   "decisions": 237721,
+   "commands": 111777,
+   "decisions": 239264,
    "avg_latency_ms": 0.0,
-   "avg_ticks": 9033,
-   "win_rate": 0.87
+   "avg_ticks": 8994,
+   "win_rate": 0.871
   },
   {
    "seat": "profile:gemma-sft-balanced",
@@ -1854,6 +1896,20 @@
    "win_rate": 0.0
   },
   {
+   "seat": "profile:wide6-coder30b",
+   "played": 6,
+   "wins": 0,
+   "losses": 6,
+   "draws": 0,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1444,
+   "decisions": 226,
+   "avg_latency_ms": 7535.6,
+   "avg_ticks": 5390,
+   "win_rate": 0.0
+  },
+  {
    "seat": "thor:profile:wide-gemma-v2f",
    "played": 4,
    "wins": 0,
@@ -1870,6 +1926,90 @@
   }
  ],
  "recent_matches": [
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__sh__s3",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 4300,
+   "status": "ok",
+   "final_hash_hex": "000000009c0a8acc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__sh__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__sh__s2",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 7293,
+   "status": "ok",
+   "final_hash_hex": "0000000081d18b83",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__sh__s1",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 4000,
+   "status": "ok",
+   "final_hash_hex": "00000000f43b8719",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__hs__s3",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 9145,
+   "status": "ok",
+   "final_hash_hex": "000000002a17b381",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__hs__s2",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 3100,
+   "status": "ok",
+   "final_hash_hex": "000000000061dcd7",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_scripted-normal__hs__s1",
+   "seats": [
+    "profile:wide6-coder30b",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 4500,
+   "status": "ok",
+   "final_hash_hex": "00000000c118aa55",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/wide6-coder30b_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-normal/replays/wide6-coder30b_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
   {
    "match_id": "wide6-mini3-SQMB3Y",
    "seats": [
@@ -2345,90 +2485,6 @@
    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/wide-gemma-v2f_vs_scripted-normal__hs__s1.jsonl",
    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-v2f-comb-normal/replays/wide-gemma-v2f_vs_scripted-normal__hs__s1.replay.json",
    "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__sh__s3",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 7387,
-   "status": "ok",
-   "final_hash_hex": "000000002fbd6ce7",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__sh__s2",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 8279,
-   "status": "ok",
-   "final_hash_hex": "00000000eff1a9b5",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__sh__s1",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 7460,
-   "status": "ok",
-   "final_hash_hex": "00000000e5a7eea4",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__hs__s3",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 9295,
-   "status": "ok",
-   "final_hash_hex": "000000008f32d613",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__hs__s2",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 8834,
-   "status": "ok",
-   "final_hash_hex": "000000005d484ee5",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json",
-   "verified": true
-  },
-  {
-   "match_id": "wide4-gemma3-sft1_vs_scripted-normal__hs__s1",
-   "seats": [
-    "profile:wide4-gemma3-sft1",
-    "scripted:normal"
-   ],
-   "winner": 1,
-   "ticks": 9411,
-   "status": "ok",
-   "final_hash_hex": "00000000683f590b",
-   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.jsonl",
-   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide5-sft1-twin-normal/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json",
-   "verified": true
   }
  ],
  "drills": {
@@ -2601,7 +2657,7 @@
    }
   }
  },
- "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, gemma-nothink-hard, gemma-nothink-normal, gemma-v1top-normal, invalid-server-down-wide1-wide-hammer3b-2215, invalid-server-down-wide3-wide3-qwen35-cap2000-23065701, invalid-server-down-wide3-wide3-qwen35-cap2000-23073819, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, smoke-wide5-orders-verified, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-gemma-v2d, wide1-wide-gemma-v2f, wide1-wide-gemma3-4b, wide1-wide-hammer3b, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen3-8b, wide1-wide-qwen35, wide1-wide-vl30b, wide2a-wide2-qwen35-w10-a10, wide2a-wide2-qwen35-w10-a15, wide2a-wide2-qwen35-w10-a6, wide2a-wide2-qwen35-w14-a10, wide2a-wide2-qwen35-w14-a15, wide2a-wide2-qwen35-w14-a6, wide2a-wide2-qwen35-w6-a10, wide2a-wide2-qwen35-w6-a15, wide2a-wide2-qwen35-w6-a6, wide2a-wide2-v2f-w10-a10, wide2a-wide2-v2f-w10-a15, wide2a-wide2-v2f-w10-a6, wide2a-wide2-v2f-w14-a10, wide2a-wide2-v2f-w14-a15, wide2a-wide2-v2f-w14-a6, wide2a-wide2-v2f-w6-a10, wide2a-wide2-v2f-w6-a15, wide2a-wide2-v2f-w6-a6, wide2b-best-vs-easy, wide2b-best-vs-hard, wide2b-wide2-qwen35-w10-a6-tank-best, wide2b-wide2-qwen35-w14-a15-tank-worst, wide2b-wide2-v2f-w14-a15-tank-worst, wide2b-wide2-v2f-w6-a10-tank-best, wide2c-wide2-bot-economy-max-vs-easy, wide2c-wide2-bot-economy-max-vs-normal, wide2c-wide2-bot-harassment-vs-easy, wide2c-wide2-bot-harassment-vs-normal, wide2c-wide2-bot-timing-attack-vs-easy, wide2c-wide2-bot-timing-attack-vs-normal, wide3-wide3-gemma-cap1000, wide3-wide3-gemma-cap2000, wide3-wide3-gemma-cap4000, wide3-wide3-gemma-cap500, wide3-wide3-gemma-capuncapped, wide3-wide3-llama32-cap1000, wide3-wide3-llama32-cap2000, wide3-wide3-llama32-cap4000, wide3-wide3-llama32-cap500, wide3-wide3-llama32-capuncapped, wide3-wide3-qwen35-cap1000, wide3-wide3-qwen35-cap2000, wide3-wide3-qwen35-cap4000, wide3-wide3-qwen35-cap500, wide3-wide3-qwen35-capuncapped, wide3b-gemma-best-vs-easy, wide3b-llama32-best-vs-easy, wide3b-qwen35-best-vs-easy, wide3c-overall-best-vs-hard, wide4-iter1, wide4-iter2, wide5-sft1-comb-normal, wide5-sft1-eco-normal, wide5-sft1-mil-easy, wide5-sft1-mil-normal, wide5-sft1-twin-normal, wide5-v2f-comb-normal, wide5-v2f-eco-normal, wide5-v2f-mil-easy, wide5-v2f-mil-normal, wide5-v2f-twin-normal, wide6-crossbox",
+ "batch_id": "contended-wide1-wide-gemma-0950, contended-wide1-wide-gemma-2215, contended-wide1-wide-llama32-2215, contended-wide1-wide-nemotron30-partial-2215, gemma-nothink-hard, gemma-nothink-normal, gemma-v1top-normal, invalid-server-down-wide1-wide-hammer3b-2215, invalid-server-down-wide3-wide3-qwen35-cap2000-23065701, invalid-server-down-wide3-wide3-qwen35-cap2000-23073819, league-20261219-a, league-20261219-b, league-20261219-b-ab1-cap-gemma, league-20261219-b-ab1-cap-hard, league-20261219-b-ab1-qwen-gemma, league-20261219-b-ab1-qwen-hard, league-20261219-b-ab2-cap-gemma, league-20261219-b-ab2-cap-hard, league-20261219-b-ab2-qwen-gemma, league-20261219-b-ab2-qwen-hard, league-20261219-b-v1, orphan-partial-wide1-wide-gemma-0823, playtest-20261219, pmar-ab-20261219, pmar-ab-llama-20261220, pmar-bracket-llama-e2, pmar-bracket-qwen-e2, smoke-wide5-orders-verified, wide-add-smoke400-wide-deepseek-r1-8b, wide-add-smoke400-wide-deepseek-r1-8b-nothink, wide-add-smoke400-wide-gemma-v2d, wide-add-smoke400-wide-gemma-v2d-nothink, wide-add-smoke400-wide-gemma-v2f, wide-add-smoke400-wide-gemma-v2f-nothink, wide-add-smoke400-wide-gemma3-4b, wide-add-smoke400-wide-hammer3b, wide-add-smoke400-wide-llama31-8b, wide-add-smoke400-wide-phi4mini, wide-add-smoke400-wide-qwen3-4b, wide-add-smoke400-wide-qwen3-4b-nothink, wide-add-smoke400-wide-qwen3-8b, wide-add-smoke400-wide-smollm3, wide-add-smoke400-wide-xlam3b, wide0-smoke-wide-coder30b, wide0-smoke-wide-vl30b, wide0-smoke400-wide-llama32, wide0-smoke400-wide-nemotron-lightning, wide0-smoke400-wide-nemotron30, wide0-smoke400-wide-qwen3-coder, wide0-smoke400-wide-qwen35, wide0-smoke400-wide-vl30b, wide1-wide-coder30b, wide1-wide-gemma, wide1-wide-gemma-v2d, wide1-wide-gemma-v2f, wide1-wide-gemma3-4b, wide1-wide-hammer3b, wide1-wide-llama32, wide1-wide-nemotron30, wide1-wide-qwen3-8b, wide1-wide-qwen35, wide1-wide-vl30b, wide2a-wide2-qwen35-w10-a10, wide2a-wide2-qwen35-w10-a15, wide2a-wide2-qwen35-w10-a6, wide2a-wide2-qwen35-w14-a10, wide2a-wide2-qwen35-w14-a15, wide2a-wide2-qwen35-w14-a6, wide2a-wide2-qwen35-w6-a10, wide2a-wide2-qwen35-w6-a15, wide2a-wide2-qwen35-w6-a6, wide2a-wide2-v2f-w10-a10, wide2a-wide2-v2f-w10-a15, wide2a-wide2-v2f-w10-a6, wide2a-wide2-v2f-w14-a10, wide2a-wide2-v2f-w14-a15, wide2a-wide2-v2f-w14-a6, wide2a-wide2-v2f-w6-a10, wide2a-wide2-v2f-w6-a15, wide2a-wide2-v2f-w6-a6, wide2b-best-vs-easy, wide2b-best-vs-hard, wide2b-wide2-qwen35-w10-a6-tank-best, wide2b-wide2-qwen35-w14-a15-tank-worst, wide2b-wide2-v2f-w14-a15-tank-worst, wide2b-wide2-v2f-w6-a10-tank-best, wide2c-wide2-bot-economy-max-vs-easy, wide2c-wide2-bot-economy-max-vs-normal, wide2c-wide2-bot-harassment-vs-easy, wide2c-wide2-bot-harassment-vs-normal, wide2c-wide2-bot-timing-attack-vs-easy, wide2c-wide2-bot-timing-attack-vs-normal, wide3-wide3-gemma-cap1000, wide3-wide3-gemma-cap2000, wide3-wide3-gemma-cap4000, wide3-wide3-gemma-cap500, wide3-wide3-gemma-capuncapped, wide3-wide3-llama32-cap1000, wide3-wide3-llama32-cap2000, wide3-wide3-llama32-cap4000, wide3-wide3-llama32-cap500, wide3-wide3-llama32-capuncapped, wide3-wide3-qwen35-cap1000, wide3-wide3-qwen35-cap2000, wide3-wide3-qwen35-cap4000, wide3-wide3-qwen35-cap500, wide3-wide3-qwen35-capuncapped, wide3b-gemma-best-vs-easy, wide3b-llama32-best-vs-easy, wide3b-qwen35-best-vs-easy, wide3c-overall-best-vs-hard, wide4-iter1, wide4-iter2, wide5-sft1-comb-normal, wide5-sft1-eco-normal, wide5-sft1-mil-easy, wide5-sft1-mil-normal, wide5-sft1-twin-normal, wide5-v2f-comb-normal, wide5-v2f-eco-normal, wide5-v2f-mil-easy, wide5-v2f-mil-normal, wide5-v2f-twin-normal, wide6-crossbox, wide6local-coder30b-normal",
  "in_progress": true,
  "rounds": [
   {
@@ -4302,9 +4358,25 @@
   {
    "name": "Wide programme Wave 6 \u2014 cross-box (ProArt seat vs Thor, LAN lockstep, v2)",
    "batches": [
-    "wide6-crossbox"
+    "wide6-crossbox",
+    "wide6local-coder30b-normal"
    ],
    "standings": [
+    {
+     "seat": "scripted:normal",
+     "played": 6,
+     "wins": 6,
+     "losses": 0,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 635,
+     "decisions": 1543,
+     "avg_latency_ms": 0.0,
+     "avg_ticks": 5390,
+     "win_rate": 1.0,
+     "median_latency_ms": 0
+    },
     {
      "seat": "proart:scripted:normal",
      "played": 1,
@@ -4338,6 +4410,21 @@
      "median_latency_ms": 0
     },
     {
+     "seat": "profile:wide6-coder30b",
+     "played": 6,
+     "wins": 0,
+     "losses": 6,
+     "draws": 0,
+     "timeouts": 0,
+     "errors": 0,
+     "commands": 1444,
+     "decisions": 226,
+     "avg_latency_ms": 7535.6,
+     "avg_ticks": 5390,
+     "win_rate": 0.0,
+     "median_latency_ms": 6569.0
+    },
+    {
      "seat": "thor:profile:wide-gemma-v2f",
      "played": 4,
      "wins": 0,
@@ -4354,9 +4441,9 @@
      "median_latency_ms": 930.0
     }
    ],
-   "matches": 4,
+   "matches": 10,
    "draws": 3,
-   "draw_rate": 0.75
+   "draw_rate": 0.3
   }
  ]
 }

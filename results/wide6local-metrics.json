@@ -1,0 +1,169 @@
+{
+ "cells": {
+  "wide6local-coder30b-normal": {
+   "cell": {
+    "batch_id": "wide6local-coder30b-normal",
+    "phase": "existing",
+    "profile": "wide6-coder30b",
+    "opponent": "scripted:normal",
+    "warm": [
+     "neon-brass-gemma-v2f"
+    ]
+   },
+   "n": 6,
+   "W": 0,
+   "D": 0,
+   "L": 6,
+   "score": 0.0,
+   "survival_med": 4400.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 1514,
+   "decisions": 226,
+   "rejection_rate": 0.4419,
+   "valid_rate": 0.7566,
+   "lat_med_ms": 6569.0,
+   "errors": {
+    "bad_args": 81,
+    "cant_afford": 359,
+    "requires_building": 125,
+    "bad_placement": 5,
+    "not_owner": 25,
+    "dead": 13,
+    "not_applied": 52,
+    "not_visible": 5,
+    "no_such_entity": 4
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "L",
+     "ticks": 4500,
+     "decisions": 27,
+     "valid": 20,
+     "commands": 222,
+     "rejected": 139,
+     "cant_afford": 66,
+     "errors": {
+      "bad_args": 25,
+      "cant_afford": 66,
+      "requires_building": 23,
+      "bad_placement": 5,
+      "not_owner": 7,
+      "dead": 1,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__hs__s1.jsonl",
+     "workers_4000": 6,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 3100,
+     "decisions": 21,
+     "valid": 13,
+     "commands": 168,
+     "rejected": 117,
+     "cant_afford": 32,
+     "errors": {
+      "cant_afford": 32,
+      "bad_args": 22,
+      "requires_building": 44,
+      "dead": 7,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__hs__s2.jsonl",
+     "workers_4000": 0,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9145,
+     "decisions": 64,
+     "valid": 59,
+     "commands": 416,
+     "rejected": 103,
+     "cant_afford": 82,
+     "errors": {
+      "cant_afford": 82,
+      "requires_building": 6,
+      "dead": 2,
+      "not_owner": 5,
+      "not_visible": 4,
+      "not_applied": 4
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__hs__s3.jsonl",
+     "workers_4000": 3,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 4000,
+     "decisions": 21,
+     "valid": 19,
+     "commands": 199,
+     "rejected": 46,
+     "cant_afford": 20,
+     "errors": {
+      "cant_afford": 20,
+      "requires_building": 13,
+      "dead": 1,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7293,
+     "decisions": 53,
+     "valid": 44,
+     "commands": 324,
+     "rejected": 146,
+     "cant_afford": 95,
+     "errors": {
+      "cant_afford": 95,
+      "requires_building": 21,
+      "not_owner": 10,
+      "not_visible": 1,
+      "dead": 1,
+      "bad_args": 16,
+      "no_such_entity": 2
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__sh__s2.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 4300,
+     "decisions": 40,
+     "valid": 16,
+     "commands": 185,
+     "rejected": 118,
+     "cant_afford": 64,
+     "errors": {
+      "bad_args": 18,
+      "cant_afford": 64,
+      "requires_building": 18,
+      "not_owner": 3,
+      "dead": 1,
+      "no_such_entity": 2,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_scripted-normal__sh__s3.jsonl",
+     "workers_4000": 5,
+     "army_max": 0
+    }
+   ]
+  }
+ }
+}

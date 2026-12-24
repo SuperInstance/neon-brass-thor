@@ -1,0 +1,6 @@
+2026-12-24T21:18:40Z warm neon-brass-gemma-v2f 6.4s
+2026-12-24T21:18:40Z run /usr/bin/python3 harness/profiles.py league wide6-coder30b scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-coder30b-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-24T21:46:22Z cell wide6local-coder30b-normal exit 0 1662s
+2026-12-24T21:46:41Z cell wide6local-coder30b-normal foreign overlap 0s matches 6
+2026-12-24T21:46:55Z cell wide6local-coder30b-normal verify 6/6
+2026-12-24T21:47:37Z cell wide6local-coder30b-normal DONE total 1

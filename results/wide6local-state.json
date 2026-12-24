@@ -1,0 +1,10 @@
+{
+ "started_at": "2026-12-24T21:17:33Z",
+ "phase": "waiting-clean-window",
+ "current": "wide6local-coder30b-v2f",
+ "completed": [
+  "wide6local-coder30b-normal"
+ ],
+ "failed": [],
+ "updated_at": "2026-12-24T21:48:07Z"
+}
