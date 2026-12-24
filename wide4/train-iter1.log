@@ -1,0 +1,87 @@
+portal ok 0.02s
+dataset: 3150 rows, prefix 4299 tok, suffix med 1456 tok
+Loading weights:   0%|          | 0/883 [00:00<?, ?it/s]Loading weights:   0%|          | 1/883 [00:00<10:42,  1.37it/s]Loading weights:   1%|          | 11/883 [00:00<00:49, 17.53it/s]Loading weights:   3%|▎         | 26/883 [00:00<00:20, 41.93it/s]Loading weights:   4%|▍         | 39/883 [00:01<00:15, 53.91it/s]Loading weights:   6%|▌         | 51/883 [00:01<00:12, 67.27it/s]Loading weights:   8%|▊         | 70/883 [00:01<00:09, 90.17it/s]Loading weights:  10%|▉         | 85/883 [00:01<00:07, 104.27it/s]Loading weights:  11%|█         | 98/883 [00:01<00:07, 108.60it/s]Loading weights:  13%|█▎        | 113/883 [00:01<00:06, 119.37it/s]Loading weights:  14%|█▍        | 127/883 [00:01<00:06, 121.84it/s]Loading weights:  16%|█▌        | 141/883 [00:01<00:06, 123.16it/s]Loading weights:  17%|█▋        | 154/883 [00:01<00:05, 124.90it/s]Loading weights:  19%|█▉        | 169/883 [00:02<00:05, 130.47it/s]Loading weights:  21%|██        | 183/883 [00:02<00:05, 124.55it/s]Loading weights:  22%|██▏       | 196/883 [00:02<00:05, 117.96it/s]Loading weights:  24%|██▎       | 209/883 [00:02<00:06, 111.12it/s]Loading weights:  25%|██▌       | 221/883 [00:02<00:06, 97.08it/s] Loading weights:  26%|██▋       | 232/883 [00:02<00:06, 94.24it/s]Loading weights:  28%|██▊       | 243/883 [00:02<00:06, 92.70it/s]Loading weights:  29%|██▊       | 253/883 [00:03<00:07, 83.94it/s]Loading weights:  30%|███       | 265/883 [00:03<00:06, 89.95it/s]Loading weights:  31%|███▏      | 276/883 [00:03<00:06, 86.81it/s]Loading weights:  32%|███▏      | 286/883 [00:03<00:06, 87.97it/s]Loading weights:  34%|███▍      | 303/883 [00:03<00:05, 103.81it/s]Loading weights:  36%|███▌      | 316/883 [00:03<00:05, 106.30it/s]Loading weights:  37%|███▋      | 328/883 [00:03<00:05, 104.29it/s]Loading weights:  38%|███▊      | 339/883 [00:03<00:05, 102.23it/s]Loading weights:  40%|███▉      | 350/883 [00:03<00:05, 103.50it/s]Loading weights:  41%|████      | 361/883 [00:04<00:07, 71.65it/s] Loading weights:  43%|████▎     | 381/883 [00:04<00:05, 95.98it/s]Loading weights:  45%|████▌     | 400/883 [00:04<00:04, 116.79it/s]Loading weights:  47%|████▋     | 414/883 [00:04<00:04, 110.71it/s]Loading weights:  49%|████▉     | 433/883 [00:04<00:03, 121.95it/s]Loading weights:  55%|█████▌    | 489/883 [00:04<00:01, 228.17it/s]Loading weights:  66%|██████▌   | 583/883 [00:04<00:00, 407.22it/s]Loading weights:  76%|███████▌  | 669/883 [00:05<00:00, 526.46it/s]Loading weights:  86%|████████▌ | 759/883 [00:05<00:00, 619.05it/s]Loading weights:  97%|█████████▋| 854/883 [00:05<00:00, 699.71it/s]Loading weights: 100%|██████████| 883/883 [00:05<00:00, 168.46it/s]
+trainable params: 29,802,496 || all params: 4,329,881,968 || trainable%: 0.6883
+system-prefix KV cached
+epoch 0 step 10/788 loss 1.4777 elapsed 60s paused 0s
+epoch 0 step 20/788 loss 0.6921 elapsed 119s paused 0s
+epoch 0 step 30/788 loss 0.3931 elapsed 181s paused 0s
+epoch 0 step 40/788 loss 0.2859 elapsed 240s paused 0s
+epoch 0 step 50/788 loss 0.2203 elapsed 301s paused 0s
+epoch 0 step 60/788 loss 0.1992 elapsed 363s paused 0s
+epoch 0 step 70/788 loss 0.1803 elapsed 422s paused 0s
+epoch 0 step 80/788 loss 0.2079 elapsed 484s paused 0s
+epoch 0 step 90/788 loss 0.1665 elapsed 544s paused 0s
+epoch 0 step 100/788 loss 0.1782 elapsed 608s paused 0s
+epoch 0 step 110/788 loss 0.1531 elapsed 671s paused 0s
+epoch 0 step 120/788 loss 0.1692 elapsed 733s paused 0s
+epoch 0 step 130/788 loss 0.1384 elapsed 793s paused 0s
+epoch 0 step 140/788 loss 0.1562 elapsed 855s paused 0s
+epoch 0 step 150/788 loss 0.1552 elapsed 919s paused 0s
+epoch 0 step 160/788 loss 0.1577 elapsed 979s paused 0s
+epoch 0 step 170/788 loss 0.1459 elapsed 1041s paused 0s
+epoch 0 step 180/788 loss 0.1645 elapsed 1102s paused 0s
+epoch 0 step 190/788 loss 0.1457 elapsed 1165s paused 0s
+epoch 0 step 200/788 loss 0.1519 elapsed 1228s paused 0s
+epoch 0 step 210/788 loss 0.1325 elapsed 1289s paused 0s
+epoch 0 step 220/788 loss 0.1462 elapsed 1350s paused 0s
+epoch 0 step 230/788 loss 0.1261 elapsed 1411s paused 0s
+epoch 0 step 240/788 loss 0.1403 elapsed 1473s paused 0s
+epoch 0 step 250/788 loss 0.1429 elapsed 1533s paused 0s
+epoch 0 step 260/788 loss 0.1334 elapsed 1594s paused 0s
+epoch 0 step 270/788 loss 0.1293 elapsed 1658s paused 0s
+epoch 0 step 280/788 loss 0.1186 elapsed 1718s paused 0s
+epoch 0 step 290/788 loss 0.1259 elapsed 1782s paused 0s
+epoch 0 step 300/788 loss 0.1334 elapsed 1845s paused 0s
+epoch 0 step 310/788 loss 0.1362 elapsed 1907s paused 0s
+epoch 0 step 320/788 loss 0.1392 elapsed 1969s paused 0s
+epoch 0 step 330/788 loss 0.1189 elapsed 2031s paused 0s
+epoch 0 step 340/788 loss 0.1380 elapsed 2091s paused 0s
+epoch 0 step 350/788 loss 0.1248 elapsed 2154s paused 0s
+epoch 0 step 360/788 loss 0.1430 elapsed 2216s paused 0s
+epoch 0 step 370/788 loss 0.1172 elapsed 2276s paused 0s
+epoch 0 step 380/788 loss 0.1239 elapsed 2336s paused 0s
+epoch 0 step 390/788 loss 0.1297 elapsed 2399s paused 0s
+epoch 1 done elapsed 2423s
+portal ok 0.00s
+epoch 1 step 400/788 loss 0.1186 elapsed 2461s paused 0s
+epoch 1 step 410/788 loss 0.1065 elapsed 2520s paused 0s
+epoch 1 step 420/788 loss 0.1077 elapsed 2582s paused 0s
+epoch 1 step 430/788 loss 0.1197 elapsed 2644s paused 0s
+epoch 1 step 440/788 loss 0.1041 elapsed 2707s paused 0s
+epoch 1 step 450/788 loss 0.1266 elapsed 2770s paused 0s
+epoch 1 step 460/788 loss 0.1158 elapsed 2833s paused 0s
+epoch 1 step 470/788 loss 0.1060 elapsed 2897s paused 0s
+epoch 1 step 480/788 loss 0.0983 elapsed 2956s paused 0s
+epoch 1 step 490/788 loss 0.1023 elapsed 3017s paused 0s
+epoch 1 step 500/788 loss 0.1104 elapsed 3077s paused 0s
+epoch 1 step 510/788 loss 0.0994 elapsed 3137s paused 0s
+epoch 1 step 520/788 loss 0.1043 elapsed 3199s paused 0s
+epoch 1 step 530/788 loss 0.1143 elapsed 3262s paused 0s
+epoch 1 step 540/788 loss 0.0954 elapsed 3325s paused 0s
+epoch 1 step 550/788 loss 0.1190 elapsed 3383s paused 0s
+epoch 1 step 560/788 loss 0.0901 elapsed 3447s paused 0s
+epoch 1 step 570/788 loss 0.1132 elapsed 3510s paused 0s
+epoch 1 step 580/788 loss 0.1059 elapsed 3571s paused 0s
+epoch 1 step 590/788 loss 0.1121 elapsed 3632s paused 0s
+epoch 1 step 600/788 loss 0.1026 elapsed 3694s paused 0s
+epoch 1 step 610/788 loss 0.0931 elapsed 3757s paused 0s
+epoch 1 step 620/788 loss 0.1105 elapsed 3820s paused 0s
+epoch 1 step 630/788 loss 0.1226 elapsed 3883s paused 0s
+epoch 1 step 640/788 loss 0.0993 elapsed 3946s paused 0s
+epoch 1 step 650/788 loss 0.0966 elapsed 4006s paused 0s
+epoch 1 step 660/788 loss 0.0927 elapsed 4068s paused 0s
+epoch 1 step 670/788 loss 0.0925 elapsed 4128s paused 0s
+epoch 1 step 680/788 loss 0.0938 elapsed 4192s paused 0s
+epoch 1 step 690/788 loss 0.0970 elapsed 4253s paused 0s
+epoch 1 step 700/788 loss 0.1021 elapsed 4315s paused 0s
+epoch 1 step 710/788 loss 0.1089 elapsed 4377s paused 0s
+epoch 1 step 720/788 loss 0.0973 elapsed 4438s paused 0s
+epoch 1 step 730/788 loss 0.0910 elapsed 4500s paused 0s
+epoch 1 step 740/788 loss 0.0990 elapsed 4561s paused 0s
+epoch 1 step 750/788 loss 0.1019 elapsed 4622s paused 0s
+epoch 1 step 760/788 loss 0.1002 elapsed 4683s paused 0s
+epoch 1 step 770/788 loss 0.0925 elapsed 4744s paused 0s
+epoch 1 step 780/788 loss 0.1077 elapsed 4803s paused 0s
+epoch 2 done elapsed 4850s
+TRAIN-DONE {"rows": ["wide4/sft-rows-iter1.jsonl"], "epochs": 2, "lr": 0.0001, "r": 16, "alpha": 32, "accum": 8, "steps": 788, "wall_s": 4850, "paused_s": 0, "final_loss": 0.1163, "init_adapter": null, "method": "prefix-cache detached-prompt LoRA (system KV cached)"}

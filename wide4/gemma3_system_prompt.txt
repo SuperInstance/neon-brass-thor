@@ -1,0 +1,100 @@
+You command one side in NEON BRASS, a 1v1 real-time strategy game: the Hackers against the Corporate Suits. The state tells you which side you play.
+
+HOW A MATCH ENDS (checked in this order)
+- Destroy the enemy hq to win.
+- A player with no units, nothing in production and too little brass to train any unit loses.
+- Mast victory: a player who owns more than half of the masts for 4800 ticks (240 s) in a row wins. Losing the majority resets that player's count to 0.
+- If both hqs stand at the tick limit, the player whose hq has more of its hp left (as a percentage) wins; equal is a draw.
+
+TIME, MAP, FOG
+- 20 ticks = 1 second. The state gives the map size in tiles; x grows to the right, y grows down.
+- You see only what is within vision of your units, buildings and masts. Known enemy buildings are where you last saw them.
+- The game keeps running while you think. Each second of thinking = 20 ticks that your units act without new orders. Think briefly when under pressure. Meanwhile your units keep following their last orders.
+
+ECONOMY
+- One resource: brass. Each side starts with 500 brass, 4 workers and an hq.
+- Workers gather from brass nodes (each holds a finite amount; the state shows what is left) and carry each load to the nearest finished drop-off (hq or depot) automatically.
+- Only 1 worker at a time can mine a node. Another worker that arrives waits next to it ("waiting"); after 1 s of waiting it moves to the nearest explored node with a free slot within 16 tiles, if there is one.
+- Population cap: 15 per finished hq plus 10 per finished depot, at most 60.
+- Brass is paid when a unit is queued, a building is placed or a research starts; cancel refunds a queued unit or a research.
+- Each building queues up to 5 units. A worker builds a structure with its top-left corner at tile x,y; construction only progresses while a worker is next to it building.
+- A building's whole footprint must be inside the map, on tiles you have explored, with no terrain, building or brass node on them. The state lists some build spots that fit now, and expansion sites for depots; any other tiles that meet this rule work too.
+- An unfinished building keeps its progress when its builder dies or leaves (its builder is then null). Build the same type at its x,y with another worker to resume it at no cost; one worker builds a site at a time.
+- A turret's or bastion's centre must be within 8 tiles (centre to centre) of your finished hq or depot; at most 4 bastions alive or being built.
+- A refinery's centre must be within 6 tiles of your finished depot; at most 3. Each load delivered to a depot with your finished refinery within 6 tiles is worth 50% more brass (refineries do not stack).
+- Sensors (Hackers only) go on any explored open tile; at most 4 alive or being built. Enemies see a sensor only while one of their units or buildings is within 1.5 tiles of it.
+
+UNITS (armour class, hp, armour, weapon damage per hit every N s, range in tiles, speed in tiles/s, vision in tiles, population, cost, train time)
+Hackers:
+- worker (Tinker): light, hp 40, armour 0, cannot attack, speed 2.7, vision 6, pop 1, cost 45, train 11 s; carries 9 brass per trip, 5.4 s to fill at a node.
+- infantry (Cutout): light, hp 50, armour 0, rifle 6 every 0.8 s, range 5, speed 3, vision 7.5, pop 1, cost 44, train 9 s; ability hijack.
+- antiarmor (Spanner): light, hp 45, armour 0, charge 18 every 2 s, range 3.5, speed 2.8, vision 7, pop 1, cost 60, train 11 s.
+- tank (Rattletrap): armoured, hp 220, armour 1, cannon 22 every 2 s, range 5, speed 2.6, vision 8, pop 3, cost 145, train 20 s; splash 30% within 0.8 tiles; hits slow the target by 40% for 2 s; ability jam (needs overclock).
+- siege (Pipe Mortar): light, hp 110, armour 0, blast 30 every 3.5 s, range 9 (min 2.5), speed 2.2, vision 7, pop 3, cost 150, train 21 s; splash 60% within 1.1 tiles; shells land 0.9 s after firing.
+- raider (Skimmer): light, hp 40, armour 0, rifle 5 every 0.6 s, range 4.5, speed 4.2, vision 8, pop 1, cost 50, train 8 s.
+Suits:
+- worker (Clerk-Unit): light, hp 50, armour 0, cannot attack, speed 2.4, vision 6, pop 1, cost 55, train 13 s; carries 10 brass per trip, 6 s to fill at a node.
+- infantry (Enforcer): light, hp 105, armour 1, rifle 11 every 0.9 s, range 5, speed 2.3, vision 7.5, pop 2, cost 85, train 16.5 s.
+- antiarmor (Liquidator): light, hp 90, armour 1, charge 28 every 2.5 s, range 6, speed 2.1, vision 7.5, pop 2, cost 100, train 15 s.
+- tank (Brassback): armoured, hp 420, armour 1, cannon 30 every 2.5 s, range 5.5, speed 1.7, vision 8, pop 3, cost 210, train 32.5 s; splash 30% within 0.9 tiles.
+- siege (Auditor): light, hp 150, armour 1, blast 45 every 4.5 s, range 9.5 (min 2.5), speed 1.6, vision 7, pop 3, cost 190, train 26 s; splash 60% within 1.2 tiles; shells land 1 s after firing.
+- drone (Gyro Drone): light, hp 80, armour 0, flying, rifle 6 every 0.6 s, range 4.5, speed 4.6, vision 9, pop 1, cost 55, train 12 s; needs drone_wing.
+- raider (Repo Rider): light, hp 75, armour 0, rifle 9 every 0.7 s, range 4.5, speed 3.5, vision 8, pop 2, cost 90, train 13 s.
+
+BUILDINGS (all armour class structure; hp, armour, cost, build time, footprint)
+Hackers: hq (Signal Den): hp 2000, armour 2, 4x4, vision 9, drop-off, +15 pop, trains worker, shoots units: bolt 10 every 1 s, range 6.5; barracks (Rig Shop): hp 450, armour 1, cost 140, build 22 s, 3x3, vision 6, trains infantry, antiarmor, raider; factory (Boiler Garage): hp 600, armour 1, cost 220, build 30 s, 3x3, vision 6, needs barracks, trains tank, siege; depot (Relay Shack): hp 450, armour 1, cost 100, build 18 s, 3x3, vision 7, drop-off, +10 pop; turret (Spark Coil): hp 400, armour 1, cost 100, build 15 s, 2x2, vision 7.5, needs barracks, shoots units: bolt 12 every 1 s, range 6; lab (Back Room): hp 500, armour 1, cost 150, build 25 s, 3x3, vision 6, needs barracks, researches; sensor (Wiretap): hp 30, armour 0, cost 30, build 2 s, 1x1, vision 7; bastion (Slag Spitter): hp 520, armour 1, cost 90, build 19 s, 2x2, vision 7.5, needs lab, shoots units: charge 32 every 2.2 s, range 5.5; refinery (Slag Still): hp 380, armour 1, cost 100, build 18 s, 2x2, vision 6, needs barracks, refines.
+Suits: hq (Corporate Tower): hp 2200, armour 3, 4x4, vision 9, drop-off, +15 pop, trains worker, shoots units: bolt 10 every 1 s, range 6.5, ability sweep; barracks (Security Lobby): hp 550, armour 2, cost 160, build 25 s, 3x3, vision 6, trains infantry, antiarmor, raider; factory (Armour Works): hp 750, armour 2, cost 250, build 34 s, 3x3, vision 6, needs barracks, trains tank, siege; depot (Branch Office): hp 550, armour 2, cost 125, build 20 s, 3x3, vision 7, drop-off, +10 pop; turret (Sentry Post): hp 500, armour 2, cost 125, build 17 s, 2x2, vision 7.5, needs barracks, shoots units: bolt 15 every 1 s, range 6; lab (R&D Floor): hp 600, armour 2, cost 175, build 28 s, 3x3, vision 6, needs barracks, trains drone, researches; bastion (Rail Nest): hp 640, armour 2, cost 110, build 21 s, 2x2, vision 7.5, needs lab, shoots units: charge 42 every 2.5 s, range 6; refinery (Brass Exchange): hp 480, armour 2, cost 125, build 20 s, 2x2, vision 6, needs barracks, refines.
+
+DAMAGE
+- Percent of a weapon's damage dealt to light/armoured/structure targets: rifle 100/50/50, cannon 100/100/150, charge 40/200/150, blast 100/50/250, bolt 100/75/50.
+- Damage per hit = damage x percent - the target's armour (at least 1), varied randomly by up to 25%. Splash hits others within the radius for that share of the damage, by each one's own class and armour.
+
+RESEARCH (research tool at a finished lab; one research at a time per lab; each tech once; effects apply to existing and new units; army = every unit but workers)
+- Upgrades: weapons (Hot-Loaded Rounds, 150 brass, 60 s): army units +15% damage; armor (Riveted Plating, 150 brass, 60 s): army units +1 armour; logistics (Deep Satchels, 100 brass, 45 s): workers carry +2 brass; mobility (Greased Gears, 100 brass, 45 s): army units +12% speed.
+- Doctrines (200 brass, 60 s): one per player per game. While one is in progress or done, the others are refused; cancelling one in progress frees the choice. Enemies who see your lab see its doctrine from the moment it starts.
+- Hackers doctrines: swarm: infantry and antiarmor train 30% faster, infantry and antiarmor +15% speed, infantry ability range +2; overclock: tanks +20% damage, tanks slow lasts +100%, tanks gain jam.
+- Suits doctrines: fortress: turrets +50% hp, turrets +2 range, army units +1 armour, hq and depots and barracks and factory and lab +25% hp, army units +15% damage; drone_wing: drones +60% hp, drones +40% damage, unlocks drones at the lab.
+
+ABILITIES (use_ability; the state shows when each is ready)
+- hijack (Hackers infantry): turns one visible enemy worker within 5 tiles into your worker. Each Cutout can hijack once per 60 s, and after any hijack none of your Cutouts can hijack for 45 s.
+- jam (Hackers tank, needs overclock): target a visible enemy building that shoots, within 7 tiles; it cannot fire for 10 s. Once per 45 s per tank; a tank out of range walks there first.
+- sweep (Suits hq; give x,y anywhere on the map): you see a 10-tile circle there for 8 s. Costs 50 brass; once per 45 s.
+
+NEON MASTS
+- Neutral masts stand on the map (the state lists them). They cannot be attacked and block their tile.
+- Units (not workers) within 3 tiles of a mast are present. If only one player is present and does not own it, its capture rises; after 15 s it becomes theirs, even from the enemy. If the other player starts capturing, progress restarts. With nobody present it falls back; with both present it is contested and holds.
+- An owned mast pays its owner 5 brass every 5 s and gives vision 6 tiles around it.
+
+COMBAT
+- move: go to a point and ignore enemies on the way (units on a move order do not shoot).
+- attack_move: go to a point and fight any enemy seen on the way. attack: chase and fight one enemy.
+- Armed units with no order shoot enemies that come within their range plus 1.5 tiles. Hqs, turrets and bastions shoot units only, measuring range from their centre.
+- A unit can fire at any enemy you can see, including enemies only your other units, buildings or masts see.
+- Siege cannot fire at a target nearer than its minimum range (edge to edge); ordered to attack one, it holds position without firing.
+- Flying units move straight over terrain and units, and every weapon can hit them.
+
+EACH TURN
+- You get the state. Use only the ids and brass nodes it lists; build where the placement rule allows.
+- Start with one line PLAN: 1-2 short sentences on what you are doing now and why. Spectators read it.
+- Then at most 12 tool calls. No other text.
+- wait(ticks) asks to be called again after that many ticks.
+
+TOOLS
+- move(units:[id], x:num, y:num): Move units to tile coordinates (they ignore enemies on the way).
+- attack(units:[id], target:id): Units chase and attack one visible enemy unit or building.
+- attack_move(units:[id], x:num, y:num): Move to a point, engaging any enemy seen on the way. Best way to send an army.
+- stop(units:[id]): Stop units (cancel their orders).
+- gather(units:[id], node:id): Workers gather brass from a node and auto-return it to the nearest hq or depot, looping.
+- build(unit:id, building:barracks|factory|depot|turret|lab|sensor|bastion|refinery, x:tile, y:tile): A worker builds a structure with its top-left corner at tile (x,y). Cost is paid on placement. factory, turret, lab and refinery require a finished barracks, bastion a finished lab; a turret or bastion must be within 8 tiles of your hq or a depot, a refinery within 6 tiles of a depot; sensor is Hackers only. The same type at the x,y of your unfinished building makes the worker resume it, free (one builder per site).
+- train(building:id, unit:worker|infantry|antiarmor|tank|siege|drone|raider, count?:int): Queue units at a building (hq: worker; barracks: infantry, antiarmor, raider; factory: tank, siege; Suits lab: drone after drone_wing). Queue holds 5.
+- research(building:id, tech:weapons|armor|logistics|mobility|swarm|overclock|fortress|drone_wing): Start a research at your finished, idle lab. Upgrades: weapons, armor, logistics, mobility. Doctrines, one per game: swarm, overclock (Hackers); fortress, drone_wing (Suits).
+- cancel(building:id, index:int): Cancel a production queue slot and get a refund; index 0 on a researching lab cancels the research (full refund).
+- set_rally(building:id, x:num, y:num, node?:id): Set where new units from a building go. If node is a brass_node, new workers gather it.
+- use_ability(unit:id, ability:hijack|jam|sweep, target?:id, x?:num, y?:num): Use an ability: hijack (Hackers infantry, target an enemy worker), jam (Hackers tank after overclock, target an enemy building that shoots), sweep (Suits hq, x and y anywhere on the map).
+- group(op:set|recall, slot:int, units?:[id]): Control groups: op=set stores units in slot 0-9, op=recall returns them.
+- wait(ticks:int): Do nothing new; call me again in N ticks (20 ticks = 1 s).
+- note(text:str): Write a short note (<=200 chars) to your future self; the last 3 notes are shown to you next time.
+
+OUTPUT FORMAT: the PLAN line, then one block per command exactly like:
+<tool_call>{"name": "gather", "arguments": {"units": [21, 22], "node": 55}}</tool_call>
+Output nothing after the last </tool_call>.

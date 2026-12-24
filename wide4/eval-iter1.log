@@ -1,0 +1,194 @@
+2026-12-23T23:55:14Z portal 0.05s
+2026-12-23T23:55:14Z run: /usr/bin/python3 harness/profiles.py league wide4-gemma3-sft1 scripted:hard scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide4-iter1 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+batch /home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/batch.json: 3 pairing(s) x 3 seed(s) x 2 faction orders
+batch wide4-iter1: 18 matches, parallel 1, out /home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__hs__s1       winner=1 ticks=8321 wall=410.4s
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__hs__s2       winner=1 ticks=8485 wall=414.4s
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__hs__s3       winner=1 ticks=8102 wall=398.7s
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__sh__s1       winner=1 ticks=7319 wall=361.4s
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__sh__s2       winner=1 ticks=6732 wall=336.3s
+[ok     ] wide4-gemma3-sft1_vs_scripted-hard__sh__s3       winner=1 ticks=6634 wall=327.8s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__hs__s1     winner=1 ticks=9158 wall=451.0s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__hs__s2     winner=1 ticks=9121 wall=447.2s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__hs__s3     winner=1 ticks=9381 wall=462.6s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__sh__s1     winner=1 ticks=6882 wall=341.5s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__sh__s2     winner=1 ticks=7542 wall=373.4s
+[ok     ] wide4-gemma3-sft1_vs_scripted-normal__sh__s3     winner=1 ticks=7342 wall=364.9s
+[ok     ] scripted-hard_vs_scripted-normal__hs__s1         winner=0 ticks=9087 wall=10.7s
+[ok     ] scripted-hard_vs_scripted-normal__hs__s2         winner=0 ticks=10023 wall=11.8s
+[ok     ] scripted-hard_vs_scripted-normal__hs__s3         winner=0 ticks=9570 wall=11.1s
+[ok     ] scripted-hard_vs_scripted-normal__sh__s1         winner=1 ticks=12000 wall=14.5s
+[ok     ] scripted-hard_vs_scripted-normal__sh__s2         winner=1 ticks=12000 wall=14.1s
+[ok     ] scripted-hard_vs_scripted-normal__sh__s3         winner=0 ticks=10316 wall=12.2s
+matches 18/18 ok, 0 failed, draws 0, avg 8778.6 ticks (7.32 game-min), avg wall 263671.1 ms
+controller                                  n   win%    W    L    D  think_ms  cost_t
+profile:wide4-gemma3-sft1                  12    0.0    0   12    0    1680.5   34.12
+scripted:hard                              12   83.3   10    2    0       0.0    0.00
+scripted:normal                            12   66.7    8    4    0       0.0    0.00
+faction hackers    n=18 win%=61.1
+faction suits      n=18 win%=38.9
+ruleset v2
+end reasons hq 16, tick_cap 2
+map district_two     n=18 avg 7.32 game-min
+done in 4764.1s -> /home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/manifest.json
+
+head to head (wins left - right, both faction orders):
+           wide4-gemma3-sft1   0 - 6   scripted-hard                draws 0, avg 7598.8 ticks
+           wide4-gemma3-sft1   0 - 6   scripted-normal              draws 0, avg 8237.7 ticks
+               scripted-hard   4 - 2   scripted-normal              draws 0, avg 10499.3 ticks
+{"batch_id": "wide4-iter1", "out_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1", "ok": 18, "failed": 0, "verify": {"checked": 0, "passed": 0}}
+2026-12-24T01:14:44Z league rc=0
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-hard__sh__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__hs__s3.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s1.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s2.replay.json
++ /home/caseydigennaro/neon-brass-thor/tools/godot --headless --path /home/caseydigennaro/neon-brass-thor/neon-brass/game -s res://runner/cli_main.gd -- --verify-replay=/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/wide4-gemma3-sft1_vs_scripted-normal__sh__s3.replay.json
+replay verify: 18/18 passed
+2026-12-24T01:16:14Z verify 18/18; standings /home/caseydigennaro/neon-brass-thor/system/results/wide4-iter1-standings.json
+{
+ "standings": [
+  {
+   "seat": "scripted:hard",
+   "played": 12,
+   "wins": 10,
+   "losses": 2,
+   "draws": 0,
+   "ticks": 108589,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 3512,
+   "decisions": 5177,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 9049,
+   "win_rate": 0.833
+  },
+  {
+   "seat": "scripted:normal",
+   "played": 12,
+   "wins": 8,
+   "losses": 4,
+   "draws": 0,
+   "ticks": 112422,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 2638,
+   "decisions": 5360,
+   "avg_latency_ms": 0.0,
+   "avg_ticks": 9368,
+   "win_rate": 0.667
+  },
+  {
+   "seat": "profile:wide4-gemma3-sft1",
+   "played": 12,
+   "wins": 0,
+   "losses": 12,
+   "draws": 0,
+   "ticks": 95019,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 4490,
+   "decisions": 2712,
+   "avg_latency_ms": 1704.5,
+   "avg_ticks": 7918,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s1",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 9087,
+   "status": "ok",
+   "final_hash_hex": "0000000048ca4fb5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s2",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 10023,
+   "status": "ok",
+   "final_hash_hex": "00000000b1633fc4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__hs__s3",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 9570,
+   "status": "ok",
+   "final_hash_hex": "0000000064a125e2",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s1",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000a78af770",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s2",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000afcc982d",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "scripted-hard_vs_scripted-normal__sh__s3",
+   "seats": [
+    "scripted:hard",
+    "scripted:normal"
+   ],
+   "winner": 0,
+   "ticks": 10316,
+   "status": "ok",
+   "final_hash_hex": "000000004fea73bc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/scripted-hard_vs_scripted-normal__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide4-iter1/replays/scripted-hard_vs_scripted-normal__sh__s3.replay.json",
+
+dashboard data: /home/caseydigennaro/neon-brass-thor/system/dashboard/data.json
+2026-12-24T01:16:51Z dashboard regenerated
