@@ -1,0 +1,9 @@
+{
+ "batch_id": "wide5-sft1-eco-normal",
+ "subject": "sft1",
+ "profile": "wide4-gemma3-sft1",
+ "ollama": "wide4-gemma3-sft1",
+ "script": "eco",
+ "opponent": "scripted:normal",
+ "phase": "sft1-normal"
+}
