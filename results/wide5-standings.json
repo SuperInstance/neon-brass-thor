@@ -2024,6 +2024,38 @@
   }
  },
  "drills": {
+  "gemma3-base": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 1,
+    "lose": 4,
+    "timeout": 0,
+    "mean_score": 21.6,
+    "scores": [
+     0,
+     92,
+     0,
+     0,
+     16
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 1,
+    "lose": 4,
+    "timeout": 0,
+    "mean_score": 18.0,
+    "scores": [
+     77,
+     3,
+     3,
+     4,
+     3
+    ],
+    "replay_ok": true
+   }
+  },
   "llama32": {
    "defend_the_expansion": {
     "n": 5,
@@ -2114,6 +2146,134 @@
      4,
      4,
      2,
+     4,
+     4
+    ],
+    "replay_ok": true
+   }
+  },
+  "scripted-easy": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 5,
+    "lose": 0,
+    "timeout": 0,
+    "mean_score": 84.6,
+    "scores": [
+     84,
+     83,
+     85,
+     85,
+     86
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 0,
+    "lose": 5,
+    "timeout": 0,
+    "mean_score": 4.0,
+    "scores": [
+     4,
+     4,
+     4,
+     4,
+     4
+    ],
+    "replay_ok": true
+   }
+  },
+  "scripted-hard": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 2,
+    "lose": 2,
+    "timeout": 1,
+    "mean_score": 40.6,
+    "scores": [
+     4,
+     33,
+     81,
+     81,
+     4
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 0,
+    "lose": 4,
+    "timeout": 1,
+    "mean_score": 7.0,
+    "scores": [
+     4,
+     4,
+     19,
+     4,
+     4
+    ],
+    "replay_ok": true
+   }
+  },
+  "scripted-normal": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 2,
+    "lose": 1,
+    "timeout": 2,
+    "mean_score": 47.0,
+    "scores": [
+     33,
+     33,
+     84,
+     81,
+     4
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 0,
+    "lose": 4,
+    "timeout": 1,
+    "mean_score": 7.0,
+    "scores": [
+     4,
+     4,
+     19,
+     4,
+     4
+    ],
+    "replay_ok": true
+   }
+  },
+  "sft1": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 1,
+    "lose": 4,
+    "timeout": 0,
+    "mean_score": 17.6,
+    "scores": [
+     88,
+     0,
+     0,
+     0,
+     0
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 0,
+    "lose": 4,
+    "timeout": 1,
+    "mean_score": 10.4,
+    "scores": [
+     9,
+     15,
+     20,
      4,
      4
     ],
