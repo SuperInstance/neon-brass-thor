@@ -1417,6 +1417,206 @@
     }
    ]
   },
+  "wide5-v2f-mil-easy": {
+   "cell": {
+    "batch_id": "wide5-v2f-mil-easy",
+    "subject": "v2f",
+    "profile": "wide-gemma-v2f",
+    "ollama": "neon-brass-gemma-v2f",
+    "script": "mil",
+    "opponent": "scripted:easy",
+    "phase": "v2f-easy"
+   },
+   "n": 6,
+   "W": 0,
+   "D": 5,
+   "L": 1,
+   "score": 0.417,
+   "survival_med": 12000.0,
+   "workers_4000_med": 18.0,
+   "mil_train_ok_total": 304,
+   "mil_train_matches_gt0": 6,
+   "mil_train_attempts": 587,
+   "army_max_med": 15.5,
+   "army_max_list": [
+    22,
+    32,
+    17,
+    11,
+    11,
+    14
+   ],
+   "first_attack_med": 5424.0,
+   "army_at_attack_med": 7.0,
+   "rejection_rate": 0.2601,
+   "cant_afford_share_rej": 0.6626,
+   "cant_afford_per_cmd": 0.1724,
+   "valid_rate": 0.7474,
+   "lat_med_ms": 993,
+   "compliance": {
+    "mil": {
+     "accepted_rate": 0.889,
+     "attempted_rate": 0.944,
+     "by_order": [
+      0.833,
+      0.833,
+      1
+     ]
+    },
+    "eco": {
+     "accepted_rate": 0.944,
+     "attempted_rate": 1.0,
+     "by_order": [
+      1,
+      0.833,
+      1
+     ]
+    },
+    "comb": {
+     "accepted_rate": 1.0,
+     "attempted_rate": 1.0,
+     "by_order": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "curves": {
+    "workers": [
+     4.0,
+     5.0,
+     7.0,
+     9.0,
+     10.0,
+     12.0,
+     14.0,
+     16.0,
+     18.0,
+     19.0,
+     20.0,
+     21.0,
+     21.5,
+     22.0,
+     22.5,
+     22.5,
+     17.5,
+     11.5,
+     9.0,
+     8.5,
+     8.5,
+     9.0,
+     9.5,
+     11.0,
+     9.0
+    ],
+    "army": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     1.5,
+     2.5,
+     4.5,
+     5.5,
+     7.0,
+     7.5,
+     6.5,
+     10.0,
+     11.0,
+     8.0,
+     8.5,
+     10.5,
+     10.0,
+     8.0,
+     7.0,
+     7.0,
+     7.5,
+     5.0
+    ]
+   },
+   "unverified": [],
+   "errors": {
+    "cant_afford": 489,
+    "queue_full": 116,
+    "bad_placement": 28,
+    "dead": 52,
+    "pop_cap": 41,
+    "not_visible": 7,
+    "not_applied": 5
+   },
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "workers_4000": 20,
+     "army_max": 22,
+     "mil_train_ok": 51,
+     "mil_train_attempts": 80,
+     "first_attack": 2947,
+     "army_at_attack": 2,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__hs__s1.jsonl"
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "workers_4000": 10,
+     "army_max": 32,
+     "mil_train_ok": 76,
+     "mil_train_attempts": 180,
+     "first_attack": 6846,
+     "army_at_attack": 25,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__hs__s2.jsonl"
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "workers_4000": 18,
+     "army_max": 17,
+     "mil_train_ok": 74,
+     "mil_train_attempts": 116,
+     "first_attack": 5397,
+     "army_at_attack": 9,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__hs__s3.jsonl"
+    },
+    {
+     "outcome": "L",
+     "ticks": 10784,
+     "workers_4000": 10,
+     "army_max": 11,
+     "mil_train_ok": 21,
+     "mil_train_attempts": 59,
+     "first_attack": 7300,
+     "army_at_attack": 10,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__sh__s1.jsonl"
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "workers_4000": 18,
+     "army_max": 11,
+     "mil_train_ok": 41,
+     "mil_train_attempts": 76,
+     "first_attack": 5098,
+     "army_at_attack": 3,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__sh__s2.jsonl"
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "workers_4000": 18,
+     "army_max": 14,
+     "mil_train_ok": 41,
+     "mil_train_attempts": 76,
+     "first_attack": 5451,
+     "army_at_attack": 5,
+     "trace": "wide-gemma-v2f_vs_scripted-easy__sh__s3.jsonl"
+    }
+   ]
+  },
   "wide5-v2f-mil-normal": {
    "cell": {
     "batch_id": "wide5-v2f-mil-normal",
@@ -1823,5 +2023,38 @@
    ]
   }
  },
- "drills": {}
+ "drills": {
+  "v2f": {
+   "defend_the_expansion": {
+    "n": 5,
+    "win": 0,
+    "lose": 5,
+    "timeout": 0,
+    "mean_score": 0.0,
+    "scores": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "replay_ok": true
+   },
+   "counter_harassment": {
+    "n": 5,
+    "win": 5,
+    "lose": 0,
+    "timeout": 0,
+    "mean_score": 77.6,
+    "scores": [
+     82,
+     73,
+     76,
+     71,
+     86
+    ],
+    "replay_ok": true
+   }
+  }
+ }
 }
