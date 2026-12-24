@@ -164,6 +164,165 @@
      "army_max": 0
     }
    ]
+  },
+  "wide6local-coder30b-v2f": {
+   "cell": {
+    "batch_id": "wide6local-coder30b-v2f",
+    "phase": "existing",
+    "profile": "wide6-coder30b",
+    "opponent": "wide-gemma-v2f-nothink",
+    "warm": [
+     "neon-brass-gemma-v2f"
+    ]
+   },
+   "n": 6,
+   "W": 0,
+   "D": 3,
+   "L": 3,
+   "score": 0.25,
+   "survival_med": 11450.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 2909,
+   "decisions": 520,
+   "rejection_rate": 0.4266,
+   "valid_rate": 0.8115,
+   "lat_med_ms": 5552.5,
+   "errors": {
+    "cant_afford": 864,
+    "bad_placement": 14,
+    "requires_building": 114,
+    "bad_args": 151,
+    "not_applied": 56,
+    "not_owner": 23,
+    "dead": 16,
+    "no_such_entity": 3
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 96,
+     "valid": 85,
+     "commands": 524,
+     "rejected": 228,
+     "cant_afford": 159,
+     "errors": {
+      "cant_afford": 159,
+      "bad_placement": 8,
+      "requires_building": 5,
+      "bad_args": 48,
+      "not_applied": 8
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 10900,
+     "decisions": 78,
+     "valid": 69,
+     "commands": 496,
+     "rejected": 164,
+     "cant_afford": 110,
+     "errors": {
+      "bad_args": 11,
+      "requires_building": 12,
+      "cant_afford": 110,
+      "not_owner": 19,
+      "bad_placement": 4,
+      "not_applied": 8
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s2.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 87,
+     "valid": 84,
+     "commands": 535,
+     "rejected": 193,
+     "cant_afford": 165,
+     "errors": {
+      "cant_afford": 165,
+      "requires_building": 5,
+      "bad_args": 17,
+      "bad_placement": 2,
+      "not_applied": 4
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s3.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9400,
+     "decisions": 80,
+     "valid": 44,
+     "commands": 414,
+     "rejected": 204,
+     "cant_afford": 132,
+     "errors": {
+      "cant_afford": 132,
+      "requires_building": 59,
+      "dead": 1,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 10573,
+     "decisions": 91,
+     "valid": 72,
+     "commands": 429,
+     "rejected": 224,
+     "cant_afford": 140,
+     "errors": {
+      "bad_args": 44,
+      "cant_afford": 140,
+      "requires_building": 9,
+      "dead": 15,
+      "not_owner": 4,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s2.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 88,
+     "valid": 68,
+     "commands": 511,
+     "rejected": 228,
+     "cant_afford": 158,
+     "errors": {
+      "requires_building": 24,
+      "cant_afford": 158,
+      "bad_args": 31,
+      "no_such_entity": 3,
+      "not_applied": 12
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s3.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
   }
  }
 }

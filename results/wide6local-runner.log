@@ -4,3 +4,11 @@
 2026-12-24T21:46:41Z cell wide6local-coder30b-normal foreign overlap 0s matches 6
 2026-12-24T21:46:55Z cell wide6local-coder30b-normal verify 6/6
 2026-12-24T21:47:37Z cell wide6local-coder30b-normal DONE total 1
+2026-12-24T21:48:39Z warm neon-brass-gemma-v2f 2.3s
+2026-12-24T21:48:39Z run /usr/bin/python3 harness/profiles.py league wide6-coder30b wide-gemma-v2f-nothink --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-coder30b-v2f --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-24T23:17:39Z cell wide6local-coder30b-v2f exit 0 5339s
+2026-12-24T23:17:44Z cell wide6local-coder30b-v2f foreign overlap 0s matches 6
+2026-12-24T23:18:16Z cell wide6local-coder30b-v2f verify 6/6
+2026-12-24T23:18:57Z cell wide6local-coder30b-v2f DONE total 2
+2026-12-24T23:20:10Z warm nemotron-3-nano:30b 12.4s
+2026-12-24T23:20:10Z run /usr/bin/python3 harness/profiles.py league wide6-nemotron30 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-nemotron30-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches

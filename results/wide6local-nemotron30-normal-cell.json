@@ -1,0 +1,9 @@
+{
+ "batch_id": "wide6local-nemotron30-normal",
+ "phase": "existing",
+ "profile": "wide6-nemotron30",
+ "opponent": "scripted:normal",
+ "warm": [
+  "nemotron-3-nano:30b"
+ ]
+}

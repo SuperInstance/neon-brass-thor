@@ -1,0 +1,9 @@
+{
+ "batch_id": "wide6local-coder30b-v2f",
+ "phase": "existing",
+ "profile": "wide6-coder30b",
+ "opponent": "wide-gemma-v2f-nothink",
+ "warm": [
+  "neon-brass-gemma-v2f"
+ ]
+}

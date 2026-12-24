@@ -1,0 +1,214 @@
+{
+ "standings": [
+  {
+   "seat": "profile:wide-gemma-v2f-nothink",
+   "played": 6,
+   "wins": 3,
+   "losses": 0,
+   "draws": 3,
+   "ticks": 66873,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1088,
+   "decisions": 2151,
+   "avg_latency_ms": 908.0,
+   "avg_ticks": 11146,
+   "win_rate": 0.5
+  },
+  {
+   "seat": "profile:wide6-coder30b",
+   "played": 6,
+   "wins": 0,
+   "losses": 3,
+   "draws": 3,
+   "ticks": 66873,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 2830,
+   "decisions": 520,
+   "avg_latency_ms": 6378.5,
+   "avg_ticks": 11146,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s1",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000aadef3c3",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s2",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 10900,
+   "status": "ok",
+   "final_hash_hex": "00000000f4902809",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s3",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000363ebc4f",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s1",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 9400,
+   "status": "ok",
+   "final_hash_hex": "00000000b6815da9",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s2",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 10573,
+   "status": "ok",
+   "final_hash_hex": "000000006f213dff",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s3",
+   "seats": [
+    "profile:wide6-coder30b",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000cf9312e8",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f/replays/wide6-coder30b_vs_wide-gemma-v2f-nothink__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 11145.5,
+  "avg_match_minutes": 9.29,
+  "avg_wall_ms": 887957.5,
+  "draws": 3,
+  "by_controller": {
+   "profile:wide6-coder30b": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 3,
+    "draws": 3,
+    "decisions": 520,
+    "timeouts": 0,
+    "avg_think_ms": 6367.32,
+    "avg_cost_ticks": 127.823,
+    "win_rate": 0.0
+   },
+   "profile:wide-gemma-v2f-nothink": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 0,
+    "draws": 3,
+    "decisions": 2151,
+    "timeouts": 0,
+    "avg_think_ms": 903.26,
+    "avg_cost_ticks": 18.576,
+    "win_rate": 0.5
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 2,
+    "losses": 1,
+    "draws": 3,
+    "win_rate": 0.3333
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 1,
+    "losses": 2,
+    "draws": 3,
+    "win_rate": 0.1667
+   }
+  },
+  "by_pairing": {
+   "wide6-coder30b_vs_wide-gemma-v2f-nothink": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 3,
+    "draws": 3,
+    "avg_ticks": 11145.5,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "elimination": 2,
+   "hq": 1,
+   "tick_cap": 3
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 9.29
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-coder30b-v2f",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide6local-coder30b-v2f",
+ "wave": "wide6local",
+ "cell": {
+  "batch_id": "wide6local-coder30b-v2f",
+  "phase": "existing",
+  "profile": "wide6-coder30b",
+  "opponent": "wide-gemma-v2f-nothink",
+  "warm": [
+   "neon-brass-gemma-v2f"
+  ]
+ },
+ "foreign_overlap_s": 0
+}

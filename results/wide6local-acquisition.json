@@ -29,16 +29,20 @@
    "repo": "bartowski/NousResearch_Hermes-4-14B-GGUF",
    "file": "NousResearch_Hermes-4-14B-Q4_K_M.gguf",
    "why": "Hermes-4 14B agent/tool-use tune on Qwen3-14B; SFT-friendly base class",
-   "status": "downloading",
+   "status": "verified",
    "attempts": [
     {
      "at": "2026-12-24T21:19:33Z",
-     "n": 1
+     "n": 1,
+     "seconds": 5223,
+     "curl_rc": 0
     }
    ],
    "size": 9001753536,
    "sha256_expected": "7ad9be1e446e3da0c149fdf55284c90be666d3e13c6e2581587853f4f9538073",
-   "path": "/home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf"
+   "path": "/home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+   "sha256_actual": "7ad9be1e446e3da0c149fdf55284c90be666d3e13c6e2581587853f4f9538073",
+   "verified_at": "2026-12-24T22:46:43Z"
   },
   {
    "slug": "gptoss20",
@@ -47,8 +51,16 @@
    "repo": "ggml-org/gpt-oss-20b-GGUF",
    "file": "gpt-oss-20b-MXFP4.gguf",
    "why": "OpenAI gpt-oss-20b, strong native tool use, MXFP4 fits Thor easily",
-   "status": "pending",
-   "attempts": []
+   "status": "downloading",
+   "attempts": [
+    {
+     "at": "2026-12-24T22:46:44Z",
+     "n": 1
+    }
+   ],
+   "size": 12109566624,
+   "sha256_expected": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+   "path": "/home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf"
   },
   {
    "slug": "glm47flash",
@@ -62,5 +74,5 @@
   }
  ],
  "total_bytes": 0,
- "updated_at": "2026-12-24T21:19:33Z"
+ "updated_at": "2026-12-24T22:46:44Z"
 }
