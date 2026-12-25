@@ -1,0 +1,76 @@
+{
+ "matches": 6,
+ "ok": 6,
+ "failed": 0,
+ "avg_match_ticks": 11889.7,
+ "avg_match_minutes": 9.91,
+ "avg_wall_ms": 950367.0,
+ "draws": 3,
+ "by_controller": {
+  "profile:wide6-nemotron30": {
+   "matches": 6,
+   "wins": 0,
+   "losses": 3,
+   "draws": 3,
+   "decisions": 1629,
+   "timeouts": 0,
+   "avg_think_ms": 2120.46,
+   "avg_cost_ticks": 42.902,
+   "win_rate": 0.0
+  },
+  "profile:wide-gemma-v2f-nothink": {
+   "matches": 6,
+   "wins": 3,
+   "losses": 0,
+   "draws": 3,
+   "decisions": 2281,
+   "timeouts": 0,
+   "avg_think_ms": 947.79,
+   "avg_cost_ticks": 19.453,
+   "win_rate": 0.5
+  }
+ },
+ "by_faction": {
+  "hackers": {
+   "matches": 6,
+   "wins": 2,
+   "losses": 1,
+   "draws": 3,
+   "win_rate": 0.3333
+  },
+  "suits": {
+   "matches": 6,
+   "wins": 1,
+   "losses": 2,
+   "draws": 3,
+   "win_rate": 0.1667
+  }
+ },
+ "by_pairing": {
+  "wide6-nemotron30_vs_wide-gemma-v2f-nothink": {
+   "matches": 6,
+   "p0_wins": 0,
+   "p1_wins": 3,
+   "draws": 3,
+   "avg_ticks": 11889.7,
+   "p0_win_rate": 0.0
+  }
+ },
+ "verify": {
+  "checked": 0,
+  "passed": 0
+ },
+ "rulesets": [
+  "v2"
+ ],
+ "end_reasons": {
+  "hq": 1,
+  "tick_cap": 5
+ },
+ "by_map": {
+  "district_two": {
+   "matches": 6,
+   "avg_minutes": 9.91
+  }
+ }
+}

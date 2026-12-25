@@ -471,6 +471,284 @@
      "army_max": 0
     }
    ]
+  },
+  "wide6local-nemotron30-v2f": {
+   "cell": {
+    "batch_id": "wide6local-nemotron30-v2f",
+    "phase": "existing",
+    "profile": "wide6-nemotron30",
+    "opponent": "wide-gemma-v2f-nothink",
+    "warm": [
+     "nemotron-3-nano:30b",
+     "neon-brass-gemma-v2f"
+    ]
+   },
+   "n": 6,
+   "W": 0,
+   "D": 3,
+   "L": 3,
+   "score": 0.25,
+   "survival_med": 12000.0,
+   "workers_4000_med": 6.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 5,
+   "commands": 558,
+   "decisions": 1629,
+   "rejection_rate": 0.6828,
+   "valid_rate": 0.1074,
+   "lat_med_ms": 2052,
+   "errors": {
+    "cant_afford": 336,
+    "requires_building": 3,
+    "not_applied": 2,
+    "dead": 11,
+    "bad_args": 11,
+    "bad_placement": 13,
+    "queue_full": 4,
+    "not_owner": 1
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 242,
+     "valid": 35,
+     "commands": 76,
+     "rejected": 39,
+     "cant_afford": 36,
+     "errors": {
+      "cant_afford": 36,
+      "requires_building": 2,
+      "not_applied": 1
+     },
+     "mil_train_ok": 5,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s1.jsonl",
+     "workers_4000": 6,
+     "army_max": 5
+    },
+    {
+     "outcome": "L",
+     "ticks": 12000,
+     "decisions": 273,
+     "valid": 15,
+     "commands": 73,
+     "rejected": 58,
+     "cant_afford": 56,
+     "errors": {
+      "requires_building": 1,
+      "cant_afford": 56,
+      "dead": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s2.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 303,
+     "valid": 52,
+     "commands": 82,
+     "rejected": 30,
+     "cant_afford": 29,
+     "errors": {
+      "bad_args": 1,
+      "cant_afford": 29
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s3.jsonl",
+     "workers_4000": 13,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 12000,
+     "decisions": 263,
+     "valid": 32,
+     "commands": 117,
+     "rejected": 85,
+     "cant_afford": 63,
+     "errors": {
+      "cant_afford": 63,
+      "bad_placement": 13,
+      "dead": 2,
+      "bad_args": 6,
+      "not_applied": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s1.jsonl",
+     "workers_4000": 6,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 282,
+     "valid": 31,
+     "commands": 92,
+     "rejected": 61,
+     "cant_afford": 56,
+     "errors": {
+      "queue_full": 4,
+      "cant_afford": 56,
+      "not_owner": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s2.jsonl",
+     "workers_4000": 10,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 11338,
+     "decisions": 266,
+     "valid": 10,
+     "commands": 118,
+     "rejected": 108,
+     "cant_afford": 96,
+     "errors": {
+      "cant_afford": 96,
+      "dead": 8,
+      "bad_args": 4
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s3.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
+  },
+  "wide6local-smoke400-functiongemma": {
+   "cell": {
+    "profile": "wide6-functiongemma",
+    "gguf": "/home/caseydigennaro/models/wide6local/functiongemma-270m-it-q8_0.gguf",
+    "alias": "functiongemma-270m-it",
+    "port": 18091,
+    "warm": [],
+    "batch_id": "wide6local-smoke400-functiongemma",
+    "phase": "arrival-smoke",
+    "opponent": "scripted:easy",
+    "seeds": 1,
+    "expected": 2,
+    "max_ticks": 400,
+    "timeout_s": 1800
+   },
+   "n": 2,
+   "W": 0,
+   "D": 2,
+   "L": 0,
+   "score": 0.5,
+   "survival_med": 400.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 0,
+   "decisions": 11,
+   "rejection_rate": null,
+   "valid_rate": 0.0,
+   "lat_med_ms": 3893,
+   "errors": {},
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 5,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-functiongemma_vs_scripted-easy__hs__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 6,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-functiongemma_vs_scripted-easy__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
+  },
+  "wide6local-smoke400-hermes14": {
+   "cell": {
+    "profile": "wide6-hermes14",
+    "gguf": "/home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+    "alias": "hermes-4-14b",
+    "port": 18091,
+    "warm": [],
+    "batch_id": "wide6local-smoke400-hermes14",
+    "phase": "arrival-smoke",
+    "opponent": "scripted:easy",
+    "seeds": 1,
+    "expected": 2,
+    "max_ticks": 400,
+    "timeout_s": 1800
+   },
+   "n": 2,
+   "W": 0,
+   "D": 2,
+   "L": 0,
+   "score": 0.5,
+   "survival_med": 400.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 14,
+   "decisions": 3,
+   "rejection_rate": 0.6429,
+   "valid_rate": 0.3333,
+   "lat_med_ms": 16028,
+   "errors": {
+    "cant_afford": 3,
+    "not_applied": 6
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 1,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_scripted-easy__hs__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 2,
+     "valid": 1,
+     "commands": 14,
+     "rejected": 9,
+     "cant_afford": 3,
+     "errors": {
+      "cant_afford": 3,
+      "not_applied": 6
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_scripted-easy__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
   }
  }
 }

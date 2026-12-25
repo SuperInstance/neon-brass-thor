@@ -16,3 +16,27 @@
 2026-12-25T00:00:52Z cell wide6local-nemotron30-normal foreign overlap 0s matches 6
 2026-12-25T00:01:13Z cell wide6local-nemotron30-normal verify 6/6
 2026-12-25T00:01:55Z cell wide6local-nemotron30-normal DONE total 3
+2026-12-25T00:03:03Z warm nemotron-3-nano:30b 8.3s
+2026-12-25T00:03:10Z warm neon-brass-gemma-v2f 6.1s
+2026-12-25T00:03:10Z run /usr/bin/python3 harness/profiles.py league wide6-nemotron30 wide-gemma-v2f-nothink --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-nemotron30-v2f --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T01:38:24Z cell wide6local-nemotron30-v2f exit 0 5714s
+2026-12-25T01:38:35Z cell wide6local-nemotron30-v2f foreign overlap 0s matches 6
+2026-12-25T01:39:10Z cell wide6local-nemotron30-v2f verify 6/6
+2026-12-25T01:39:53Z cell wide6local-nemotron30-v2f DONE total 4
+2026-12-25T01:40:54Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/functiongemma-270m-it-q8_0.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias functiongemma-270m-it --jinja
+2026-12-25T01:42:14Z llama-server :18091 healthy
+2026-12-25T01:42:14Z run /usr/bin/python3 harness/profiles.py league wide6-functiongemma scripted:easy --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --seed-start 1 --max-ticks 400 --ruleset v2 --parallel 1 --batch-id wide6local-smoke400-functiongemma --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T01:43:06Z cell wide6local-smoke400-functiongemma exit 0 52s
+2026-12-25T01:43:14Z llama-server stopped
+2026-12-25T01:43:14Z cell wide6local-smoke400-functiongemma foreign overlap 0s matches 2
+2026-12-25T01:43:15Z cell wide6local-smoke400-functiongemma verify 2/2
+2026-12-25T01:43:58Z cell wide6local-smoke400-functiongemma DONE total 5
+2026-12-25T01:44:58Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja
+2026-12-25T01:46:28Z llama-server :18091 healthy
+2026-12-25T01:46:28Z run /usr/bin/python3 harness/profiles.py league wide6-hermes14 scripted:easy --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --seed-start 1 --max-ticks 400 --ruleset v2 --parallel 1 --batch-id wide6local-smoke400-hermes14 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T01:47:24Z cell wide6local-smoke400-hermes14 exit 0 56s
+2026-12-25T01:47:29Z llama-server stopped
+2026-12-25T01:47:29Z cell wide6local-smoke400-hermes14 foreign overlap 0s matches 2
+2026-12-25T01:47:30Z cell wide6local-smoke400-hermes14 verify 2/2
+2026-12-25T01:48:14Z cell wide6local-smoke400-hermes14 DONE total 6
+2026-12-25T01:49:14Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja

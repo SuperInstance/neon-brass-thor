@@ -1,0 +1,48 @@
+{
+ "batch_id": "wide6local-smoke400-functiongemma",
+ "_doc": "bot profiles (harness/profiles.py): wide6-functiongemma, scripted:easy; round robin, both faction orders.",
+ "base_config": {
+  "max_ticks": 400,
+  "time_mode": "fast",
+  "ruleset": "v2"
+ },
+ "pairings": [
+  {
+   "name": "wide6-functiongemma_vs_scripted-easy",
+   "p0": {
+    "advisor": false,
+    "advisor_pick": false,
+    "backend": "openai_compat",
+    "base_url": "http://127.0.0.1:18091/v1",
+    "max_commands": 12,
+    "max_think_ms": 20000,
+    "mode": "strategy",
+    "model": "functiongemma-270m-it",
+    "plan": true,
+    "profile": "wide6-functiongemma",
+    "prompt": "rules",
+    "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+    "think": false,
+    "type": "llm"
+   },
+   "p1": {
+    "type": "scripted",
+    "level": "easy"
+   }
+  }
+ ],
+ "seeds": {
+  "start": 1,
+  "count": 1
+ },
+ "factions": [
+  [
+   "hackers",
+   "suits"
+  ],
+  [
+   "suits",
+   "hackers"
+  ]
+ ]
+}

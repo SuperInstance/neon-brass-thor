@@ -1,0 +1,214 @@
+{
+ "standings": [
+  {
+   "seat": "profile:wide-gemma-v2f-nothink",
+   "played": 6,
+   "wins": 3,
+   "losses": 0,
+   "draws": 3,
+   "ticks": 71338,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 1248,
+   "decisions": 2281,
+   "avg_latency_ms": 950.3,
+   "avg_ticks": 11890,
+   "win_rate": 0.5
+  },
+  {
+   "seat": "profile:wide6-nemotron30",
+   "played": 6,
+   "wins": 0,
+   "losses": 3,
+   "draws": 3,
+   "ticks": 71338,
+   "timeouts": 0,
+   "errors": 0,
+   "commands": 550,
+   "decisions": 1629,
+   "avg_latency_ms": 2130.4,
+   "avg_ticks": 11890,
+   "win_rate": 0.0
+  }
+ ],
+ "recent_matches": [
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s1",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000bdf14af5",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s2",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "000000008ddc6131",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s3",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000c466f986",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__hs__s3.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s1",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000554f5856",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s1.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s1.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s2",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 2,
+   "ticks": 12000,
+   "status": "ok",
+   "final_hash_hex": "00000000059397bc",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s2.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s2.replay.json",
+   "verified": true
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s3",
+   "seats": [
+    "profile:wide6-nemotron30",
+    "profile:wide-gemma-v2f-nothink"
+   ],
+   "winner": 1,
+   "ticks": 11338,
+   "status": "ok",
+   "final_hash_hex": "0000000015749dd4",
+   "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s3.jsonl",
+   "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f/replays/wide6-nemotron30_vs_wide-gemma-v2f-nothink__sh__s3.replay.json",
+   "verified": true
+  }
+ ],
+ "raw_stats": {
+  "matches": 6,
+  "ok": 6,
+  "failed": 0,
+  "avg_match_ticks": 11889.7,
+  "avg_match_minutes": 9.91,
+  "avg_wall_ms": 950367.0,
+  "draws": 3,
+  "by_controller": {
+   "profile:wide6-nemotron30": {
+    "matches": 6,
+    "wins": 0,
+    "losses": 3,
+    "draws": 3,
+    "decisions": 1629,
+    "timeouts": 0,
+    "avg_think_ms": 2120.46,
+    "avg_cost_ticks": 42.902,
+    "win_rate": 0.0
+   },
+   "profile:wide-gemma-v2f-nothink": {
+    "matches": 6,
+    "wins": 3,
+    "losses": 0,
+    "draws": 3,
+    "decisions": 2281,
+    "timeouts": 0,
+    "avg_think_ms": 947.79,
+    "avg_cost_ticks": 19.453,
+    "win_rate": 0.5
+   }
+  },
+  "by_faction": {
+   "hackers": {
+    "matches": 6,
+    "wins": 2,
+    "losses": 1,
+    "draws": 3,
+    "win_rate": 0.3333
+   },
+   "suits": {
+    "matches": 6,
+    "wins": 1,
+    "losses": 2,
+    "draws": 3,
+    "win_rate": 0.1667
+   }
+  },
+  "by_pairing": {
+   "wide6-nemotron30_vs_wide-gemma-v2f-nothink": {
+    "matches": 6,
+    "p0_wins": 0,
+    "p1_wins": 3,
+    "draws": 3,
+    "avg_ticks": 11889.7,
+    "p0_win_rate": 0.0
+   }
+  },
+  "verify": {
+   "checked": 0,
+   "passed": 0
+  },
+  "rulesets": [
+   "v2"
+  ],
+  "end_reasons": {
+   "hq": 1,
+   "tick_cap": 5
+  },
+  "by_map": {
+   "district_two": {
+    "matches": 6,
+    "avg_minutes": 9.91
+   }
+  }
+ },
+ "batch_dir": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-v2f",
+ "verify": {
+  "checked": 6,
+  "passed": 6
+ },
+ "batch_id": "wide6local-nemotron30-v2f",
+ "wave": "wide6local",
+ "cell": {
+  "batch_id": "wide6local-nemotron30-v2f",
+  "phase": "existing",
+  "profile": "wide6-nemotron30",
+  "opponent": "wide-gemma-v2f-nothink",
+  "warm": [
+   "nemotron-3-nano:30b",
+   "neon-brass-gemma-v2f"
+  ]
+ },
+ "foreign_overlap_s": 0
+}

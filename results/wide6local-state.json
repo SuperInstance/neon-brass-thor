@@ -1,12 +1,15 @@
 {
  "started_at": "2026-12-24T21:17:33Z",
- "phase": "waiting-clean-window",
- "current": "wide6local-nemotron30-v2f",
+ "phase": "arrival-smoke",
+ "current": "wide6local-smoke400-gptoss20",
  "completed": [
   "wide6local-coder30b-normal",
   "wide6local-coder30b-v2f",
-  "wide6local-nemotron30-normal"
+  "wide6local-nemotron30-normal",
+  "wide6local-nemotron30-v2f",
+  "wide6local-smoke400-functiongemma",
+  "wide6local-smoke400-hermes14"
  ],
  "failed": [],
- "updated_at": "2026-12-25T00:02:25Z"
+ "updated_at": "2026-12-25T01:49:14Z"
 }

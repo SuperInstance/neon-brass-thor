@@ -1,0 +1,14 @@
+{
+ "profile": "wide6-functiongemma",
+ "gguf": "/home/caseydigennaro/models/wide6local/functiongemma-270m-it-q8_0.gguf",
+ "alias": "functiongemma-270m-it",
+ "port": 18091,
+ "warm": [],
+ "batch_id": "wide6local-smoke400-functiongemma",
+ "phase": "arrival-smoke",
+ "opponent": "scripted:easy",
+ "seeds": 1,
+ "expected": 2,
+ "max_ticks": 400,
+ "timeout_s": 1800
+}

@@ -1,0 +1,10 @@
+{
+ "batch_id": "wide6local-nemotron30-v2f",
+ "phase": "existing",
+ "profile": "wide6-nemotron30",
+ "opponent": "wide-gemma-v2f-nothink",
+ "warm": [
+  "nemotron-3-nano:30b",
+  "neon-brass-gemma-v2f"
+ ]
+}
