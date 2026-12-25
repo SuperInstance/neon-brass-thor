@@ -92,3 +92,23 @@
 2026-12-25T04:43:46Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias glm-4.7-flash --jinja --reasoning off --reasoning-budget 0
 2026-12-25T04:43:51Z llama-server :18091 healthy
 2026-12-25T04:43:51Z run /usr/bin/python3 harness/profiles.py league wide6-glm47flash scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-glm47flash-normal-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T05:22:38Z cell wide6local-glm47flash-normal-r0 exit 0 2327s
+2026-12-25T05:22:54Z llama-server stopped
+2026-12-25T05:22:54Z cell wide6local-glm47flash-normal-r0 foreign overlap 0s matches 6
+2026-12-25T05:23:16Z cell wide6local-glm47flash-normal-r0 verify 6/6
+2026-12-25T05:24:00Z cell wide6local-glm47flash-normal-r0 DONE total 12
+2026-12-25T05:24:00Z r0 arrival glm47flash vs normal score=0.0 workers4000=5.5
+2026-12-25T05:25:00Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja
+2026-12-25T05:25:00Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja --reasoning off --reasoning-budget 0
+2026-12-25T05:25:10Z llama-server :18091 healthy
+2026-12-25T05:25:10Z run /usr/bin/python3 harness/profiles.py league wide6-gptoss20 scripted:easy --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --seed-start 1 --max-ticks 400 --ruleset v2 --parallel 1 --batch-id wide6local-smoke400-gptoss20-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T05:25:50Z cell wide6local-smoke400-gptoss20-r0 exit 0 40s
+2026-12-25T05:25:51Z llama-server stopped
+2026-12-25T05:25:51Z cell wide6local-smoke400-gptoss20-r0 foreign overlap 0s matches 2
+2026-12-25T05:25:52Z cell wide6local-smoke400-gptoss20-r0 verify 2/2
+2026-12-25T05:26:36Z cell wide6local-smoke400-gptoss20-r0 DONE total 13
+2026-12-25T05:26:36Z r0 arrival gptoss20 smoke valid_rate=1.0 commands=28 lat=1067.0 promising=True
+2026-12-25T05:27:36Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja
+2026-12-25T05:27:36Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja --reasoning off --reasoning-budget 0
+2026-12-25T05:27:41Z llama-server :18091 healthy
+2026-12-25T05:27:41Z run /usr/bin/python3 harness/profiles.py league wide6-gptoss20 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-gptoss20-normal-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches

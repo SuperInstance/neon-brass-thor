@@ -1,0 +1,11 @@
+{
+ "profile": "wide6-gptoss20",
+ "gguf": "/home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf",
+ "alias": "gpt-oss-20b",
+ "port": 18091,
+ "warm": [],
+ "serving": "llama-server --reasoning off --reasoning-budget 0",
+ "batch_id": "wide6local-gptoss20-normal-r0",
+ "phase": "arrival-seat-r0",
+ "opponent": "scripted:normal"
+}

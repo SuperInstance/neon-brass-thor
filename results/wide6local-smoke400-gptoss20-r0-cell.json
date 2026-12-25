@@ -1,0 +1,15 @@
+{
+ "profile": "wide6-gptoss20",
+ "gguf": "/home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf",
+ "alias": "gpt-oss-20b",
+ "port": 18091,
+ "warm": [],
+ "serving": "llama-server --reasoning off --reasoning-budget 0",
+ "batch_id": "wide6local-smoke400-gptoss20-r0",
+ "phase": "arrival-smoke-r0",
+ "opponent": "scripted:easy",
+ "seeds": 1,
+ "expected": 2,
+ "max_ticks": 400,
+ "timeout_s": 1800
+}
