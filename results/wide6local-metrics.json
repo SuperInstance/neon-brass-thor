@@ -682,6 +682,68 @@
     }
    ]
   },
+  "wide6local-smoke400-gptoss20": {
+   "cell": {
+    "profile": "wide6-gptoss20",
+    "gguf": "/home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf",
+    "alias": "gpt-oss-20b",
+    "port": 18091,
+    "warm": [],
+    "batch_id": "wide6local-smoke400-gptoss20",
+    "phase": "arrival-smoke",
+    "opponent": "scripted:easy",
+    "seeds": 1,
+    "expected": 2,
+    "max_ticks": 400,
+    "timeout_s": 1800
+   },
+   "n": 2,
+   "W": 0,
+   "D": 2,
+   "L": 0,
+   "score": 0.5,
+   "survival_med": 400.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 0,
+   "decisions": 3,
+   "rejection_rate": null,
+   "valid_rate": 0.0,
+   "lat_med_ms": 20000,
+   "errors": {},
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 1,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-easy__hs__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 2,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-easy__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
+  },
   "wide6local-smoke400-hermes14": {
    "cell": {
     "profile": "wide6-hermes14",
