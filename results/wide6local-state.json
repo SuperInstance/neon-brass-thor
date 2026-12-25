@@ -1,7 +1,7 @@
 {
  "started_at": "2026-12-24T21:17:33Z",
  "phase": "arrival-seat-r0",
- "current": "wide6local-hermes14-normal-r0",
+ "current": null,
  "completed": [
   "wide6local-coder30b-normal",
   "wide6local-coder30b-v2f",
@@ -17,8 +17,9 @@
   "wide6local-glm47flash-normal-r0",
   "wide6local-smoke400-gptoss20-r0",
   "wide6local-gptoss20-normal-r0",
-  "wide6local-smoke400-hermes14-r0"
+  "wide6local-smoke400-hermes14-r0",
+  "wide6local-hermes14-normal-r0"
  ],
  "failed": [],
- "updated_at": "2026-12-25T06:00:41Z"
+ "updated_at": "2026-12-25T06:43:56Z"
 }
