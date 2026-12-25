@@ -68,3 +68,13 @@
 2026-12-25T04:20:21Z cell wide6local-hermes14-v2f verify 6/6
 2026-12-25T04:21:05Z cell wide6local-hermes14-v2f DONE total 9
 2026-12-25T04:21:05Z arrival gptoss20 smoke valid_rate=0.0 commands=0 promising=False
+2026-12-25T04:24:05Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias glm-4.7-flash --jinja
+2026-12-25T04:24:10Z llama-server :18091 healthy
+2026-12-25T04:24:10Z run /usr/bin/python3 harness/profiles.py league wide6-glm47flash scripted:easy --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --seed-start 1 --max-ticks 400 --ruleset v2 --parallel 1 --batch-id wide6local-smoke400-glm47flash --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T04:24:58Z cell wide6local-smoke400-glm47flash exit 0 48s
+2026-12-25T04:25:11Z llama-server stopped
+2026-12-25T04:25:11Z cell wide6local-smoke400-glm47flash foreign overlap 0s matches 2
+2026-12-25T04:25:12Z cell wide6local-smoke400-glm47flash verify 2/2
+2026-12-25T04:25:55Z cell wide6local-smoke400-glm47flash DONE total 10
+2026-12-25T04:25:55Z arrival glm47flash smoke valid_rate=0.0 commands=0 promising=False
+2026-12-25T04:27:55Z wide6local runner DONE
