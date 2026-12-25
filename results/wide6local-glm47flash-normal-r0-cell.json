@@ -1,0 +1,11 @@
+{
+ "profile": "wide6-glm47flash",
+ "gguf": "/home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf",
+ "alias": "glm-4.7-flash",
+ "port": 18091,
+ "warm": [],
+ "serving": "llama-server --reasoning off --reasoning-budget 0",
+ "batch_id": "wide6local-glm47flash-normal-r0",
+ "phase": "arrival-seat-r0",
+ "opponent": "scripted:normal"
+}

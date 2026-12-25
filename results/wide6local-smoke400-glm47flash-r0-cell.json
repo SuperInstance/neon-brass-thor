@@ -1,0 +1,15 @@
+{
+ "profile": "wide6-glm47flash",
+ "gguf": "/home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf",
+ "alias": "glm-4.7-flash",
+ "port": 18091,
+ "warm": [],
+ "serving": "llama-server --reasoning off --reasoning-budget 0",
+ "batch_id": "wide6local-smoke400-glm47flash-r0",
+ "phase": "arrival-smoke-r0",
+ "opponent": "scripted:easy",
+ "seeds": 1,
+ "expected": 2,
+ "max_ticks": 400,
+ "timeout_s": 1800
+}
