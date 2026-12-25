@@ -483,6 +483,146 @@
     }
    ]
   },
+  "wide6local-gptoss20-normal-r0": {
+   "cell": {
+    "profile": "wide6-gptoss20",
+    "gguf": "/home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf",
+    "alias": "gpt-oss-20b",
+    "port": 18091,
+    "warm": [],
+    "serving": "llama-server --reasoning off --reasoning-budget 0",
+    "batch_id": "wide6local-gptoss20-normal-r0",
+    "phase": "arrival-seat-r0",
+    "opponent": "scripted:normal"
+   },
+   "n": 6,
+   "W": 0,
+   "D": 0,
+   "L": 6,
+   "score": 0.0,
+   "survival_med": 8201.5,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 1456,
+   "decisions": 1387,
+   "rejection_rate": 0.024,
+   "valid_rate": 0.9978,
+   "lat_med_ms": 1046,
+   "errors": {
+    "bad_args": 4,
+    "cant_afford": 24,
+    "not_applied": 1,
+    "requires_building": 4,
+    "not_owner": 2
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "L",
+     "ticks": 9182,
+     "decisions": 270,
+     "valid": 270,
+     "commands": 285,
+     "rejected": 4,
+     "cant_afford": 3,
+     "errors": {
+      "bad_args": 1,
+      "cant_afford": 3
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__hs__s1.jsonl",
+     "workers_4000": 5,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9177,
+     "decisions": 240,
+     "valid": 239,
+     "commands": 255,
+     "rejected": 5,
+     "cant_afford": 4,
+     "errors": {
+      "cant_afford": 4,
+      "not_applied": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__hs__s2.jsonl",
+     "workers_4000": 8,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9196,
+     "decisions": 260,
+     "valid": 260,
+     "commands": 280,
+     "rejected": 16,
+     "cant_afford": 14,
+     "errors": {
+      "cant_afford": 14,
+      "requires_building": 2
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__hs__s3.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7072,
+     "decisions": 216,
+     "valid": 214,
+     "commands": 223,
+     "rejected": 5,
+     "cant_afford": 2,
+     "errors": {
+      "not_owner": 1,
+      "bad_args": 2,
+      "cant_afford": 2
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__sh__s1.jsonl",
+     "workers_4000": 3,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7014,
+     "decisions": 192,
+     "valid": 192,
+     "commands": 196,
+     "rejected": 2,
+     "cant_afford": 0,
+     "errors": {
+      "not_owner": 1,
+      "bad_args": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__sh__s2.jsonl",
+     "workers_4000": 3,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7226,
+     "decisions": 209,
+     "valid": 209,
+     "commands": 217,
+     "rejected": 3,
+     "cant_afford": 1,
+     "errors": {
+      "cant_afford": 1,
+      "requires_building": 2
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-gptoss20_vs_scripted-normal__sh__s3.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
+  },
   "wide6local-hermes14-normal": {
    "cell": {
     "profile": "wide6-hermes14",
@@ -1482,6 +1622,73 @@
      "cant_afford": 3,
      "errors": {
       "cant_afford": 3,
+      "not_applied": 6
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_scripted-easy__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    }
+   ]
+  },
+  "wide6local-smoke400-hermes14-r0": {
+   "cell": {
+    "profile": "wide6-hermes14",
+    "gguf": "/home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+    "alias": "hermes-4-14b",
+    "port": 18091,
+    "warm": [],
+    "serving": "llama-server --reasoning off --reasoning-budget 0",
+    "batch_id": "wide6local-smoke400-hermes14-r0",
+    "phase": "arrival-smoke-r0",
+    "opponent": "scripted:easy",
+    "seeds": 1,
+    "expected": 2,
+    "max_ticks": 400,
+    "timeout_s": 1800
+   },
+   "n": 2,
+   "W": 0,
+   "D": 2,
+   "L": 0,
+   "score": 0.5,
+   "survival_med": 400.0,
+   "workers_4000_med": 4.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 12,
+   "decisions": 3,
+   "rejection_rate": 0.5,
+   "valid_rate": 0.3333,
+   "lat_med_ms": 10667,
+   "errors": {
+    "not_applied": 6
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 1,
+     "valid": 0,
+     "commands": 0,
+     "rejected": 0,
+     "cant_afford": 0,
+     "errors": {},
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_scripted-easy__hs__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 400,
+     "decisions": 2,
+     "valid": 1,
+     "commands": 12,
+     "rejected": 6,
+     "cant_afford": 0,
+     "errors": {
       "not_applied": 6
      },
      "mil_train_ok": 0,

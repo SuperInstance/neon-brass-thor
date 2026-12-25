@@ -112,3 +112,23 @@
 2026-12-25T05:27:36Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/gpt-oss-20b-MXFP4.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias gpt-oss-20b --jinja --reasoning off --reasoning-budget 0
 2026-12-25T05:27:41Z llama-server :18091 healthy
 2026-12-25T05:27:41Z run /usr/bin/python3 harness/profiles.py league wide6-gptoss20 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-gptoss20-normal-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T05:55:43Z cell wide6local-gptoss20-normal-r0 exit 0 1681s
+2026-12-25T05:55:44Z llama-server stopped
+2026-12-25T05:55:44Z cell wide6local-gptoss20-normal-r0 foreign overlap 0s matches 6
+2026-12-25T05:56:04Z cell wide6local-gptoss20-normal-r0 verify 6/6
+2026-12-25T05:56:48Z cell wide6local-gptoss20-normal-r0 DONE total 14
+2026-12-25T05:56:48Z r0 arrival gptoss20 vs normal score=0.0 workers4000=4.0
+2026-12-25T05:57:49Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja
+2026-12-25T05:57:49Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja --reasoning off --reasoning-budget 0
+2026-12-25T05:57:54Z llama-server :18091 healthy
+2026-12-25T05:57:54Z run /usr/bin/python3 harness/profiles.py league wide6-hermes14 scripted:easy --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 1 --seed-start 1 --max-ticks 400 --ruleset v2 --parallel 1 --batch-id wide6local-smoke400-hermes14-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T05:58:42Z cell wide6local-smoke400-hermes14-r0 exit 0 48s
+2026-12-25T05:58:54Z llama-server stopped
+2026-12-25T05:58:54Z cell wide6local-smoke400-hermes14-r0 foreign overlap 0s matches 2
+2026-12-25T05:58:56Z cell wide6local-smoke400-hermes14-r0 verify 2/2
+2026-12-25T05:59:40Z cell wide6local-smoke400-hermes14-r0 DONE total 15
+2026-12-25T05:59:40Z r0 arrival hermes14 smoke valid_rate=0.3333 commands=12 lat=10667 promising=True
+2026-12-25T06:00:41Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja
+2026-12-25T06:00:41Z r0 serving: /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja --reasoning off --reasoning-budget 0
+2026-12-25T06:00:46Z llama-server :18091 healthy
+2026-12-25T06:00:46Z run /usr/bin/python3 harness/profiles.py league wide6-hermes14 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-hermes14-normal-r0 --out /home/caseydigennaro/neon-brass-thor/system/results/batches
