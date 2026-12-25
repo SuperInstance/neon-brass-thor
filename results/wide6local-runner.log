@@ -52,3 +52,13 @@
 2026-12-25T01:59:07Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja
 2026-12-25T01:59:17Z llama-server :18091 healthy
 2026-12-25T01:59:17Z run /usr/bin/python3 harness/profiles.py league wide6-hermes14 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-hermes14-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T02:41:24Z cell wide6local-hermes14-normal exit 0 2527s
+2026-12-25T02:41:40Z llama-server stopped
+2026-12-25T02:41:40Z cell wide6local-hermes14-normal foreign overlap 0s matches 6
+2026-12-25T02:42:02Z cell wide6local-hermes14-normal verify 6/6
+2026-12-25T02:42:47Z cell wide6local-hermes14-normal DONE total 8
+2026-12-25T02:42:47Z arrival hermes14 showed something; extending vs v2f
+2026-12-25T02:43:54Z warm neon-brass-gemma-v2f 6.4s
+2026-12-25T02:43:54Z start /home/caseydigennaro/llama.cpp/build/bin/llama-server -m /home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf --host 127.0.0.1 --port 18091 -ngl 999 -c 16384 --parallel 1 --flash-attn on --alias hermes-4-14b --jinja
+2026-12-25T02:43:59Z llama-server :18091 healthy
+2026-12-25T02:43:59Z run /usr/bin/python3 harness/profiles.py league wide6-hermes14 wide-gemma-v2f-nothink --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-hermes14-v2f --out /home/caseydigennaro/neon-brass-thor/system/results/batches
