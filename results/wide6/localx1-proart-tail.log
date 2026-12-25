@@ -1,0 +1,5 @@
+{"event":"result","seat":0,"code":"TW65M7","winner":1,"reason":"hq","off_board":false,"message":"","ticks":10419,"final_hash_hex":"00000000a25a434a","trace":"/home/proart/neon-brass-wide6/out/online_TW65M7_p0.jsonl","replay":"/home/proart/neon-brass-wide6/out/online_TW65M7_p0.replay.json","server_end":{"t":"end","reason":"finished","winner":1,"tick":10419.0,"hash":"00000000a25a434a","agree":true},"drops":0,"max_wait_secs":0.08,"cmds_sent":118,"cmds_received":113}
+WARNING: 144 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 12 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

@@ -1,0 +1,5 @@
+{"event":"result","seat":0,"code":"K8JSJW","winner":2,"reason":"tick_cap","off_board":false,"message":"","ticks":12000,"final_hash_hex":"00000000eab5229f","trace":"/home/proart/neon-brass-wide6/out/online_K8JSJW_p0.jsonl","replay":"/home/proart/neon-brass-wide6/out/online_K8JSJW_p0.replay.json","server_end":{"t":"end","reason":"finished","winner":2,"tick":12000.0,"hash":"00000000eab5229f","agree":true},"drops":0,"max_wait_secs":0.12,"cmds_sent":150,"cmds_received":103}
+WARNING: 166 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 12 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

@@ -1,0 +1,36 @@
+{
+ "p0": {
+  "ok": true,
+  "expected": "00000000a25a434a",
+  "got": "00000000a25a434a",
+  "ticks": 10419,
+  "actions": 231,
+  "rejected_on_replay": 68,
+  "first_divergence": -1,
+  "winner": 1,
+  "recorded_winner": 1,
+  "wall_ms": 3549,
+  "replay": "/home/caseydigennaro/neon-brass-thor/system/results/wide6/online_TW65M7_p0.replay.json",
+  "fake_sim": false,
+  "ruleset": "v2",
+  "map_name": "district_two",
+  "end_reason": "hq"
+ },
+ "p1": {
+  "ok": true,
+  "expected": "00000000a25a434a",
+  "got": "00000000a25a434a",
+  "ticks": 10419,
+  "actions": 231,
+  "rejected_on_replay": 68,
+  "first_divergence": -1,
+  "winner": 1,
+  "recorded_winner": 1,
+  "wall_ms": 3578,
+  "replay": "/home/caseydigennaro/neon-brass-thor/system/results/wide6/online_TW65M7_p1.replay.json",
+  "fake_sim": false,
+  "ruleset": "v2",
+  "map_name": "district_two",
+  "end_reason": "hq"
+ }
+}

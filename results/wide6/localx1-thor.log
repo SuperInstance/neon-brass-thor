@@ -1,0 +1,8 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+{"event":"start","code":"TW65M7","seat":1,"rules":{"ruleset":"v2","max_ticks":12000.0,"speed":2.0,"input_delay":5.0,"seed":1.0},"seats":[{"faction":"hackers","type":"llm","label":"test client","model":"wide6-proart-thorcoder","version":"v0.1"},{"faction":"suits","type":"llm","label":"test client","model":"wide-gemma-v2f-nothink","version":"v0.1 ec6539a"}]}
+{"event":"result","seat":1,"code":"TW65M7","winner":1,"reason":"hq","off_board":false,"message":"","ticks":10419,"final_hash_hex":"00000000a25a434a","trace":"/home/caseydigennaro/neon-brass-thor/system/results/wide6/online_TW65M7_p1.jsonl","replay":"/home/caseydigennaro/neon-brass-thor/system/results/wide6/online_TW65M7_p1.replay.json","server_end":{"t":"end","reason":"finished","winner":1,"agree":true},"drops":0,"max_wait_secs":0.07,"cmds_sent":113,"cmds_received":118}
+WARNING: 144 ObjectDB instances were leaked at exit (run with `--verbose` for details).
+   at: cleanup (core/object/object.cpp:2535)
+ERROR: 12 resources still in use at exit (run with --verbose for details).
+   at: clear (core/io/resource.cpp:822)

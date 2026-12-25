@@ -66,3 +66,15 @@ deliberately later is one line per batch if Casey wants them public.
 - Acquisition: wide6local_acquire.py (manifest above)
 - Metrics: wide6local_metrics.py -> results/wide6local-metrics.json
 - Push per block to SuperInstance/neon-brass-thor via Oracle clone.
+
+## State update (closed 2026-12-25)
+
+Runner + r0 extension + cross-box split complete: 68 headless matches
+68/68 replay-verified, 2 cross-box matches both-side verified, no seat
+beat scripted:normal. Results: docs/wide/wide6-local-results.md.
+Acquisition closed: docs/wide/wide6-local-acquisition.md (38.92 GB,
+all sha256-verified). Serving lesson: arrival llama-server needs
+--reasoning off --reasoning-budget 0 (wide6local_r0.py); profile
+think:false alone left GLM/gpt-oss timing out at the 20 s cap.
+Frames: wide6local-best-frame.png (trace-rendered),
+wide6local-spectate-xvfb.png (ProArt Xvfb UI frame).
