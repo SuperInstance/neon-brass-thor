@@ -1,7 +1,7 @@
 {
  "started_at": "2026-12-24T21:17:33Z",
- "phase": "arrival-seat",
- "current": "wide6local-hermes14-v2f",
+ "phase": "waiting-clean-window",
+ "current": "wide6local-smoke400-glm47flash",
  "completed": [
   "wide6local-coder30b-normal",
   "wide6local-coder30b-v2f",
@@ -10,8 +10,9 @@
   "wide6local-smoke400-functiongemma",
   "wide6local-smoke400-hermes14",
   "wide6local-smoke400-gptoss20",
-  "wide6local-hermes14-normal"
+  "wide6local-hermes14-normal",
+  "wide6local-hermes14-v2f"
  ],
  "failed": [],
- "updated_at": "2026-12-25T02:43:54Z"
+ "updated_at": "2026-12-25T04:23:35Z"
 }

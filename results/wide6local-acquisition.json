@@ -73,18 +73,22 @@
    "repo": "unsloth/GLM-4.7-Flash-GGUF",
    "file": "GLM-4.7-Flash-UD-Q4_K_XL.gguf",
    "why": "GLM-4.7-Flash 30B-A3B agent/coding MoE; biggest new local brain in budget",
-   "status": "downloading",
+   "status": "verified",
    "attempts": [
     {
      "at": "2026-12-25T00:48:31Z",
-     "n": 1
+     "n": 1,
+     "seconds": 10168,
+     "curl_rc": 0
     }
    ],
    "size": 17520169312,
    "sha256_expected": "b0d4fbc1211f891b4cfbf2a497160bfe06a49412420068904d426b7a13f4ba7f",
-   "path": "/home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf"
+   "path": "/home/caseydigennaro/models/wide6local/GLM-4.7-Flash-UD-Q4_K_XL.gguf",
+   "sha256_actual": "b0d4fbc1211f891b4cfbf2a497160bfe06a49412420068904d426b7a13f4ba7f",
+   "verified_at": "2026-12-25T03:38:17Z"
   }
  ],
- "total_bytes": 0,
- "updated_at": "2026-12-25T00:48:31Z"
+ "total_bytes": 38923047264,
+ "updated_at": "2026-12-25T03:38:17Z"
 }

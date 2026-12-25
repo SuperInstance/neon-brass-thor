@@ -483,6 +483,168 @@
     }
    ]
   },
+  "wide6local-hermes14-v2f": {
+   "cell": {
+    "profile": "wide6-hermes14",
+    "gguf": "/home/caseydigennaro/models/wide6local/NousResearch_Hermes-4-14B-Q4_K_M.gguf",
+    "alias": "hermes-4-14b",
+    "port": 18091,
+    "warm": [
+     "neon-brass-gemma-v2f"
+    ],
+    "batch_id": "wide6local-hermes14-v2f",
+    "phase": "arrival-seat",
+    "opponent": "wide-gemma-v2f-nothink"
+   },
+   "n": 6,
+   "W": 0,
+   "D": 5,
+   "L": 1,
+   "score": 0.417,
+   "survival_med": 12000.0,
+   "workers_4000_med": 8.0,
+   "army_max_med": 9.5,
+   "mil_train_ok_total": 55,
+   "commands": 866,
+   "decisions": 224,
+   "rejection_rate": 0.694,
+   "valid_rate": 0.4241,
+   "lat_med_ms": 17943.5,
+   "errors": {
+    "cant_afford": 295,
+    "queue_full": 43,
+    "pop_cap": 193,
+    "bad_placement": 4,
+    "not_applied": 17,
+    "bad_args": 30,
+    "requires_building": 12,
+    "dead": 6,
+    "not_owner": 1
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 43,
+     "valid": 22,
+     "commands": 150,
+     "rejected": 97,
+     "cant_afford": 60,
+     "errors": {
+      "cant_afford": 60,
+      "queue_full": 21,
+      "pop_cap": 7,
+      "bad_placement": 2,
+      "not_applied": 7
+     },
+     "mil_train_ok": 16,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__hs__s1.jsonl",
+     "workers_4000": 8,
+     "army_max": 16
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 37,
+     "valid": 15,
+     "commands": 123,
+     "rejected": 68,
+     "cant_afford": 11,
+     "errors": {
+      "queue_full": 11,
+      "cant_afford": 11,
+      "bad_args": 26,
+      "bad_placement": 1,
+      "requires_building": 5,
+      "pop_cap": 14
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__hs__s2.jsonl",
+     "workers_4000": 14,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 10500,
+     "decisions": 36,
+     "valid": 25,
+     "commands": 164,
+     "rejected": 107,
+     "cant_afford": 95,
+     "errors": {
+      "requires_building": 1,
+      "cant_afford": 95,
+      "dead": 6,
+      "bad_placement": 1,
+      "not_applied": 4
+     },
+     "mil_train_ok": 20,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__hs__s3.jsonl",
+     "workers_4000": 8,
+     "army_max": 15
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 34,
+     "valid": 6,
+     "commands": 154,
+     "rejected": 132,
+     "cant_afford": 4,
+     "errors": {
+      "cant_afford": 4,
+      "queue_full": 4,
+      "requires_building": 4,
+      "pop_cap": 117,
+      "not_applied": 3
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 35,
+     "valid": 13,
+     "commands": 167,
+     "rejected": 129,
+     "cant_afford": 84,
+     "errors": {
+      "queue_full": 7,
+      "cant_afford": 84,
+      "not_owner": 1,
+      "bad_args": 4,
+      "pop_cap": 30,
+      "not_applied": 3
+     },
+     "mil_train_ok": 6,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__sh__s2.jsonl",
+     "workers_4000": 10,
+     "army_max": 6
+    },
+    {
+     "outcome": "D",
+     "ticks": 12000,
+     "decisions": 39,
+     "valid": 14,
+     "commands": 108,
+     "rejected": 68,
+     "cant_afford": 41,
+     "errors": {
+      "requires_building": 2,
+      "cant_afford": 41,
+      "pop_cap": 25
+     },
+     "mil_train_ok": 13,
+     "trace": "wide6-hermes14_vs_wide-gemma-v2f-nothink__sh__s3.jsonl",
+     "workers_4000": 7,
+     "army_max": 13
+    }
+   ]
+  },
   "wide6local-nemotron30-normal": {
    "cell": {
     "batch_id": "wide6local-nemotron30-normal",
