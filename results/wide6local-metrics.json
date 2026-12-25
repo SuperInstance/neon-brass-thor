@@ -323,6 +323,154 @@
      "army_max": 0
     }
    ]
+  },
+  "wide6local-nemotron30-normal": {
+   "cell": {
+    "batch_id": "wide6local-nemotron30-normal",
+    "phase": "existing",
+    "profile": "wide6-nemotron30",
+    "opponent": "scripted:normal",
+    "warm": [
+     "nemotron-3-nano:30b"
+    ]
+   },
+   "n": 6,
+   "W": 0,
+   "D": 0,
+   "L": 6,
+   "score": 0.0,
+   "survival_med": 8231.5,
+   "workers_4000_med": 12.0,
+   "army_max_med": 0.0,
+   "mil_train_ok_total": 0,
+   "commands": 398,
+   "decisions": 1248,
+   "rejection_rate": 0.6608,
+   "valid_rate": 0.1082,
+   "lat_med_ms": 1820.5,
+   "errors": {
+    "queue_full": 12,
+    "cant_afford": 226,
+    "bad_placement": 6,
+    "not_visible": 2,
+    "not_applied": 7,
+    "requires_building": 3,
+    "dead": 2,
+    "bad_args": 5
+   },
+   "unverified": [],
+   "matches": [
+    {
+     "outcome": "L",
+     "ticks": 9360,
+     "decisions": 196,
+     "valid": 43,
+     "commands": 92,
+     "rejected": 49,
+     "cant_afford": 34,
+     "errors": {
+      "queue_full": 2,
+      "cant_afford": 34,
+      "bad_placement": 6,
+      "not_visible": 2,
+      "not_applied": 5
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__hs__s1.jsonl",
+     "workers_4000": 15,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9157,
+     "decisions": 218,
+     "valid": 32,
+     "commands": 75,
+     "rejected": 43,
+     "cant_afford": 39,
+     "errors": {
+      "cant_afford": 39,
+      "requires_building": 3,
+      "dead": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__hs__s2.jsonl",
+     "workers_4000": 6,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 9155,
+     "decisions": 274,
+     "valid": 21,
+     "commands": 72,
+     "rejected": 51,
+     "cant_afford": 50,
+     "errors": {
+      "queue_full": 1,
+      "cant_afford": 50
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__hs__s3.jsonl",
+     "workers_4000": 15,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7308,
+     "decisions": 198,
+     "valid": 14,
+     "commands": 39,
+     "rejected": 25,
+     "cant_afford": 21,
+     "errors": {
+      "cant_afford": 21,
+      "bad_args": 4
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__sh__s1.jsonl",
+     "workers_4000": 4,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 6871,
+     "decisions": 187,
+     "valid": 15,
+     "commands": 61,
+     "rejected": 46,
+     "cant_afford": 44,
+     "errors": {
+      "queue_full": 1,
+      "cant_afford": 44,
+      "not_applied": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__sh__s2.jsonl",
+     "workers_4000": 12,
+     "army_max": 0
+    },
+    {
+     "outcome": "L",
+     "ticks": 7019,
+     "decisions": 175,
+     "valid": 10,
+     "commands": 59,
+     "rejected": 49,
+     "cant_afford": 38,
+     "errors": {
+      "queue_full": 8,
+      "cant_afford": 38,
+      "dead": 1,
+      "bad_args": 1,
+      "not_applied": 1
+     },
+     "mil_train_ok": 0,
+     "trace": "wide6-nemotron30_vs_scripted-normal__sh__s3.jsonl",
+     "workers_4000": 12,
+     "army_max": 0
+    }
+   ]
   }
  }
 }

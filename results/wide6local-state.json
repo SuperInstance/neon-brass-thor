@@ -1,11 +1,12 @@
 {
  "started_at": "2026-12-24T21:17:33Z",
- "phase": "existing",
- "current": "wide6local-nemotron30-normal",
+ "phase": "waiting-clean-window",
+ "current": "wide6local-nemotron30-v2f",
  "completed": [
   "wide6local-coder30b-normal",
-  "wide6local-coder30b-v2f"
+  "wide6local-coder30b-v2f",
+  "wide6local-nemotron30-normal"
  ],
  "failed": [],
- "updated_at": "2026-12-24T23:20:10Z"
+ "updated_at": "2026-12-25T00:02:25Z"
 }

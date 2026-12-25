@@ -1,0 +1,471 @@
+{
+ "batch_id": "wide6local-nemotron30-normal",
+ "created": "2026-12-24T15:00:34",
+ "git_sha": "ec6539a654c9a40fffcc68cc7bc284c13cb78d5f",
+ "batch": {
+  "batch_id": "wide6local-nemotron30-normal",
+  "_doc": "bot profiles (harness/profiles.py): wide6-nemotron30, scripted:normal; round robin, both faction orders.",
+  "base_config": {
+   "max_ticks": 12000,
+   "time_mode": "fast",
+   "ruleset": "v2"
+  },
+  "pairings": [
+   {
+    "name": "wide6-nemotron30_vs_scripted-normal",
+    "p0": {
+     "advisor": false,
+     "advisor_pick": false,
+     "backend": "ollama",
+     "base_url": "http://127.0.0.1:11434",
+     "max_commands": 12,
+     "max_think_ms": 20000,
+     "mode": "strategy",
+     "model": "nemotron-3-nano:30b",
+     "plan": true,
+     "profile": "wide6-nemotron30",
+     "prompt": "rules",
+     "strategy": "Play a balanced game. Keep 10 workers gathering brass, build a barracks early, a depot for population, then a factory. Train infantry steadily and add tanks once the factory is up. Keep your army together near your hq, defend if attacked, and attack their hq when your army has at least 10 units. Replace losses and keep training.",
+     "think": false,
+     "type": "llm"
+    },
+    "p1": {
+     "type": "scripted",
+     "level": "normal"
+    }
+   }
+  ],
+  "seeds": {
+   "start": 1,
+   "count": 3
+  },
+  "factions": [
+   [
+    "hackers",
+    "suits"
+   ],
+   [
+    "suits",
+    "hackers"
+   ]
+  ]
+ },
+ "matches": [
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s1",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__hs__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__hs__s1.log",
+   "exit_code": 0,
+   "wall_s": 467.864,
+   "summary": {
+    "winner": 1,
+    "ticks": 9360,
+    "wall_ms": 466840,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__hs__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__hs__s1.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s1",
+    "final_hash_hex": "00000000c431ebbe",
+    "returns": [
+     -0.6266,
+     6.61199999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 196,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2328.82653061224,
+      "avg_cost_ticks": 47.0561224489796,
+      "total_cost_ticks": 9223,
+      "commands": 83,
+      "rejected": 44,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 446,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 171,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s2",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__hs__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__hs__s2.log",
+   "exit_code": 0,
+   "wall_s": 453.568,
+   "summary": {
+    "winner": 1,
+    "ticks": 9157,
+    "wall_ms": 452634,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__hs__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__hs__s2.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s2",
+    "final_hash_hex": "00000000d20a7c2c",
+    "returns": [
+     -2.3374,
+     6.43199999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 218,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 2031.26605504587,
+      "avg_cost_ticks": 41.0871559633027,
+      "total_cost_ticks": 8957,
+      "commands": 72,
+      "rejected": 43,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 437,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s3",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "hackers",
+    "suits"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__hs__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__hs__s3.log",
+   "exit_code": 0,
+   "wall_s": 449.979,
+   "summary": {
+    "winner": 1,
+    "ticks": 9155,
+    "wall_ms": 449015,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__hs__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__hs__s3.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__hs__s3",
+    "final_hash_hex": "00000000e68a9d74",
+    "returns": [
+     -2.7815,
+     6.40049999999998
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 274,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1598.7700729927,
+      "avg_cost_ticks": 32.5,
+      "total_cost_ticks": 8905,
+      "commands": 72,
+      "rejected": 51,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 436,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 165,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s1",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 1,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__sh__s1.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__sh__s1.log",
+   "exit_code": 0,
+   "wall_s": 361.333,
+   "summary": {
+    "winner": 1,
+    "ticks": 7308,
+    "wall_ms": 360304,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__sh__s1.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__sh__s1.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s1",
+    "final_hash_hex": "0000000092260aa8",
+    "returns": [
+     -2.4113,
+     4.83049999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 198,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1775.90404040404,
+      "avg_cost_ticks": 35.979797979798,
+      "total_cost_ticks": 7124,
+      "commands": 39,
+      "rejected": 25,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 348,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 175,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s2",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 2,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__sh__s2.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__sh__s2.log",
+   "exit_code": 0,
+   "wall_s": 338.63,
+   "summary": {
+    "winner": 1,
+    "ticks": 6871,
+    "wall_ms": 337671,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__sh__s2.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__sh__s2.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s2",
+    "final_hash_hex": "00000000c20a6af7",
+    "returns": [
+     -2.2986,
+     4.44719999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 187,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1763.09625668449,
+      "avg_cost_ticks": 35.7593582887701,
+      "total_cost_ticks": 6687,
+      "commands": 57,
+      "rejected": 45,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 328,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 155,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  },
+  {
+   "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s3",
+   "pairing": "wide6-nemotron30_vs_scripted-normal",
+   "factions": [
+    "suits",
+    "hackers"
+   ],
+   "seed": 3,
+   "repeat": 0,
+   "labels": [
+    "profile:wide6-nemotron30",
+    "scripted:normal"
+   ],
+   "endpoints": [
+    "http://127.0.0.1:11434"
+   ],
+   "config_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/configs/wide6-nemotron30_vs_scripted-normal__sh__s3.json",
+   "log_path": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/logs/wide6-nemotron30_vs_scripted-normal__sh__s3.log",
+   "exit_code": 0,
+   "wall_s": 347.323,
+   "summary": {
+    "winner": 1,
+    "ticks": 7019,
+    "wall_ms": 346403,
+    "trace": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/wide6-nemotron30_vs_scripted-normal__sh__s3.jsonl",
+    "replay": "/home/caseydigennaro/neon-brass-thor/system/results/batches/wide6local-nemotron30-normal/replays/wide6-nemotron30_vs_scripted-normal__sh__s3.replay.json",
+    "match_id": "wide6-nemotron30_vs_scripted-normal__sh__s3",
+    "final_hash_hex": "00000000188ac35a",
+    "returns": [
+     -2.3594,
+     4.65179999999999
+    ],
+    "time_mode": "fast",
+    "players": [
+     {
+      "controller": "llm",
+      "decisions": 175,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 1932.59428571429,
+      "avg_cost_ticks": 39.1314285714286,
+      "total_cost_ticks": 6848,
+      "commands": 58,
+      "rejected": 48,
+      "dropped": 0,
+      "orders_mode": "strategy",
+      "orders": 0
+     },
+     {
+      "controller": "scripted",
+      "decisions": 335,
+      "timeouts": 0,
+      "errors": 0,
+      "avg_latency_ms": 0.0,
+      "avg_cost_ticks": 0.0,
+      "total_cost_ticks": 0,
+      "commands": 159,
+      "rejected": 0,
+      "dropped": 0
+     }
+    ],
+    "fake_sim": false,
+    "ruleset": "v2",
+    "map": "district_two",
+    "end_reason": "hq"
+   },
+   "status": "ok"
+  }
+ ],
+ "host": {
+  "node": "thor",
+  "system": "Linux",
+  "machine": "aarch64",
+  "platform": "Linux-6.8.12-1029-tegra-aarch64-with-glibc2.39",
+  "cpus": 14,
+  "godot": "4.7.stable.official.5b4e0cb0f"
+ }
+}

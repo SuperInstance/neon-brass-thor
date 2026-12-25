@@ -12,3 +12,7 @@
 2026-12-24T23:18:57Z cell wide6local-coder30b-v2f DONE total 2
 2026-12-24T23:20:10Z warm nemotron-3-nano:30b 12.4s
 2026-12-24T23:20:10Z run /usr/bin/python3 harness/profiles.py league wide6-nemotron30 scripted:normal --dir /home/caseydigennaro/neon-brass-thor/system/profiles --seeds 3 --seed-start 1 --max-ticks 12000 --ruleset v2 --parallel 1 --batch-id wide6local-nemotron30-normal --out /home/caseydigennaro/neon-brass-thor/system/results/batches
+2026-12-25T00:00:34Z cell wide6local-nemotron30-normal exit 0 2424s
+2026-12-25T00:00:52Z cell wide6local-nemotron30-normal foreign overlap 0s matches 6
+2026-12-25T00:01:13Z cell wide6local-nemotron30-normal verify 6/6
+2026-12-25T00:01:55Z cell wide6local-nemotron30-normal DONE total 3
